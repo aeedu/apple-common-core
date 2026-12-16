@@ -1,0 +1,3463 @@
+{
+  "book_code": "1A",
+  "source_mode": "edge_tts_sentence_boundary",
+  "bgm_source_mode": "offline_harmonic_ambient_loop",
+  "tracks": {
+    "p08": {
+      "audio": "p08.mp3",
+      "folios": [
+        8
+      ],
+      "folio": 8,
+      "strand": "literature",
+      "title": "Jake's Red Cape at Pine Lake",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 33.072,
+      "sig": "406c6f1ff9eee80c",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "On a sunny May day, Jake walks through the wood gate at Pine Lake.",
+          "t0": 0.1,
+          "t1": 4.787
+        },
+        {
+          "idx": 1,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "He wears a bright red cape and holds his toy boat.",
+          "t0": 4.787,
+          "t1": 8.679
+        },
+        {
+          "idx": 2,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "A tin pail and a flat tray rest on the picnic table.",
+          "t0": 8.679,
+          "t1": 13.139
+        },
+        {
+          "idx": 3,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "His sister Kay waits in the cool shade.",
+          "t0": 13.139,
+          "t1": 16.406
+        },
+        {
+          "idx": 4,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Jake sets his boat on the calm blue water.",
+          "t0": 16.406,
+          "t1": 19.787
+        },
+        {
+          "idx": 5,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Soft wind makes the white sail glide past green reeds.",
+          "t0": 19.787,
+          "t1": 24.432
+        },
+        {
+          "idx": 6,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Kay sets sweet snacks on the tray and waves back with a big smile.",
+          "t0": 24.432,
+          "t1": 29.347
+        },
+        {
+          "idx": 7,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Jake and Kay stay and play by the lake all day!",
+          "t0": 29.347,
+          "t1": 32.997
+        }
+      ]
+    },
+    "p10": {
+      "audio": "p10.mp3",
+      "folios": [
+        10
+      ],
+      "folio": 10,
+      "strand": "informational",
+      "title": "Park Signs Help Everyone",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 30.36,
+      "sig": "76fb839810303f38",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "A town park is a shared place for all families to walk and play.",
+          "t0": 0.1,
+          "t1": 4.496
+        },
+        {
+          "idx": 1,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Neat wood signs help keep every visitor safe.",
+          "t0": 4.496,
+          "t1": 7.55
+        },
+        {
+          "idx": 2,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "One sign points to a green trash bin beside the path.",
+          "t0": 7.55,
+          "t1": 11.485
+        },
+        {
+          "idx": 3,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Dropping cups in the bin keeps trash off the grass.",
+          "t0": 11.485,
+          "t1": 14.723
+        },
+        {
+          "idx": 4,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "A second sign tells bikes and walkers where to go on the wood plank path.",
+          "t0": 14.723,
+          "t1": 19.425
+        },
+        {
+          "idx": 5,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Wet wood planks can feel slick after rain!",
+          "t0": 19.425,
+          "t1": 22.01
+        },
+        {
+          "idx": 6,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "A third sign asks the last guest to shut the gate.",
+          "t0": 22.01,
+          "t1": 25.405
+        },
+        {
+          "idx": 7,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "When people follow park signs, the whole park stays clean and safe.",
+          "t0": 25.405,
+          "t1": 30.348
+        }
+      ]
+    },
+    "p18": {
+      "audio": "p18.mp3",
+      "folios": [
+        18
+      ],
+      "folio": 18,
+      "strand": "stop_think",
+      "title": "Ben's Rainy Day Train Ride",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 35.232,
+      "sig": "53ab47e0de9e2812",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "On Friday morning, Ben rides a fast blue train to Oak Bay.",
+          "t0": 0.1,
+          "t1": 5.241
+        },
+        {
+          "idx": 1,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Cool gray rain taps on the wide glass window.",
+          "t0": 5.241,
+          "t1": 9.233
+        },
+        {
+          "idx": 2,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "The train glides along the wet silver track.",
+          "t0": 9.233,
+          "t1": 13.054
+        },
+        {
+          "idx": 3,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Outside, Ben spots green hills and low stone walls under gray clouds.",
+          "t0": 13.054,
+          "t1": 19.233
+        },
+        {
+          "idx": 4,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Inside the dry car, a clay mug of warm cocoa rests on Ben's seat tray.",
+          "t0": 19.233,
+          "t1": 25.313
+        },
+        {
+          "idx": 5,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Ben takes a warm sip and smiles.",
+          "t0": 25.313,
+          "t1": 28.565
+        },
+        {
+          "idx": 6,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "What a cozy way to travel!",
+          "t0": 28.565,
+          "t1": 31.222
+        },
+        {
+          "idx": 7,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Ben feels safe and happy on this rainy May day.",
+          "t0": 31.222,
+          "t1": 35.156
+        }
+      ]
+    },
+    "p24": {
+      "audio": "p24.mp3",
+      "folios": [
+        24
+      ],
+      "folio": 24,
+      "strand": "literature",
+      "title": "Two Sheep by the Green Creek",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 34.632,
+      "sig": "7e4a06999fbc2aa0",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Two white sheep with thick wool meet beside a green creek.",
+          "t0": 0.1,
+          "t1": 4.332
+        },
+        {
+          "idx": 1,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Tall reeds and a wide willow tree shade the cool bank.",
+          "t0": 4.332,
+          "t1": 8.608
+        },
+        {
+          "idx": 2,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Both sheep spot one patch of sweet clover near the water.",
+          "t0": 8.608,
+          "t1": 13.125
+        },
+        {
+          "idx": 3,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Each sheep runs fast to eat first!",
+          "t0": 13.125,
+          "t1": 16.563
+        },
+        {
+          "idx": 4,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Soon their heads bump by the tree roots.",
+          "t0": 16.563,
+          "t1": 20.043
+        },
+        {
+          "idx": 5,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "The big sheep stops and steps back with a soft bleat.",
+          "t0": 20.043,
+          "t1": 24.46
+        },
+        {
+          "idx": 6,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Then both sheep share the grass in peace.",
+          "t0": 24.46,
+          "t1": 27.884
+        },
+        {
+          "idx": 7,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "They sip cool creek water side by side.",
+          "t0": 27.884,
+          "t1": 31.591
+        },
+        {
+          "idx": 8,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Sharing makes each meal sweet.",
+          "t0": 31.591,
+          "t1": 34.574
+        }
+      ]
+    },
+    "p26": {
+      "audio": "p26.mp3",
+      "folios": [
+        26
+      ],
+      "folio": 26,
+      "strand": "informational",
+      "title": "Busy Bees Help Flowers Grow",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 32.52,
+      "sig": "9c89f8ff0c80c5d4",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Busy honeybees leave their wood hive on warm sunny days.",
+          "t0": 0.1,
+          "t1": 4.418
+        },
+        {
+          "idx": 1,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Each bee lands on bright yellow petals to sip sweet nectar.",
+          "t0": 4.418,
+          "t1": 8.849
+        },
+        {
+          "idx": 2,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Soft fuzz grows along the bee's legs.",
+          "t0": 8.849,
+          "t1": 12.33
+        },
+        {
+          "idx": 3,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Yellow pollen dust sticks fast to that leg fuzz.",
+          "t0": 12.33,
+          "t1": 16.42
+        },
+        {
+          "idx": 4,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Soon the honeybee flies over to the next flower.",
+          "t0": 16.42,
+          "t1": 20.426
+        },
+        {
+          "idx": 5,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Tiny bits of pollen rub off onto that bloom.",
+          "t0": 20.426,
+          "t1": 24.134
+        },
+        {
+          "idx": 6,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "That pollen helps the flower grow plump new seeds and fruit!",
+          "t0": 24.134,
+          "t1": 28.523
+        },
+        {
+          "idx": 7,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Busy bees help bean stems and fruit trees thrive.",
+          "t0": 28.523,
+          "t1": 32.457
+        }
+      ]
+    },
+    "p34": {
+      "audio": "p34.mp3",
+      "folios": [
+        34
+      ],
+      "folio": 34,
+      "strand": "stop_think",
+      "title": "Sweet Peaches by the Sea",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 32.784,
+      "sig": "7fe7a63ea9eb3aa6",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "On Sunday afternoon, June sits on a wood bench near the calm blue sea.",
+          "t0": 0.1,
+          "t1": 5.696
+        },
+        {
+          "idx": 1,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Three ripe peaches and green leaves rest beside her.",
+          "t0": 5.696,
+          "t1": 9.901
+        },
+        {
+          "idx": 2,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Gentle white waves roll onto the clean beach.",
+          "t0": 9.901,
+          "t1": 13.736
+        },
+        {
+          "idx": 3,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "A cool sea wind blows past the trees.",
+          "t0": 13.736,
+          "t1": 17.5
+        },
+        {
+          "idx": 4,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "June hands one sweet peach to her brother Luke.",
+          "t0": 17.5,
+          "t1": 21.406
+        },
+        {
+          "idx": 5,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "They eat the soft fruit and wipe their hands on a clean napkin.",
+          "t0": 21.406,
+          "t1": 25.994
+        },
+        {
+          "idx": 6,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Sea birds sweep high above the water.",
+          "t0": 25.994,
+          "t1": 29.332
+        },
+        {
+          "idx": 7,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "What a sweet treat by the deep blue sea!",
+          "t0": 29.332,
+          "t1": 32.713
+        }
+      ]
+    },
+    "p40": {
+      "audio": "p40.mp3",
+      "folios": [
+        40
+      ],
+      "folio": 40,
+      "strand": "literature",
+      "title": "A Kind Note at Home",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 31.536,
+      "sig": "252c1c1a4c4602b3",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Kate stays home on Monday with a sore throat.",
+          "t0": 0.1,
+          "t1": 3.622
+        },
+        {
+          "idx": 1,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Outside, cold wind blows across the wet road.",
+          "t0": 3.622,
+          "t1": 7.656
+        },
+        {
+          "idx": 2,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "In the warm room, a pot of chicken broth bubbles on the stove.",
+          "t0": 7.656,
+          "t1": 12.315
+        },
+        {
+          "idx": 3,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Dad browns two crisp slices of toast.",
+          "t0": 12.315,
+          "t1": 15.881
+        },
+        {
+          "idx": 4,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Soon her brother Ben sets a folded white note beside two cups of juice.",
+          "t0": 15.881,
+          "t1": 21.165
+        },
+        {
+          "idx": 5,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "The note says, \"Rest well, Kate!\"",
+          "t0": 21.165,
+          "t1": 24.787
+        },
+        {
+          "idx": 6,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Kate sips the hot broth and smiles at Ben.",
+          "t0": 24.787,
+          "t1": 28.381
+        },
+        {
+          "idx": 7,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "She feels loved and cozy at home.",
+          "t0": 28.381,
+          "t1": 31.463
+        }
+      ]
+    },
+    "p42": {
+      "audio": "p42.mp3",
+      "folios": [
+        42
+      ],
+      "folio": 42,
+      "strand": "informational",
+      "title": "Reading the Oak Cove Map",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 24.504,
+      "sig": "b17ba1a610ea3615",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "A park map helps hikers find every path from above.",
+          "t0": 0.1,
+          "t1": 3.999
+        },
+        {
+          "idx": 1,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Check the direction star in the corner first.",
+          "t0": 3.999,
+          "t1": 6.911
+        },
+        {
+          "idx": 2,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "North points to the top, and south points to the bottom.",
+          "t0": 6.911,
+          "t1": 10.618
+        },
+        {
+          "idx": 3,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "East is on the right, and west is on the left.",
+          "t0": 10.618,
+          "t1": 13.828
+        },
+        {
+          "idx": 4,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "At Oak Cove, a wood bridge crosses the blue stream in the center.",
+          "t0": 13.828,
+          "t1": 17.962
+        },
+        {
+          "idx": 5,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Walk north from the bridge to reach the log cabin.",
+          "t0": 17.962,
+          "t1": 21.044
+        },
+        {
+          "idx": 6,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Walk east from the bridge to visit the quiet boat dock.",
+          "t0": 21.044,
+          "t1": 24.496
+        }
+      ]
+    },
+    "p50": {
+      "audio": "p50.mp3",
+      "folios": [
+        50
+      ],
+      "folio": 50,
+      "strand": "stop_think",
+      "title": "A Black Crow in the Snow",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 33.504,
+      "sig": "e58efd2747a6496b",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Last night, soft white snow flakes fell on Oak Road.",
+          "t0": 0.1,
+          "t1": 4.759
+        },
+        {
+          "idx": 1,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Today, a sleek black crow sits on an oak limb.",
+          "t0": 4.759,
+          "t1": 8.991
+        },
+        {
+          "idx": 2,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Below the tree, a warm glow shines from Luke's home window.",
+          "t0": 8.991,
+          "t1": 13.764
+        },
+        {
+          "idx": 3,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Two mugs of hot oat soup rest on a tray.",
+          "t0": 13.764,
+          "t1": 17.5
+        },
+        {
+          "idx": 4,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Under the wood porch step, one brown toad stays tucked low and dry.",
+          "t0": 17.5,
+          "t1": 22.983
+        },
+        {
+          "idx": 5,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Luke puts on his thick wool coat.",
+          "t0": 22.983,
+          "t1": 26.122
+        },
+        {
+          "idx": 6,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "He steps out to drop dry seeds on the snow.",
+          "t0": 26.122,
+          "t1": 29.929
+        },
+        {
+          "idx": 7,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Soon the glad crow hops down to eat!",
+          "t0": 29.929,
+          "t1": 33.423
+        }
+      ]
+    },
+    "p56": {
+      "audio": "p56.mp3",
+      "folios": [
+        56
+      ],
+      "folio": 56,
+      "strand": "literature",
+      "title": "Red Kite Above Five Pines",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 35.232,
+      "sig": "bf632986fde2f800",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "We park our bikes beside the gate,",
+          "t0": 0.1,
+          "t1": 2.86
+        },
+        {
+          "idx": 1,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Spring wind blows cool and fine!",
+          "t0": 2.86,
+          "t1": 5.469
+        },
+        {
+          "idx": 2,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Above five tall green pines we wait.",
+          "t0": 5.469,
+          "t1": 8.977
+        },
+        {
+          "idx": 3,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Right now we unroll our twine.",
+          "t0": 8.977,
+          "t1": 12.017
+        },
+        {
+          "idx": 4,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Up climbs our red kite in the sky,",
+          "t0": 12.017,
+          "t1": 14.949
+        },
+        {
+          "idx": 5,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Past fluffy clouds so white!",
+          "t0": 14.949,
+          "t1": 17.543
+        },
+        {
+          "idx": 6,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "It dips and glides above the oaks.",
+          "t0": 17.543,
+          "t1": 20.795
+        },
+        {
+          "idx": 7,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Its ribbon shines in light.",
+          "t0": 20.795,
+          "t1": 23.509
+        },
+        {
+          "idx": 8,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "We hold the spool with happy smiles,",
+          "t0": 23.509,
+          "t1": 26.361
+        },
+        {
+          "idx": 9,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "We watch the bright tail wave!",
+          "t0": 26.361,
+          "t1": 28.722
+        },
+        {
+          "idx": 10,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Then wind our kite string neat and tight.",
+          "t0": 28.722,
+          "t1": 32.216
+        },
+        {
+          "idx": 11,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Time to head home so brave!",
+          "t0": 32.216,
+          "t1": 35.17
+        }
+      ]
+    },
+    "p58": {
+      "audio": "p58.mp3",
+      "folios": [
+        58
+      ],
+      "folio": 58,
+      "strand": "informational",
+      "title": "Mr. Kim's Hillside Trees",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 32.016,
+      "sig": "64f40e4815133b49",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "In 2010, Elm Park was bare dry grass on a hot hillside.",
+          "t0": 0.1,
+          "t1": 5.384
+        },
+        {
+          "idx": 1,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "No tall trees stood near the stone path.",
+          "t0": 5.384,
+          "t1": 8.878
+        },
+        {
+          "idx": 2,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "That spring, tree planter Mr. Kim dug ten deep holes.",
+          "t0": 8.878,
+          "t1": 13.537
+        },
+        {
+          "idx": 3,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "He set each young pine sapling in damp earth.",
+          "t0": 13.537,
+          "t1": 17.344
+        },
+        {
+          "idx": 4,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "In 2015, Mr. Kim planted a young oak sapling by each wood bench.",
+          "t0": 17.344,
+          "t1": 23.253
+        },
+        {
+          "idx": 5,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "He gave every tree fresh water each week.",
+          "t0": 23.253,
+          "t1": 26.747
+        },
+        {
+          "idx": 6,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Today, those tall pines and oaks make a cool leaf roof for all park guests!",
+          "t0": 26.747,
+          "t1": 31.96
+        }
+      ]
+    },
+    "p66": {
+      "audio": "p66.mp3",
+      "folios": [
+        66
+      ],
+      "folio": 66,
+      "strand": "stop_think",
+      "title": "Luke's Flute on a Clear Night",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 33.144,
+      "sig": "19e23a0a73c27798",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Night falls gently over the quiet pine woods.",
+          "t0": 0.1,
+          "t1": 3.977
+        },
+        {
+          "idx": 1,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Luke sits on the wood cabin porch after supper.",
+          "t0": 3.977,
+          "t1": 8.011
+        },
+        {
+          "idx": 2,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "A warm mug of thick vegetable stew rests beside him.",
+          "t0": 8.011,
+          "t1": 12.5
+        },
+        {
+          "idx": 3,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "High above, gold stars shine in the deep blue sky.",
+          "t0": 12.5,
+          "t1": 17.102
+        },
+        {
+          "idx": 4,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Luke lifts his shiny silver flute to his lips.",
+          "t0": 17.102,
+          "t1": 21.207
+        },
+        {
+          "idx": 5,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "He blows a soft new tune into the cool night air.",
+          "t0": 21.207,
+          "t1": 25.284
+        },
+        {
+          "idx": 6,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Dad smiles by the cabin door and hums along.",
+          "t0": 25.284,
+          "t1": 29.318
+        },
+        {
+          "idx": 7,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Music makes this quiet night feel special!",
+          "t0": 29.318,
+          "t1": 33.082
+        }
+      ]
+    },
+    "p72": {
+      "audio": "p72.mp3",
+      "folios": [
+        72
+      ],
+      "folio": 72,
+      "strand": "literature",
+      "title": "Morning Chores at Red Barn Farm",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 32.64,
+      "sig": "03791b3ad29d1feb",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "When the sun comes up early, June starts her morning chores at Red Barn Farm.",
+          "t0": 0.1,
+          "t1": 5.696
+        },
+        {
+          "idx": 1,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "She fills a small wooden cart with golden ears of sweet corn.",
+          "t0": 5.696,
+          "t1": 10.213
+        },
+        {
+          "idx": 2,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Then she rolls the cart past the wide red barn door.",
+          "t0": 10.213,
+          "t1": 14.432
+        },
+        {
+          "idx": 3,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Near the sunny porch, the friendly brown dog spots a ball of soft yarn.",
+          "t0": 14.432,
+          "t1": 19.844
+        },
+        {
+          "idx": 4,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "A shiny golden horn sits right beside it!",
+          "t0": 19.844,
+          "t1": 23.438
+        },
+        {
+          "idx": 5,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "The dog sniffs the yarn gently and wags his tail.",
+          "t0": 23.438,
+          "t1": 27.514
+        },
+        {
+          "idx": 6,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "June giggles, parks her cart, and pats the happy farm dog.",
+          "t0": 27.514,
+          "t1": 32.585
+        }
+      ]
+    },
+    "p74": {
+      "audio": "p74.mp3",
+      "folios": [
+        74
+      ],
+      "folio": 74,
+      "strand": "informational",
+      "title": "How Wind and Rain Help Crops",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 30.744,
+      "sig": "0560fe0f38a8072f",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Farm crops like yellow corn need sunshine, wind, and rainfall to grow healthy.",
+          "t0": 0.1,
+          "t1": 5.774
+        },
+        {
+          "idx": 1,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "On hot summer days, the dirt around tall corn stalks gets thirsty.",
+          "t0": 5.774,
+          "t1": 10.206
+        },
+        {
+          "idx": 2,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Soon cloudy gray skies gather to the north.",
+          "t0": 10.206,
+          "t1": 13.345
+        },
+        {
+          "idx": 3,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "A quick rain storm rolls across the valley!",
+          "t0": 13.345,
+          "t1": 16.243
+        },
+        {
+          "idx": 4,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Breezy wind bends the leaves gently and spreads pollen from row to row.",
+          "t0": 16.243,
+          "t1": 20.675
+        },
+        {
+          "idx": 5,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Next, steady rain soaks deep down to the waiting roots.",
+          "t0": 20.675,
+          "t1": 24.666
+        },
+        {
+          "idx": 6,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Those roots drink eagerly!",
+          "t0": 24.666,
+          "t1": 26.598
+        },
+        {
+          "idx": 7,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "When sunshine returns, the green corn stalks stand up tall.",
+          "t0": 26.598,
+          "t1": 30.732
+        }
+      ]
+    },
+    "p82": {
+      "audio": "p82.mp3",
+      "folios": [
+        82
+      ],
+      "folio": 82,
+      "strand": "stop_think",
+      "title": "Sailing Home to North Port",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 30.936,
+      "sig": "200c828473636342",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "After a calm sea trip, Dad and Luke sail their wood boat into North Port.",
+          "t0": 0.1,
+          "t1": 5.881
+        },
+        {
+          "idx": 1,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Gold lights glow on the stone dock in the dark harbor.",
+          "t0": 5.881,
+          "t1": 9.986
+        },
+        {
+          "idx": 2,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Above the tall mast, the clear night sky stretches far and wide.",
+          "t0": 9.986,
+          "t1": 15.185
+        },
+        {
+          "idx": 3,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "At noon, strong wind blew the white sail fast.",
+          "t0": 15.185,
+          "t1": 19.588
+        },
+        {
+          "idx": 4,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Luke helped coil thick rope on the wood deck.",
+          "t0": 19.588,
+          "t1": 23.253
+        },
+        {
+          "idx": 5,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Now the boat glides smoothly by the dock wall.",
+          "t0": 23.253,
+          "t1": 27.031
+        },
+        {
+          "idx": 6,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Dad ties the rope tight for a safe night!",
+          "t0": 27.031,
+          "t1": 30.866
+        }
+      ]
+    },
+    "p88": {
+      "audio": "p88.mp3",
+      "folios": [
+        88
+      ],
+      "folio": 88,
+      "strand": "literature",
+      "title": "Little Sea Turtle Meets the Surf",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 34.776,
+      "sig": "e7f5e293640489d9",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "At first dawn light, small sea turtles hatch on the warm beach.",
+          "t0": 0.1,
+          "t1": 5.227
+        },
+        {
+          "idx": 1,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "One brave young turtle pushes up from the nest.",
+          "t0": 5.227,
+          "t1": 9.205
+        },
+        {
+          "idx": 2,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "She turns toward the bright blue sea!",
+          "t0": 9.205,
+          "t1": 12.358
+        },
+        {
+          "idx": 3,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "She moves her wide front flippers to cross the wet beach.",
+          "t0": 12.358,
+          "t1": 16.761
+        },
+        {
+          "idx": 4,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "White ocean surf curls gently ahead of her.",
+          "t0": 16.761,
+          "t1": 20.526
+        },
+        {
+          "idx": 5,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "A sea bird glides high in the sky.",
+          "t0": 20.526,
+          "t1": 23.849
+        },
+        {
+          "idx": 6,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Kay stands still and quiet to keep the bird back.",
+          "t0": 23.849,
+          "t1": 27.926
+        },
+        {
+          "idx": 7,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Soon cool white foam lifts the young turtle.",
+          "t0": 27.926,
+          "t1": 31.733
+        },
+        {
+          "idx": 8,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "She swims out safe and free!",
+          "t0": 31.733,
+          "t1": 34.702
+        }
+      ]
+    },
+    "p90": {
+      "audio": "p90.mp3",
+      "folios": [
+        90
+      ],
+      "folio": 90,
+      "strand": "informational",
+      "title": "Brook Turtles and Sea Turtles",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 31.608,
+      "sig": "109f364adeb81667",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Brook turtles and sea turtles both hatch from round eggs.",
+          "t0": 0.1,
+          "t1": 4.219
+        },
+        {
+          "idx": 1,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Both kinds have a hard top back for armor.",
+          "t0": 4.219,
+          "t1": 7.813
+        },
+        {
+          "idx": 2,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Both reptiles breathe air with lungs.",
+          "t0": 7.813,
+          "t1": 11.165
+        },
+        {
+          "idx": 3,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Yet they live in two very different homes!",
+          "t0": 11.165,
+          "t1": 14.574
+        },
+        {
+          "idx": 4,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "A brook turtle lives in fresh water near green moss and ferns.",
+          "t0": 14.574,
+          "t1": 19.261
+        },
+        {
+          "idx": 5,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "It has webbed toes with sharp claws to climb wood logs.",
+          "t0": 19.261,
+          "t1": 23.366
+        },
+        {
+          "idx": 6,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "A sea turtle swims far in salt waves and eats brown sea kelp.",
+          "t0": 23.366,
+          "t1": 27.969
+        },
+        {
+          "idx": 7,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Its wide flat flippers have zero claws.",
+          "t0": 27.969,
+          "t1": 31.548
+        }
+      ]
+    },
+    "p98": {
+      "audio": "p98.mp3",
+      "folios": [
+        98
+      ],
+      "folio": 98,
+      "strand": "stop_think",
+      "title": "The Lost Purse by the Curb",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 36.816,
+      "sig": "7f71ebd5e213d346",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "On Thursday morning, Kate walks quietly past green park ferns in her blue skirt.",
+          "t0": 0.1,
+          "t1": 6.648
+        },
+        {
+          "idx": 1,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Beside a wooden bench, she notices a small leather purse!",
+          "t0": 6.648,
+          "t1": 11.477
+        },
+        {
+          "idx": 2,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "It rests right against the gray stone curb.",
+          "t0": 11.477,
+          "t1": 15.185
+        },
+        {
+          "idx": 3,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Did a visitor drop it along the walkway?",
+          "t0": 15.185,
+          "t1": 18.452
+        },
+        {
+          "idx": 4,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Kate lifts the little brown purse carefully.",
+          "t0": 18.452,
+          "t1": 22.074
+        },
+        {
+          "idx": 5,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "She never opens the clasp inside.",
+          "t0": 22.074,
+          "t1": 25.483
+        },
+        {
+          "idx": 6,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Instead, she hurries to the ranger office and hands it to the helpful park clerk.",
+          "t0": 25.483,
+          "t1": 31.548
+        },
+        {
+          "idx": 7,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Ms. Park smiles warmly and praises Kate for helping the right owner!",
+          "t0": 31.548,
+          "t1": 36.747
+        }
+      ]
+    },
+    "p102": {
+      "audio": "p102.mp3",
+      "folios": [
+        102
+      ],
+      "folio": 102,
+      "strand": "checkpoint",
+      "title": "Lunch by the Stone Bridge",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 29.064,
+      "sig": "318ab3f9ff39a940",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "At noon on May 6, Jake and Kay spread a checked cloth under an old oak.",
+          "t0": 0.1,
+          "t1": 5.668
+        },
+        {
+          "idx": 1,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Near them, a stone bridge crosses the clear brook.",
+          "t0": 5.668,
+          "t1": 9.73
+        },
+        {
+          "idx": 2,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Mom sets crisp toast and three ripe peaches on a wood tray.",
+          "t0": 9.73,
+          "t1": 14.233
+        },
+        {
+          "idx": 3,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Two brown ducks float by green reeds in the brook.",
+          "t0": 14.233,
+          "t1": 18.082
+        },
+        {
+          "idx": 4,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Last week the water was cold, and the ducks were still.",
+          "t0": 18.082,
+          "t1": 22.401
+        },
+        {
+          "idx": 5,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Today the spring sun is warm!",
+          "t0": 22.401,
+          "t1": 25.213
+        },
+        {
+          "idx": 6,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "All four eat lunch happily by the stone bridge.",
+          "t0": 25.213,
+          "t1": 28.991
+        }
+      ]
+    },
+    "p106": {
+      "audio": "p106.mp3",
+      "folios": [
+        106
+      ],
+      "folio": 106,
+      "strand": "checkpoint",
+      "title": "Blue Bird Above the Ferns",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 31.296,
+      "sig": "2e777582c9265132",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "In the sunlit woods, a small blue bird hops onto a mossy perch.",
+          "t0": 0.1,
+          "t1": 5.398
+        },
+        {
+          "idx": 1,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Below her claws, curled green ferns wave in the cool air.",
+          "t0": 5.398,
+          "t1": 10.355
+        },
+        {
+          "idx": 2,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Last night, fast rain washed each leaf clean and bright.",
+          "t0": 10.355,
+          "t1": 15.114
+        },
+        {
+          "idx": 3,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Now warm sun hits the damp moss on the bark.",
+          "t0": 15.114,
+          "t1": 19.091
+        },
+        {
+          "idx": 4,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Clear drops shine like round glass beads!",
+          "t0": 19.091,
+          "t1": 22.741
+        },
+        {
+          "idx": 5,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "The blue bird tilts her head and sings a sweet morning tune.",
+          "t0": 22.741,
+          "t1": 27.315
+        },
+        {
+          "idx": 6,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Ben stops on the path so he will not scare her.",
+          "t0": 27.315,
+          "t1": 31.222
+        }
+      ]
+    },
+    "p110": {
+      "audio": "p110.mp3",
+      "folios": [
+        110
+      ],
+      "folio": 110,
+      "strand": "grand_review",
+      "title": "Morning Row at Pine Cove",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 35.28,
+      "sig": "4327aa8bedf118e8",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "In warm May sun, Ben and Dad walk happily onto the wooden dock at Pine Cove.",
+          "t0": 0.1,
+          "t1": 6.236
+        },
+        {
+          "idx": 1,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Leafy green ferns border the bank.",
+          "t0": 6.236,
+          "t1": 9.375
+        },
+        {
+          "idx": 2,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "A painted rowboat floats in crystal water!",
+          "t0": 9.375,
+          "t1": 12.898
+        },
+        {
+          "idx": 3,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Two sturdy wooden oars and a golden boat horn wait inside.",
+          "t0": 12.898,
+          "t1": 17.415
+        },
+        {
+          "idx": 4,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Last evening the quiet cove looked misty.",
+          "t0": 17.415,
+          "t1": 20.923
+        },
+        {
+          "idx": 5,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Today the peaceful lake sparkles bright and calm!",
+          "t0": 20.923,
+          "t1": 24.602
+        },
+        {
+          "idx": 6,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Dad unties the rope from the corner post.",
+          "t0": 24.602,
+          "t1": 28.153
+        },
+        {
+          "idx": 7,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Ben studies their folded map.",
+          "t0": 28.153,
+          "t1": 30.952
+        },
+        {
+          "idx": 8,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Soon they paddle east past five tall green pines!",
+          "t0": 30.952,
+          "t1": 35.213
+        }
+      ]
+    }
+  },
+  "openers": {
+    "u1_opener": {
+      "audio": "u1_opener.mp3",
+      "video": "u1_opener.mp4",
+      "unit_num": 1,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 9.72,
+      "text": "Unit 1: Long a Words and Special Names. How do long a patterns and park signs help us read and explore safely?",
+      "sig": "d78a86f2f48741d1",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1a_u1_opener_park.jpg"
+    },
+    "u2_opener": {
+      "audio": "u2_opener.mp3",
+      "video": "u2_opener.mp4",
+      "unit_num": 2,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 9.12,
+      "text": "Unit 2: Long e Teams and Plural Nouns. How do sharing and busy pollinators help living things thrive?",
+      "sig": "c72fdebbbda713ed",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1a_u2_opener_brook_frog.jpg"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "video": "u3_opener.mp4",
+      "unit_num": 3,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 10.992,
+      "text": "Unit 3: Long o Patterns and Present vs. Past Be-Verbs. How do kind notes at home and clear park maps help people care for each other?",
+      "sig": "03b624da969745bc",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1a_u3_opener_camp_map.jpg"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "video": "u4_opener.mp4",
+      "unit_num": 4,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 10.152,
+      "text": "Unit 4: Long i and Long u with Pointing Words. How do wind, tall park trees, and music bring joy outdoors?",
+      "sig": "cecec0cab28dc2ef",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1a_u4_opener_wind_kite.jpg"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "video": "u5_opener.mp4",
+      "unit_num": 5,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 9.984,
+      "text": "Unit 5: R-Controlled ar and or with Action Tenses. How do daily farm chores and summer weather help crops grow?",
+      "sig": "ec1cf148cee608f4",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1a_u5_opener_red_barn.jpg"
+    },
+    "u6_opener": {
+      "audio": "u6_opener.mp3",
+      "video": "u6_opener.mp4",
+      "unit_num": 6,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 11.208,
+      "text": "Unit 6: R-Controlled er, ir, ur and Joining Sentences. How do caring people protect turtles, birds, and neighbors?",
+      "sig": "e84a2eb847b612e9",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1a_u6_opener_turtle_fern.jpg"
+    }
+  },
+  "p08": {
+    "audio": "p08.mp3",
+    "folios": [
+      8
+    ],
+    "folio": 8,
+    "strand": "literature",
+    "title": "Jake's Red Cape at Pine Lake",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 33.072,
+    "sig": "406c6f1ff9eee80c",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "On a sunny May day, Jake walks through the wood gate at Pine Lake.",
+        "t0": 0.1,
+        "t1": 4.787
+      },
+      {
+        "idx": 1,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "He wears a bright red cape and holds his toy boat.",
+        "t0": 4.787,
+        "t1": 8.679
+      },
+      {
+        "idx": 2,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "A tin pail and a flat tray rest on the picnic table.",
+        "t0": 8.679,
+        "t1": 13.139
+      },
+      {
+        "idx": 3,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "His sister Kay waits in the cool shade.",
+        "t0": 13.139,
+        "t1": 16.406
+      },
+      {
+        "idx": 4,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Jake sets his boat on the calm blue water.",
+        "t0": 16.406,
+        "t1": 19.787
+      },
+      {
+        "idx": 5,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Soft wind makes the white sail glide past green reeds.",
+        "t0": 19.787,
+        "t1": 24.432
+      },
+      {
+        "idx": 6,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Kay sets sweet snacks on the tray and waves back with a big smile.",
+        "t0": 24.432,
+        "t1": 29.347
+      },
+      {
+        "idx": 7,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Jake and Kay stay and play by the lake all day!",
+        "t0": 29.347,
+        "t1": 32.997
+      }
+    ]
+  },
+  "p10": {
+    "audio": "p10.mp3",
+    "folios": [
+      10
+    ],
+    "folio": 10,
+    "strand": "informational",
+    "title": "Park Signs Help Everyone",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 30.36,
+    "sig": "76fb839810303f38",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "A town park is a shared place for all families to walk and play.",
+        "t0": 0.1,
+        "t1": 4.496
+      },
+      {
+        "idx": 1,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Neat wood signs help keep every visitor safe.",
+        "t0": 4.496,
+        "t1": 7.55
+      },
+      {
+        "idx": 2,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "One sign points to a green trash bin beside the path.",
+        "t0": 7.55,
+        "t1": 11.485
+      },
+      {
+        "idx": 3,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Dropping cups in the bin keeps trash off the grass.",
+        "t0": 11.485,
+        "t1": 14.723
+      },
+      {
+        "idx": 4,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "A second sign tells bikes and walkers where to go on the wood plank path.",
+        "t0": 14.723,
+        "t1": 19.425
+      },
+      {
+        "idx": 5,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Wet wood planks can feel slick after rain!",
+        "t0": 19.425,
+        "t1": 22.01
+      },
+      {
+        "idx": 6,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "A third sign asks the last guest to shut the gate.",
+        "t0": 22.01,
+        "t1": 25.405
+      },
+      {
+        "idx": 7,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "When people follow park signs, the whole park stays clean and safe.",
+        "t0": 25.405,
+        "t1": 30.348
+      }
+    ]
+  },
+  "p18": {
+    "audio": "p18.mp3",
+    "folios": [
+      18
+    ],
+    "folio": 18,
+    "strand": "stop_think",
+    "title": "Ben's Rainy Day Train Ride",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 35.232,
+    "sig": "53ab47e0de9e2812",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "On Friday morning, Ben rides a fast blue train to Oak Bay.",
+        "t0": 0.1,
+        "t1": 5.241
+      },
+      {
+        "idx": 1,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Cool gray rain taps on the wide glass window.",
+        "t0": 5.241,
+        "t1": 9.233
+      },
+      {
+        "idx": 2,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "The train glides along the wet silver track.",
+        "t0": 9.233,
+        "t1": 13.054
+      },
+      {
+        "idx": 3,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Outside, Ben spots green hills and low stone walls under gray clouds.",
+        "t0": 13.054,
+        "t1": 19.233
+      },
+      {
+        "idx": 4,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Inside the dry car, a clay mug of warm cocoa rests on Ben's seat tray.",
+        "t0": 19.233,
+        "t1": 25.313
+      },
+      {
+        "idx": 5,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Ben takes a warm sip and smiles.",
+        "t0": 25.313,
+        "t1": 28.565
+      },
+      {
+        "idx": 6,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "What a cozy way to travel!",
+        "t0": 28.565,
+        "t1": 31.222
+      },
+      {
+        "idx": 7,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Ben feels safe and happy on this rainy May day.",
+        "t0": 31.222,
+        "t1": 35.156
+      }
+    ]
+  },
+  "p24": {
+    "audio": "p24.mp3",
+    "folios": [
+      24
+    ],
+    "folio": 24,
+    "strand": "literature",
+    "title": "Two Sheep by the Green Creek",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 34.632,
+    "sig": "7e4a06999fbc2aa0",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Two white sheep with thick wool meet beside a green creek.",
+        "t0": 0.1,
+        "t1": 4.332
+      },
+      {
+        "idx": 1,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Tall reeds and a wide willow tree shade the cool bank.",
+        "t0": 4.332,
+        "t1": 8.608
+      },
+      {
+        "idx": 2,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Both sheep spot one patch of sweet clover near the water.",
+        "t0": 8.608,
+        "t1": 13.125
+      },
+      {
+        "idx": 3,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Each sheep runs fast to eat first!",
+        "t0": 13.125,
+        "t1": 16.563
+      },
+      {
+        "idx": 4,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Soon their heads bump by the tree roots.",
+        "t0": 16.563,
+        "t1": 20.043
+      },
+      {
+        "idx": 5,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "The big sheep stops and steps back with a soft bleat.",
+        "t0": 20.043,
+        "t1": 24.46
+      },
+      {
+        "idx": 6,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Then both sheep share the grass in peace.",
+        "t0": 24.46,
+        "t1": 27.884
+      },
+      {
+        "idx": 7,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "They sip cool creek water side by side.",
+        "t0": 27.884,
+        "t1": 31.591
+      },
+      {
+        "idx": 8,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Sharing makes each meal sweet.",
+        "t0": 31.591,
+        "t1": 34.574
+      }
+    ]
+  },
+  "p26": {
+    "audio": "p26.mp3",
+    "folios": [
+      26
+    ],
+    "folio": 26,
+    "strand": "informational",
+    "title": "Busy Bees Help Flowers Grow",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 32.52,
+    "sig": "9c89f8ff0c80c5d4",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Busy honeybees leave their wood hive on warm sunny days.",
+        "t0": 0.1,
+        "t1": 4.418
+      },
+      {
+        "idx": 1,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Each bee lands on bright yellow petals to sip sweet nectar.",
+        "t0": 4.418,
+        "t1": 8.849
+      },
+      {
+        "idx": 2,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Soft fuzz grows along the bee's legs.",
+        "t0": 8.849,
+        "t1": 12.33
+      },
+      {
+        "idx": 3,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Yellow pollen dust sticks fast to that leg fuzz.",
+        "t0": 12.33,
+        "t1": 16.42
+      },
+      {
+        "idx": 4,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Soon the honeybee flies over to the next flower.",
+        "t0": 16.42,
+        "t1": 20.426
+      },
+      {
+        "idx": 5,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Tiny bits of pollen rub off onto that bloom.",
+        "t0": 20.426,
+        "t1": 24.134
+      },
+      {
+        "idx": 6,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "That pollen helps the flower grow plump new seeds and fruit!",
+        "t0": 24.134,
+        "t1": 28.523
+      },
+      {
+        "idx": 7,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Busy bees help bean stems and fruit trees thrive.",
+        "t0": 28.523,
+        "t1": 32.457
+      }
+    ]
+  },
+  "p34": {
+    "audio": "p34.mp3",
+    "folios": [
+      34
+    ],
+    "folio": 34,
+    "strand": "stop_think",
+    "title": "Sweet Peaches by the Sea",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 32.784,
+    "sig": "7fe7a63ea9eb3aa6",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "On Sunday afternoon, June sits on a wood bench near the calm blue sea.",
+        "t0": 0.1,
+        "t1": 5.696
+      },
+      {
+        "idx": 1,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Three ripe peaches and green leaves rest beside her.",
+        "t0": 5.696,
+        "t1": 9.901
+      },
+      {
+        "idx": 2,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Gentle white waves roll onto the clean beach.",
+        "t0": 9.901,
+        "t1": 13.736
+      },
+      {
+        "idx": 3,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "A cool sea wind blows past the trees.",
+        "t0": 13.736,
+        "t1": 17.5
+      },
+      {
+        "idx": 4,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "June hands one sweet peach to her brother Luke.",
+        "t0": 17.5,
+        "t1": 21.406
+      },
+      {
+        "idx": 5,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "They eat the soft fruit and wipe their hands on a clean napkin.",
+        "t0": 21.406,
+        "t1": 25.994
+      },
+      {
+        "idx": 6,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Sea birds sweep high above the water.",
+        "t0": 25.994,
+        "t1": 29.332
+      },
+      {
+        "idx": 7,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "What a sweet treat by the deep blue sea!",
+        "t0": 29.332,
+        "t1": 32.713
+      }
+    ]
+  },
+  "p40": {
+    "audio": "p40.mp3",
+    "folios": [
+      40
+    ],
+    "folio": 40,
+    "strand": "literature",
+    "title": "A Kind Note at Home",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 31.536,
+    "sig": "252c1c1a4c4602b3",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Kate stays home on Monday with a sore throat.",
+        "t0": 0.1,
+        "t1": 3.622
+      },
+      {
+        "idx": 1,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Outside, cold wind blows across the wet road.",
+        "t0": 3.622,
+        "t1": 7.656
+      },
+      {
+        "idx": 2,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "In the warm room, a pot of chicken broth bubbles on the stove.",
+        "t0": 7.656,
+        "t1": 12.315
+      },
+      {
+        "idx": 3,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Dad browns two crisp slices of toast.",
+        "t0": 12.315,
+        "t1": 15.881
+      },
+      {
+        "idx": 4,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Soon her brother Ben sets a folded white note beside two cups of juice.",
+        "t0": 15.881,
+        "t1": 21.165
+      },
+      {
+        "idx": 5,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "The note says, \"Rest well, Kate!\"",
+        "t0": 21.165,
+        "t1": 24.787
+      },
+      {
+        "idx": 6,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Kate sips the hot broth and smiles at Ben.",
+        "t0": 24.787,
+        "t1": 28.381
+      },
+      {
+        "idx": 7,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "She feels loved and cozy at home.",
+        "t0": 28.381,
+        "t1": 31.463
+      }
+    ]
+  },
+  "p42": {
+    "audio": "p42.mp3",
+    "folios": [
+      42
+    ],
+    "folio": 42,
+    "strand": "informational",
+    "title": "Reading the Oak Cove Map",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 24.504,
+    "sig": "b17ba1a610ea3615",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "A park map helps hikers find every path from above.",
+        "t0": 0.1,
+        "t1": 3.999
+      },
+      {
+        "idx": 1,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Check the direction star in the corner first.",
+        "t0": 3.999,
+        "t1": 6.911
+      },
+      {
+        "idx": 2,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "North points to the top, and south points to the bottom.",
+        "t0": 6.911,
+        "t1": 10.618
+      },
+      {
+        "idx": 3,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "East is on the right, and west is on the left.",
+        "t0": 10.618,
+        "t1": 13.828
+      },
+      {
+        "idx": 4,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "At Oak Cove, a wood bridge crosses the blue stream in the center.",
+        "t0": 13.828,
+        "t1": 17.962
+      },
+      {
+        "idx": 5,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Walk north from the bridge to reach the log cabin.",
+        "t0": 17.962,
+        "t1": 21.044
+      },
+      {
+        "idx": 6,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Walk east from the bridge to visit the quiet boat dock.",
+        "t0": 21.044,
+        "t1": 24.496
+      }
+    ]
+  },
+  "p50": {
+    "audio": "p50.mp3",
+    "folios": [
+      50
+    ],
+    "folio": 50,
+    "strand": "stop_think",
+    "title": "A Black Crow in the Snow",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 33.504,
+    "sig": "e58efd2747a6496b",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Last night, soft white snow flakes fell on Oak Road.",
+        "t0": 0.1,
+        "t1": 4.759
+      },
+      {
+        "idx": 1,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Today, a sleek black crow sits on an oak limb.",
+        "t0": 4.759,
+        "t1": 8.991
+      },
+      {
+        "idx": 2,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Below the tree, a warm glow shines from Luke's home window.",
+        "t0": 8.991,
+        "t1": 13.764
+      },
+      {
+        "idx": 3,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Two mugs of hot oat soup rest on a tray.",
+        "t0": 13.764,
+        "t1": 17.5
+      },
+      {
+        "idx": 4,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Under the wood porch step, one brown toad stays tucked low and dry.",
+        "t0": 17.5,
+        "t1": 22.983
+      },
+      {
+        "idx": 5,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Luke puts on his thick wool coat.",
+        "t0": 22.983,
+        "t1": 26.122
+      },
+      {
+        "idx": 6,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "He steps out to drop dry seeds on the snow.",
+        "t0": 26.122,
+        "t1": 29.929
+      },
+      {
+        "idx": 7,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Soon the glad crow hops down to eat!",
+        "t0": 29.929,
+        "t1": 33.423
+      }
+    ]
+  },
+  "p56": {
+    "audio": "p56.mp3",
+    "folios": [
+      56
+    ],
+    "folio": 56,
+    "strand": "literature",
+    "title": "Red Kite Above Five Pines",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 35.232,
+    "sig": "bf632986fde2f800",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "We park our bikes beside the gate,",
+        "t0": 0.1,
+        "t1": 2.86
+      },
+      {
+        "idx": 1,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Spring wind blows cool and fine!",
+        "t0": 2.86,
+        "t1": 5.469
+      },
+      {
+        "idx": 2,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Above five tall green pines we wait.",
+        "t0": 5.469,
+        "t1": 8.977
+      },
+      {
+        "idx": 3,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Right now we unroll our twine.",
+        "t0": 8.977,
+        "t1": 12.017
+      },
+      {
+        "idx": 4,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Up climbs our red kite in the sky,",
+        "t0": 12.017,
+        "t1": 14.949
+      },
+      {
+        "idx": 5,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Past fluffy clouds so white!",
+        "t0": 14.949,
+        "t1": 17.543
+      },
+      {
+        "idx": 6,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "It dips and glides above the oaks.",
+        "t0": 17.543,
+        "t1": 20.795
+      },
+      {
+        "idx": 7,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Its ribbon shines in light.",
+        "t0": 20.795,
+        "t1": 23.509
+      },
+      {
+        "idx": 8,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "We hold the spool with happy smiles,",
+        "t0": 23.509,
+        "t1": 26.361
+      },
+      {
+        "idx": 9,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "We watch the bright tail wave!",
+        "t0": 26.361,
+        "t1": 28.722
+      },
+      {
+        "idx": 10,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Then wind our kite string neat and tight.",
+        "t0": 28.722,
+        "t1": 32.216
+      },
+      {
+        "idx": 11,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Time to head home so brave!",
+        "t0": 32.216,
+        "t1": 35.17
+      }
+    ]
+  },
+  "p58": {
+    "audio": "p58.mp3",
+    "folios": [
+      58
+    ],
+    "folio": 58,
+    "strand": "informational",
+    "title": "Mr. Kim's Hillside Trees",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 32.016,
+    "sig": "64f40e4815133b49",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "In 2010, Elm Park was bare dry grass on a hot hillside.",
+        "t0": 0.1,
+        "t1": 5.384
+      },
+      {
+        "idx": 1,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "No tall trees stood near the stone path.",
+        "t0": 5.384,
+        "t1": 8.878
+      },
+      {
+        "idx": 2,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "That spring, tree planter Mr. Kim dug ten deep holes.",
+        "t0": 8.878,
+        "t1": 13.537
+      },
+      {
+        "idx": 3,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "He set each young pine sapling in damp earth.",
+        "t0": 13.537,
+        "t1": 17.344
+      },
+      {
+        "idx": 4,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "In 2015, Mr. Kim planted a young oak sapling by each wood bench.",
+        "t0": 17.344,
+        "t1": 23.253
+      },
+      {
+        "idx": 5,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "He gave every tree fresh water each week.",
+        "t0": 23.253,
+        "t1": 26.747
+      },
+      {
+        "idx": 6,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Today, those tall pines and oaks make a cool leaf roof for all park guests!",
+        "t0": 26.747,
+        "t1": 31.96
+      }
+    ]
+  },
+  "p66": {
+    "audio": "p66.mp3",
+    "folios": [
+      66
+    ],
+    "folio": 66,
+    "strand": "stop_think",
+    "title": "Luke's Flute on a Clear Night",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 33.144,
+    "sig": "19e23a0a73c27798",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Night falls gently over the quiet pine woods.",
+        "t0": 0.1,
+        "t1": 3.977
+      },
+      {
+        "idx": 1,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Luke sits on the wood cabin porch after supper.",
+        "t0": 3.977,
+        "t1": 8.011
+      },
+      {
+        "idx": 2,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "A warm mug of thick vegetable stew rests beside him.",
+        "t0": 8.011,
+        "t1": 12.5
+      },
+      {
+        "idx": 3,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "High above, gold stars shine in the deep blue sky.",
+        "t0": 12.5,
+        "t1": 17.102
+      },
+      {
+        "idx": 4,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Luke lifts his shiny silver flute to his lips.",
+        "t0": 17.102,
+        "t1": 21.207
+      },
+      {
+        "idx": 5,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "He blows a soft new tune into the cool night air.",
+        "t0": 21.207,
+        "t1": 25.284
+      },
+      {
+        "idx": 6,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Dad smiles by the cabin door and hums along.",
+        "t0": 25.284,
+        "t1": 29.318
+      },
+      {
+        "idx": 7,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Music makes this quiet night feel special!",
+        "t0": 29.318,
+        "t1": 33.082
+      }
+    ]
+  },
+  "p72": {
+    "audio": "p72.mp3",
+    "folios": [
+      72
+    ],
+    "folio": 72,
+    "strand": "literature",
+    "title": "Morning Chores at Red Barn Farm",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 32.64,
+    "sig": "03791b3ad29d1feb",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "When the sun comes up early, June starts her morning chores at Red Barn Farm.",
+        "t0": 0.1,
+        "t1": 5.696
+      },
+      {
+        "idx": 1,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "She fills a small wooden cart with golden ears of sweet corn.",
+        "t0": 5.696,
+        "t1": 10.213
+      },
+      {
+        "idx": 2,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Then she rolls the cart past the wide red barn door.",
+        "t0": 10.213,
+        "t1": 14.432
+      },
+      {
+        "idx": 3,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Near the sunny porch, the friendly brown dog spots a ball of soft yarn.",
+        "t0": 14.432,
+        "t1": 19.844
+      },
+      {
+        "idx": 4,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "A shiny golden horn sits right beside it!",
+        "t0": 19.844,
+        "t1": 23.438
+      },
+      {
+        "idx": 5,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "The dog sniffs the yarn gently and wags his tail.",
+        "t0": 23.438,
+        "t1": 27.514
+      },
+      {
+        "idx": 6,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "June giggles, parks her cart, and pats the happy farm dog.",
+        "t0": 27.514,
+        "t1": 32.585
+      }
+    ]
+  },
+  "p74": {
+    "audio": "p74.mp3",
+    "folios": [
+      74
+    ],
+    "folio": 74,
+    "strand": "informational",
+    "title": "How Wind and Rain Help Crops",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 30.744,
+    "sig": "0560fe0f38a8072f",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Farm crops like yellow corn need sunshine, wind, and rainfall to grow healthy.",
+        "t0": 0.1,
+        "t1": 5.774
+      },
+      {
+        "idx": 1,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "On hot summer days, the dirt around tall corn stalks gets thirsty.",
+        "t0": 5.774,
+        "t1": 10.206
+      },
+      {
+        "idx": 2,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Soon cloudy gray skies gather to the north.",
+        "t0": 10.206,
+        "t1": 13.345
+      },
+      {
+        "idx": 3,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "A quick rain storm rolls across the valley!",
+        "t0": 13.345,
+        "t1": 16.243
+      },
+      {
+        "idx": 4,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Breezy wind bends the leaves gently and spreads pollen from row to row.",
+        "t0": 16.243,
+        "t1": 20.675
+      },
+      {
+        "idx": 5,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Next, steady rain soaks deep down to the waiting roots.",
+        "t0": 20.675,
+        "t1": 24.666
+      },
+      {
+        "idx": 6,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Those roots drink eagerly!",
+        "t0": 24.666,
+        "t1": 26.598
+      },
+      {
+        "idx": 7,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "When sunshine returns, the green corn stalks stand up tall.",
+        "t0": 26.598,
+        "t1": 30.732
+      }
+    ]
+  },
+  "p82": {
+    "audio": "p82.mp3",
+    "folios": [
+      82
+    ],
+    "folio": 82,
+    "strand": "stop_think",
+    "title": "Sailing Home to North Port",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 30.936,
+    "sig": "200c828473636342",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "After a calm sea trip, Dad and Luke sail their wood boat into North Port.",
+        "t0": 0.1,
+        "t1": 5.881
+      },
+      {
+        "idx": 1,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Gold lights glow on the stone dock in the dark harbor.",
+        "t0": 5.881,
+        "t1": 9.986
+      },
+      {
+        "idx": 2,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Above the tall mast, the clear night sky stretches far and wide.",
+        "t0": 9.986,
+        "t1": 15.185
+      },
+      {
+        "idx": 3,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "At noon, strong wind blew the white sail fast.",
+        "t0": 15.185,
+        "t1": 19.588
+      },
+      {
+        "idx": 4,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Luke helped coil thick rope on the wood deck.",
+        "t0": 19.588,
+        "t1": 23.253
+      },
+      {
+        "idx": 5,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Now the boat glides smoothly by the dock wall.",
+        "t0": 23.253,
+        "t1": 27.031
+      },
+      {
+        "idx": 6,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Dad ties the rope tight for a safe night!",
+        "t0": 27.031,
+        "t1": 30.866
+      }
+    ]
+  },
+  "p88": {
+    "audio": "p88.mp3",
+    "folios": [
+      88
+    ],
+    "folio": 88,
+    "strand": "literature",
+    "title": "Little Sea Turtle Meets the Surf",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 34.776,
+    "sig": "e7f5e293640489d9",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "At first dawn light, small sea turtles hatch on the warm beach.",
+        "t0": 0.1,
+        "t1": 5.227
+      },
+      {
+        "idx": 1,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "One brave young turtle pushes up from the nest.",
+        "t0": 5.227,
+        "t1": 9.205
+      },
+      {
+        "idx": 2,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "She turns toward the bright blue sea!",
+        "t0": 9.205,
+        "t1": 12.358
+      },
+      {
+        "idx": 3,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "She moves her wide front flippers to cross the wet beach.",
+        "t0": 12.358,
+        "t1": 16.761
+      },
+      {
+        "idx": 4,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "White ocean surf curls gently ahead of her.",
+        "t0": 16.761,
+        "t1": 20.526
+      },
+      {
+        "idx": 5,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "A sea bird glides high in the sky.",
+        "t0": 20.526,
+        "t1": 23.849
+      },
+      {
+        "idx": 6,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Kay stands still and quiet to keep the bird back.",
+        "t0": 23.849,
+        "t1": 27.926
+      },
+      {
+        "idx": 7,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Soon cool white foam lifts the young turtle.",
+        "t0": 27.926,
+        "t1": 31.733
+      },
+      {
+        "idx": 8,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "She swims out safe and free!",
+        "t0": 31.733,
+        "t1": 34.702
+      }
+    ]
+  },
+  "p90": {
+    "audio": "p90.mp3",
+    "folios": [
+      90
+    ],
+    "folio": 90,
+    "strand": "informational",
+    "title": "Brook Turtles and Sea Turtles",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 31.608,
+    "sig": "109f364adeb81667",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Brook turtles and sea turtles both hatch from round eggs.",
+        "t0": 0.1,
+        "t1": 4.219
+      },
+      {
+        "idx": 1,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Both kinds have a hard top back for armor.",
+        "t0": 4.219,
+        "t1": 7.813
+      },
+      {
+        "idx": 2,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Both reptiles breathe air with lungs.",
+        "t0": 7.813,
+        "t1": 11.165
+      },
+      {
+        "idx": 3,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Yet they live in two very different homes!",
+        "t0": 11.165,
+        "t1": 14.574
+      },
+      {
+        "idx": 4,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "A brook turtle lives in fresh water near green moss and ferns.",
+        "t0": 14.574,
+        "t1": 19.261
+      },
+      {
+        "idx": 5,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "It has webbed toes with sharp claws to climb wood logs.",
+        "t0": 19.261,
+        "t1": 23.366
+      },
+      {
+        "idx": 6,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "A sea turtle swims far in salt waves and eats brown sea kelp.",
+        "t0": 23.366,
+        "t1": 27.969
+      },
+      {
+        "idx": 7,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Its wide flat flippers have zero claws.",
+        "t0": 27.969,
+        "t1": 31.548
+      }
+    ]
+  },
+  "p98": {
+    "audio": "p98.mp3",
+    "folios": [
+      98
+    ],
+    "folio": 98,
+    "strand": "stop_think",
+    "title": "The Lost Purse by the Curb",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 36.816,
+    "sig": "7f71ebd5e213d346",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "On Thursday morning, Kate walks quietly past green park ferns in her blue skirt.",
+        "t0": 0.1,
+        "t1": 6.648
+      },
+      {
+        "idx": 1,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Beside a wooden bench, she notices a small leather purse!",
+        "t0": 6.648,
+        "t1": 11.477
+      },
+      {
+        "idx": 2,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "It rests right against the gray stone curb.",
+        "t0": 11.477,
+        "t1": 15.185
+      },
+      {
+        "idx": 3,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Did a visitor drop it along the walkway?",
+        "t0": 15.185,
+        "t1": 18.452
+      },
+      {
+        "idx": 4,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Kate lifts the little brown purse carefully.",
+        "t0": 18.452,
+        "t1": 22.074
+      },
+      {
+        "idx": 5,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "She never opens the clasp inside.",
+        "t0": 22.074,
+        "t1": 25.483
+      },
+      {
+        "idx": 6,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Instead, she hurries to the ranger office and hands it to the helpful park clerk.",
+        "t0": 25.483,
+        "t1": 31.548
+      },
+      {
+        "idx": 7,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Ms. Park smiles warmly and praises Kate for helping the right owner!",
+        "t0": 31.548,
+        "t1": 36.747
+      }
+    ]
+  },
+  "p102": {
+    "audio": "p102.mp3",
+    "folios": [
+      102
+    ],
+    "folio": 102,
+    "strand": "checkpoint",
+    "title": "Lunch by the Stone Bridge",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 29.064,
+    "sig": "318ab3f9ff39a940",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "At noon on May 6, Jake and Kay spread a checked cloth under an old oak.",
+        "t0": 0.1,
+        "t1": 5.668
+      },
+      {
+        "idx": 1,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Near them, a stone bridge crosses the clear brook.",
+        "t0": 5.668,
+        "t1": 9.73
+      },
+      {
+        "idx": 2,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Mom sets crisp toast and three ripe peaches on a wood tray.",
+        "t0": 9.73,
+        "t1": 14.233
+      },
+      {
+        "idx": 3,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Two brown ducks float by green reeds in the brook.",
+        "t0": 14.233,
+        "t1": 18.082
+      },
+      {
+        "idx": 4,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Last week the water was cold, and the ducks were still.",
+        "t0": 18.082,
+        "t1": 22.401
+      },
+      {
+        "idx": 5,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Today the spring sun is warm!",
+        "t0": 22.401,
+        "t1": 25.213
+      },
+      {
+        "idx": 6,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "All four eat lunch happily by the stone bridge.",
+        "t0": 25.213,
+        "t1": 28.991
+      }
+    ]
+  },
+  "p106": {
+    "audio": "p106.mp3",
+    "folios": [
+      106
+    ],
+    "folio": 106,
+    "strand": "checkpoint",
+    "title": "Blue Bird Above the Ferns",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 31.296,
+    "sig": "2e777582c9265132",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "In the sunlit woods, a small blue bird hops onto a mossy perch.",
+        "t0": 0.1,
+        "t1": 5.398
+      },
+      {
+        "idx": 1,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Below her claws, curled green ferns wave in the cool air.",
+        "t0": 5.398,
+        "t1": 10.355
+      },
+      {
+        "idx": 2,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Last night, fast rain washed each leaf clean and bright.",
+        "t0": 10.355,
+        "t1": 15.114
+      },
+      {
+        "idx": 3,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Now warm sun hits the damp moss on the bark.",
+        "t0": 15.114,
+        "t1": 19.091
+      },
+      {
+        "idx": 4,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Clear drops shine like round glass beads!",
+        "t0": 19.091,
+        "t1": 22.741
+      },
+      {
+        "idx": 5,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "The blue bird tilts her head and sings a sweet morning tune.",
+        "t0": 22.741,
+        "t1": 27.315
+      },
+      {
+        "idx": 6,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Ben stops on the path so he will not scare her.",
+        "t0": 27.315,
+        "t1": 31.222
+      }
+    ]
+  },
+  "p110": {
+    "audio": "p110.mp3",
+    "folios": [
+      110
+    ],
+    "folio": 110,
+    "strand": "grand_review",
+    "title": "Morning Row at Pine Cove",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 35.28,
+    "sig": "4327aa8bedf118e8",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "In warm May sun, Ben and Dad walk happily onto the wooden dock at Pine Cove.",
+        "t0": 0.1,
+        "t1": 6.236
+      },
+      {
+        "idx": 1,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Leafy green ferns border the bank.",
+        "t0": 6.236,
+        "t1": 9.375
+      },
+      {
+        "idx": 2,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "A painted rowboat floats in crystal water!",
+        "t0": 9.375,
+        "t1": 12.898
+      },
+      {
+        "idx": 3,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Two sturdy wooden oars and a golden boat horn wait inside.",
+        "t0": 12.898,
+        "t1": 17.415
+      },
+      {
+        "idx": 4,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Last evening the quiet cove looked misty.",
+        "t0": 17.415,
+        "t1": 20.923
+      },
+      {
+        "idx": 5,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Today the peaceful lake sparkles bright and calm!",
+        "t0": 20.923,
+        "t1": 24.602
+      },
+      {
+        "idx": 6,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Dad unties the rope from the corner post.",
+        "t0": 24.602,
+        "t1": 28.153
+      },
+      {
+        "idx": 7,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Ben studies their folded map.",
+        "t0": 28.153,
+        "t1": 30.952
+      },
+      {
+        "idx": 8,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Soon they paddle east past five tall green pines!",
+        "t0": 30.952,
+        "t1": 35.213
+      }
+    ]
+  }
+}

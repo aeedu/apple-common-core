@@ -1,0 +1,4247 @@
+{
+  "book_code": "1B",
+  "source_mode": "edge_tts_sentence_boundary",
+  "bgm_source_mode": "offline_harmonic_ambient_loop",
+  "tracks": {
+    "p08": {
+      "audio": "p08.mp3",
+      "folios": [
+        8
+      ],
+      "folio": 8,
+      "strand": "literature",
+      "title": "Owl Watch on South Street",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 44.904,
+      "sig": "08249b1122479ee6",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "One cool autumn morning, Roy and Joy help Mom outside their brick house on South Street.",
+          "t0": 0.1,
+          "t1": 6.435
+        },
+        {
+          "idx": 1,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Fresh wind blows crisp brown leaves across the front porch.",
+          "t0": 6.435,
+          "t1": 10.952
+        },
+        {
+          "idx": 2,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Roy sweeps dry leaves into one neat mound with a straw broom.",
+          "t0": 10.952,
+          "t1": 15.455
+        },
+        {
+          "idx": 3,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Joy gathers fallen twigs into a brown cloth sack.",
+          "t0": 15.455,
+          "t1": 19.602
+        },
+        {
+          "idx": 4,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Both children work beside the front steps.",
+          "t0": 19.602,
+          "t1": 23.239
+        },
+        {
+          "idx": 5,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Right then, a soft hoot sound drifts down from the tall oak tree!",
+          "t0": 23.239,
+          "t1": 28.153
+        },
+        {
+          "idx": 6,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Roy and Joy stop sweeping and look up at a shady limb.",
+          "t0": 28.153,
+          "t1": 32.415
+        },
+        {
+          "idx": 7,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "A small brown owl sits very still high above the yard!",
+          "t0": 32.415,
+          "t1": 36.534
+        },
+        {
+          "idx": 8,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "That quiet bird blinks its round gold eyes twice.",
+          "t0": 36.534,
+          "t1": 40.625
+        },
+        {
+          "idx": 9,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Both kids smile quietly so they will not scare the owl.",
+          "t0": 40.625,
+          "t1": 44.83
+        }
+      ]
+    },
+    "p10": {
+      "audio": "p10.mp3",
+      "folios": [
+        10
+      ],
+      "folio": 10,
+      "strand": "informational",
+      "title": "How Rain Clouds Water the Ground",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 39.936,
+      "sig": "53de5cb81ffa8f8f",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Where does fresh garden rain come from on cloudy days?",
+          "t0": 0.1,
+          "t1": 3.431
+        },
+        {
+          "idx": 1,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "First, warm sunshine heats small puddles and clear streams on earth.",
+          "t0": 3.431,
+          "t1": 8.331
+        },
+        {
+          "idx": 2,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Tiny bits of wet mist rise high into cool sky air.",
+          "t0": 8.331,
+          "t1": 11.939
+        },
+        {
+          "idx": 3,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "High above town, tiny round water droplets crowd close to build white clouds.",
+          "t0": 11.939,
+          "t1": 17.28
+        },
+        {
+          "idx": 4,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Gentle wind blows those fluffy clouds across the sky.",
+          "t0": 17.28,
+          "t1": 20.916
+        },
+        {
+          "idx": 5,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "As more wet mist joins in, the clouds turn dark gray.",
+          "t0": 20.916,
+          "t1": 24.922
+        },
+        {
+          "idx": 6,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Soon those round droplets grow too heavy to stay afloat!",
+          "t0": 24.922,
+          "t1": 28.502
+        },
+        {
+          "idx": 7,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Cool clean rain falls gently onto dry garden beds below.",
+          "t0": 28.502,
+          "t1": 32.593
+        },
+        {
+          "idx": 8,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Young green sprouts drink the rain with their white roots.",
+          "t0": 32.593,
+          "t1": 35.945
+        },
+        {
+          "idx": 9,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "On dry days, kids help plants with a blue watering spout!",
+          "t0": 35.945,
+          "t1": 39.922
+        }
+      ]
+    },
+    "p18": {
+      "audio": "p18.mp3",
+      "folios": [
+        18
+      ],
+      "folio": 18,
+      "strand": "stop_think",
+      "title": "A Friendly Hound by the Fountain",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 48.36,
+      "sig": "6dc946d7db24ab0a",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "At sunny noon, Joy walks her tan hound dog to the south town square.",
+          "t0": 0.1,
+          "t1": 5.71
+        },
+        {
+          "idx": 1,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "There are not any gray clouds in the blue sky right now!",
+          "t0": 5.71,
+          "t1": 9.957
+        },
+        {
+          "idx": 2,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Near a round oak tree, clear water flows in a carved stone fountain.",
+          "t0": 9.957,
+          "t1": 15.54
+        },
+        {
+          "idx": 3,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Her thirsty hound trots up to the low dog basin.",
+          "t0": 15.54,
+          "t1": 19.602
+        },
+        {
+          "idx": 4,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "He drinks some cool water there.",
+          "t0": 19.602,
+          "t1": 22.457
+        },
+        {
+          "idx": 5,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "That cold drink feels good.",
+          "t0": 22.457,
+          "t1": 25.298
+        },
+        {
+          "idx": 6,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Next, one playful shake sends a cool splash right on Joy's hands!",
+          "t0": 25.298,
+          "t1": 30.952
+        },
+        {
+          "idx": 7,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Joy grins and pulls a folded blue towel out from her bag.",
+          "t0": 30.952,
+          "t1": 35.511
+        },
+        {
+          "idx": 8,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "She dries her wet fingers while the happy hound sits on the walk.",
+          "t0": 35.511,
+          "t1": 40.313
+        },
+        {
+          "idx": 9,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Then she gives her gentle dog a soft pat on the back.",
+          "t0": 40.313,
+          "t1": 44.517
+        },
+        {
+          "idx": 10,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "A rest by the fountain feels nice and cool!",
+          "t0": 44.517,
+          "t1": 48.295
+        }
+      ]
+    },
+    "p24": {
+      "audio": "p24.mp3",
+      "folios": [
+        24
+      ],
+      "folio": 24,
+      "strand": "literature",
+      "title": "Grandpa's Old Coin in the Garden",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 50.688,
+      "sig": "5590763ba791db48",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "On Sunday morning, Roy pulls his wooden toy wagon beneath shady oak leaves.",
+          "t0": 0.1,
+          "t1": 5.994
+        },
+        {
+          "idx": 1,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "He kneels by the flowerbed to loosen damp earth with Grandpa's hand spade.",
+          "t0": 5.994,
+          "t1": 11.563
+        },
+        {
+          "idx": 2,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Just then, the flat metal tip clinks softly on a hard round rim!",
+          "t0": 11.563,
+          "t1": 17.188
+        },
+        {
+          "idx": 3,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Roy brushes off dark dirt.",
+          "t0": 17.188,
+          "t1": 20.099
+        },
+        {
+          "idx": 4,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "He lifts up an old round copper coin!",
+          "t0": 20.099,
+          "t1": 23.565
+        },
+        {
+          "idx": 5,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "It still shines warm and bright.",
+          "t0": 23.565,
+          "t1": 26.69
+        },
+        {
+          "idx": 6,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Roy hurries to the back step with a big smile to show Grandpa.",
+          "t0": 26.69,
+          "t1": 31.619
+        },
+        {
+          "idx": 7,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Grandpa looks close at the stamped date and chuckles with delight!",
+          "t0": 31.619,
+          "t1": 36.307
+        },
+        {
+          "idx": 8,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Years ago, Grandpa lost that coin while planting young oaks with his dad.",
+          "t0": 36.307,
+          "t1": 41.918
+        },
+        {
+          "idx": 9,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Grandpa tells Roy to keep the shiny coin safe in his treasure box.",
+          "t0": 41.918,
+          "t1": 47.159
+        },
+        {
+          "idx": 10,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Yard work brought back a sweet old tale!",
+          "t0": 47.159,
+          "t1": 50.625
+        }
+      ]
+    },
+    "p26": {
+      "audio": "p26.mp3",
+      "folios": [
+        26
+      ],
+      "folio": 26,
+      "strand": "informational",
+      "title": "Earthworms Build Rich Garden Dirt",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 49.272,
+      "sig": "ace3785c09d3448c",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Down beneath each green garden bed, busy brown worms stay at work out of sight.",
+          "t0": 0.1,
+          "t1": 5.71
+        },
+        {
+          "idx": 1,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "When yard dirt gets packed too tight, rain pools on top and cannot sink in.",
+          "t0": 5.71,
+          "t1": 11.25
+        },
+        {
+          "idx": 2,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Soft brown worms fix this as they dig thin dark tunnels deep below.",
+          "t0": 11.25,
+          "t1": 16.25
+        },
+        {
+          "idx": 3,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Those narrow paths let fresh air and cool rain reach down low.",
+          "t0": 16.25,
+          "t1": 20.739
+        },
+        {
+          "idx": 4,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Dry soil turns loose and damp.",
+          "t0": 20.739,
+          "t1": 23.75
+        },
+        {
+          "idx": 5,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "As worms chew dry fallen leaves, they leave rich plant food in the ground.",
+          "t0": 23.75,
+          "t1": 28.977
+        },
+        {
+          "idx": 6,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Soon a plump bean seed softens.",
+          "t0": 28.977,
+          "t1": 32.102
+        },
+        {
+          "idx": 7,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Then its coat cracks wide!",
+          "t0": 32.102,
+          "t1": 34.83
+        },
+        {
+          "idx": 8,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "First, white roots push downward in loose dirt to drink cool water.",
+          "t0": 34.83,
+          "t1": 39.844
+        },
+        {
+          "idx": 9,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Next, sturdy green shoots stretch upward toward warm golden sunshine.",
+          "t0": 39.844,
+          "t1": 45.142
+        },
+        {
+          "idx": 10,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Quiet helpers down low help yard plants grow tall!",
+          "t0": 45.142,
+          "t1": 49.205
+        }
+      ]
+    },
+    "p34": {
+      "audio": "p34.mp3",
+      "folios": [
+        34
+      ],
+      "folio": 34,
+      "strand": "stop_think",
+      "title": "Joy's Found Toy Sailboat",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 49.008,
+      "sig": "bc7571ca06780562",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Last week, Joy lost her painted wood sailboat out in the back yard.",
+          "t0": 0.1,
+          "t1": 5.398
+        },
+        {
+          "idx": 1,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "This noon, two glad kids search all round Grandpa's wood garden shed.",
+          "t0": 5.398,
+          "t1": 11.207
+        },
+        {
+          "idx": 2,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Joy's small brown dog trots near and sniffs by damp oak roots.",
+          "t0": 11.207,
+          "t1": 16.463
+        },
+        {
+          "idx": 3,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Right then, the smart pup barks twice and wags its tail by tall green leaves!",
+          "t0": 16.463,
+          "t1": 22.713
+        },
+        {
+          "idx": 4,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Roy runs close to check.",
+          "t0": 22.713,
+          "t1": 25.54
+        },
+        {
+          "idx": 5,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Roy kneels down on both knees and parts the thick green stems with care.",
+          "t0": 25.54,
+          "t1": 30.923
+        },
+        {
+          "idx": 6,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Tucked safe and dry by the shed wall sits Joy's bright toy sailboat!",
+          "t0": 30.923,
+          "t1": 36.222
+        },
+        {
+          "idx": 7,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Roy lifts the clean boat up high while Joy cheers with joy.",
+          "t0": 36.222,
+          "t1": 40.909
+        },
+        {
+          "idx": 8,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Both kids pat the good dog's head and race to the water basin.",
+          "t0": 40.909,
+          "t1": 45.838
+        },
+        {
+          "idx": 9,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Good team work made the search fun!",
+          "t0": 45.838,
+          "t1": 48.949
+        }
+      ]
+    },
+    "p40": {
+      "audio": "p40.mp3",
+      "folios": [
+        40
+      ],
+      "folio": 40,
+      "strand": "literature",
+      "title": "Building a Backyard Birdhouse",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 48.72,
+      "sig": "10829abf84ef689a",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Last weekend, Paul stepped into the clean home woodshop with his dad.",
+          "t0": 0.1,
+          "t1": 5.085
+        },
+        {
+          "idx": 1,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "\"Let's build a dry winter home for neighborhood songbirds!\"",
+          "t0": 5.085,
+          "t1": 9.162
+        },
+        {
+          "idx": 2,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Dad said warmly.",
+          "t0": 9.162,
+          "t1": 11.463
+        },
+        {
+          "idx": 3,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "First, Dad measured twice along smooth pine boards with a ruler.",
+          "t0": 11.463,
+          "t1": 16.705
+        },
+        {
+          "idx": 4,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Next, Dad cut four flat walls and a sloped roof with his hand tool.",
+          "t0": 16.705,
+          "t1": 22.429
+        },
+        {
+          "idx": 5,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Paul swept sawdust off the bench.",
+          "t0": 22.429,
+          "t1": 25.526
+        },
+        {
+          "idx": 6,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Paul held each wall steady while Dad tapped thin nails right in place.",
+          "t0": 25.526,
+          "t1": 30.653
+        },
+        {
+          "idx": 7,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Then Paul set a round wooden perch right below the entry hole!",
+          "t0": 30.653,
+          "t1": 35.099
+        },
+        {
+          "idx": 8,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Side by side, they brushed a bright teal coat on all four walls.",
+          "t0": 35.099,
+          "t1": 40.199
+        },
+        {
+          "idx": 9,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "At noon, they hung the finished birdhouse on a strong maple limb.",
+          "t0": 40.199,
+          "t1": 44.986
+        },
+        {
+          "idx": 10,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Soon a little brown wren ate seeds on the perch!",
+          "t0": 44.986,
+          "t1": 48.651
+        }
+      ]
+    },
+    "p42": {
+      "audio": "p42.mp3",
+      "folios": [
+        42
+      ],
+      "folio": 42,
+      "strand": "informational",
+      "title": "How Woodland Hawks Soar and Hunt",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 44.472,
+      "sig": "5bb2b4d666516186",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Each cool autumn, brown woodland hawks glide high over golden hills and clear brooks.",
+          "t0": 0.1,
+          "t1": 5.604
+        },
+        {
+          "idx": 1,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Three strong parts help a wild hawk soar far and find food!",
+          "t0": 5.604,
+          "t1": 9.681
+        },
+        {
+          "idx": 2,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "First, a hawk spreads two wide broad wings to ride warm updrafts.",
+          "t0": 9.681,
+          "t1": 14.766
+        },
+        {
+          "idx": 3,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "That rising air lets the bird turn slow rings.",
+          "t0": 14.766,
+          "t1": 18.203
+        },
+        {
+          "idx": 4,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "It does not need to flap fast.",
+          "t0": 18.203,
+          "t1": 20.377
+        },
+        {
+          "idx": 5,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "That saves strength high up in the sky.",
+          "t0": 20.377,
+          "t1": 22.806
+        },
+        {
+          "idx": 6,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Next, a hawk checks the ground with keen eyesight from high over a rocky ridge.",
+          "t0": 22.806,
+          "t1": 27.763
+        },
+        {
+          "idx": 7,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "From up there, it can spot a field mouse deep in tall grass!",
+          "t0": 27.763,
+          "t1": 31.655
+        },
+        {
+          "idx": 8,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Last, sharp curved talons on each foot grip pine limbs and hold food tight.",
+          "t0": 31.655,
+          "t1": 36.882
+        },
+        {
+          "idx": 9,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Wide wings, keen eyes, and strong talons make the hawk a skilled flyer.",
+          "t0": 36.882,
+          "t1": 41.882
+        },
+        {
+          "idx": 10,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Watch the autumn sky to spot one glide!",
+          "t0": 41.882,
+          "t1": 44.453
+        }
+      ]
+    },
+    "p50": {
+      "audio": "p50.mp3",
+      "folios": [
+        50
+      ],
+      "folio": 50,
+      "strand": "stop_think",
+      "title": "Watching a Hawk by Cool Brook",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 50.088,
+      "sig": "fe49510c378fd63b",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Last week at dawn, Paul and Grandpa took a fall walk by Cool Brook.",
+          "t0": 0.1,
+          "t1": 5.625
+        },
+        {
+          "idx": 1,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Crisp gold leaves floated past smooth flat stones by the wet bank.",
+          "t0": 5.625,
+          "t1": 10.966
+        },
+        {
+          "idx": 2,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Grandpa and Paul sat down side by side near tall green pines.",
+          "t0": 10.966,
+          "t1": 16.264
+        },
+        {
+          "idx": 3,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "They ate sweet red apples from Paul's cloth pouch.",
+          "t0": 16.264,
+          "t1": 20.511
+        },
+        {
+          "idx": 4,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Cold clear brook water rushed past their dark boots.",
+          "t0": 20.511,
+          "t1": 24.929
+        },
+        {
+          "idx": 5,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Soon Grandpa raised one hand and pointed high up past the green tree tops!",
+          "t0": 24.929,
+          "t1": 30.852
+        },
+        {
+          "idx": 6,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Paul looked up and saw a brown hawk glide across the pale blue sky.",
+          "t0": 30.852,
+          "t1": 36.037
+        },
+        {
+          "idx": 7,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "The wide bird rode the cool wind and did not flap its wings once.",
+          "t0": 36.037,
+          "t1": 41.293
+        },
+        {
+          "idx": 8,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Paul and Grandpa sat still and did not make a loud sound.",
+          "t0": 41.293,
+          "t1": 45.909
+        },
+        {
+          "idx": 9,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Watching wild birds by Cool Brook felt grand!",
+          "t0": 45.909,
+          "t1": 50.014
+        }
+      ]
+    },
+    "p56": {
+      "audio": "p56.mp3",
+      "folios": [
+        56
+      ],
+      "folio": 56,
+      "strand": "literature",
+      "title": "Sketching in the Gentle City Park",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 47.688,
+      "sig": "e1aa0a2ec1d4ac34",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Right in the peaceful center of our bright green city square,",
+          "t0": 0.1,
+          "t1": 4.404
+        },
+        {
+          "idx": 1,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Tall trees and wood park benches greet each guest with fresh cool air.",
+          "t0": 4.404,
+          "t1": 9.261
+        },
+        {
+          "idx": 2,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "A gentle tall stone statue stands beside the garden walk.",
+          "t0": 9.261,
+          "t1": 14.048
+        },
+        {
+          "idx": 3,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Grace sets her white sketchbook flat while glad park songbirds talk!",
+          "t0": 14.048,
+          "t1": 19.19
+        },
+        {
+          "idx": 4,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "She holds a yellow pencil with a firm and steady wrist.",
+          "t0": 19.19,
+          "t1": 23.395
+        },
+        {
+          "idx": 5,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "She draws the green tree branches shining bright in cool dawn mist!",
+          "t0": 23.395,
+          "t1": 28.594
+        },
+        {
+          "idx": 6,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Next week she is going to draw the bridge and fountain spray.",
+          "t0": 28.594,
+          "t1": 33.153
+        },
+        {
+          "idx": 7,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Each sketch keeps one glad park scene from a bright warm spring day!",
+          "t0": 33.153,
+          "t1": 38.381
+        },
+        {
+          "idx": 8,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Soon Grace will turn a fresh page and write a title neat.",
+          "t0": 38.381,
+          "t1": 42.869
+        },
+        {
+          "idx": 9,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Art turns a calm dawn park walk into such a joyful treat!",
+          "t0": 42.869,
+          "t1": 47.614
+        }
+      ]
+    },
+    "p58": {
+      "audio": "p58.mp3",
+      "folios": [
+        58
+      ],
+      "folio": 58,
+      "strand": "informational",
+      "title": "Inside Our Town Library",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 46.968,
+      "sig": "7ff15695da60dbab",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Our bright town library shares rows of free books with each kid.",
+          "t0": 0.1,
+          "t1": 4.787
+        },
+        {
+          "idx": 1,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Knowing the neat floor map makes each stop smooth and quick!",
+          "t0": 4.787,
+          "t1": 9.091
+        },
+        {
+          "idx": 2,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "At the north wall, kind librarian Ms. Han greets guests at the check-out desk.",
+          "t0": 9.091,
+          "t1": 14.673
+        },
+        {
+          "idx": 3,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Walk east down the wide main aisle to find plant guides and a world atlas.",
+          "t0": 14.673,
+          "t1": 19.872
+        },
+        {
+          "idx": 4,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Clear signs mark each wood row.",
+          "t0": 19.872,
+          "t1": 22.756
+        },
+        {
+          "idx": 5,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Down by the calm south glass wall, low wood shelves hold fun tales by soft chairs.",
+          "t0": 22.756,
+          "t1": 28.651
+        },
+        {
+          "idx": 6,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "On the west side, a clean art table holds sharp pencils and blank note pads.",
+          "t0": 28.651,
+          "t1": 34.148
+        },
+        {
+          "idx": 7,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Next week, our class will bring each library card to pick out two good books!",
+          "t0": 34.148,
+          "t1": 39.645
+        },
+        {
+          "idx": 8,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Then we are going to bring each book back by its due date.",
+          "t0": 39.645,
+          "t1": 43.722
+        },
+        {
+          "idx": 9,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "That fair rule lets everyone read!",
+          "t0": 43.722,
+          "t1": 46.903
+        }
+      ]
+    },
+    "p66": {
+      "audio": "p66.mp3",
+      "folios": [
+        66
+      ],
+      "folio": 66,
+      "strand": "stop_think",
+      "title": "Grace's Morning at City Bakery",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 52.008,
+      "sig": "43904976aa9223d1",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Each weekend, Grace visits Aunt Cho's warm brick bakery on Center Street.",
+          "t0": 0.1,
+          "t1": 6.151
+        },
+        {
+          "idx": 1,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Fresh golden loaves of bread cool in neat rows on clean wooden shelves!",
+          "t0": 6.151,
+          "t1": 11.534
+        },
+        {
+          "idx": 2,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Aunt Cho ties on a crisp white apron and greets Grace with a gentle smile.",
+          "t0": 11.534,
+          "t1": 17.145
+        },
+        {
+          "idx": 3,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Sweet cinnamon spice fills the bright cozy shop.",
+          "t0": 17.145,
+          "t1": 21.321
+        },
+        {
+          "idx": 4,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Good smells drift out from the hot oven.",
+          "t0": 21.321,
+          "t1": 24.759
+        },
+        {
+          "idx": 5,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Right now Aunt Cho is going to show Grace how to twist soft oat rolls!",
+          "t0": 24.759,
+          "t1": 30.071
+        },
+        {
+          "idx": 6,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "First, Grace will press the soft dough flat.",
+          "t0": 30.071,
+          "t1": 34.091
+        },
+        {
+          "idx": 7,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Then she will roll one smooth long rope.",
+          "t0": 34.091,
+          "t1": 37.656
+        },
+        {
+          "idx": 8,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Next, she will bend and loop each roll into a neat figure-eight knot.",
+          "t0": 37.656,
+          "t1": 42.77
+        },
+        {
+          "idx": 9,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Soon the hot oven bakes them gold, and they will share warm bread with Grandpa!",
+          "t0": 42.77,
+          "t1": 48.565
+        },
+        {
+          "idx": 10,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Bread made with care tastes so sweet.",
+          "t0": 48.565,
+          "t1": 51.932
+        }
+      ]
+    },
+    "p72": {
+      "audio": "p72.mp3",
+      "folios": [
+        72
+      ],
+      "folio": 72,
+      "strand": "literature",
+      "title": "Helping in Mr. Cho's Backyard",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 46.224,
+      "sig": "c6466e112f30900a",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Last week, older neighbor Mr. Cho sprained his ankle on a slick wet step.",
+          "t0": 0.1,
+          "t1": 5.838
+        },
+        {
+          "idx": 1,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "At nine, Cole and Dawn knock softly and ask to help in his green backyard!",
+          "t0": 5.838,
+          "t1": 11.534
+        },
+        {
+          "idx": 2,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Mr. Cho rests right by his carved stone bench while both young kids start work.",
+          "t0": 11.534,
+          "t1": 17.5
+        },
+        {
+          "idx": 3,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Warm gold sun shines down on the neat plant bed.",
+          "t0": 17.5,
+          "t1": 21.477
+        },
+        {
+          "idx": 4,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Side by side, Cole scoops soft dark earth out for twelve young green seedlings.",
+          "t0": 21.477,
+          "t1": 27.557
+        },
+        {
+          "idx": 5,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Dawn sets bright gold marigolds in each spot with care so zero roots bend!",
+          "t0": 27.557,
+          "t1": 33.267
+        },
+        {
+          "idx": 6,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Next, Cole dips a tin cup into the wood rain barrel and gives each stem a drink.",
+          "t0": 33.267,
+          "t1": 39.176
+        },
+        {
+          "idx": 7,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "These gold blooms shine much brighter than dry old weeds, and Mr. Cho thanks both kind kids!",
+          "t0": 39.176,
+          "t1": 46.165
+        }
+      ]
+    },
+    "p74": {
+      "audio": "p74.mp3",
+      "folios": [
+        74
+      ],
+      "folio": 74,
+      "strand": "informational",
+      "title": "Dr. Han Studies Seagrass Pearls",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 41.544,
+      "sig": "a19186e70a95699e",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Sea vet Dr. Han swims slowly near the blue seabed to watch wild sea life.",
+          "t0": 0.1,
+          "t1": 5.405
+        },
+        {
+          "idx": 1,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Bright sun shines down onto tall green seagrass waving by smooth gray sea stones.",
+          "t0": 5.405,
+          "t1": 11.002
+        },
+        {
+          "idx": 2,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Flat on the wet sand rests one closed gray sea oyster!",
+          "t0": 11.002,
+          "t1": 14.738
+        },
+        {
+          "idx": 3,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Dr. Han stays back and watches quietly so she will not scare the shy clam.",
+          "t0": 14.738,
+          "t1": 19.865
+        },
+        {
+          "idx": 4,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "How does a calm gray oyster build a round white pearl inside?",
+          "t0": 19.865,
+          "t1": 23.786
+        },
+        {
+          "idx": 5,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "When one tiny grit grain slips in, the oyster coats it with bright smooth rings each year.",
+          "t0": 23.786,
+          "t1": 29.482
+        },
+        {
+          "idx": 6,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Bit by bit, that rough speck grows much smoother than a wet brook stone!",
+          "t0": 29.482,
+          "t1": 34.056
+        },
+        {
+          "idx": 7,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "When the shell parts a bit, Dr. Han snaps one quick shot and leaves it unharmed, keeping wild sea homes safe!",
+          "t0": 34.056,
+          "t1": 41.527
+        }
+      ]
+    },
+    "p82": {
+      "audio": "p82.mp3",
+      "folios": [
+        82
+      ],
+      "folio": 82,
+      "strand": "stop_think",
+      "title": "Railroad Morning at Pine Station",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 51.168,
+      "sig": "6a5dd2cddc047f41",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "In bright morning light, Cole and Dad wait on the brick station platform.",
+          "t0": 0.1,
+          "t1": 5.611
+        },
+        {
+          "idx": 1,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Right down the two straight steel rails rolls a green hill train!",
+          "t0": 5.611,
+          "t1": 10.384
+        },
+        {
+          "idx": 2,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Its big front engine pulls four wooden coaches much faster than a town bus.",
+          "t0": 10.384,
+          "t1": 16.25
+        },
+        {
+          "idx": 3,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Soft white steam puffs gently into the cool hillside air.",
+          "t0": 16.25,
+          "t1": 21.009
+        },
+        {
+          "idx": 4,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Glad riders step up in a neat line.",
+          "t0": 21.009,
+          "t1": 24.347
+        },
+        {
+          "idx": 5,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "The kind train clerk steps down and checks each small paper ticket.",
+          "t0": 24.347,
+          "t1": 29.631
+        },
+        {
+          "idx": 6,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Cole and Dad climb aboard.",
+          "t0": 29.631,
+          "t1": 32.415
+        },
+        {
+          "idx": 7,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "They pick a sunny seat by the window!",
+          "t0": 32.415,
+          "t1": 35.554
+        },
+        {
+          "idx": 8,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Soon the heavy wheels turn, and the long train rolls smoothly past green pastures.",
+          "t0": 35.554,
+          "t1": 41.96
+        },
+        {
+          "idx": 9,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "A calm railroad ride feels much smoother than a busy road.",
+          "t0": 41.96,
+          "t1": 46.719
+        },
+        {
+          "idx": 10,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "By noon, they will reach Grandma's hillside orchard!",
+          "t0": 46.719,
+          "t1": 51.094
+        }
+      ]
+    },
+    "p88": {
+      "audio": "p88.mp3",
+      "folios": [
+        88
+      ],
+      "folio": 88,
+      "strand": "literature",
+      "title": "Cole's Hopeful Backyard Search",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 53.736,
+      "sig": "92ae68f17d7c68d6",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Last evening, Cole left his small painted sailboat outdoors before dark.",
+          "t0": 0.1,
+          "t1": 6.108
+        },
+        {
+          "idx": 1,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "At dawn, the wide blue sky looks bright and cloudless, so Cole hurries out!",
+          "t0": 6.108,
+          "t1": 12.074
+        },
+        {
+          "idx": 2,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "First, he checks the front porch table, yet that flat spot sits empty.",
+          "t0": 12.074,
+          "t1": 17.855
+        },
+        {
+          "idx": 3,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Cole stays calm and chooses to retrace his steps down the garden walk.",
+          "t0": 17.855,
+          "t1": 23.21
+        },
+        {
+          "idx": 4,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "He looks closely in the damp green grass.",
+          "t0": 23.21,
+          "t1": 26.847
+        },
+        {
+          "idx": 5,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Down by the wooden back gate, Cole checks the iron latch.",
+          "t0": 26.847,
+          "t1": 31.548
+        },
+        {
+          "idx": 6,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Then he peers in tall green ferns!",
+          "t0": 31.548,
+          "t1": 34.972
+        },
+        {
+          "idx": 7,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Right there sits his dry toy boat safe beneath a shady frond.",
+          "t0": 34.972,
+          "t1": 39.688
+        },
+        {
+          "idx": 8,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Night wind blew one stripe dull, so Dad helps him repaint the hull bright teal.",
+          "t0": 39.688,
+          "t1": 45.767
+        },
+        {
+          "idx": 9,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Cole feels thankful that he stayed hopeful on his search.",
+          "t0": 45.767,
+          "t1": 50.085
+        },
+        {
+          "idx": 10,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Staying calm and hopeful solved the problem!",
+          "t0": 50.085,
+          "t1": 53.679
+        }
+      ]
+    },
+    "p90": {
+      "audio": "p90.mp3",
+      "folios": [
+        90
+      ],
+      "folio": 90,
+      "strand": "informational",
+      "title": "Quiet Lily Water and Fast Hill Brook",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 51.624,
+      "sig": "4c024ab20689a262",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Quiet lily water and a fast hill brook are both clean freshwater homes for wildlife.",
+          "t0": 0.1,
+          "t1": 6.037
+        },
+        {
+          "idx": 1,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Cool spring raindrops fill both wet places.",
+          "t0": 6.037,
+          "t1": 9.886
+        },
+        {
+          "idx": 2,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Green stems border both banks.",
+          "t0": 9.886,
+          "t1": 13.011
+        },
+        {
+          "idx": 3,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Frogs, bugs, and small fish find food and shelter in these two spots.",
+          "t0": 13.011,
+          "t1": 18.438
+        },
+        {
+          "idx": 4,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Yet clear water moves in two distinct ways!",
+          "t0": 18.438,
+          "t1": 22.23
+        },
+        {
+          "idx": 5,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "In quiet lily water, the flat top stays still.",
+          "t0": 22.23,
+          "t1": 26.378
+        },
+        {
+          "idx": 6,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Light rain makes round silver ripples there.",
+          "t0": 26.378,
+          "t1": 29.929
+        },
+        {
+          "idx": 7,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Broad cattails and wide lily pads block strong wind to keep small green frogs safe.",
+          "t0": 29.929,
+          "t1": 35.938
+        },
+        {
+          "idx": 8,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "In a fast hill brook, cold water rushes downhill past smooth round pebbles!",
+          "t0": 35.938,
+          "t1": 41.69
+        },
+        {
+          "idx": 9,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Flat lily pads cannot root there, so sleek silver trout swim up the fast stream.",
+          "t0": 41.69,
+          "t1": 47.528
+        },
+        {
+          "idx": 10,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Still pools and fast brooks both help wildlife!",
+          "t0": 47.528,
+          "t1": 51.563
+        }
+      ]
+    },
+    "p98": {
+      "audio": "p98.mp3",
+      "folios": [
+        98
+      ],
+      "folio": 98,
+      "strand": "stop_think",
+      "title": "Walking Oak Lane After the Rain",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 51.768,
+      "sig": "c56d26b7882216b9",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "A short rain shower just stopped, so Dawn grabs her yellow coat and tall boots.",
+          "t0": 0.1,
+          "t1": 6.264
+        },
+        {
+          "idx": 1,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "She steps outside on quiet Oak Lane to meet Grandpa for an evening walk.",
+          "t0": 6.264,
+          "t1": 11.989
+        },
+        {
+          "idx": 2,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Silver drops still shine on wet gray stones.",
+          "t0": 11.989,
+          "t1": 16.094
+        },
+        {
+          "idx": 3,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Small round puddles mirror the blue sky!",
+          "t0": 16.094,
+          "t1": 19.716
+        },
+        {
+          "idx": 4,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "All the air smells freshly washed beneath the tall green oak trees.",
+          "t0": 19.716,
+          "t1": 24.872
+        },
+        {
+          "idx": 5,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Two plump gray squirrels hop down the rough bark to gather smooth brown acorns.",
+          "t0": 24.872,
+          "t1": 30.824
+        },
+        {
+          "idx": 6,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Dawn spots three spotless acorns by a pool.",
+          "t0": 30.824,
+          "t1": 34.986
+        },
+        {
+          "idx": 7,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "She pockets them for her nature shelf!",
+          "t0": 34.986,
+          "t1": 38.324
+        },
+        {
+          "idx": 8,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Just then Grandpa points east at a colorful rainbow high above the green hills.",
+          "t0": 38.324,
+          "t1": 44.219
+        },
+        {
+          "idx": 9,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Dawn waves back to him with a joyful smile.",
+          "t0": 44.219,
+          "t1": 48.054
+        },
+        {
+          "idx": 10,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Soft rain made quiet Oak Lane shine!",
+          "t0": 48.054,
+          "t1": 51.705
+        }
+      ]
+    },
+    "p102": {
+      "audio": "p102.mp3",
+      "folios": [
+        102
+      ],
+      "folio": 102,
+      "strand": "checkpoint",
+      "title": "Street Fair on South Square",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 48.456,
+      "sig": "c694621ff4bdd9ef",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Last weekend, Roy and Joy walked to the autumn street fair on South Square.",
+          "t0": 0.1,
+          "t1": 5.866
+        },
+        {
+          "idx": 1,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Neat wooden booths stood in two rows by the brick walk under white clouds.",
+          "t0": 5.866,
+          "t1": 11.094
+        },
+        {
+          "idx": 2,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Many glad town kids came out to see wooden toys and sweet red apples!",
+          "t0": 11.094,
+          "t1": 16.619
+        },
+        {
+          "idx": 3,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Roy held his brown cloth pouch.",
+          "t0": 16.619,
+          "t1": 19.688
+        },
+        {
+          "idx": 4,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Three shiny round coins clinked inside it.",
+          "t0": 19.688,
+          "t1": 23.409
+        },
+        {
+          "idx": 5,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Over at the craft table, Joy folded and glued a golden paper owl crown!",
+          "t0": 23.409,
+          "t1": 28.807
+        },
+        {
+          "idx": 6,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "She worked slowly and did not drop any wet glue on the wooden bench.",
+          "t0": 28.807,
+          "t1": 33.651
+        },
+        {
+          "idx": 7,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Next, Roy bought two warm sweet baked apples.",
+          "t0": 33.651,
+          "t1": 37.855
+        },
+        {
+          "idx": 8,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "He shared one right with Joy!",
+          "t0": 37.855,
+          "t1": 40.625
+        },
+        {
+          "idx": 9,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Both kids ate happily and did not waste a bite.",
+          "t0": 40.625,
+          "t1": 44.531
+        },
+        {
+          "idx": 10,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Then Roy and Joy stood tall in the golden crown!",
+          "t0": 44.531,
+          "t1": 48.395
+        }
+      ]
+    },
+    "p106": {
+      "audio": "p106.mp3",
+      "folios": [
+        106
+      ],
+      "folio": 106,
+      "strand": "checkpoint",
+      "title": "Rowing Past the Lake Goat",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 51.888,
+      "sig": "e82a314c06cdfbd1",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "On a cloudless bright morning, Cole and Grandpa walk down to the wooden lake dock.",
+          "t0": 0.1,
+          "t1": 6.321
+        },
+        {
+          "idx": 1,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Grandpa unties the knot on their blue rowboat.",
+          "t0": 6.321,
+          "t1": 10.142
+        },
+        {
+          "idx": 2,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "He sets two wooden oars inside!",
+          "t0": 10.142,
+          "t1": 13.281
+        },
+        {
+          "idx": 3,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Right before they step in, a bold brown hillside goat trots onto the planks.",
+          "t0": 13.281,
+          "t1": 19.148
+        },
+        {
+          "idx": 4,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "That brave little goat hops onto the rowboat's front bow and stands fearlessly!",
+          "t0": 19.148,
+          "t1": 24.787
+        },
+        {
+          "idx": 5,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Its four dark hooves hold steady.",
+          "t0": 24.787,
+          "t1": 27.855
+        },
+        {
+          "idx": 6,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Cole laughs softly and snaps one quick photo for his green nature notebook.",
+          "t0": 27.855,
+          "t1": 33.651
+        },
+        {
+          "idx": 7,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "That brown goat is smaller than a farm horse.",
+          "t0": 33.651,
+          "t1": 37.401
+        },
+        {
+          "idx": 8,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Yet it stands steadier than a captain!",
+          "t0": 37.401,
+          "t1": 40.753
+        },
+        {
+          "idx": 9,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Grandpa holds out a crisp apple slice so the goat steps back onto the dock.",
+          "t0": 40.753,
+          "t1": 46.406
+        },
+        {
+          "idx": 10,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Next weekend, Cole is going to sketch that bold lake goat for Grandma!",
+          "t0": 46.406,
+          "t1": 51.818
+        }
+      ]
+    },
+    "p110": {
+      "audio": "p110.mp3",
+      "folios": [
+        110
+      ],
+      "folio": 110,
+      "strand": "grand_review",
+      "title": "Willow Creek Morning",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 50.376,
+      "sig": "ce072b8815a2a75c",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "At cloudless dawn, Grace and Paul walk slowly down the grassy path by Willow Creek.",
+          "t0": 0.1,
+          "t1": 6.676
+        },
+        {
+          "idx": 1,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Soft golden sun warms the drooping willow limbs and tall slender green reeds.",
+          "t0": 6.676,
+          "t1": 12.486
+        },
+        {
+          "idx": 2,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Two woolly white sheep graze peacefully right beside the cold clear creek bank!",
+          "t0": 12.486,
+          "t1": 17.969
+        },
+        {
+          "idx": 3,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Their thick clean wool looks much softer than white sky clouds.",
+          "t0": 17.969,
+          "t1": 22.543
+        },
+        {
+          "idx": 4,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Cold brook water slides past smooth stones.",
+          "t0": 22.543,
+          "t1": 26.406
+        },
+        {
+          "idx": 5,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Last night a brief shower fell, so every green clover patch smells sweet and fresh.",
+          "t0": 26.406,
+          "t1": 32.741
+        },
+        {
+          "idx": 6,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Grace opens her white sketchbook.",
+          "t0": 32.741,
+          "t1": 35.739
+        },
+        {
+          "idx": 7,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "She draws both gentle sheep neatly in pencil!",
+          "t0": 35.739,
+          "t1": 39.517
+        },
+        {
+          "idx": 8,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Those two calm sheep do not run off, and one small lamb steps closer to watch.",
+          "t0": 39.517,
+          "t1": 45.497
+        },
+        {
+          "idx": 9,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Tomorrow Grace is going to show her finished creek sketch to Ms. Han!",
+          "t0": 45.497,
+          "t1": 50.313
+        }
+      ]
+    }
+  },
+  "openers": {
+    "u1_opener": {
+      "audio": "u1_opener.mp3",
+      "video": "u1_opener.mp4",
+      "unit_num": 1,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 10.056,
+      "text": "Unit 1: Diphthongs ou and ow with Countable Words. How do town helpers and sky rain clouds care for growing plants?",
+      "sig": "e104b4595289ad0a",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1b_u1_opener_owl_town.jpg"
+    },
+    "u2_opener": {
+      "audio": "u2_opener.mp3",
+      "video": "u2_opener.mp4",
+      "unit_num": 2,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 9.792,
+      "text": "Unit 2: Diphthongs oi and oy with Ownership Nouns. What hidden treasures and helpers live inside moist garden ground?",
+      "sig": "78da0b4367c46cc4",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1b_u2_opener_royal_garden.jpg"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "video": "u3_opener.mp4",
+      "unit_num": 3,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 10.608,
+      "text": "Unit 3: Variant Vowels oo, aw, and au with Past Verbs. How do makers build birdhouses and hawks soar on autumn air?",
+      "sig": "d48d3048a4ed3418",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1b_u3_opener_treehouse.jpg"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "video": "u4_opener.mp4",
+      "unit_num": 4,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 12.24,
+      "text": "Unit 4: Soft c/g, Silent Letters, and Future Plans. How do art parks, town libraries, and bakeries bring neighbors together?",
+      "sig": "d23fc7faf97a97bb",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1b_u4_opener_city_studio.jpg"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "video": "u5_opener.mp4",
+      "unit_num": 5,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 11.16,
+      "text": "Unit 5: Compound Words, Two-Syllable Splits, and Adverbs. How do gentle actions help neighbors and protect ocean wildlife?",
+      "sig": "54c234e0a209ce7b",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1b_u3_r1_raincoat_boots.jpg"
+    },
+    "u6_opener": {
+      "audio": "u6_opener.mp3",
+      "video": "u6_opener.mp4",
+      "unit_num": 6,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 12.504,
+      "text": "Unit 6: Starter Prefixes/Suffixes and Compound Sentences. How do word parts and connected clauses help us compare nature and share opinions?",
+      "sig": "3f59cd2575fdca80",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "1b_u1_opener_peach_orchard.jpg"
+    }
+  },
+  "p08": {
+    "audio": "p08.mp3",
+    "folios": [
+      8
+    ],
+    "folio": 8,
+    "strand": "literature",
+    "title": "Owl Watch on South Street",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 44.904,
+    "sig": "08249b1122479ee6",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "One cool autumn morning, Roy and Joy help Mom outside their brick house on South Street.",
+        "t0": 0.1,
+        "t1": 6.435
+      },
+      {
+        "idx": 1,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Fresh wind blows crisp brown leaves across the front porch.",
+        "t0": 6.435,
+        "t1": 10.952
+      },
+      {
+        "idx": 2,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Roy sweeps dry leaves into one neat mound with a straw broom.",
+        "t0": 10.952,
+        "t1": 15.455
+      },
+      {
+        "idx": 3,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Joy gathers fallen twigs into a brown cloth sack.",
+        "t0": 15.455,
+        "t1": 19.602
+      },
+      {
+        "idx": 4,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Both children work beside the front steps.",
+        "t0": 19.602,
+        "t1": 23.239
+      },
+      {
+        "idx": 5,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Right then, a soft hoot sound drifts down from the tall oak tree!",
+        "t0": 23.239,
+        "t1": 28.153
+      },
+      {
+        "idx": 6,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Roy and Joy stop sweeping and look up at a shady limb.",
+        "t0": 28.153,
+        "t1": 32.415
+      },
+      {
+        "idx": 7,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "A small brown owl sits very still high above the yard!",
+        "t0": 32.415,
+        "t1": 36.534
+      },
+      {
+        "idx": 8,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "That quiet bird blinks its round gold eyes twice.",
+        "t0": 36.534,
+        "t1": 40.625
+      },
+      {
+        "idx": 9,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Both kids smile quietly so they will not scare the owl.",
+        "t0": 40.625,
+        "t1": 44.83
+      }
+    ]
+  },
+  "p10": {
+    "audio": "p10.mp3",
+    "folios": [
+      10
+    ],
+    "folio": 10,
+    "strand": "informational",
+    "title": "How Rain Clouds Water the Ground",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 39.936,
+    "sig": "53de5cb81ffa8f8f",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Where does fresh garden rain come from on cloudy days?",
+        "t0": 0.1,
+        "t1": 3.431
+      },
+      {
+        "idx": 1,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "First, warm sunshine heats small puddles and clear streams on earth.",
+        "t0": 3.431,
+        "t1": 8.331
+      },
+      {
+        "idx": 2,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Tiny bits of wet mist rise high into cool sky air.",
+        "t0": 8.331,
+        "t1": 11.939
+      },
+      {
+        "idx": 3,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "High above town, tiny round water droplets crowd close to build white clouds.",
+        "t0": 11.939,
+        "t1": 17.28
+      },
+      {
+        "idx": 4,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Gentle wind blows those fluffy clouds across the sky.",
+        "t0": 17.28,
+        "t1": 20.916
+      },
+      {
+        "idx": 5,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "As more wet mist joins in, the clouds turn dark gray.",
+        "t0": 20.916,
+        "t1": 24.922
+      },
+      {
+        "idx": 6,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Soon those round droplets grow too heavy to stay afloat!",
+        "t0": 24.922,
+        "t1": 28.502
+      },
+      {
+        "idx": 7,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Cool clean rain falls gently onto dry garden beds below.",
+        "t0": 28.502,
+        "t1": 32.593
+      },
+      {
+        "idx": 8,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Young green sprouts drink the rain with their white roots.",
+        "t0": 32.593,
+        "t1": 35.945
+      },
+      {
+        "idx": 9,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "On dry days, kids help plants with a blue watering spout!",
+        "t0": 35.945,
+        "t1": 39.922
+      }
+    ]
+  },
+  "p18": {
+    "audio": "p18.mp3",
+    "folios": [
+      18
+    ],
+    "folio": 18,
+    "strand": "stop_think",
+    "title": "A Friendly Hound by the Fountain",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 48.36,
+    "sig": "6dc946d7db24ab0a",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "At sunny noon, Joy walks her tan hound dog to the south town square.",
+        "t0": 0.1,
+        "t1": 5.71
+      },
+      {
+        "idx": 1,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "There are not any gray clouds in the blue sky right now!",
+        "t0": 5.71,
+        "t1": 9.957
+      },
+      {
+        "idx": 2,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Near a round oak tree, clear water flows in a carved stone fountain.",
+        "t0": 9.957,
+        "t1": 15.54
+      },
+      {
+        "idx": 3,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Her thirsty hound trots up to the low dog basin.",
+        "t0": 15.54,
+        "t1": 19.602
+      },
+      {
+        "idx": 4,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "He drinks some cool water there.",
+        "t0": 19.602,
+        "t1": 22.457
+      },
+      {
+        "idx": 5,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "That cold drink feels good.",
+        "t0": 22.457,
+        "t1": 25.298
+      },
+      {
+        "idx": 6,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Next, one playful shake sends a cool splash right on Joy's hands!",
+        "t0": 25.298,
+        "t1": 30.952
+      },
+      {
+        "idx": 7,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Joy grins and pulls a folded blue towel out from her bag.",
+        "t0": 30.952,
+        "t1": 35.511
+      },
+      {
+        "idx": 8,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "She dries her wet fingers while the happy hound sits on the walk.",
+        "t0": 35.511,
+        "t1": 40.313
+      },
+      {
+        "idx": 9,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Then she gives her gentle dog a soft pat on the back.",
+        "t0": 40.313,
+        "t1": 44.517
+      },
+      {
+        "idx": 10,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "A rest by the fountain feels nice and cool!",
+        "t0": 44.517,
+        "t1": 48.295
+      }
+    ]
+  },
+  "p24": {
+    "audio": "p24.mp3",
+    "folios": [
+      24
+    ],
+    "folio": 24,
+    "strand": "literature",
+    "title": "Grandpa's Old Coin in the Garden",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 50.688,
+    "sig": "5590763ba791db48",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "On Sunday morning, Roy pulls his wooden toy wagon beneath shady oak leaves.",
+        "t0": 0.1,
+        "t1": 5.994
+      },
+      {
+        "idx": 1,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "He kneels by the flowerbed to loosen damp earth with Grandpa's hand spade.",
+        "t0": 5.994,
+        "t1": 11.563
+      },
+      {
+        "idx": 2,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Just then, the flat metal tip clinks softly on a hard round rim!",
+        "t0": 11.563,
+        "t1": 17.188
+      },
+      {
+        "idx": 3,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Roy brushes off dark dirt.",
+        "t0": 17.188,
+        "t1": 20.099
+      },
+      {
+        "idx": 4,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "He lifts up an old round copper coin!",
+        "t0": 20.099,
+        "t1": 23.565
+      },
+      {
+        "idx": 5,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "It still shines warm and bright.",
+        "t0": 23.565,
+        "t1": 26.69
+      },
+      {
+        "idx": 6,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Roy hurries to the back step with a big smile to show Grandpa.",
+        "t0": 26.69,
+        "t1": 31.619
+      },
+      {
+        "idx": 7,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Grandpa looks close at the stamped date and chuckles with delight!",
+        "t0": 31.619,
+        "t1": 36.307
+      },
+      {
+        "idx": 8,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Years ago, Grandpa lost that coin while planting young oaks with his dad.",
+        "t0": 36.307,
+        "t1": 41.918
+      },
+      {
+        "idx": 9,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Grandpa tells Roy to keep the shiny coin safe in his treasure box.",
+        "t0": 41.918,
+        "t1": 47.159
+      },
+      {
+        "idx": 10,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Yard work brought back a sweet old tale!",
+        "t0": 47.159,
+        "t1": 50.625
+      }
+    ]
+  },
+  "p26": {
+    "audio": "p26.mp3",
+    "folios": [
+      26
+    ],
+    "folio": 26,
+    "strand": "informational",
+    "title": "Earthworms Build Rich Garden Dirt",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 49.272,
+    "sig": "ace3785c09d3448c",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Down beneath each green garden bed, busy brown worms stay at work out of sight.",
+        "t0": 0.1,
+        "t1": 5.71
+      },
+      {
+        "idx": 1,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "When yard dirt gets packed too tight, rain pools on top and cannot sink in.",
+        "t0": 5.71,
+        "t1": 11.25
+      },
+      {
+        "idx": 2,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Soft brown worms fix this as they dig thin dark tunnels deep below.",
+        "t0": 11.25,
+        "t1": 16.25
+      },
+      {
+        "idx": 3,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Those narrow paths let fresh air and cool rain reach down low.",
+        "t0": 16.25,
+        "t1": 20.739
+      },
+      {
+        "idx": 4,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Dry soil turns loose and damp.",
+        "t0": 20.739,
+        "t1": 23.75
+      },
+      {
+        "idx": 5,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "As worms chew dry fallen leaves, they leave rich plant food in the ground.",
+        "t0": 23.75,
+        "t1": 28.977
+      },
+      {
+        "idx": 6,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Soon a plump bean seed softens.",
+        "t0": 28.977,
+        "t1": 32.102
+      },
+      {
+        "idx": 7,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Then its coat cracks wide!",
+        "t0": 32.102,
+        "t1": 34.83
+      },
+      {
+        "idx": 8,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "First, white roots push downward in loose dirt to drink cool water.",
+        "t0": 34.83,
+        "t1": 39.844
+      },
+      {
+        "idx": 9,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Next, sturdy green shoots stretch upward toward warm golden sunshine.",
+        "t0": 39.844,
+        "t1": 45.142
+      },
+      {
+        "idx": 10,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Quiet helpers down low help yard plants grow tall!",
+        "t0": 45.142,
+        "t1": 49.205
+      }
+    ]
+  },
+  "p34": {
+    "audio": "p34.mp3",
+    "folios": [
+      34
+    ],
+    "folio": 34,
+    "strand": "stop_think",
+    "title": "Joy's Found Toy Sailboat",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 49.008,
+    "sig": "bc7571ca06780562",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Last week, Joy lost her painted wood sailboat out in the back yard.",
+        "t0": 0.1,
+        "t1": 5.398
+      },
+      {
+        "idx": 1,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "This noon, two glad kids search all round Grandpa's wood garden shed.",
+        "t0": 5.398,
+        "t1": 11.207
+      },
+      {
+        "idx": 2,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Joy's small brown dog trots near and sniffs by damp oak roots.",
+        "t0": 11.207,
+        "t1": 16.463
+      },
+      {
+        "idx": 3,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Right then, the smart pup barks twice and wags its tail by tall green leaves!",
+        "t0": 16.463,
+        "t1": 22.713
+      },
+      {
+        "idx": 4,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Roy runs close to check.",
+        "t0": 22.713,
+        "t1": 25.54
+      },
+      {
+        "idx": 5,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Roy kneels down on both knees and parts the thick green stems with care.",
+        "t0": 25.54,
+        "t1": 30.923
+      },
+      {
+        "idx": 6,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Tucked safe and dry by the shed wall sits Joy's bright toy sailboat!",
+        "t0": 30.923,
+        "t1": 36.222
+      },
+      {
+        "idx": 7,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Roy lifts the clean boat up high while Joy cheers with joy.",
+        "t0": 36.222,
+        "t1": 40.909
+      },
+      {
+        "idx": 8,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Both kids pat the good dog's head and race to the water basin.",
+        "t0": 40.909,
+        "t1": 45.838
+      },
+      {
+        "idx": 9,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Good team work made the search fun!",
+        "t0": 45.838,
+        "t1": 48.949
+      }
+    ]
+  },
+  "p40": {
+    "audio": "p40.mp3",
+    "folios": [
+      40
+    ],
+    "folio": 40,
+    "strand": "literature",
+    "title": "Building a Backyard Birdhouse",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 48.72,
+    "sig": "10829abf84ef689a",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Last weekend, Paul stepped into the clean home woodshop with his dad.",
+        "t0": 0.1,
+        "t1": 5.085
+      },
+      {
+        "idx": 1,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "\"Let's build a dry winter home for neighborhood songbirds!\"",
+        "t0": 5.085,
+        "t1": 9.162
+      },
+      {
+        "idx": 2,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Dad said warmly.",
+        "t0": 9.162,
+        "t1": 11.463
+      },
+      {
+        "idx": 3,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "First, Dad measured twice along smooth pine boards with a ruler.",
+        "t0": 11.463,
+        "t1": 16.705
+      },
+      {
+        "idx": 4,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Next, Dad cut four flat walls and a sloped roof with his hand tool.",
+        "t0": 16.705,
+        "t1": 22.429
+      },
+      {
+        "idx": 5,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Paul swept sawdust off the bench.",
+        "t0": 22.429,
+        "t1": 25.526
+      },
+      {
+        "idx": 6,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Paul held each wall steady while Dad tapped thin nails right in place.",
+        "t0": 25.526,
+        "t1": 30.653
+      },
+      {
+        "idx": 7,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Then Paul set a round wooden perch right below the entry hole!",
+        "t0": 30.653,
+        "t1": 35.099
+      },
+      {
+        "idx": 8,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Side by side, they brushed a bright teal coat on all four walls.",
+        "t0": 35.099,
+        "t1": 40.199
+      },
+      {
+        "idx": 9,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "At noon, they hung the finished birdhouse on a strong maple limb.",
+        "t0": 40.199,
+        "t1": 44.986
+      },
+      {
+        "idx": 10,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Soon a little brown wren ate seeds on the perch!",
+        "t0": 44.986,
+        "t1": 48.651
+      }
+    ]
+  },
+  "p42": {
+    "audio": "p42.mp3",
+    "folios": [
+      42
+    ],
+    "folio": 42,
+    "strand": "informational",
+    "title": "How Woodland Hawks Soar and Hunt",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 44.472,
+    "sig": "5bb2b4d666516186",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Each cool autumn, brown woodland hawks glide high over golden hills and clear brooks.",
+        "t0": 0.1,
+        "t1": 5.604
+      },
+      {
+        "idx": 1,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Three strong parts help a wild hawk soar far and find food!",
+        "t0": 5.604,
+        "t1": 9.681
+      },
+      {
+        "idx": 2,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "First, a hawk spreads two wide broad wings to ride warm updrafts.",
+        "t0": 9.681,
+        "t1": 14.766
+      },
+      {
+        "idx": 3,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "That rising air lets the bird turn slow rings.",
+        "t0": 14.766,
+        "t1": 18.203
+      },
+      {
+        "idx": 4,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "It does not need to flap fast.",
+        "t0": 18.203,
+        "t1": 20.377
+      },
+      {
+        "idx": 5,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "That saves strength high up in the sky.",
+        "t0": 20.377,
+        "t1": 22.806
+      },
+      {
+        "idx": 6,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Next, a hawk checks the ground with keen eyesight from high over a rocky ridge.",
+        "t0": 22.806,
+        "t1": 27.763
+      },
+      {
+        "idx": 7,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "From up there, it can spot a field mouse deep in tall grass!",
+        "t0": 27.763,
+        "t1": 31.655
+      },
+      {
+        "idx": 8,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Last, sharp curved talons on each foot grip pine limbs and hold food tight.",
+        "t0": 31.655,
+        "t1": 36.882
+      },
+      {
+        "idx": 9,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Wide wings, keen eyes, and strong talons make the hawk a skilled flyer.",
+        "t0": 36.882,
+        "t1": 41.882
+      },
+      {
+        "idx": 10,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Watch the autumn sky to spot one glide!",
+        "t0": 41.882,
+        "t1": 44.453
+      }
+    ]
+  },
+  "p50": {
+    "audio": "p50.mp3",
+    "folios": [
+      50
+    ],
+    "folio": 50,
+    "strand": "stop_think",
+    "title": "Watching a Hawk by Cool Brook",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 50.088,
+    "sig": "fe49510c378fd63b",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Last week at dawn, Paul and Grandpa took a fall walk by Cool Brook.",
+        "t0": 0.1,
+        "t1": 5.625
+      },
+      {
+        "idx": 1,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Crisp gold leaves floated past smooth flat stones by the wet bank.",
+        "t0": 5.625,
+        "t1": 10.966
+      },
+      {
+        "idx": 2,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Grandpa and Paul sat down side by side near tall green pines.",
+        "t0": 10.966,
+        "t1": 16.264
+      },
+      {
+        "idx": 3,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "They ate sweet red apples from Paul's cloth pouch.",
+        "t0": 16.264,
+        "t1": 20.511
+      },
+      {
+        "idx": 4,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Cold clear brook water rushed past their dark boots.",
+        "t0": 20.511,
+        "t1": 24.929
+      },
+      {
+        "idx": 5,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Soon Grandpa raised one hand and pointed high up past the green tree tops!",
+        "t0": 24.929,
+        "t1": 30.852
+      },
+      {
+        "idx": 6,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Paul looked up and saw a brown hawk glide across the pale blue sky.",
+        "t0": 30.852,
+        "t1": 36.037
+      },
+      {
+        "idx": 7,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "The wide bird rode the cool wind and did not flap its wings once.",
+        "t0": 36.037,
+        "t1": 41.293
+      },
+      {
+        "idx": 8,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Paul and Grandpa sat still and did not make a loud sound.",
+        "t0": 41.293,
+        "t1": 45.909
+      },
+      {
+        "idx": 9,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Watching wild birds by Cool Brook felt grand!",
+        "t0": 45.909,
+        "t1": 50.014
+      }
+    ]
+  },
+  "p56": {
+    "audio": "p56.mp3",
+    "folios": [
+      56
+    ],
+    "folio": 56,
+    "strand": "literature",
+    "title": "Sketching in the Gentle City Park",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 47.688,
+    "sig": "e1aa0a2ec1d4ac34",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Right in the peaceful center of our bright green city square,",
+        "t0": 0.1,
+        "t1": 4.404
+      },
+      {
+        "idx": 1,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Tall trees and wood park benches greet each guest with fresh cool air.",
+        "t0": 4.404,
+        "t1": 9.261
+      },
+      {
+        "idx": 2,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "A gentle tall stone statue stands beside the garden walk.",
+        "t0": 9.261,
+        "t1": 14.048
+      },
+      {
+        "idx": 3,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Grace sets her white sketchbook flat while glad park songbirds talk!",
+        "t0": 14.048,
+        "t1": 19.19
+      },
+      {
+        "idx": 4,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "She holds a yellow pencil with a firm and steady wrist.",
+        "t0": 19.19,
+        "t1": 23.395
+      },
+      {
+        "idx": 5,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "She draws the green tree branches shining bright in cool dawn mist!",
+        "t0": 23.395,
+        "t1": 28.594
+      },
+      {
+        "idx": 6,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Next week she is going to draw the bridge and fountain spray.",
+        "t0": 28.594,
+        "t1": 33.153
+      },
+      {
+        "idx": 7,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Each sketch keeps one glad park scene from a bright warm spring day!",
+        "t0": 33.153,
+        "t1": 38.381
+      },
+      {
+        "idx": 8,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Soon Grace will turn a fresh page and write a title neat.",
+        "t0": 38.381,
+        "t1": 42.869
+      },
+      {
+        "idx": 9,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Art turns a calm dawn park walk into such a joyful treat!",
+        "t0": 42.869,
+        "t1": 47.614
+      }
+    ]
+  },
+  "p58": {
+    "audio": "p58.mp3",
+    "folios": [
+      58
+    ],
+    "folio": 58,
+    "strand": "informational",
+    "title": "Inside Our Town Library",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 46.968,
+    "sig": "7ff15695da60dbab",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Our bright town library shares rows of free books with each kid.",
+        "t0": 0.1,
+        "t1": 4.787
+      },
+      {
+        "idx": 1,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Knowing the neat floor map makes each stop smooth and quick!",
+        "t0": 4.787,
+        "t1": 9.091
+      },
+      {
+        "idx": 2,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "At the north wall, kind librarian Ms. Han greets guests at the check-out desk.",
+        "t0": 9.091,
+        "t1": 14.673
+      },
+      {
+        "idx": 3,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Walk east down the wide main aisle to find plant guides and a world atlas.",
+        "t0": 14.673,
+        "t1": 19.872
+      },
+      {
+        "idx": 4,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Clear signs mark each wood row.",
+        "t0": 19.872,
+        "t1": 22.756
+      },
+      {
+        "idx": 5,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Down by the calm south glass wall, low wood shelves hold fun tales by soft chairs.",
+        "t0": 22.756,
+        "t1": 28.651
+      },
+      {
+        "idx": 6,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "On the west side, a clean art table holds sharp pencils and blank note pads.",
+        "t0": 28.651,
+        "t1": 34.148
+      },
+      {
+        "idx": 7,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Next week, our class will bring each library card to pick out two good books!",
+        "t0": 34.148,
+        "t1": 39.645
+      },
+      {
+        "idx": 8,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Then we are going to bring each book back by its due date.",
+        "t0": 39.645,
+        "t1": 43.722
+      },
+      {
+        "idx": 9,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "That fair rule lets everyone read!",
+        "t0": 43.722,
+        "t1": 46.903
+      }
+    ]
+  },
+  "p66": {
+    "audio": "p66.mp3",
+    "folios": [
+      66
+    ],
+    "folio": 66,
+    "strand": "stop_think",
+    "title": "Grace's Morning at City Bakery",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 52.008,
+    "sig": "43904976aa9223d1",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Each weekend, Grace visits Aunt Cho's warm brick bakery on Center Street.",
+        "t0": 0.1,
+        "t1": 6.151
+      },
+      {
+        "idx": 1,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Fresh golden loaves of bread cool in neat rows on clean wooden shelves!",
+        "t0": 6.151,
+        "t1": 11.534
+      },
+      {
+        "idx": 2,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Aunt Cho ties on a crisp white apron and greets Grace with a gentle smile.",
+        "t0": 11.534,
+        "t1": 17.145
+      },
+      {
+        "idx": 3,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Sweet cinnamon spice fills the bright cozy shop.",
+        "t0": 17.145,
+        "t1": 21.321
+      },
+      {
+        "idx": 4,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Good smells drift out from the hot oven.",
+        "t0": 21.321,
+        "t1": 24.759
+      },
+      {
+        "idx": 5,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Right now Aunt Cho is going to show Grace how to twist soft oat rolls!",
+        "t0": 24.759,
+        "t1": 30.071
+      },
+      {
+        "idx": 6,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "First, Grace will press the soft dough flat.",
+        "t0": 30.071,
+        "t1": 34.091
+      },
+      {
+        "idx": 7,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Then she will roll one smooth long rope.",
+        "t0": 34.091,
+        "t1": 37.656
+      },
+      {
+        "idx": 8,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Next, she will bend and loop each roll into a neat figure-eight knot.",
+        "t0": 37.656,
+        "t1": 42.77
+      },
+      {
+        "idx": 9,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Soon the hot oven bakes them gold, and they will share warm bread with Grandpa!",
+        "t0": 42.77,
+        "t1": 48.565
+      },
+      {
+        "idx": 10,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Bread made with care tastes so sweet.",
+        "t0": 48.565,
+        "t1": 51.932
+      }
+    ]
+  },
+  "p72": {
+    "audio": "p72.mp3",
+    "folios": [
+      72
+    ],
+    "folio": 72,
+    "strand": "literature",
+    "title": "Helping in Mr. Cho's Backyard",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 46.224,
+    "sig": "c6466e112f30900a",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Last week, older neighbor Mr. Cho sprained his ankle on a slick wet step.",
+        "t0": 0.1,
+        "t1": 5.838
+      },
+      {
+        "idx": 1,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "At nine, Cole and Dawn knock softly and ask to help in his green backyard!",
+        "t0": 5.838,
+        "t1": 11.534
+      },
+      {
+        "idx": 2,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Mr. Cho rests right by his carved stone bench while both young kids start work.",
+        "t0": 11.534,
+        "t1": 17.5
+      },
+      {
+        "idx": 3,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Warm gold sun shines down on the neat plant bed.",
+        "t0": 17.5,
+        "t1": 21.477
+      },
+      {
+        "idx": 4,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Side by side, Cole scoops soft dark earth out for twelve young green seedlings.",
+        "t0": 21.477,
+        "t1": 27.557
+      },
+      {
+        "idx": 5,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Dawn sets bright gold marigolds in each spot with care so zero roots bend!",
+        "t0": 27.557,
+        "t1": 33.267
+      },
+      {
+        "idx": 6,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Next, Cole dips a tin cup into the wood rain barrel and gives each stem a drink.",
+        "t0": 33.267,
+        "t1": 39.176
+      },
+      {
+        "idx": 7,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "These gold blooms shine much brighter than dry old weeds, and Mr. Cho thanks both kind kids!",
+        "t0": 39.176,
+        "t1": 46.165
+      }
+    ]
+  },
+  "p74": {
+    "audio": "p74.mp3",
+    "folios": [
+      74
+    ],
+    "folio": 74,
+    "strand": "informational",
+    "title": "Dr. Han Studies Seagrass Pearls",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 41.544,
+    "sig": "a19186e70a95699e",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Sea vet Dr. Han swims slowly near the blue seabed to watch wild sea life.",
+        "t0": 0.1,
+        "t1": 5.405
+      },
+      {
+        "idx": 1,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Bright sun shines down onto tall green seagrass waving by smooth gray sea stones.",
+        "t0": 5.405,
+        "t1": 11.002
+      },
+      {
+        "idx": 2,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Flat on the wet sand rests one closed gray sea oyster!",
+        "t0": 11.002,
+        "t1": 14.738
+      },
+      {
+        "idx": 3,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Dr. Han stays back and watches quietly so she will not scare the shy clam.",
+        "t0": 14.738,
+        "t1": 19.865
+      },
+      {
+        "idx": 4,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "How does a calm gray oyster build a round white pearl inside?",
+        "t0": 19.865,
+        "t1": 23.786
+      },
+      {
+        "idx": 5,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "When one tiny grit grain slips in, the oyster coats it with bright smooth rings each year.",
+        "t0": 23.786,
+        "t1": 29.482
+      },
+      {
+        "idx": 6,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Bit by bit, that rough speck grows much smoother than a wet brook stone!",
+        "t0": 29.482,
+        "t1": 34.056
+      },
+      {
+        "idx": 7,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "When the shell parts a bit, Dr. Han snaps one quick shot and leaves it unharmed, keeping wild sea homes safe!",
+        "t0": 34.056,
+        "t1": 41.527
+      }
+    ]
+  },
+  "p82": {
+    "audio": "p82.mp3",
+    "folios": [
+      82
+    ],
+    "folio": 82,
+    "strand": "stop_think",
+    "title": "Railroad Morning at Pine Station",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 51.168,
+    "sig": "6a5dd2cddc047f41",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "In bright morning light, Cole and Dad wait on the brick station platform.",
+        "t0": 0.1,
+        "t1": 5.611
+      },
+      {
+        "idx": 1,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Right down the two straight steel rails rolls a green hill train!",
+        "t0": 5.611,
+        "t1": 10.384
+      },
+      {
+        "idx": 2,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Its big front engine pulls four wooden coaches much faster than a town bus.",
+        "t0": 10.384,
+        "t1": 16.25
+      },
+      {
+        "idx": 3,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Soft white steam puffs gently into the cool hillside air.",
+        "t0": 16.25,
+        "t1": 21.009
+      },
+      {
+        "idx": 4,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Glad riders step up in a neat line.",
+        "t0": 21.009,
+        "t1": 24.347
+      },
+      {
+        "idx": 5,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "The kind train clerk steps down and checks each small paper ticket.",
+        "t0": 24.347,
+        "t1": 29.631
+      },
+      {
+        "idx": 6,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Cole and Dad climb aboard.",
+        "t0": 29.631,
+        "t1": 32.415
+      },
+      {
+        "idx": 7,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "They pick a sunny seat by the window!",
+        "t0": 32.415,
+        "t1": 35.554
+      },
+      {
+        "idx": 8,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Soon the heavy wheels turn, and the long train rolls smoothly past green pastures.",
+        "t0": 35.554,
+        "t1": 41.96
+      },
+      {
+        "idx": 9,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "A calm railroad ride feels much smoother than a busy road.",
+        "t0": 41.96,
+        "t1": 46.719
+      },
+      {
+        "idx": 10,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "By noon, they will reach Grandma's hillside orchard!",
+        "t0": 46.719,
+        "t1": 51.094
+      }
+    ]
+  },
+  "p88": {
+    "audio": "p88.mp3",
+    "folios": [
+      88
+    ],
+    "folio": 88,
+    "strand": "literature",
+    "title": "Cole's Hopeful Backyard Search",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 53.736,
+    "sig": "92ae68f17d7c68d6",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Last evening, Cole left his small painted sailboat outdoors before dark.",
+        "t0": 0.1,
+        "t1": 6.108
+      },
+      {
+        "idx": 1,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "At dawn, the wide blue sky looks bright and cloudless, so Cole hurries out!",
+        "t0": 6.108,
+        "t1": 12.074
+      },
+      {
+        "idx": 2,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "First, he checks the front porch table, yet that flat spot sits empty.",
+        "t0": 12.074,
+        "t1": 17.855
+      },
+      {
+        "idx": 3,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Cole stays calm and chooses to retrace his steps down the garden walk.",
+        "t0": 17.855,
+        "t1": 23.21
+      },
+      {
+        "idx": 4,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "He looks closely in the damp green grass.",
+        "t0": 23.21,
+        "t1": 26.847
+      },
+      {
+        "idx": 5,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Down by the wooden back gate, Cole checks the iron latch.",
+        "t0": 26.847,
+        "t1": 31.548
+      },
+      {
+        "idx": 6,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Then he peers in tall green ferns!",
+        "t0": 31.548,
+        "t1": 34.972
+      },
+      {
+        "idx": 7,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Right there sits his dry toy boat safe beneath a shady frond.",
+        "t0": 34.972,
+        "t1": 39.688
+      },
+      {
+        "idx": 8,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Night wind blew one stripe dull, so Dad helps him repaint the hull bright teal.",
+        "t0": 39.688,
+        "t1": 45.767
+      },
+      {
+        "idx": 9,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Cole feels thankful that he stayed hopeful on his search.",
+        "t0": 45.767,
+        "t1": 50.085
+      },
+      {
+        "idx": 10,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Staying calm and hopeful solved the problem!",
+        "t0": 50.085,
+        "t1": 53.679
+      }
+    ]
+  },
+  "p90": {
+    "audio": "p90.mp3",
+    "folios": [
+      90
+    ],
+    "folio": 90,
+    "strand": "informational",
+    "title": "Quiet Lily Water and Fast Hill Brook",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 51.624,
+    "sig": "4c024ab20689a262",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Quiet lily water and a fast hill brook are both clean freshwater homes for wildlife.",
+        "t0": 0.1,
+        "t1": 6.037
+      },
+      {
+        "idx": 1,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Cool spring raindrops fill both wet places.",
+        "t0": 6.037,
+        "t1": 9.886
+      },
+      {
+        "idx": 2,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Green stems border both banks.",
+        "t0": 9.886,
+        "t1": 13.011
+      },
+      {
+        "idx": 3,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Frogs, bugs, and small fish find food and shelter in these two spots.",
+        "t0": 13.011,
+        "t1": 18.438
+      },
+      {
+        "idx": 4,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Yet clear water moves in two distinct ways!",
+        "t0": 18.438,
+        "t1": 22.23
+      },
+      {
+        "idx": 5,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "In quiet lily water, the flat top stays still.",
+        "t0": 22.23,
+        "t1": 26.378
+      },
+      {
+        "idx": 6,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Light rain makes round silver ripples there.",
+        "t0": 26.378,
+        "t1": 29.929
+      },
+      {
+        "idx": 7,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Broad cattails and wide lily pads block strong wind to keep small green frogs safe.",
+        "t0": 29.929,
+        "t1": 35.938
+      },
+      {
+        "idx": 8,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "In a fast hill brook, cold water rushes downhill past smooth round pebbles!",
+        "t0": 35.938,
+        "t1": 41.69
+      },
+      {
+        "idx": 9,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Flat lily pads cannot root there, so sleek silver trout swim up the fast stream.",
+        "t0": 41.69,
+        "t1": 47.528
+      },
+      {
+        "idx": 10,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Still pools and fast brooks both help wildlife!",
+        "t0": 47.528,
+        "t1": 51.563
+      }
+    ]
+  },
+  "p98": {
+    "audio": "p98.mp3",
+    "folios": [
+      98
+    ],
+    "folio": 98,
+    "strand": "stop_think",
+    "title": "Walking Oak Lane After the Rain",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 51.768,
+    "sig": "c56d26b7882216b9",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "A short rain shower just stopped, so Dawn grabs her yellow coat and tall boots.",
+        "t0": 0.1,
+        "t1": 6.264
+      },
+      {
+        "idx": 1,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "She steps outside on quiet Oak Lane to meet Grandpa for an evening walk.",
+        "t0": 6.264,
+        "t1": 11.989
+      },
+      {
+        "idx": 2,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Silver drops still shine on wet gray stones.",
+        "t0": 11.989,
+        "t1": 16.094
+      },
+      {
+        "idx": 3,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Small round puddles mirror the blue sky!",
+        "t0": 16.094,
+        "t1": 19.716
+      },
+      {
+        "idx": 4,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "All the air smells freshly washed beneath the tall green oak trees.",
+        "t0": 19.716,
+        "t1": 24.872
+      },
+      {
+        "idx": 5,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Two plump gray squirrels hop down the rough bark to gather smooth brown acorns.",
+        "t0": 24.872,
+        "t1": 30.824
+      },
+      {
+        "idx": 6,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Dawn spots three spotless acorns by a pool.",
+        "t0": 30.824,
+        "t1": 34.986
+      },
+      {
+        "idx": 7,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "She pockets them for her nature shelf!",
+        "t0": 34.986,
+        "t1": 38.324
+      },
+      {
+        "idx": 8,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Just then Grandpa points east at a colorful rainbow high above the green hills.",
+        "t0": 38.324,
+        "t1": 44.219
+      },
+      {
+        "idx": 9,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Dawn waves back to him with a joyful smile.",
+        "t0": 44.219,
+        "t1": 48.054
+      },
+      {
+        "idx": 10,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Soft rain made quiet Oak Lane shine!",
+        "t0": 48.054,
+        "t1": 51.705
+      }
+    ]
+  },
+  "p102": {
+    "audio": "p102.mp3",
+    "folios": [
+      102
+    ],
+    "folio": 102,
+    "strand": "checkpoint",
+    "title": "Street Fair on South Square",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 48.456,
+    "sig": "c694621ff4bdd9ef",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Last weekend, Roy and Joy walked to the autumn street fair on South Square.",
+        "t0": 0.1,
+        "t1": 5.866
+      },
+      {
+        "idx": 1,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Neat wooden booths stood in two rows by the brick walk under white clouds.",
+        "t0": 5.866,
+        "t1": 11.094
+      },
+      {
+        "idx": 2,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Many glad town kids came out to see wooden toys and sweet red apples!",
+        "t0": 11.094,
+        "t1": 16.619
+      },
+      {
+        "idx": 3,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Roy held his brown cloth pouch.",
+        "t0": 16.619,
+        "t1": 19.688
+      },
+      {
+        "idx": 4,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Three shiny round coins clinked inside it.",
+        "t0": 19.688,
+        "t1": 23.409
+      },
+      {
+        "idx": 5,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Over at the craft table, Joy folded and glued a golden paper owl crown!",
+        "t0": 23.409,
+        "t1": 28.807
+      },
+      {
+        "idx": 6,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "She worked slowly and did not drop any wet glue on the wooden bench.",
+        "t0": 28.807,
+        "t1": 33.651
+      },
+      {
+        "idx": 7,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Next, Roy bought two warm sweet baked apples.",
+        "t0": 33.651,
+        "t1": 37.855
+      },
+      {
+        "idx": 8,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "He shared one right with Joy!",
+        "t0": 37.855,
+        "t1": 40.625
+      },
+      {
+        "idx": 9,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Both kids ate happily and did not waste a bite.",
+        "t0": 40.625,
+        "t1": 44.531
+      },
+      {
+        "idx": 10,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Then Roy and Joy stood tall in the golden crown!",
+        "t0": 44.531,
+        "t1": 48.395
+      }
+    ]
+  },
+  "p106": {
+    "audio": "p106.mp3",
+    "folios": [
+      106
+    ],
+    "folio": 106,
+    "strand": "checkpoint",
+    "title": "Rowing Past the Lake Goat",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 51.888,
+    "sig": "e82a314c06cdfbd1",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "On a cloudless bright morning, Cole and Grandpa walk down to the wooden lake dock.",
+        "t0": 0.1,
+        "t1": 6.321
+      },
+      {
+        "idx": 1,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Grandpa unties the knot on their blue rowboat.",
+        "t0": 6.321,
+        "t1": 10.142
+      },
+      {
+        "idx": 2,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "He sets two wooden oars inside!",
+        "t0": 10.142,
+        "t1": 13.281
+      },
+      {
+        "idx": 3,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Right before they step in, a bold brown hillside goat trots onto the planks.",
+        "t0": 13.281,
+        "t1": 19.148
+      },
+      {
+        "idx": 4,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "That brave little goat hops onto the rowboat's front bow and stands fearlessly!",
+        "t0": 19.148,
+        "t1": 24.787
+      },
+      {
+        "idx": 5,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Its four dark hooves hold steady.",
+        "t0": 24.787,
+        "t1": 27.855
+      },
+      {
+        "idx": 6,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Cole laughs softly and snaps one quick photo for his green nature notebook.",
+        "t0": 27.855,
+        "t1": 33.651
+      },
+      {
+        "idx": 7,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "That brown goat is smaller than a farm horse.",
+        "t0": 33.651,
+        "t1": 37.401
+      },
+      {
+        "idx": 8,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Yet it stands steadier than a captain!",
+        "t0": 37.401,
+        "t1": 40.753
+      },
+      {
+        "idx": 9,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Grandpa holds out a crisp apple slice so the goat steps back onto the dock.",
+        "t0": 40.753,
+        "t1": 46.406
+      },
+      {
+        "idx": 10,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Next weekend, Cole is going to sketch that bold lake goat for Grandma!",
+        "t0": 46.406,
+        "t1": 51.818
+      }
+    ]
+  },
+  "p110": {
+    "audio": "p110.mp3",
+    "folios": [
+      110
+    ],
+    "folio": 110,
+    "strand": "grand_review",
+    "title": "Willow Creek Morning",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 50.376,
+    "sig": "ce072b8815a2a75c",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "At cloudless dawn, Grace and Paul walk slowly down the grassy path by Willow Creek.",
+        "t0": 0.1,
+        "t1": 6.676
+      },
+      {
+        "idx": 1,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Soft golden sun warms the drooping willow limbs and tall slender green reeds.",
+        "t0": 6.676,
+        "t1": 12.486
+      },
+      {
+        "idx": 2,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Two woolly white sheep graze peacefully right beside the cold clear creek bank!",
+        "t0": 12.486,
+        "t1": 17.969
+      },
+      {
+        "idx": 3,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Their thick clean wool looks much softer than white sky clouds.",
+        "t0": 17.969,
+        "t1": 22.543
+      },
+      {
+        "idx": 4,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Cold brook water slides past smooth stones.",
+        "t0": 22.543,
+        "t1": 26.406
+      },
+      {
+        "idx": 5,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Last night a brief shower fell, so every green clover patch smells sweet and fresh.",
+        "t0": 26.406,
+        "t1": 32.741
+      },
+      {
+        "idx": 6,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Grace opens her white sketchbook.",
+        "t0": 32.741,
+        "t1": 35.739
+      },
+      {
+        "idx": 7,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "She draws both gentle sheep neatly in pencil!",
+        "t0": 35.739,
+        "t1": 39.517
+      },
+      {
+        "idx": 8,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Those two calm sheep do not run off, and one small lamb steps closer to watch.",
+        "t0": 39.517,
+        "t1": 45.497
+      },
+      {
+        "idx": 9,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Tomorrow Grace is going to show her finished creek sketch to Ms. Han!",
+        "t0": 45.497,
+        "t1": 50.313
+      }
+    ]
+  }
+}

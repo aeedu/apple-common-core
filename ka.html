@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>APPLE English Common Core — Book KA Audio, Video &amp; Study Hub</title>
+  <style>
+    
+    @font-face { font-family: 'Andika'; src: url('./assets/fonts/Andika-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Andika'; src: url('./assets/fonts/Andika-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Andika'; src: url('./assets/fonts/Andika-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'SourceSans3'; src: url('./assets/fonts/SourceSans3-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSans3'; src: url('./assets/fonts/SourceSans3-Semibold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSans3'; src: url('./assets/fonts/SourceSans3-Bold.ttf') format('truetype'); font-weight: 700 800; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSerif4'; src: url('./assets/fonts/SourceSerif4-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSerif4'; src: url('./assets/fonts/SourceSerif4-Semibold.ttf') format('truetype'); font-weight: 600 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSerif4'; src: url('./assets/fonts/SourceSerif4-It.ttf') format('truetype'); font-weight: 400 700; font-style: italic; font-display: swap; }
+    
+    :root {
+      --col: #D48806;
+      --tint: #FDF8EC;
+      --col-dark: #A16B0F;
+      --ink: #0F172A;
+      --paper: #F8FAFC;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Andika', 'SourceSans3', system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+    .topbar { background: #FFFFFF; border-bottom: 3px solid var(--col); padding: 11px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; position: sticky; top: 0; z-index: 30; box-shadow: 0 2px 10px rgba(15,23,42,0.06); }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+    .brand img { height: 34px; width: auto; display: block; }
+    .brand-title { font-family: 'SourceSerif4', Georgia, serif; font-size: 19px; font-weight: 700; letter-spacing: -0.01em; }
+    .brand-title span { color: var(--col); }
+    .pill-btn { border: 1.5px solid var(--col); background: #FFFFFF; color: var(--ink); padding: 7px 13px; border-radius: 999px; font-family: 'SourceSans3', sans-serif; font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; transition: background 0.12s ease, color 0.12s ease; }
+    .pill-btn.active, .pill-btn:hover { background: var(--col); color: #FFFFFF; }
+    .pill-dark { background: #0F172A; border-color: #0F172A; color: #FFFFFF; }
+    .pill-dark:hover { background: var(--col-dark); border-color: var(--col-dark); color: #FFFFFF; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 20px 18px 56px; }
+    .hero-card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-left: 7px solid var(--col); border-radius: 14px; padding: 18px 22px; display: grid; grid-template-columns: 124px 1fr; gap: 20px; align-items: center; margin-bottom: 18px; box-shadow: 0 4px 14px rgba(15,23,42,0.05); }
+    .hero-cover { width: 124px; border-radius: 8px; border: 1px solid #CBD5E1; box-shadow: 0 4px 12px rgba(15,23,42,0.12); display: block; }
+    .unit-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .mode-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; border-bottom: 1.5px solid #E2E8F0; padding-bottom: 12px; }
+    .kr-tag { display: none; background: #FFF8EB; border: 1px solid #D97706; color: #92400E; font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 700; font-size: 13px; padding: 4px 11px; border-radius: 8px; margin-top: 6px; line-height: 1.45; }
+    body.show-kr .kr-tag { display: block; }
+    body.show-kr span.kr-tag { display: inline-block; }
+    .reading-card { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-top: 5px solid var(--col); border-radius: 14px; padding: 20px 22px; margin-bottom: 22px; box-shadow: 0 3px 12px rgba(15,23,42,0.04); }
+    .reading-art-wrap { background: var(--tint); border: 1px solid #CBD5E1; border-radius: 10px; padding: 10px; text-align: center; margin: 12px 0 14px; }
+    .reading-art-wrap img { max-height: 290px; max-width: 100%; width: auto; object-fit: contain; border-radius: 7px; display: block; margin: 0 auto; background: #FFFFFF; }
+    .kw-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 14px; background: var(--tint); border: 1px solid var(--col); border-radius: 10px; padding: 11px 15px; margin-bottom: 12px; font-size: 14.5px; }
+    .helper-strip { background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 10px; padding: 10px 15px; margin-bottom: 14px; font-size: 14px; }
+    .story-box { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-left: 5px solid var(--col); border-radius: 11px; padding: 18px 22px; font-family: 'Andika', 'SourceSans3', sans-serif; font-size: 19px; line-height: 1.82; }
+    .k-sent { padding: 2px 4px; border-radius: 5px; cursor: pointer; transition: background 0.14s ease; }
+    .k-sent:hover { background: #F1F5F9; }
+    .k-sent.active { background: #FEF08A; color: #0F172A; font-weight: 700; box-shadow: 0 0 0 2px #EAB308; }
+    .k-subhead { display: block; font-family: 'SourceSans3', sans-serif; font-size: 15px; font-weight: 800; color: var(--col-dark); text-transform: uppercase; letter-spacing: 0.04em; margin: 12px 0 4px; }
+    .yt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px; margin-top: 14px; }
+    .yt-card { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-top: 4px solid var(--col); border-radius: 13px; padding: 15px; display: flex; flex-direction: column; justify-content: space-between; gap: 11px; }
+    .yt-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #0F172A; border-radius: 9px; overflow: hidden; border: 1px solid #CBD5E1; }
+    .yt-stage img { width: 100%; height: 100%; object-fit: cover; opacity: 0.88; display: block; }
+    .yt-play-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(15,23,42,0.34); color: #FFFFFF; cursor: pointer; border: none; width: 100%; font-family: 'SourceSans3', sans-serif; }
+    .yt-play-overlay:hover { background: rgba(15,23,42,0.18); }
+    .yt-play-pill { background: var(--col); color: #FFFFFF; font-weight: 800; font-size: 14px; padding: 9px 18px; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,0.32); }
+    .game-card { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px; padding: 20px; }
+    .tile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 12px; }
+    .tile { background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 12px 14px; font-weight: 600; cursor: pointer; text-align: left; font-size: 15px; line-height: 1.42; }
+    .tile:hover { border-color: var(--col); background: #FFFFFF; }
+    .tile.done { background: #ECFDF5; border-color: #059669; color: #065F46; }
+    .badge-strong { display: inline-block; background: #059669; color: #FFFFFF; font-weight: 800; font-size: 12px; padding: 2px 9px; border-radius: 999px; margin-right: 6px; }
+    .badge-notquite { display: inline-block; background: #D97706; color: #FFFFFF; font-weight: 800; font-size: 12px; padding: 2px 9px; border-radius: 999px; margin-right: 6px; }
+    .gc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-top: 14px; }
+    .gc-card { background: var(--tint); border: 1.5px solid var(--col); border-radius: 12px; padding: 15px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    @media (max-width: 680px) {
+      .hero-card { grid-template-columns: 1fr; text-align: center; }
+      .hero-cover { margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <audio id="hubAudio" preload="none"></audio>
+  <div class="topbar">
+    <a class="brand" href="./index.html">
+      <img src="./apple_logo_ringless_trimmed.png" draggable="false" alt="APPLE"/>
+      <div class="brand-title">APPLE English <span>Common Core</span> &middot; Book KA</div>
+    </a>
+    <div style="margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+      <a class="pill-btn" href="./index.html">&larr; All 16 Books</a>
+      <a class="pill-btn pill-dark" id="topAssignLink" href="./assign.html?book=ka&amp;pages=4-19">Google Classroom Assignment</a>
+      <a class="pill-btn" href="./classroom_teacher.html?book=ka">Teacher Link Builder</a>
+      <button class="pill-btn" id="krToggleBtn" onclick="toggleKr()">Teacher Korean Helper</button>
+      <button class="pill-btn" onclick="stopAll()">Stop Audio</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero-card">
+      <img class="hero-cover" src="./hub_ka/cover.jpg" draggable="false" alt="Book KA Cover"/>
+      <div>
+        <div style="font-family:'SourceSans3',sans-serif;font-size:12.5px;font-weight:800;letter-spacing:0.08em;color:var(--col);text-transform:uppercase;">
+          Book KA &middot; Sunny Marigold Gold &middot; 6 Weekly Units + Checkpoints &middot; 116 Pages
+        </div>
+        <h1 style="margin:4px 0 6px;font-family:'SourceSerif4',Georgia,serif;font-size:26px;">Short Vowels, CVC Words &amp; First Sentences</h1>
+        <div style="color:#475569;font-size:14.5px;line-height:1.55;">APPLE English Common Core Book KA builds early reading fluency across six illustrated 16-page units combining a three-page phonics staircase, decodable stories, informational texts, clear grammar rules, and guided writing.</div>
+      </div>
+    </div>
+
+    <div class="unit-tabs" id="unitTabs"></div>
+    <div class="mode-tabs">
+      <button class="pill-btn active" id="tab-read" onclick="setMode('read')">1. Story &amp; Article Read-Along (0.85x / 1.0x)</button>
+      <button class="pill-btn" id="tab-video" onclick="setMode('video')">2. Unit Video &amp; Curated YouTube Hooks</button>
+      <button class="pill-btn" id="tab-practice" onclick="setMode('practice')">3. Interactive Skill &amp; Grammar Practice</button>
+      <button class="pill-btn" id="tab-classroom" onclick="setMode('classroom')">4. Google Classroom Digital Pages</button>
+    </div>
+
+    <div id="mainStage"></div>
+  </div>
+
+  <script>
+    const DATA = {"code": "KA", "code_low": "ka", "short_title": "Short Vowels, CVC Words & First Sentences", "theme_italic": "Short Vowels, CVC Words & Mini-Stories", "stage_caption": "Stage 1 of 16 · Germinating Seed · Harvard Brick Gate", "overview": "APPLE English Common Core Book KA builds early reading fluency across six illustrated 16-page units combining a three-page phonics staircase, decodable stories, informational texts, clear grammar rules, and guided writing.", "color": "#D48806", "tint": "#FDF8EC", "color_dark": "#A16B0F", "color_name": "Sunny Marigold Gold", "total_pages": 116, "is_k2": true, "units": [{"unit": 1, "tab_label": "Unit 1", "title": "Short a Words and Naming People", "pages_range": "4-19", "pages_label": "pp. 4–19", "big_q": "How do short a words and people nouns help us read and write stories?", "kr_overview": "Unit 1에서는 단모음 a(-at, -ap, -an, -ag) 3페이지 파닉스 계단과 사람을 나타내는 보통명사·고유명사, 문장 첫 글자 대문자 규칙(C.O.P.S.)을 익힙니다.", "goals": ["Word Study: Short a Word Families (-at, -ap, -an, -ag)", "Grammar 1: Naming Words for People", "Grammar 2: Capital Letter at Sentence Start (C.O.P.S.)"], "video_mp4": "./hub_ka/video/u1_opener.mp4", "opener_mp3": "./hub_ka/audio/u1_opener.mp3", "yt_hooks": [{"video_id": "nsOtOye-DJM", "title": "Asia | Destination World | Nat Geo Kids", "channel": "Nat Geo Kids", "watch_url": "https://www.youtube.com/watch?v=nsOtOye-DJM", "embed_url": "https://www.youtube-nocookie.com/embed/nsOtOye-DJM?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/nsOtOye-DJM/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Informational+Map+SciShow+Kids+Nat+Geo+Kids", "query": "Informational Map SciShow Kids Nat Geo Kids", "kind": "topic", "badge": "Reading & Discovery Hook · Informational Map (Picnic Park)"}, {"video_id": "gubPH3WEurg", "title": "Contractions! | English Grammar Practice | Scratch Garden", "channel": "Scratch Garden", "watch_url": "https://www.youtube.com/watch?v=gubPH3WEurg", "embed_url": "https://www.youtube-nocookie.com/embed/gubPH3WEurg?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/gubPH3WEurg/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Short+a+Naming+Words+for+People+Alphablocks+Scratch+Garden", "query": "Short a Naming Words for People Alphablocks Scratch Garden", "kind": "skill", "badge": "Language & Skill Hook · Short a (-at, -an, -ap, -ag)"}], "readings": [{"folio": 8, "folio_label": "p. 8", "title": "Sam and the Sun Hat", "badge": "Realistic Story", "is_poem": false, "art": "./hub_ka/art/ka_u1_r1_cat_hat.jpg", "key_words": [["cat", "small furry home pet"], ["mat", "flat woven porch rug"], ["straw", "dry golden plant stems"], ["nap", "short daytime rest"]], "helpers": [["sunny porch", "warm deck by a house"], ["one soft tap", "a gentle touch"]], "paras": [{"sub": "", "text": "Pam has a plump orange cat named Sam. Pam sets a tan mat on the sunny porch. A wide straw hat is by the mat."}, {"sub": "", "text": "Sam gives the hat one soft tap. Now Sam curls up for a happy nap!"}], "mp3": "./hub_ka/audio/p08.mp3", "duration": 16.4, "cues": [{"idx": 0, "kind": "sentence", "text": "Pam has a plump orange cat named Sam.", "t0": 0.1, "t1": 3.494}, {"idx": 1, "kind": "sentence", "text": "Pam sets a tan mat on the sunny porch.", "t0": 3.494, "t1": 6.989}, {"idx": 2, "kind": "sentence", "text": "A wide straw hat is by the mat.", "t0": 6.989, "t1": 10.085}, {"idx": 3, "kind": "sentence", "text": "Sam gives the hat one soft tap.", "t0": 10.085, "t1": 13.196}, {"idx": 4, "kind": "sentence", "text": "Now Sam curls up for a happy nap!", "t0": 13.196, "t1": 16.321}]}, {"folio": 10, "folio_label": "p. 10", "title": "An Ant by the Bench Map", "badge": "Informational Map Text", "is_poem": false, "art": "./hub_ka/art/ka_u1_r2_ant_map.jpg", "key_words": [["ant", "tiny brown six-legged bug"], ["bench", "long flat wooden seat"], ["map", "paper guide showing paths"], ["snack", "small tasty bite of food"]], "helpers": [["apple bit", "tiny crisp piece of fruit"], ["carries it home", "takes food back to its hill"]], "paras": [{"sub": "", "text": "A tiny brown ant walks on a flat wood bench. It stops by a rolled map. A crisp green apple snack sits near the map."}, {"sub": "", "text": "The ant lifts one sweet apple bit. It is strong. It carries it home!"}], "mp3": "./hub_ka/audio/p10.mp3", "duration": 13.5, "cues": [{"idx": 0, "kind": "sentence", "text": "A tiny brown ant walks on a flat wood bench.", "t0": 0.1, "t1": 3.246}, {"idx": 1, "kind": "sentence", "text": "It stops by a rolled map.", "t0": 3.246, "t1": 5.178}, {"idx": 2, "kind": "sentence", "text": "A crisp green apple snack sits near the map.", "t0": 5.178, "t1": 8.345}, {"idx": 3, "kind": "sentence", "text": "The ant lifts one sweet apple bit.", "t0": 8.345, "t1": 10.675}, {"idx": 4, "kind": "sentence", "text": "It is strong.", "t0": 10.675, "t1": 11.953}, {"idx": 5, "kind": "sentence", "text": "It carries it home!", "t0": 11.953, "t1": 13.516}]}, {"folio": 18, "folio_label": "p. 18", "title": "Pam at the Jam Table", "badge": "Stop & Think! Check Passage", "is_poem": false, "art": "./hub_ka/art/ka_u1_st_jam_stand.jpg", "key_words": [["jam", "sweet cooked fruit spread"], ["jars", "clear glass food containers"], ["pan", "flat metal kitchen dish"], ["pat", "gentle friendly hand tap"]], "helpers": [["wood table", "small outdoor fruit booth"], ["happy cat", "calm friendly pet"]], "paras": [{"sub": "", "text": "Pam stands behind a neat wood table. Sweet jam jars rest on top. A tin pan and a flat mat sit there too."}, {"sub": "", "text": "A friendly cat walks past the stand. Pam gives the happy cat a soft pat!"}], "mp3": "./hub_ka/audio/p18.mp3", "duration": 17.7, "cues": [{"idx": 0, "kind": "sentence", "text": "Pam stands behind a neat wood table.", "t0": 0.1, "t1": 3.452}, {"idx": 1, "kind": "sentence", "text": "Sweet jam jars rest on top.", "t0": 3.452, "t1": 6.804}, {"idx": 2, "kind": "sentence", "text": "A tin pan and a flat mat sit there too.", "t0": 6.804, "t1": 10.597}, {"idx": 3, "kind": "sentence", "text": "A friendly cat walks past the stand.", "t0": 10.597, "t1": 14.148}, {"idx": 4, "kind": "sentence", "text": "Pam gives the happy cat a soft pat!", "t0": 14.148, "t1": 17.656}]}], "vocab": [{"w": "cat", "pos": "n.", "def": "a small furry pet that likes naps", "ex": "Pam has a plump orange cat named Sam.", "kr": "고양이"}, {"w": "mat", "pos": "n.", "def": "a flat woven rug on a porch", "ex": "Pam sets a tan mat on the sunny porch.", "kr": "깔개, 매트"}, {"w": "map", "pos": "n.", "def": "a paper guide showing paths", "ex": "The ant stops beside a rolled map.", "kr": "지도"}, {"w": "ant", "pos": "n.", "def": "a tiny brown six-legged bug", "ex": "A tiny brown ant walks across a bench.", "kr": "개미"}], "ws_rule": "Short a makes the quick /a/ sound in closed CVC words like cat, map, pan, and bag.", "ws_eqs": [["c + at", "cat"], ["m + ap", "map"], ["p + an", "pan"], ["b + ag", "bag"]], "g1_title": "Naming Words for People", "g1_rule": "General people words start with a small letter (boy, girl); special people names start with a capital letter (Pam, Dan).", "g1_kr": "사람을 가리키는 일반 명사(boy, girl)와 대문자로 시작하는 고유 이름(Pam, Dan)을 구별하게 지도하세요.", "g2_title": "Capital Letter at Sentence Start (C.O.P.S.)", "g2_rule": "Start the very first word of every sentence with a capital letter.", "g2_kr": "모든 문장의 첫 글자는 반드시 대문자로 시작하도록 C.O.P.S. 규칙으로 점검하세요.", "fixes": [{"draft": "the black cat naps on a mat.", "strong": "The cat naps on a mat."}, {"draft": "pam holds a tan lunch bag.", "strong": "Pam holds a tan bag."}], "practice_mcqs": [{"cat": "Sound Match", "q": "Which word has the short a sound?", "opts": ["cat", "cup", "cot"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word rhymes with 'hat'?", "opts": ["mop", "mat", "pin"], "ok_idx": 1}, {"cat": "Sound Match", "q": "Which word belongs to the -ap family?", "opts": ["pot", "pig", "map"], "ok_idx": 2}, {"cat": "Word Family Builder", "q": "Join the parts: p + an =", "opts": ["pin", "pan", "pen"], "ok_idx": 1}, {"cat": "Word Family Builder", "q": "Join the parts: b + ag =", "opts": ["bug", "box", "bag"], "ok_idx": 2}, {"cat": "Word Family Builder", "q": "Join the parts: n + ap =", "opts": ["nap", "net", "nut"], "ok_idx": 0}, {"cat": "Story Clues", "q": "Who owns the orange cat named Sam?", "opts": ["Tim", "Pam", "Max"], "ok_idx": 1}, {"cat": "Story Clues", "q": "Where does the tiny brown ant stop?", "opts": ["In a tub", "On a bed", "By a map"], "ok_idx": 2}, {"cat": "Story Clues", "q": "What rests beside the tan porch mat?", "opts": ["A straw hat", "A tin kit", "A wood mop"], "ok_idx": 0}, {"cat": "People Nouns", "q": "Pick the special name with a capital:", "opts": ["boy", "girl", "Dan"], "ok_idx": 2}], "lessons": [{"label": "Full Unit 1 Workbook (pp. 4–19)", "pages": "4-19"}, {"label": "Lesson 1 · Word Study & Reading 1 (pp. 4–9)", "pages": "4-9"}, {"label": "Lesson 2 · Paired Text, Organizer & Grammar 1 (pp. 10–15)", "pages": "10-15"}, {"label": "Lesson 3 · Grammar 2, Guided Writing & Unit Check (pp. 16–19)", "pages": "16-19"}]}, {"unit": 2, "tab_label": "Unit 2", "title": "Short i Words and Animal Names", "pages_range": "20-35", "pages_label": "pp. 20–35", "big_q": "How do short i words and animal nouns help us describe living things?", "kr_overview": "Unit 2에서는 단모음 i(-ig, -in, -ip, -it)와 단모음 a 대조, 동물·사물 명사, 평서문 끝 마침표(.) 규칙을 익힙니다.", "goals": ["Word Study: Short i (-ig, -in, -ip, -it) vs. Short a", "Grammar 1: Naming Words for Animals and Things", "Grammar 2: Period at the End of a Telling Sentence"], "video_mp4": "./hub_ka/video/u2_opener.mp4", "opener_mp3": "./hub_ka/audio/u2_opener.mp3", "yt_hooks": [{"video_id": "0wRdFr1t7iI", "title": "Cool Facts About Alligators and Crocodiles | Things You Wanna Know | Nat Geo Kids", "channel": "Nat Geo Kids", "watch_url": "https://www.youtube.com/watch?v=0wRdFr1t7iI", "embed_url": "https://www.youtube-nocookie.com/embed/0wRdFr1t7iI?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/0wRdFr1t7iI/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Zoology+Fact+Text+SciShow+Kids+Nat+Geo+Kids", "query": "Zoology Fact Text SciShow Kids Nat Geo Kids", "kind": "topic", "badge": "Reading & Discovery Hook · Zoology Fact Text (Stream Fish)"}, {"video_id": "4TjcT7Gto3U", "title": "The Vowel Song: Long and Short Vowel Sounds | English Songs | Scratch Garden", "channel": "Scratch Garden", "watch_url": "https://www.youtube.com/watch?v=4TjcT7Gto3U", "embed_url": "https://www.youtube-nocookie.com/embed/4TjcT7Gto3U?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/4TjcT7Gto3U/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Short+i+vs+Short+a+Naming+Words+for+Animals+and+Things+Alphablocks+Scratch+Garden", "query": "Short i vs Short a Naming Words for Animals and Things Alphablocks Scratch Garden", "kind": "skill", "badge": "Language & Skill Hook · Short i (-ig, -in, -ip, -it) vs. Short a"}], "readings": [{"folio": 24, "folio_label": "p. 24", "title": "Tim and Pip the Pig", "badge": "Animal Story", "is_poem": false, "art": "./hub_ka/art/ka_u2_r1_tim_pig.jpg", "key_words": [["pig", "plump farm animal with snout"], ["mud", "soft damp earth outdoors"], ["tin", "shiny light silver metal"], ["figs", "soft ripe orchard fruits"]], "helpers": [["mud pit", "damp spot beside the barn"], ["wags his tail", "moves his tail happily"]], "paras": [{"sub": "", "text": "Tim has a spotted tan pig named Pip. Pip sits in a cool mud pit. The pit is near the red barn."}, {"sub": "", "text": "Tim brings ripe figs in a shiny tin dish. Pip eats six figs. He wags his tail!"}], "mp3": "./hub_ka/audio/p24.mp3", "duration": 18.4, "cues": [{"idx": 0, "kind": "sentence", "text": "Tim has a spotted tan pig named Pip.", "t0": 0.1, "t1": 3.679}, {"idx": 1, "kind": "sentence", "text": "Pip sits in a cool mud pit.", "t0": 3.679, "t1": 6.719}, {"idx": 2, "kind": "sentence", "text": "The pit is near the red barn.", "t0": 6.719, "t1": 9.616}, {"idx": 3, "kind": "sentence", "text": "Tim brings ripe figs in a shiny tin dish.", "t0": 9.616, "t1": 13.395}, {"idx": 4, "kind": "sentence", "text": "Pip eats six figs.", "t0": 13.395, "t1": 15.98}, {"idx": 5, "kind": "sentence", "text": "He wags his tail!", "t0": 15.98, "t1": 18.295}]}, {"folio": 26, "folio_label": "p. 26", "title": "Silver Fish in the Creek", "badge": "Zoology Fact Text", "is_poem": false, "art": "./hub_ka/art/ka_u2_r2_fish_net.jpg", "key_words": [["creek", "narrow clear flowing stream"], ["net", "mesh scoop on a handle"], ["dips", "lowers gently into water"], ["stones", "smooth rocks under water"]], "helpers": [["green mesh net", "scoop net in the creek"], ["glide past", "move smoothly through water"]], "paras": [{"sub": "", "text": "A green mesh net rests in a clear sunny creek. Three silver fish swim in the creek. They glide past smooth gray stones."}, {"sub": "", "text": "Kim dips the green net in. She looks at one fish. Then she lets it go!"}], "mp3": "./hub_ka/audio/p26.mp3", "duration": 18.3, "cues": [{"idx": 0, "kind": "sentence", "text": "A green mesh net rests in a clear sunny creek.", "t0": 0.1, "t1": 3.935}, {"idx": 1, "kind": "sentence", "text": "Three silver fish swim in the creek.", "t0": 3.935, "t1": 7.287}, {"idx": 2, "kind": "sentence", "text": "They glide past smooth gray stones.", "t0": 7.287, "t1": 10.469}, {"idx": 3, "kind": "sentence", "text": "Kim dips the green net in.", "t0": 10.469, "t1": 13.295}, {"idx": 4, "kind": "sentence", "text": "She looks at one fish.", "t0": 13.295, "t1": 15.895}, {"idx": 5, "kind": "sentence", "text": "Then she lets it go!", "t0": 15.895, "t1": 18.281}]}, {"folio": 34, "folio_label": "p. 34", "title": "Meg and the Red Tin Kit", "badge": "Stop & Think! Check Passage", "is_poem": false, "art": "./hub_ka/art/ka_u2_st_tin_kit.jpg", "key_words": [["kit", "small metal craft case"], ["lid", "top cover of a box"], ["pin", "thin shiny sewing clip"], ["taps", "touches lightly with a paw"]], "helpers": [["red tin kit", "small painted metal box"], ["gray kitten", "young striped cat"]], "paras": [{"sub": "", "text": "Meg opens a red tin kit on the table. She lifts the flat lid up. A shiny pin sits under the open lid."}, {"sub": "", "text": "Her gray kitten hops up. It taps the tin lid gently. Meg grins at her pet!"}], "mp3": "./hub_ka/audio/p34.mp3", "duration": 18.4, "cues": [{"idx": 0, "kind": "sentence", "text": "Meg opens a red tin kit on the table.", "t0": 0.1, "t1": 3.722}, {"idx": 1, "kind": "sentence", "text": "She lifts the flat lid up.", "t0": 3.722, "t1": 6.563}, {"idx": 2, "kind": "sentence", "text": "A shiny pin sits under the open lid.", "t0": 6.563, "t1": 10.142}, {"idx": 3, "kind": "sentence", "text": "Her gray kitten hops up.", "t0": 10.142, "t1": 12.798}, {"idx": 4, "kind": "sentence", "text": "It taps the tin lid gently.", "t0": 12.798, "t1": 15.781}, {"idx": 5, "kind": "sentence", "text": "Meg grins at her pet!", "t0": 15.781, "t1": 18.295}]}], "vocab": [{"w": "pig", "pos": "n.", "def": "a plump farm animal with a snout", "ex": "Tim has a spotted tan pig named Pip.", "kr": "돼지"}, {"w": "pin", "pos": "n.", "def": "a thin shiny metal clip", "ex": "A shiny pin sits under the open lid.", "kr": "핀"}, {"w": "net", "pos": "n.", "def": "a mesh scoop on a handle", "ex": "Kim dips the green net in.", "kr": "뜰채, 그물"}, {"w": "kit", "pos": "n.", "def": "a small metal craft case", "ex": "Meg opens her small red tin kit.", "kr": "도구 상자"}], "ws_rule": "Short i makes the quick /i/ sound in closed CVC words like pig, pin, dip, and kit.", "ws_eqs": [["p + ig", "pig"], ["p + in", "pin"], ["s + ip", "sip"], ["k + it", "kit"]], "g1_title": "Naming Words for Animals and Things", "g1_rule": "Nouns can name living animals (pig, cat, hen) or everyday things (pin, net, dish).", "g1_kr": "살아 있는 동물 명사와 손으로 잡을 수 있는 사물 명사를 구분해 보세요.", "g2_title": "Period at the End of a Telling Sentence", "g2_rule": "End every telling sentence with one clear period (.) on the baseline.", "g2_kr": "사실을 말하는 문장 끝에는 빠짐없이 마침표(.)를 찍도록 지도하세요.", "fixes": [{"draft": "tim holds a shiny tin dish", "strong": "Tim holds a tin dish."}, {"draft": "kim sees three silver fish", "strong": "Kim sees three fish."}], "practice_mcqs": [{"cat": "Sound Match", "q": "Which word has the short i sound?", "opts": ["bag", "pig", "pot"], "ok_idx": 1}, {"cat": "Sound Match", "q": "Which word rhymes with 'pin'?", "opts": ["pan", "pen", "tin"], "ok_idx": 2}, {"cat": "Sound Match", "q": "Which word belongs to the -it family?", "opts": ["kit", "cat", "cot"], "ok_idx": 0}, {"cat": "a vs. i Contrast", "q": "Join the parts: f + ig =", "opts": ["fig", "fog", "bag"], "ok_idx": 0}, {"cat": "a vs. i Contrast", "q": "Join the parts: s + ip =", "opts": ["sap", "sip", "sop"], "ok_idx": 1}, {"cat": "a vs. i Contrast", "q": "Join the parts: l + id =", "opts": ["lad", "led", "lid"], "ok_idx": 2}, {"cat": "Story Clues", "q": "How many ripe figs does Pip eat?", "opts": ["Two figs", "Six figs", "Ten figs"], "ok_idx": 1}, {"cat": "Story Clues", "q": "What tool does Kim dip into the creek?", "opts": ["A green net", "A wood mop", "A straw hat"], "ok_idx": 0}, {"cat": "Story Clues", "q": "Who taps the lid on Meg's red tin kit?", "opts": ["A tan pig", "A brown ant", "Her kitten"], "ok_idx": 2}, {"cat": "Animal or Thing", "q": "Which word names a living animal?", "opts": ["dish", "hen", "pin"], "ok_idx": 1}], "lessons": [{"label": "Full Unit 2 Workbook (pp. 20–35)", "pages": "20-35"}, {"label": "Lesson 1 · Word Study & Reading 1 (pp. 20–25)", "pages": "20-25"}, {"label": "Lesson 2 · Paired Text, Organizer & Grammar 1 (pp. 26–31)", "pages": "26-31"}, {"label": "Lesson 3 · Grammar 2, Guided Writing & Unit Check (pp. 32–35)", "pages": "32-35"}]}, {"unit": 3, "tab_label": "Unit 3", "title": "Short o Words and Using a or an", "pages_range": "36-51", "pages_label": "pp. 36–51", "big_q": "When do we use a or an before naming words?", "kr_overview": "Unit 3에서는 단모음 o(-ot, -op, -og, -ox)와 a/i/o 모음 비교, 관사 a/an 구분, 항상 대문자로 쓰는 대명사 I를 배웁니다.", "goals": ["Word Study: Short o (-op, -ot, -og, -ox) vs. Short a / i", "Grammar 1: Articles a and an Before Nouns", "Grammar 2: Pronoun I Always Capitalized"], "video_mp4": "./hub_ka/video/u3_opener.mp4", "opener_mp3": "./hub_ka/audio/u3_opener.mp3", "yt_hooks": [{"video_id": "TQgRIJdp2c0", "title": "Eggs-periments! | Nat Geo Kids Cool Science Experiments Playlist", "channel": "Nat Geo Kids", "watch_url": "https://www.youtube.com/watch?v=TQgRIJdp2c0", "embed_url": "https://www.youtube-nocookie.com/embed/TQgRIJdp2c0?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/TQgRIJdp2c0/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Home+Science+Text+SciShow+Kids+Nat+Geo+Kids", "query": "Home Science Text SciShow Kids Nat Geo Kids", "kind": "topic", "badge": "Reading & Discovery Hook · Home Science Text (Warm Soup Kitchen)"}, {"video_id": "X49e7gKEzSs", "title": "The Vowel Teams Song | The Long O Sound | Phonics Song", "channel": "Scratch Garden", "watch_url": "https://www.youtube.com/watch?v=X49e7gKEzSs", "embed_url": "https://www.youtube-nocookie.com/embed/X49e7gKEzSs?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/X49e7gKEzSs/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Short+o+vs+a+i+Articles+a+and+an+Before+Nouns+Alphablocks+Scratch+Garden", "query": "Short o vs a i Articles a and an Before Nouns Alphablocks Scratch Garden", "kind": "skill", "badge": "Language & Skill Hook · Short o (-op, -ot, -og, -ox) vs. a/i"}], "readings": [{"folio": 40, "folio_label": "p. 40", "title": "Red Fox on a Forest Log", "badge": "Realistic Story", "is_poem": false, "art": "./hub_ka/art/ka_u3_r1_fox_log.jpg", "key_words": [["fox", "wild red animal with bushy tail"], ["log", "thick fallen oak trunk"], ["moss", "soft green forest plant"], ["bug", "small crawling woodland insect"]], "helpers": [["fallen log", "old tree trunk on ground"], ["perches high", "sits up on a branch"]], "paras": [{"sub": "", "text": "Morning sun shines into the quiet oak woods. A small red fox rests on a fallen log."}, {"sub": "", "text": "One brown bug hops across green moss. Up top, a blue jay perches high. It sings a sweet song!"}], "mp3": "./hub_ka/audio/p40.mp3", "duration": 17.1, "cues": [{"idx": 0, "kind": "sentence", "text": "Morning sun shines into the quiet oak woods.", "t0": 0.1, "t1": 3.864}, {"idx": 1, "kind": "sentence", "text": "A small red fox rests on a fallen log.", "t0": 3.864, "t1": 7.599}, {"idx": 2, "kind": "sentence", "text": "One brown bug hops across green moss.", "t0": 7.599, "t1": 11.179}, {"idx": 3, "kind": "sentence", "text": "Up top, a blue jay perches high.", "t0": 11.179, "t1": 14.503}, {"idx": 4, "kind": "sentence", "text": "It sings a sweet song!", "t0": 14.503, "t1": 17.003}]}, {"folio": 42, "folio_label": "p. 42", "title": "Pea Soup in a Copper Pot", "badge": "Home Science Text", "is_poem": false, "art": "./hub_ka/art/ka_u3_r2_cup_pot.jpg", "key_words": [["broth", "clear savory cooking liquid"], ["pot", "deep round kitchen pan"], ["steam", "light mist from heated soup"], ["cup", "small mug with one handle"]], "helpers": [["copper pot", "shiny metal soup pan"], ["cools down", "becomes safe to drink"]], "paras": [{"sub": "", "text": "Mom pours clear broth into a shiny copper pot. She stirs green peas into the pot. Soon gentle steam rises from the top."}, {"sub": "", "text": "Mom fills each soup cup on the table. It cools down fast. Now I take a sip!"}], "mp3": "./hub_ka/audio/p42.mp3", "duration": 14.8, "cues": [{"idx": 0, "kind": "sentence", "text": "Mom pours clear broth into a shiny copper pot.", "t0": 0.1, "t1": 3.53}, {"idx": 1, "kind": "sentence", "text": "She stirs green peas into the pot.", "t0": 3.53, "t1": 6.115}, {"idx": 2, "kind": "sentence", "text": "Soon gentle steam rises from the top.", "t0": 6.115, "t1": 8.757}, {"idx": 3, "kind": "sentence", "text": "Mom fills each soup cup on the table.", "t0": 8.757, "t1": 11.328}, {"idx": 4, "kind": "sentence", "text": "It cools down fast.", "t0": 11.328, "t1": 13.189}, {"idx": 5, "kind": "sentence", "text": "Now I take a sip!", "t0": 13.189, "t1": 14.738}]}, {"folio": 50, "folio_label": "p. 50", "title": "Dan and the Big Wood Box", "badge": "Stop & Think! Check Passage", "is_poem": false, "art": "./hub_ka/art/ka_u3_st_big_box.jpg", "key_words": [["box", "square wooden storage chest"], ["mop", "long cotton floor cleaner"], ["cot", "small low folding bed"], ["top", "upper lid of a box"]], "helpers": [["lifts the top", "opens the box lid"], ["toy frog", "stuffed green play animal"]], "paras": [{"sub": "", "text": "Dan spots an old wood box on the sunny porch. He kneels down by the box. Then he lifts the top."}, {"sub": "", "text": "A clean mop rests inside. A green toy frog sits there too! Dan sets the frog on a cot."}], "mp3": "./hub_ka/audio/p50.mp3", "duration": 18.7, "cues": [{"idx": 0, "kind": "sentence", "text": "Dan spots an old wood box on the sunny porch.", "t0": 0.1, "t1": 4.105}, {"idx": 1, "kind": "sentence", "text": "He kneels down by the box.", "t0": 4.105, "t1": 6.903}, {"idx": 2, "kind": "sentence", "text": "Then he lifts the top.", "t0": 6.903, "t1": 9.46}, {"idx": 3, "kind": "sentence", "text": "A clean mop rests inside.", "t0": 9.46, "t1": 12.472}, {"idx": 4, "kind": "sentence", "text": "A green toy frog sits there too!", "t0": 12.472, "t1": 15.639}, {"idx": 5, "kind": "sentence", "text": "Dan sets the frog on a cot.", "t0": 15.639, "t1": 18.651}]}], "vocab": [{"w": "fox", "pos": "n.", "def": "a wild red animal with a bushy tail", "ex": "A small red fox rests on a fallen log.", "kr": "여우"}, {"w": "log", "pos": "n.", "def": "a thick fallen tree trunk", "ex": "One brown bug hops near the oak log.", "kr": "통나무"}, {"w": "pot", "pos": "n.", "def": "a deep round kitchen cooking pan", "ex": "Mom pours clear broth into a copper pot.", "kr": "냄비"}, {"w": "box", "pos": "n.", "def": "a square wooden storage chest", "ex": "Dan spots an old wood box on the porch.", "kr": "상자"}], "ws_rule": "Short o makes the round /o/ sound in closed CVC words like pot, mop, log, and fox.", "ws_eqs": [["p + ot", "pot"], ["m + op", "mop"], ["l + og", "log"], ["f + ox", "fox"]], "g1_title": "Articles a and an Before Nouns", "g1_rule": "Use an before a singular noun starting with a vowel sound (a, e, i, o, u) and a before a consonant sound.", "g1_kr": "모음 소리(a, e, i, o, u)로 시작하는 단수 명사 앞에는 an, 자음 소리 앞에는 a를 씁니다.", "g2_title": "Pronoun I Always Capitalized", "g2_rule": "Always write the pronoun I as a capital letter anywhere in a sentence.", "g2_kr": "'나'를 뜻하는 대명사 I는 문장 중간에 와도 항상 대문자로 써야 합니다.", "fixes": [{"draft": "dan and i see a owl.", "strong": "Dan and I see an owl."}, {"draft": "pam and i holds a cup", "strong": "Pam and I hold a cup."}], "practice_mcqs": [{"cat": "Sound Match", "q": "Which word has the short o sound?", "opts": ["map", "mop", "mug"], "ok_idx": 1}, {"cat": "Sound Match", "q": "Which word rhymes with 'fox'?", "opts": ["box", "fix", "bag"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word belongs to the -ot family?", "opts": ["pat", "pit", "pot"], "ok_idx": 2}, {"cat": "Word Equations", "q": "Join the parts: l + og =", "opts": ["leg", "lag", "log"], "ok_idx": 2}, {"cat": "Word Equations", "q": "Join the parts: t + op =", "opts": ["top", "tap", "tip"], "ok_idx": 0}, {"cat": "Word Equations", "q": "Join the parts: c + ot =", "opts": ["cat", "cot", "cut"], "ok_idx": 1}, {"cat": "Story Clues", "q": "Where does the small red fox rest?", "opts": ["In a tin tub", "On a fallen log", "On a bed"], "ok_idx": 1}, {"cat": "Story Clues", "q": "What rises from Mom's shiny copper pot?", "opts": ["Cold snow", "Dry sand", "Gentle steam"], "ok_idx": 2}, {"cat": "Story Clues", "q": "What sits inside Dan's old wood box?", "opts": ["A mop and toy frog", "Six ripe figs", "Three blue balls"], "ok_idx": 0}, {"cat": "a or an", "q": "Choose a or an: ___ crisp apple", "opts": ["an", "a", "two"], "ok_idx": 0}], "lessons": [{"label": "Full Unit 3 Workbook (pp. 36–51)", "pages": "36-51"}, {"label": "Lesson 1 · Word Study & Reading 1 (pp. 36–41)", "pages": "36-41"}, {"label": "Lesson 2 · Paired Text, Organizer & Grammar 1 (pp. 42–47)", "pages": "42-47"}, {"label": "Lesson 3 · Grammar 2, Guided Writing & Unit Check (pp. 48–51)", "pages": "48-51"}]}, {"unit": 4, "tab_label": "Unit 4", "title": "Short u Words and More Than One", "pages_range": "52-67", "pages_label": "pp. 52–67", "big_q": "How do plural -s nouns and number words help us count things in nature?", "kr_overview": "Unit 4에서는 단모음 u(-ug, -un, -up, -ut)와 단모음 o 대조, 단수·복수 명사(-s), 수사(one, two, three)와의 수 일치를 익힙니다.", "goals": ["Word Study: Short u (-ug, -un, -up, -ut) vs. Short o", "Grammar 1: Singular and Plural Nouns (-s)", "Grammar 2: Number Words with Plural Nouns"], "video_mp4": "./hub_ka/video/u4_opener.mp4", "opener_mp3": "./hub_ka/audio/u4_opener.mp3", "yt_hooks": [{"video_id": "_BluIksqEmM", "title": "The Biggest Flower in the World! | Corpse Flower | SciShow Kids", "channel": "SciShow Kids", "watch_url": "https://www.youtube.com/watch?v=_BluIksqEmM", "embed_url": "https://www.youtube-nocookie.com/embed/_BluIksqEmM?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/_BluIksqEmM/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Botany+Fact+Text+SciShow+Kids+Nat+Geo+Kids", "query": "Botany Fact Text SciShow Kids Nat Geo Kids", "kind": "topic", "badge": "Reading & Discovery Hook · Botany Fact Text (Garden Buds & Mud)"}, {"video_id": "4TjcT7Gto3U", "title": "The Vowel Song: Long and Short Vowel Sounds | English Songs | Scratch Garden", "channel": "Scratch Garden", "watch_url": "https://www.youtube.com/watch?v=4TjcT7Gto3U", "embed_url": "https://www.youtube-nocookie.com/embed/4TjcT7Gto3U?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/4TjcT7Gto3U/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Short+u+vs+Short+o+Singular+and+Plural+Nouns+Alphablocks+Scratch+Garden", "query": "Short u vs Short o Singular and Plural Nouns Alphablocks Scratch Garden", "kind": "skill", "badge": "Language & Skill Hook · Short u (-ug, -un, -up, -ut) vs. Short o"}], "readings": [{"folio": 56, "folio_label": "p. 56", "title": "Bud the Pup in the Sun", "badge": "Rhyming Poem", "is_poem": true, "art": "./hub_ka/art/ka_u4_r1_puppy_ball.jpg", "key_words": [["pup", "young playful pet dog"], ["sun", "bright daytime sky star"], ["runs", "moves quickly on paws"], ["fun", "joyful playtime outdoors"]], "helpers": [["blue ball", "round play toy on grass"], ["big fun", "happy active play"]], "paras": [{"sub": "", "text": "Golden Bud is a happy pup."}, {"sub": "", "text": "In morning sun he jumps right up!"}, {"sub": "", "text": "He runs across the grassy lawn."}, {"sub": "", "text": "One blue ball rolls out in the sun."}, {"sub": "", "text": "Bud grabs that ball and has big fun!"}], "mp3": "./hub_ka/audio/p56.mp3", "duration": 16.1, "cues": [{"idx": 0, "kind": "sentence", "text": "Golden Bud is a happy pup.", "t0": 0.1, "t1": 2.969}, {"idx": 1, "kind": "sentence", "text": "In morning sun he jumps right up!", "t0": 2.969, "t1": 6.222}, {"idx": 2, "kind": "sentence", "text": "He runs across the grassy lawn.", "t0": 6.222, "t1": 9.29}, {"idx": 3, "kind": "sentence", "text": "One blue ball rolls out in the sun.", "t0": 9.29, "t1": 12.528}, {"idx": 4, "kind": "sentence", "text": "Bud grabs that ball and has big fun!", "t0": 12.528, "t1": 16.023}]}, {"folio": 58, "folio_label": "p. 58", "title": "Two Bugs and the Nut Hut", "badge": "Garden Fact Text", "is_poem": false, "art": "./hub_ka/art/ka_u4_r2_nut_hut.jpg", "key_words": [["bugs", "more than one small beetle"], ["nuts", "hard acorns from oak trees"], ["hut", "tiny shelter made of leaves"], ["snug", "cozy and tucked inside"]], "helpers": [["oak leaves", "flat dry tree leaves"], ["snug and safe", "cozy inside the hut"]], "paras": [{"sub": "", "text": "First, four shiny nuts drop on damp mud. Next, two brown bugs roll the nuts."}, {"sub": "", "text": "Last, they make a hut of oak leaves. They push all four nuts in. The bugs stay snug and safe!"}], "mp3": "./hub_ka/audio/p58.mp3", "duration": 16.6, "cues": [{"idx": 0, "kind": "sentence", "text": "First, four shiny nuts drop on damp mud.", "t0": 0.1, "t1": 3.892}, {"idx": 1, "kind": "sentence", "text": "Next, two brown bugs roll the nuts.", "t0": 3.892, "t1": 7.415}, {"idx": 2, "kind": "sentence", "text": "Last, they make a hut of oak leaves.", "t0": 7.415, "t1": 10.639}, {"idx": 3, "kind": "sentence", "text": "They push all four nuts in.", "t0": 10.639, "t1": 13.423}, {"idx": 4, "kind": "sentence", "text": "The bugs stay snug and safe!", "t0": 13.423, "t1": 16.491}]}, {"folio": 66, "folio_label": "p. 66", "title": "Two Cubs in a Wood Tub", "badge": "Stop & Think! Check Passage", "is_poem": false, "art": "./hub_ka/art/ka_u4_st_cubs_tub.jpg", "key_words": [["cubs", "young furry bear babies"], ["tub", "round wooden wash basin"], ["suds", "light foamy bath bubbles"], ["towel", "dry cloth for wiping water"]], "helpers": [["splash and rub", "wash playfully in water"], ["yellow mug", "cup for pouring rinse water"]], "paras": [{"sub": "", "text": "Two fuzzy brown cubs sit in a round wood tub. They splash and rub in white suds!"}, {"sub": "", "text": "Mama Bear holds one yellow mug. She pours rinse water on them. Then she wraps both cubs in a dry towel."}], "mp3": "./hub_ka/audio/p66.mp3", "duration": 17.4, "cues": [{"idx": 0, "kind": "sentence", "text": "Two fuzzy brown cubs sit in a round wood tub.", "t0": 0.1, "t1": 3.991}, {"idx": 1, "kind": "sentence", "text": "They splash and rub in white suds!", "t0": 3.991, "t1": 7.358}, {"idx": 2, "kind": "sentence", "text": "Mama Bear holds one yellow mug.", "t0": 7.358, "t1": 10.597}, {"idx": 3, "kind": "sentence", "text": "She pours rinse water on them.", "t0": 10.597, "t1": 13.58}, {"idx": 4, "kind": "sentence", "text": "Then she wraps both cubs in a dry towel.", "t0": 13.58, "t1": 17.33}]}], "vocab": [{"w": "pup", "pos": "n.", "def": "a young playful pet dog", "ex": "Golden Bud is a happy pup.", "kr": "강아지"}, {"w": "rug", "pos": "n.", "def": "a woven cloth picnic mat", "ex": "Three yellow cups sit on a rug.", "kr": "양탄자, 깔개"}, {"w": "hut", "pos": "n.", "def": "a tiny shelter made of leaves", "ex": "The bugs push nuts under a leaf hut.", "kr": "작은 오두막"}, {"w": "tub", "pos": "n.", "def": "a round wooden wash basin", "ex": "Two fuzzy brown cubs sit in a wood tub.", "kr": "목욕통"}], "ws_rule": "Short u makes the quick /u/ sound in closed CVC words like bug, sun, cup, and nut.", "ws_eqs": [["b + ug", "bug"], ["s + un", "sun"], ["c + up", "cup"], ["n + ut", "nut"]], "g1_title": "Singular and Plural Nouns (-s)", "g1_rule": "Use a singular noun for one item and add -s to name two or more items.", "g1_kr": "하나일 때는 원래 명사, 둘 이상일 때는 명사 끝에 -s를 붙입니다.", "g2_title": "Number Words with Plural Nouns", "g2_rule": "Match one with a singular noun (one cup) and two, three, or six with a plural -s noun (three cups).", "g2_kr": "one 뒤에는 단수 명사, two/three/six 뒤에는 -s가 붙은 복수 명사를 짝지어 주세요.", "fixes": [{"draft": "one pups runs in the sun", "strong": "One pup runs in the sun."}, {"draft": "three yellow cup sit on a rug", "strong": "Three cups sit on a rug."}], "practice_mcqs": [{"cat": "Sound Match", "q": "Which word has the short u sound?", "opts": ["bag", "bug", "big"], "ok_idx": 1}, {"cat": "Sound Match", "q": "Which word rhymes with 'pup'?", "opts": ["cup", "cap", "cop"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word belongs to the -ut family?", "opts": ["net", "not", "nut"], "ok_idx": 2}, {"cat": "u vs. o Builder", "q": "Join the parts: r + ug =", "opts": ["rag", "rig", "rug"], "ok_idx": 2}, {"cat": "u vs. o Builder", "q": "Join the parts: h + ut =", "opts": ["hut", "hot", "hat"], "ok_idx": 0}, {"cat": "u vs. o Builder", "q": "Join the parts: t + ub =", "opts": ["tab", "tub", "top"], "ok_idx": 1}, {"cat": "Poem & Sequence", "q": "Which word rhymes with 'pup' in the poem?", "opts": ["rug", "up", "lawn"], "ok_idx": 1}, {"cat": "Poem & Sequence", "q": "How many shiny nuts do the two bugs roll?", "opts": ["One nut", "Two nuts", "Four nuts"], "ok_idx": 2}, {"cat": "Poem & Sequence", "q": "Where do the two fuzzy brown cubs splash?", "opts": ["In a wood tub", "In a creek", "In a soup pot"], "ok_idx": 0}, {"cat": "One or More", "q": "Two brown ___ roll acorns.", "opts": ["bug", "bugs", "a bug"], "ok_idx": 1}], "lessons": [{"label": "Full Unit 4 Workbook (pp. 52–67)", "pages": "52-67"}, {"label": "Lesson 1 · Word Study & Reading 1 (pp. 52–57)", "pages": "52-57"}, {"label": "Lesson 2 · Paired Text, Organizer & Grammar 1 (pp. 58–63)", "pages": "58-63"}, {"label": "Lesson 3 · Grammar 2, Guided Writing & Unit Check (pp. 64–67)", "pages": "64-67"}]}, {"unit": 5, "tab_label": "Unit 5", "title": "Short e Words and Action Verbs", "pages_range": "68-83", "pages_label": "pp. 68–83", "big_q": "How do action verbs tell what people and animals do?", "kr_overview": "Unit 5에서는 단모음 e(-en, -et, -ed, -eg)와 5개 단모음 총정리, 동작 동사(run, hop, nap, dig) 및 주어+동사 어순·수 일치를 배웁니다.", "goals": ["Word Study: Short e (-en, -et, -ed, -eg) & 5-Vowel Review", "Grammar 1: Action Verbs (run, hop, nap, dig)", "Grammar 2: Matching Subject and Action Order"], "video_mp4": "./hub_ka/video/u5_opener.mp4", "opener_mp3": "./hub_ka/audio/u5_opener.mp3", "yt_hooks": [{"video_id": "yqG1D_JJpjg", "title": "Become a Rock Detective! | The Wonder List | Earth Month | Nat Geo Kids", "channel": "Nat Geo Kids", "watch_url": "https://www.youtube.com/watch?v=yqG1D_JJpjg", "embed_url": "https://www.youtube-nocookie.com/embed/yqG1D_JJpjg?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/yqG1D_JJpjg/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Informational+Chart+SciShow+Kids+Nat+Geo+Kids", "query": "Informational Chart SciShow Kids Nat Geo Kids", "kind": "topic", "badge": "Reading & Discovery Hook · Informational Chart (Pet Care Steps)"}, {"video_id": "4TjcT7Gto3U", "title": "The Vowel Song: Long and Short Vowel Sounds | English Songs | Scratch Garden", "channel": "Scratch Garden", "watch_url": "https://www.youtube.com/watch?v=4TjcT7Gto3U", "embed_url": "https://www.youtube-nocookie.com/embed/4TjcT7Gto3U?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/4TjcT7Gto3U/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Short+e+5-Vowel+Review+Action+Verbs+Alphablocks+Scratch+Garden", "query": "Short e 5-Vowel Review Action Verbs Alphablocks Scratch Garden", "kind": "skill", "badge": "Language & Skill Hook · Short e (-en, -et, -ed, -eg) & 5-Vowel Review"}], "readings": [{"folio": 72, "folio_label": "p. 72", "title": "Red Hen in the Warm Coop", "badge": "Realistic Barn Story", "is_poem": false, "art": "./hub_ka/art/ka_u5_r1_red_hen.jpg", "key_words": [["hen", "speckled farm bird that clucks"], ["coop", "wooden shelter for farm hens"], ["straw", "golden dry stems for bedding"], ["egg", "smooth oval shell in a nest"]], "helpers": [["golden straw", "clean dry stalks"], ["helps her pal", "does a kind deed"]], "paras": [{"sub": "", "text": "Red Hen builds a snug bed inside the wood coop. Brown Duck helps her pal. He brings clean golden straw."}, {"sub": "", "text": "Red Hen tucks straw round one smooth egg. She clucks to thank her kind pal!"}], "mp3": "./hub_ka/audio/p72.mp3", "duration": 16.2, "cues": [{"idx": 0, "kind": "sentence", "text": "Red Hen builds a snug bed inside the wood coop.", "t0": 0.1, "t1": 3.977}, {"idx": 1, "kind": "sentence", "text": "Brown Duck helps her pal.", "t0": 3.977, "t1": 6.662}, {"idx": 2, "kind": "sentence", "text": "He brings clean golden straw.", "t0": 6.662, "t1": 9.446}, {"idx": 3, "kind": "sentence", "text": "Red Hen tucks straw round one smooth egg.", "t0": 9.446, "t1": 13.068}, {"idx": 4, "kind": "sentence", "text": "She clucks to thank her kind pal!", "t0": 13.068, "t1": 16.151}]}, {"folio": 74, "folio_label": "p. 74", "title": "A Kind Vet Helps Pets", "badge": "Informational Care Steps", "is_poem": false, "art": "./hub_ka/art/ka_u5_r2_vet_pets.jpg", "key_words": [["vet", "animal doctor who heals pets"], ["clinic", "clean office for animal care"], ["smock", "neat teal work jacket"], ["paws", "soft feet on a puppy"]], "helpers": [["checks his heart", "listens carefully to beats"], ["wags with joy", "moves his tail happily"]], "paras": [{"sub": "", "text": "A kind vet works at the pet clinic. She wears a clean teal smock. Today a brown pup sits on her mat."}, {"sub": "", "text": "First, the vet checks his heart. Next, she checks his four paws. She pats him, and he wags with joy!"}], "mp3": "./hub_ka/audio/p74.mp3", "duration": 15.0, "cues": [{"idx": 0, "kind": "sentence", "text": "A kind vet works at the pet clinic.", "t0": 0.1, "t1": 2.451}, {"idx": 1, "kind": "sentence", "text": "She wears a clean teal smock.", "t0": 2.451, "t1": 4.652}, {"idx": 2, "kind": "sentence", "text": "Today a brown pup sits on her mat.", "t0": 4.652, "t1": 7.238}, {"idx": 3, "kind": "sentence", "text": "First, the vet checks his heart.", "t0": 7.238, "t1": 9.738}, {"idx": 4, "kind": "sentence", "text": "Next, she checks his four paws.", "t0": 9.738, "t1": 12.294}, {"idx": 5, "kind": "sentence", "text": "She pats him, and he wags with joy!", "t0": 12.294, "t1": 14.951}]}, {"folio": 82, "folio_label": "p. 82", "title": "Meg and the Red Toy Jet", "badge": "Stop & Think! Check Passage", "is_poem": false, "art": "./hub_ka/art/ka_u5_st_red_jet.jpg", "key_words": [["jet", "fast toy plane with wings"], ["peg", "small round wall hook"], ["bed", "cozy frame for sleeping"], ["grins", "smiles wide with delight"]], "helpers": [["wall peg", "wooden hook beside a bed"], ["woven rug", "soft floor mat"]], "paras": [{"sub": "", "text": "Meg sets her red wood jet near a wall peg. The peg is by her bed. A breeze tips the toy jet down!"}, {"sub": "", "text": "It lands softly on a woven rug. Meg picks up her red jet. She grins!"}], "mp3": "./hub_ka/audio/p82.mp3", "duration": 17.8, "cues": [{"idx": 0, "kind": "sentence", "text": "Meg sets her red wood jet near a wall peg.", "t0": 0.1, "t1": 3.835}, {"idx": 1, "kind": "sentence", "text": "The peg is by her bed.", "t0": 3.835, "t1": 6.349}, {"idx": 2, "kind": "sentence", "text": "A breeze tips the toy jet down!", "t0": 6.349, "t1": 9.489}, {"idx": 3, "kind": "sentence", "text": "It lands softly on a woven rug.", "t0": 9.489, "t1": 12.813}, {"idx": 4, "kind": "sentence", "text": "Meg picks up her red jet.", "t0": 12.813, "t1": 15.767}, {"idx": 5, "kind": "sentence", "text": "She grins!", "t0": 15.767, "t1": 17.77}]}], "vocab": [{"w": "hen", "pos": "n.", "def": "a speckled farm bird that clucks", "ex": "Red Hen builds a snug bed inside the coop.", "kr": "암탉"}, {"w": "vet", "pos": "n.", "def": "an animal doctor who heals pets", "ex": "A kind vet wears a teal smock.", "kr": "수의사"}, {"w": "bed", "pos": "n.", "def": "a cozy frame for sleeping", "ex": "Meg sets her red jet near her bed.", "kr": "침대, 잠자리"}, {"w": "jet", "pos": "n.", "def": "a fast toy plane with wings", "ex": "Meg picks up her red jet and grins.", "kr": "제트기"}], "ws_rule": "Short e makes the crisp /e/ sound in closed CVC words like hen, net, bed, and peg.", "ws_eqs": [["h + en", "hen"], ["v + et", "vet"], ["b + ed", "bed"], ["p + eg", "peg"]], "g1_title": "Action Verbs (run, hop, nap, dig)", "g1_rule": "An action verb tells what a person or animal does.", "g1_kr": "누구/무엇(명사)과 무엇을 하는지 나타내는 움직임 말(동작 동사)을 구별하세요.", "g2_title": "Matching Subject and Action Order", "g2_rule": "Put Who (subject) before the action verb. Add -s to the verb for one animal or person.", "g2_kr": "주어(Who)를 먼저 쓰고 동사를 뒤에 쓰며, 주어가 하나일 때 동사에 -s를 붙입니다.", "fixes": [{"draft": "two golden pups runs on grass", "strong": "Two pups run on grass."}, {"draft": "a green frog hop on a stone", "strong": "A frog hops on a stone."}], "practice_mcqs": [{"cat": "Sound Match", "q": "Which word has the short e sound?", "opts": ["pan", "pin", "pen"], "ok_idx": 2}, {"cat": "Sound Match", "q": "Which word rhymes with 'bed'?", "opts": ["red", "rod", "rug"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word belongs to the -et family?", "opts": ["vat", "vet", "pot"], "ok_idx": 1}, {"cat": "5-Vowel Ladder", "q": "Join the parts: p + eg =", "opts": ["pig", "peg", "pug"], "ok_idx": 1}, {"cat": "5-Vowel Ladder", "q": "Join the parts: t + en =", "opts": ["tan", "tin", "ten"], "ok_idx": 2}, {"cat": "5-Vowel Ladder", "q": "Join the parts: j + et =", "opts": ["jet", "jot", "jut"], "ok_idx": 0}, {"cat": "Story Clues", "q": "Who brings golden straw to Red Hen?", "opts": ["Brown Duck", "Orange Sam", "Spotted Pip"], "ok_idx": 0}, {"cat": "Story Clues", "q": "Where does the kind animal vet work?", "opts": ["At a jam booth", "At the pet clinic", "In an oak tree"], "ok_idx": 1}, {"cat": "Story Clues", "q": "Where does Meg's red wood jet land?", "opts": ["In a tub", "In mud", "On a woven rug"], "ok_idx": 2}, {"cat": "Spot the Verb", "q": "Which word is an action verb?", "opts": ["dish", "runs", "mat"], "ok_idx": 1}], "lessons": [{"label": "Full Unit 5 Workbook (pp. 68–83)", "pages": "68-83"}, {"label": "Lesson 1 · Word Study & Reading 1 (pp. 68–73)", "pages": "68-73"}, {"label": "Lesson 2 · Paired Text, Organizer & Grammar 1 (pp. 74–79)", "pages": "74-79"}, {"label": "Lesson 3 · Grammar 2, Guided Writing & Unit Check (pp. 80–83)", "pages": "80-83"}]}, {"unit": 6, "tab_label": "Unit 6", "title": "Double Endings and Asking Sentences", "pages_range": "84-99", "pages_label": "pp. 84–99", "big_q": "How do we ask and answer clear questions about our world?", "kr_overview": "Unit 6에서는 복자음 끝소리(-ck, -ll, -ss, -ff), 주어 대명사(he, she, it, they), 평서문(.)과 의문문(?) 구분을 완성합니다.", "goals": ["Word Study: CVC Double Endings (-ck, -ll, -ss, -ff)", "Grammar 1: Pronouns he, she, it, and they", "Grammar 2: Telling (.) vs. Asking (?) Sentences"], "video_mp4": "./hub_ka/video/u6_opener.mp4", "opener_mp3": "./hub_ka/audio/u6_opener.mp3", "yt_hooks": [{"video_id": "nsOtOye-DJM", "title": "Asia | Destination World | Nat Geo Kids", "channel": "Nat Geo Kids", "watch_url": "https://www.youtube.com/watch?v=nsOtOye-DJM", "embed_url": "https://www.youtube-nocookie.com/embed/nsOtOye-DJM?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/nsOtOye-DJM/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Map+Directions+SciShow+Kids+Nat+Geo+Kids", "query": "Map Directions SciShow Kids Nat Geo Kids", "kind": "topic", "badge": "Reading & Discovery Hook · Map & Directions (Duck Pond Trail)"}, {"video_id": "gubPH3WEurg", "title": "Contractions! | English Grammar Practice | Scratch Garden", "channel": "Scratch Garden", "watch_url": "https://www.youtube.com/watch?v=gubPH3WEurg", "embed_url": "https://www.youtube-nocookie.com/embed/gubPH3WEurg?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/gubPH3WEurg/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=CVC+Double+Endings+Pronouns+he+she+it+and+they+Alphablocks+Scratch+Garden", "query": "CVC Double Endings Pronouns he she it and they Alphablocks Scratch Garden", "kind": "skill", "badge": "Language & Skill Hook · CVC Double Endings (-ck, -ll, -ss, -ff)"}], "readings": [{"folio": 88, "folio_label": "p. 88", "title": "Max and the Hilltop Bell", "badge": "Hilltop Folktale", "is_poem": false, "art": "./hub_ka/art/ka_u6_r1_brass_bell.jpg", "key_words": [["hill", "tall rounded grassy mound"], ["bell", "metal cup that rings clear"], ["post", "upright wooden support beam"], ["rope", "strong twisted pull cord"]], "helpers": [["shiny bell", "bright golden metal bell"], ["snack time", "hour to share afternoon food"]], "paras": [{"sub": "", "text": "Max climbs a steep green hill. His little duck walks with him. An old shiny bell hangs on a wood post."}, {"sub": "", "text": "Max tugs the thick rope once. Ding, dong! It calls the whole town for snack time!"}], "mp3": "./hub_ka/audio/p88.mp3", "duration": 18.7, "cues": [{"idx": 0, "kind": "sentence", "text": "Max climbs a steep green hill.", "t0": 0.1, "t1": 3.253}, {"idx": 1, "kind": "sentence", "text": "His little duck walks with him.", "t0": 3.253, "t1": 6.009}, {"idx": 2, "kind": "sentence", "text": "An old shiny bell hangs on a wood post.", "t0": 6.009, "t1": 9.844}, {"idx": 3, "kind": "sentence", "text": "Max tugs the thick rope once.", "t0": 9.844, "t1": 13.026}, {"idx": 4, "kind": "sentence", "text": "Ding, dong!", "t0": 13.026, "t1": 15.256}, {"idx": 5, "kind": "sentence", "text": "It calls the whole town for snack time!", "t0": 15.256, "t1": 18.608}]}, {"folio": 90, "folio_label": "p. 90", "title": "Across the Calm Pond", "badge": "Map & Directions Text", "is_poem": false, "art": "./hub_ka/art/ka_u6_r2_turtle_pond.jpg", "key_words": [["moss", "soft green cushion on stone"], ["reeds", "tall thin water plants"], ["bugs", "flying golden pond insects"], ["buzz", "hum quickly with wings"]], "helpers": [["north stone", "gray rock on the north side"], ["east bank", "grassy edge on the east"]], "paras": [{"sub": "", "text": "One green turtle sits on the north stone. Soft moss grows beside it. Tall green reeds fill the west edge."}, {"sub": "", "text": "Will two gold bugs cross to the east bank? Yes! They buzz fast across the still water."}], "mp3": "./hub_ka/audio/p90.mp3", "duration": 18.3, "cues": [{"idx": 0, "kind": "sentence", "text": "One green turtle sits on the north stone.", "t0": 0.1, "t1": 3.622}, {"idx": 1, "kind": "sentence", "text": "Soft moss grows beside it.", "t0": 3.622, "t1": 6.534}, {"idx": 2, "kind": "sentence", "text": "Tall green reeds fill the west edge.", "t0": 6.534, "t1": 9.716}, {"idx": 3, "kind": "sentence", "text": "Will two gold bugs cross to the east bank?", "t0": 9.716, "t1": 13.281}, {"idx": 4, "kind": "sentence", "text": "Yes!", "t0": 13.281, "t1": 14.972}, {"idx": 5, "kind": "sentence", "text": "They buzz fast across the still water.", "t0": 14.972, "t1": 18.253}]}, {"folio": 98, "folio_label": "p. 98", "title": "Ann and the Red Wool Sock", "badge": "Stop & Think! Check Passage", "is_poem": false, "art": "./hub_ka/art/ka_u6_st_red_sock.jpg", "key_words": [["sock", "knitted cover for one foot"], ["glass", "clear smooth dish material"], ["doll", "small wooden toy person"], ["wool", "cozy yarn spun from sheep"]], "helpers": [["glass dish", "clear round bowl"], ["trots right in", "runs inside cheerfully"]], "paras": [{"sub": "", "text": "Ann misses one striped red wool sock. Is it by her wood doll? Is it by the clear glass dish?"}, {"sub": "", "text": "No! Her pup Bud trots right in holding it. Ann laughs and hugs Bud!"}], "mp3": "./hub_ka/audio/p98.mp3", "duration": 16.6, "cues": [{"idx": 0, "kind": "sentence", "text": "Ann misses one striped red wool sock.", "t0": 0.1, "t1": 3.651}, {"idx": 1, "kind": "sentence", "text": "Is it by her wood doll?", "t0": 3.651, "t1": 5.952}, {"idx": 2, "kind": "sentence", "text": "Is it by the clear glass dish?", "t0": 5.952, "t1": 8.835}, {"idx": 3, "kind": "sentence", "text": "No!", "t0": 8.835, "t1": 10.44}, {"idx": 4, "kind": "sentence", "text": "Her pup Bud trots right in holding it.", "t0": 10.44, "t1": 13.906}, {"idx": 5, "kind": "sentence", "text": "Ann laughs and hugs Bud!", "t0": 13.906, "t1": 16.534}]}], "vocab": [{"w": "hill", "pos": "n.", "def": "a tall rounded grassy mound", "ex": "Max climbs a steep green hill.", "kr": "언덕"}, {"w": "bell", "pos": "n.", "def": "a metal cup that rings clear", "ex": "An old shiny bell hangs on a wood post.", "kr": "종"}, {"w": "sock", "pos": "n.", "def": "a knitted cover for one foot", "ex": "Ann misses one striped red wool sock.", "kr": "양말"}, {"w": "doll", "pos": "n.", "def": "a small wooden toy person", "ex": "Is it by the wood doll or glass dish?", "kr": "인형"}], "ws_rule": "After a short vowel, double endings -ck (/k/), -ll (/l/), -ss (/s/), and -ff (/f/) each make one crisp sound.", "ws_eqs": [["d + uck", "duck"], ["b + ell", "bell"], ["m + oss", "moss"], ["p + uff", "puff"]], "g1_title": "Pronouns he, she, it, and they", "g1_rule": "Use he for one boy/man, she for one girl/woman, it for one animal/thing, and they for two or more.", "g1_kr": "명사를 대신하는 주어 대명사 he, she, it(단수)과 they(복수)를 짝지어 보세요.", "g2_title": "Telling (.) vs. Asking (?) Sentences", "g2_rule": "End a telling sentence with a period (.) and an asking question with a question mark (?).", "g2_kr": "사실을 말하면 마침표(.), 무엇을 물어보면 물음표(?)를 찍도록 지도하세요.", "fixes": [{"draft": "is the green turtle on a rock.", "strong": "Is the turtle on a rock?"}, {"draft": "can ann spot her red wool sock.", "strong": "Can Ann spot her sock?"}], "practice_mcqs": [{"cat": "Sound Match", "q": "Which word ends with the /k/ sound (-ck)?", "opts": ["bell", "moss", "sock"], "ok_idx": 2}, {"cat": "Sound Match", "q": "Which word rhymes with 'hill'?", "opts": ["fill", "pack", "puff"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word ends with double -ss?", "opts": ["duck", "moss", "doll"], "ok_idx": 1}, {"cat": "Double-Ending Builder", "q": "Join the parts: d + oll =", "opts": ["duck", "doll", "dull"], "ok_idx": 1}, {"cat": "Double-Ending Builder", "q": "Join the parts: p + ack =", "opts": ["pack", "pass", "puff"], "ok_idx": 0}, {"cat": "Double-Ending Builder", "q": "Join the parts: p + uff =", "opts": ["pill", "pick", "puff"], "ok_idx": 2}, {"cat": "Story & Map Clues", "q": "What does Max tug to ring the hilltop bell?", "opts": ["A straw hat", "The thick rope", "A paper map"], "ok_idx": 1}, {"cat": "Story & Map Clues", "q": "Where do tall green reeds grow on the pond map?", "opts": ["Along the west edge", "Inside a barn", "On a porch"], "ok_idx": 0}, {"cat": "Story & Map Clues", "q": "Who trots in holding Ann's striped wool sock?", "opts": ["Her cat Sam", "Her duck Pip", "Her pup Bud"], "ok_idx": 2}, {"cat": "Pronoun Swap", "q": "Replace 'Max': ___ rings the bell.", "opts": ["She", "It", "He"], "ok_idx": 2}], "lessons": [{"label": "Full Unit 6 Workbook (pp. 84–99)", "pages": "84-99"}, {"label": "Lesson 1 · Word Study & Reading 1 (pp. 84–89)", "pages": "84-89"}, {"label": "Lesson 2 · Paired Text, Organizer & Grammar 1 (pp. 90–95)", "pages": "90-95"}, {"label": "Lesson 3 · Grammar 2, Guided Writing & Unit Check (pp. 96–99)", "pages": "96-99"}]}, {"unit": 7, "is_review_tab": true, "tab_label": "Checkpoints & Review", "title": "Checkpoints 1–2, Grand Review & Exam Writing Workshop", "pages_range": "100-116", "pages_label": "pp. 100–116", "big_q": "Review cumulative phonics, morphology, grammar, unseen benchmark passages, and Exam Writing Workshop planning.", "kr_overview": "Checkpoint 1(1~3단원), Checkpoint 2(4~6단원), 권말 Grand Review 지문 및 시험 대비 글쓰기 워크숍을 점검합니다.", "goals": ["Checkpoint 1 (pp. 100–103) & Checkpoint 2 (pp. 104–107)", "End-of-Book Grand Review Benchmark (pp. 108–111)", "Midterm / Final Exam Writing Workshop (pp. 112–115)"], "video_mp4": "./hub_ka/video/u1_opener.mp4", "opener_mp3": "", "yt_hooks": [{"video_id": "TQgRIJdp2c0", "title": "Eggs-periments! | Nat Geo Kids Cool Science Experiments Playlist", "channel": "Nat Geo Kids", "watch_url": "https://www.youtube.com/watch?v=TQgRIJdp2c0", "embed_url": "https://www.youtube-nocookie.com/embed/TQgRIJdp2c0?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/TQgRIJdp2c0/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=Home+Science+Text+SciShow+Kids+Nat+Geo+Kids", "query": "Home Science Text SciShow Kids Nat Geo Kids", "kind": "topic", "badge": "Reading & Discovery Hook · Home Science Text (Warm Soup Kitchen)"}, {"video_id": "gubPH3WEurg", "title": "Contractions! | English Grammar Practice | Scratch Garden", "channel": "Scratch Garden", "watch_url": "https://www.youtube.com/watch?v=gubPH3WEurg", "embed_url": "https://www.youtube-nocookie.com/embed/gubPH3WEurg?rel=0&modestbranding=1", "thumb_url": "https://i.ytimg.com/vi/gubPH3WEurg/hqdefault.jpg", "search_url": "https://www.youtube.com/results?search_query=CVC+Double+Endings+Pronouns+he+she+it+and+they+Alphablocks+Scratch+Garden", "query": "CVC Double Endings Pronouns he she it and they Alphablocks Scratch Garden", "kind": "skill", "badge": "Language & Skill Hook · CVC Double Endings (-ck, -ll, -ss, -ff)"}], "readings": [{"folio": 102, "folio_label": "p. 102", "title": "Dan's Sunny Picnic Box", "badge": "Cumulative Benchmark Passage", "is_poem": false, "art": "./hub_ka/art/ka_cp1_picnic_box.jpg", "key_words": [["packs", "places items inside a box"], ["fig", "sweet soft orchard fruit"], ["dog", "friendly spotted four-legged pet"], ["shares", "gives a piece to a friend"]], "helpers": [["tan wood box", "sturdy lunch chest"], ["apple slice", "crisp cut piece of fruit"]], "paras": [{"sub": "", "text": "Dan packs a tan wood box for lunch outdoors. He puts in a ripe fig. He adds an apple and an egg."}, {"sub": "", "text": "His spotted dog Dot sits beside an oak log. Dan shares one apple slice with Dot!"}], "mp3": "./hub_ka/audio/p102.mp3", "duration": 16.6, "cues": [{"idx": 0, "kind": "sentence", "text": "Dan packs a tan wood box for lunch outdoors.", "t0": 0.1, "t1": 3.963}, {"idx": 1, "kind": "sentence", "text": "He puts in a ripe fig. He adds an apple and an egg.", "t0": 3.963, "t1": 9.332}, {"idx": 2, "kind": "sentence", "text": "His spotted dog Dot sits beside an oak log.", "t0": 9.332, "t1": 13.224}, {"idx": 3, "kind": "sentence", "text": "Dan shares one apple slice with Dot!", "t0": 13.224, "t1": 16.577}]}, {"folio": 106, "folio_label": "p. 106", "title": "Ten Ducks by the Red Wheel", "badge": "Cumulative Benchmark Passage", "is_poem": false, "art": "./hub_ka/art/ka_cp2_ducks_mill.jpg", "key_words": [["ducks", "more than one water bird"], ["bills", "flat duck beaks for dipping"], ["quack", "cheerful duck call sound"], ["reeds", "tall thin pond plants"]], "helpers": [["wood waterwheel", "turning wheel by a creek"], ["dip their bills", "lower beaks into water"]], "paras": [{"sub": "", "text": "Ten little ducks swim past a red wood waterwheel. Tall green reeds grow near the bank. One tiny beetle buzzes up top."}, {"sub": "", "text": "Will the ducks chase that bug? No! They dip their bills in water and quack."}], "mp3": "./hub_ka/audio/p106.mp3", "duration": 18.4, "cues": [{"idx": 0, "kind": "sentence", "text": "Ten little ducks swim past a red wood waterwheel.", "t0": 0.1, "t1": 4.162}, {"idx": 1, "kind": "sentence", "text": "Tall green reeds grow near the bank.", "t0": 4.162, "t1": 7.429}, {"idx": 2, "kind": "sentence", "text": "One tiny beetle buzzes up top.", "t0": 7.429, "t1": 10.696}, {"idx": 3, "kind": "sentence", "text": "Will the ducks chase that bug?", "t0": 10.696, "t1": 13.409}, {"idx": 4, "kind": "sentence", "text": "No!", "t0": 13.409, "t1": 15.014}, {"idx": 5, "kind": "sentence", "text": "They dip their bills in water and quack.", "t0": 15.014, "t1": 18.366}]}, {"folio": 110, "folio_label": "p. 110", "title": "Max Waters the Garden Pot", "badge": "Cumulative Benchmark Passage", "is_poem": false, "art": "./hub_ka/art/ka_gr_sunny_yard.jpg", "key_words": [["can", "spouted container for pouring water"], ["clay", "baked earth made into pots"], ["pot", "round planter holding rich soil"], ["roots", "underground parts drinking water"]], "helpers": [["watering can", "blue pot with a spout"], ["wood birdhouse", "tiny house on a post"]], "paras": [{"sub": "", "text": "Max walks on a stone garden path. He holds a blue watering can. One green plant sits inside a clay pot."}, {"sub": "", "text": "Max tips the spout down. Fresh water soaks the roots. A bird chirps on a wood birdhouse!"}], "mp3": "./hub_ka/audio/p110.mp3", "duration": 18.3, "cues": [{"idx": 0, "kind": "sentence", "text": "Max walks on a stone garden path.", "t0": 0.1, "t1": 3.295}, {"idx": 1, "kind": "sentence", "text": "He holds a blue watering can.", "t0": 3.295, "t1": 6.108}, {"idx": 2, "kind": "sentence", "text": "One green plant sits inside a clay pot.", "t0": 6.108, "t1": 9.716}, {"idx": 3, "kind": "sentence", "text": "Max tips the spout down.", "t0": 9.716, "t1": 12.443}, {"idx": 4, "kind": "sentence", "text": "Fresh water soaks the roots.", "t0": 12.443, "t1": 15.313}, {"idx": 5, "kind": "sentence", "text": "A bird chirps on a wood birdhouse!", "t0": 15.313, "t1": 18.253}]}], "vocab": [{"w": "cat", "pos": "n.", "def": "a small furry pet that likes naps", "ex": "Pam has a plump orange cat named Sam.", "kr": "고양이"}, {"w": "mat", "pos": "n.", "def": "a flat woven rug on a porch", "ex": "Pam sets a tan mat on the sunny porch.", "kr": "깔개, 매트"}, {"w": "pig", "pos": "n.", "def": "a plump farm animal with a snout", "ex": "Tim has a spotted tan pig named Pip.", "kr": "돼지"}, {"w": "pin", "pos": "n.", "def": "a thin shiny metal clip", "ex": "A shiny pin sits under the open lid.", "kr": "핀"}, {"w": "fox", "pos": "n.", "def": "a wild red animal with a bushy tail", "ex": "A small red fox rests on a fallen log.", "kr": "여우"}, {"w": "log", "pos": "n.", "def": "a thick fallen tree trunk", "ex": "One brown bug hops near the oak log.", "kr": "통나무"}, {"w": "pup", "pos": "n.", "def": "a young playful pet dog", "ex": "Golden Bud is a happy pup.", "kr": "강아지"}, {"w": "rug", "pos": "n.", "def": "a woven cloth picnic mat", "ex": "Three yellow cups sit on a rug.", "kr": "양탄자, 깔개"}], "ws_rule": "Cumulative review across Units 1–6 word study, context clues, and morphology.", "ws_eqs": [["c + at", "cat"], ["p + ig", "pig"], ["p + ot", "pot"], ["b + ug", "bug"], ["h + en", "hen"], ["d + uck", "duck"]], "g1_title": "Cumulative Grammar & Usage Review (Units 1–3)", "g1_rule": "Check capitalization, subject-verb agreement, articles, and pronoun clarity.", "g1_kr": "전반부(1~3단원) 핵심 문법 규칙을 종합 점검하세요.", "g2_title": "Cumulative Sentence Craft & Proofreading (Units 4–6)", "g2_rule": "Check clause punctuation, verb tenses, modifiers, and complete sentences.", "g2_kr": "후반부(4~6단원) 문장 부호와 문장 교정(Sentence Doctor)을 점검하세요.", "fixes": [{"draft": "the black cat naps on a mat.", "strong": "The cat naps on a mat."}, {"draft": "tim holds a shiny tin dish", "strong": "Tim holds a tin dish."}, {"draft": "dan and i see a owl.", "strong": "Dan and I see an owl."}, {"draft": "one pups runs in the sun", "strong": "One pup runs in the sun."}, {"draft": "two golden pups runs on grass", "strong": "Two pups run on grass."}, {"draft": "is the green turtle on a rock.", "strong": "Is the turtle on a rock?"}], "practice_mcqs": [{"cat": "Sound Match", "q": "Which word has the short a sound?", "opts": ["cat", "cup", "cot"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word rhymes with 'hat'?", "opts": ["mop", "mat", "pin"], "ok_idx": 1}, {"cat": "Sound Match", "q": "Which word has the short i sound?", "opts": ["bag", "pig", "pot"], "ok_idx": 1}, {"cat": "Sound Match", "q": "Which word rhymes with 'pin'?", "opts": ["pan", "pen", "tin"], "ok_idx": 2}, {"cat": "Sound Match", "q": "Which word has the short o sound?", "opts": ["map", "mop", "mug"], "ok_idx": 1}, {"cat": "Sound Match", "q": "Which word rhymes with 'fox'?", "opts": ["box", "fix", "bag"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word has the short u sound?", "opts": ["bag", "bug", "big"], "ok_idx": 1}, {"cat": "Sound Match", "q": "Which word rhymes with 'pup'?", "opts": ["cup", "cap", "cop"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word has the short e sound?", "opts": ["pan", "pin", "pen"], "ok_idx": 2}, {"cat": "Sound Match", "q": "Which word rhymes with 'bed'?", "opts": ["red", "rod", "rug"], "ok_idx": 0}, {"cat": "Sound Match", "q": "Which word ends with the /k/ sound (-ck)?", "opts": ["bell", "moss", "sock"], "ok_idx": 2}, {"cat": "Sound Match", "q": "Which word rhymes with 'hill'?", "opts": ["fill", "pack", "puff"], "ok_idx": 0}], "lessons": [{"label": "Checkpoint 1 · Units 1–3 Review (pp. 100–103)", "pages": "100-103"}, {"label": "Checkpoint 2 · Units 4–6 Review (pp. 104–107)", "pages": "104-107"}, {"label": "End-of-Book Grand Review Benchmark (pp. 108–111)", "pages": "108-111"}, {"label": "Exam Writing Workshop (pp. 112–115)", "pages": "112-115"}]}]};
+    let curU = 0, curMode = 'read', showKr = false;
+    let activeReadIdx = -1, activeRate = 1.0;
+    let pTab = 0, mSel = -1, mDone = {}, qIdx = 0, qScore = 0, fxIdx = 0;
+    const aud = document.getElementById('hubAudio');
+
+    function escH(s) { const d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }
+
+    function stopAll() {
+      try { aud.pause(); aud.currentTime = 0; } catch(e) {}
+      activeReadIdx = -1;
+      document.querySelectorAll('.k-sent.active').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.play-status').forEach(el => el.textContent = '');
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
+    }
+
+    aud.addEventListener('timeupdate', () => {
+      if (activeReadIdx < 0) return;
+      const u = DATA.units[curU];
+      const r = (u.readings || [])[activeReadIdx];
+      if (!r || !r.cues || !r.cues.length) return;
+      const t = aud.currentTime;
+      let hit = -1;
+      for (let i = 0; i < r.cues.length; i++) {
+        if (t >= r.cues[i].t0 - 0.05 && t <= r.cues[i].t1 + 0.12) { hit = i; break; }
+      }
+      document.querySelectorAll(`[data-ridx="${activeReadIdx}"] .k-sent`).forEach(el => {
+        const ci = parseInt(el.getAttribute('data-cidx'), 10);
+        el.classList.toggle('active', ci === hit);
+      });
+    });
+
+    aud.addEventListener('ended', () => {
+      document.querySelectorAll('.k-sent.active').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.play-status').forEach(el => el.textContent = 'Finished');
+    });
+
+    function playReading(rIdx, rate, seekTime) {
+      const u = DATA.units[curU];
+      const r = (u.readings || [])[rIdx];
+      if (!r) return;
+      if (r.mp3) {
+        const sameSrc = aud.getAttribute('data-rkey') === `${curU}_${rIdx}`;
+        if (!sameSrc) {
+          stopAll();
+          aud.src = r.mp3;
+          aud.setAttribute('data-rkey', `${curU}_${rIdx}`);
+        }
+        activeReadIdx = rIdx;
+        activeRate = rate;
+        aud.playbackRate = rate;
+        if (typeof seekTime === 'number') {
+          aud.currentTime = Math.max(0, seekTime);
+        }
+        const stEl = document.getElementById('pstat-' + rIdx);
+        if (stEl) stEl.textContent = `Playing (${rate.toFixed(2)}x)...`;
+        aud.play().catch(() => ttsFallback(r, rate));
+      } else {
+        ttsFallback(r, rate);
+      }
+    }
+
+    function ttsFallback(r, rate) {
+      stopAll();
+      if (!window.speechSynthesis) return;
+      const txt = r.title + '. ' + (r.paras || []).map(p => p.text || '').join(' ');
+      const ut = new SpeechSynthesisUtterance(txt);
+      ut.lang = 'en-US';
+      ut.rate = rate;
+      window.speechSynthesis.speak(ut);
+    }
+
+    function toggleKr() {
+      showKr = !showKr;
+      document.body.classList.toggle('show-kr', showKr);
+      document.getElementById('krToggleBtn').classList.toggle('active', showKr);
+    }
+
+    function selectUnit(idx) {
+      stopAll();
+      curU = Math.max(0, Math.min(DATA.units.length - 1, idx));
+      mSel = -1; mDone = {}; qIdx = 0; qScore = 0; fxIdx = 0;
+      const u = DATA.units[curU];
+      const topLink = document.getElementById('topAssignLink');
+      if (topLink && u) {
+        topLink.href = `./assign.html?book=${DATA.code_low}&pages=${u.pages_range}`;
+      }
+      renderTabs();
+      renderStage();
+    }
+
+    function setMode(m) {
+      stopAll();
+      curMode = m;
+      ['read', 'video', 'practice', 'classroom'].forEach(k => {
+        const btn = document.getElementById('tab-' + k);
+        if (btn) btn.classList.toggle('active', k === m);
+      });
+      renderStage();
+    }
+
+    function renderTabs() {
+      document.getElementById('unitTabs').innerHTML = DATA.units.map((u, i) =>
+        `<button class="pill-btn ${i === curU ? 'active' : ''}" onclick="selectUnit(${i})">${escH(u.tab_label)}${u.is_review_tab ? '' : ': ' + escH(u.title)}</button>`
+      ).join('');
+    }
+
+    function loadYtEmbed(cardId, embedUrl) {
+      const box = document.getElementById(cardId);
+      if (!box) return;
+      const sep = embedUrl.includes('?') ? '&' : '?';
+      box.innerHTML = `<iframe src="${escH(embedUrl)}${sep}autoplay=1" title="Curated Educational Video" style="width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+    }
+
+    function renderReadingBody(r, rIdx) {
+      if (r.cues && r.cues.length > 0) {
+        if (r.is_poem) {
+          return `<div class="story-box" data-ridx="${rIdx}">` + r.cues.map((c, ci) => {
+            if (c.kind === 'subhead') return `<span class="k-subhead">${escH(c.text)}</span>`;
+            return `<div style="margin-bottom:4px;"><span class="k-sent" data-cidx="${ci}" onclick="playReading(${rIdx}, activeRate || 1.0, ${c.t0})">${escH(c.text)}</span></div>`;
+          }).join('') + `</div>`;
+        }
+        let html = `<div class="story-box" data-ridx="${rIdx}"><p style="margin:0;">`;
+        r.cues.forEach((c, ci) => {
+          if (c.kind === 'subhead') {
+            html += `</p><span class="k-subhead">${escH(c.text)}</span><p style="margin:0;">`;
+          } else {
+            html += `<span class="k-sent" data-cidx="${ci}" onclick="playReading(${rIdx}, activeRate || 1.0, ${c.t0})">${escH(c.text)}</span> `;
+          }
+        });
+        html += `</p></div>`;
+        return html;
+      }
+      return `<div class="story-box" data-ridx="${rIdx}">` + (r.paras || []).map(p => {
+        if (p.stanza_break) return `<div style="height:12px;"></div>`;
+        const sh = p.sub ? `<span class="k-subhead">${escH(p.sub)}</span>` : '';
+        return `${sh}<p style="margin:0 0 12px;">${escH(p.text)}</p>`;
+      }).join('') + `</div>`;
+    }
+
+    function renderStage() {
+      const u = DATA.units[curU];
+      const st = document.getElementById('mainStage');
+      if (!u) return;
+
+      if (curMode === 'read') {
+        const krBanner = u.kr_overview ? `<div class="kr-tag">교사 한국어 가이드: ${escH(u.kr_overview)}</div>` : '';
+        const readingsHtml = (u.readings || []).map((r, rIdx) => {
+          const kwHtml = (r.key_words && r.key_words.length)
+            ? `<div class="kw-grid">` + r.key_words.map(kw => `<div><strong style="color:var(--col-dark);">${escH(kw[0])}:</strong> ${escH(kw[1])}</div>`).join('') + `</div>`
+            : '';
+          const rhHtml = (r.helpers && r.helpers.length)
+            ? `<div class="helper-strip"><strong style="color:var(--col-dark);">Reading Helper &middot; Phrases in Context:</strong><div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:6px 18px;">` +
+              r.helpers.map(h => `<span>&bull; <strong>${escH(h[0])}:</strong> ${escH(h[1])}</span>`).join('') + `</div></div>`
+            : '';
+          const artHtml = r.art ? `<div class="reading-art-wrap"><img src="${escH(r.art)}" draggable="false" alt="${escH(r.title)}"/></div>` : '';
+          const cueHint = (r.cues && r.cues.length) ? `<div style="font-size:12.5px;color:#64748B;margin-bottom:8px;">Tap any sentence below to jump the read-along audio directly to that line.</div>` : '';
+
+          return `<div class="reading-card">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+              <div>
+                <div style="font-family:'SourceSans3',sans-serif;font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;letter-spacing:0.06em;">
+                  ${escH(r.badge)} &middot; ${escH(r.folio_label)}
+                </div>
+                <h2 style="margin:3px 0 0;font-family:'SourceSerif4',Georgia,serif;font-size:23px;">${escH(r.title)}</h2>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+                <span class="play-status" id="pstat-${rIdx}" style="font-size:12.5px;font-weight:700;color:var(--col-dark);"></span>
+                <button class="pill-btn active" onclick="playReading(${rIdx}, 1.0)">&#9654; 1.0x Normal</button>
+                <button class="pill-btn" onclick="playReading(${rIdx}, 0.85)">&#9654; 0.85x Slow</button>
+                <button class="pill-btn" onclick="stopAll()">Stop</button>
+              </div>
+            </div>
+            ${artHtml}
+            ${kwHtml}
+            ${rhHtml}
+            ${cueHint}
+            ${renderReadingBody(r, rIdx)}
+          </div>`;
+        }).join('');
+
+        st.innerHTML = `
+          <div style="margin-bottom:14px;">
+            <div style="font-size:13px;font-weight:700;color:#475569;">${escH(u.tab_label)} &middot; ${escH(u.pages_label)} &middot; ${escH(u.big_q)}</div>
+            ${krBanner}
+          </div>
+          ${readingsHtml || '<div class="game-card">Select a unit tab above to read and listen.</div>'}
+        `;
+      } else if (curMode === 'video') {
+        const goalsHtml = (u.goals || []).map(g => `<li style="margin-bottom:4px;">${escH(g)}</li>`).join('');
+        const openerHtml = u.video_mp4 ? `
+          <div class="reading-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+              <div>
+                <div style="font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;letter-spacing:0.06em;">APPLE Self-Hosted HD Unit Opener</div>
+                <h2 style="margin:2px 0 0;font-family:'SourceSerif4',Georgia,serif;font-size:22px;">${escH(u.tab_label)}: ${escH(u.title)}</h2>
+              </div>
+              ${u.opener_mp3 ? `<button class="pill-btn" onclick="aud.src='${escH(u.opener_mp3)}';aud.playbackRate=1.0;aud.play();">&#9654; Opener Narration MP3</button>` : ''}
+            </div>
+            <video controls playsinline preload="metadata" style="width:100%;max-height:400px;border-radius:10px;background:#0F172A;display:block;" src="${escH(u.video_mp4)}"></video>
+            <div style="margin-top:12px;background:var(--tint);border:1px solid var(--col);border-radius:10px;padding:12px 16px;">
+              <div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;">Big Question: ${escH(u.big_q)}</div>
+              <ul style="margin:6px 0 0;padding-left:20px;font-size:14.5px;color:#1E293B;">${goalsHtml}</ul>
+              ${u.kr_overview ? `<div class="kr-tag">${escH(u.kr_overview)}</div>` : ''}
+            </div>
+          </div>` : '';
+
+        const ytCards = (u.yt_hooks || []).map((yt, yi) => {
+          const boxId = `ytbox_${curU}_${yi}`;
+          return `<div class="yt-card">
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+                <span style="font-size:11.5px;font-weight:800;color:var(--col);text-transform:uppercase;letter-spacing:0.05em;">${escH(yt.badge || 'Curated Hook')}</span>
+                <span style="background:var(--tint);border:1px solid var(--col);color:var(--col-dark);font-size:11.5px;font-weight:800;padding:2px 9px;border-radius:999px;">${escH(yt.channel)}</span>
+              </div>
+              <div style="font-family:'SourceSerif4',Georgia,serif;font-size:17.5px;font-weight:700;margin-bottom:10px;line-height:1.3;">${escH(yt.title)}</div>
+              <div class="yt-stage" id="${boxId}">
+                <img src="${escH(yt.thumb_url)}" draggable="false" alt="${escH(yt.title)}"/>
+                <button type="button" class="yt-play-overlay" onclick="loadYtEmbed('${boxId}', '${escH(yt.embed_url)}')">
+                  <span class="yt-play-pill">&#9654; Play Embedded Video</span>
+                  <span style="font-size:12px;margin-top:7px;font-weight:600;opacity:0.95;">Privacy-Enhanced youtube-nocookie.com</span>
+                </button>
+              </div>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+              <a class="pill-btn active" href="${escH(yt.watch_url)}" target="_blank" rel="noopener">Open Video on YouTube &nearr;</a>
+              <a class="pill-btn" href="${escH(yt.search_url)}" target="_blank" rel="noopener">Watch Topic Videos on YouTube &nearr;</a>
+            </div>
+          </div>`;
+        }).join('');
+
+        st.innerHTML = `
+          ${openerHtml}
+          <div class="reading-card">
+            <div style="font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;letter-spacing:0.06em;">Curated Classroom &amp; Home Enrichment</div>
+            <h3 style="margin:3px 0 4px;font-family:'SourceSerif4',Georgia,serif;font-size:21px;">Watch &amp; Explore &mdash; Curated Educational Video Hooks</h3>
+            <div style="font-size:14px;color:#475569;">Two topic-matched educational videos for ${escH(u.tab_label)} (1 Reading/Discovery Hook + 1 Language/Skill Hook). Play directly inside the privacy-enhanced player or open topic results on YouTube.</div>
+            <div class="yt-grid">${ytCards}</div>
+          </div>
+        `;
+      } else if (curMode === 'practice') {
+        renderPracticeStudio(u, st);
+      } else {
+        renderClassroomLauncher(u, st);
+      }
+    }
+
+    function renderPracticeStudio(u, st) {
+      const nav = `<div style="display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;">
+        <button class="pill-btn ${pTab===0?'active':''}" onclick="pTab=0;renderStage()">Part A &middot; Key Word Match</button>
+        <button class="pill-btn ${pTab===1?'active':''}" onclick="pTab=1;renderStage()">Part B &middot; Grammar &amp; Skill Quick-Check</button>
+        <button class="pill-btn ${pTab===2?'active':''}" onclick="pTab=2;renderStage()">Part C &middot; Sentence Doctor &amp; Strategy Sort</button>
+      </div>`;
+
+      if (pTab === 0) {
+        const words = (u.vocab || []).slice(0, 6);
+        const defs = words.map((w, idx) => ({idx, def: w.def})).sort((a, b) => a.def.localeCompare(b.def));
+        st.innerHTML = nav + `<div class="game-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+            <div>
+              <div style="font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;">Vocabulary Warm-Up</div>
+              <div style="font-size:16px;font-weight:700;">Tap a Key Word on the left, then tap its matching meaning on the right.</div>
+            </div>
+            <button class="pill-btn" onclick="mSel=-1;mDone={};renderStage()">Reset Match</button>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1.6fr;gap:12px;">
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${words.map((w, idx) => `<div class="tile ${mDone[idx]?'done':''}" style="${mSel===idx?'border-color:var(--col);background:#FFFFFF;box-shadow:0 0 0 2px var(--col);':''}" onclick="pickMatchWord(${idx})">
+                <strong>${idx+1}. ${escH(w.w)}</strong> <span style="color:#64748B;font-size:13px;">(${escH(w.pos)})</span>
+                ${w.kr ? `<span class="kr-tag" style="margin-left:6px;">${escH(w.kr)}</span>` : ''}
+              </div>`).join('')}
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${defs.map(d => `<div class="tile ${mDone[d.idx]?'done':''}" onclick="pickMatchDef(${d.idx})">${escH(d.def)}</div>`).join('')}
+            </div>
+          </div>
+          <div id="mMsg" style="margin-top:12px;font-weight:700;"></div>
+        </div>`;
+      } else if (pTab === 1) {
+        const qs = u.practice_mcqs && u.practice_mcqs.length ? u.practice_mcqs : [{cat:'Skill Check', q:'Review the unit rule above.', opts:['Ready'], ok_idx:0}];
+        const q = qs[qIdx % qs.length];
+        st.innerHTML = nav + `<div class="game-card">
+          <div style="background:var(--tint);border:1px solid var(--col);border-radius:10px;padding:11px 15px;margin-bottom:14px;font-size:14px;">
+            <strong style="color:var(--col-dark);">${escH(u.g1_title)}:</strong> ${escH(u.g1_rule)}
+            ${u.g1_kr ? `<div class="kr-tag">${escH(u.g1_kr)}</div>` : ''}
+          </div>
+          <div style="font-size:13px;font-weight:800;color:var(--col);text-transform:uppercase;">${escH(q.cat)} &middot; Item ${(qIdx % qs.length) + 1} of ${qs.length} &middot; Score: ${qScore}</div>
+          <div style="font-size:19px;font-weight:700;margin:8px 0 14px;">${escH(q.q)}</div>
+          <div class="tile-grid">
+            ${q.opts.map((opt, oi) => `<div class="tile" onclick="checkPracticeMcq(${oi}, ${q.ok_idx})"><strong>${String.fromCharCode(65 + oi)}.</strong> ${escH(opt)}</div>`).join('')}
+          </div>
+          <div id="qMsg" style="margin-top:14px;font-weight:700;"></div>
+        </div>`;
+      } else {
+        const fixes = u.fixes && u.fixes.length ? u.fixes : [{draft:'check capitals and end marks', strong:'Check capitals and end marks.'}];
+        const fx = fixes[fxIdx % fixes.length];
+        const swap = (fxIdx % 2) === 1;
+        const optA = swap ? fx.draft : fx.strong;
+        const optB = swap ? fx.strong : fx.draft;
+        const okIdx = swap ? 1 : 0;
+        const eqHtml = (u.ws_eqs && u.ws_eqs.length)
+          ? `<div style="margin-top:16px;padding-top:14px;border-top:1px solid #E2E8F0;"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;margin-bottom:8px;">Word-Study Pattern Builder</div><div style="display:flex;flex-wrap:wrap;gap:8px;">` +
+            u.ws_eqs.map(eq => `<span style="background:var(--tint);border:1px solid var(--col);padding:6px 12px;border-radius:8px;font-weight:700;font-size:14px;">${escH(eq[0])} &rarr; <span style="color:var(--col-dark);">${escH(eq[1])}</span></span>`).join('') + `</div></div>`
+          : '';
+        st.innerHTML = nav + `<div class="game-card">
+          <div style="background:var(--tint);border:1px solid var(--col);border-radius:10px;padding:11px 15px;margin-bottom:14px;font-size:14px;">
+            <strong style="color:var(--col-dark);">${escH(u.g2_title)}:</strong> ${escH(u.g2_rule)}
+            ${u.g2_kr ? `<div class="kr-tag">${escH(u.g2_kr)}</div>` : ''}
+          </div>
+          <div style="font-size:13px;font-weight:800;color:var(--col);text-transform:uppercase;">Sentence Doctor Proofreading &middot; Card ${(fxIdx % fixes.length) + 1} of ${fixes.length}</div>
+          <div style="font-size:17px;font-weight:700;margin:8px 0 12px;">Choose the sentence that is repaired with strong grammar, capitals, and punctuation:</div>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div class="tile" onclick="checkFixPick(0, ${okIdx})"><strong>Option A:</strong> ${escH(optA)}</div>
+            <div class="tile" onclick="checkFixPick(1, ${okIdx})"><strong>Option B:</strong> ${escH(optB)}</div>
+          </div>
+          <div id="fxMsg" style="margin-top:14px;font-weight:700;"></div>
+          ${eqHtml}
+        </div>`;
+      }
+    }
+
+    function pickMatchWord(idx) { if (mDone[idx]) return; mSel = idx; renderStage(); }
+    function pickMatchDef(idx) {
+      if (mSel < 0 || mDone[idx]) return;
+      if (mSel === idx) {
+        mDone[idx] = true; mSel = -1; renderStage();
+        const doneCount = Object.keys(mDone).length;
+        const el = document.getElementById('mMsg');
+        if (el) el.innerHTML = `<span class="badge-strong">STRONG</span> Matched ${doneCount} word(s)!`;
+      } else {
+        const el = document.getElementById('mMsg');
+        if (el) el.innerHTML = `<span class="badge-notquite">NOT QUITE</span> Read the definition clues carefully and try another match.`;
+      }
+    }
+
+    function checkPracticeMcq(pick, ok) {
+      const m = document.getElementById('qMsg');
+      if (!m) return;
+      if (pick === ok) {
+        qScore++;
+        m.innerHTML = `<span class="badge-strong">STRONG</span> Great job! <button class="pill-btn active" style="margin-left:10px;" onclick="qIdx++;renderStage()">Next Item &rarr;</button>`;
+      } else {
+        m.innerHTML = `<span class="badge-notquite">NOT QUITE</span> Check the grammar rule box above and try again.`;
+      }
+    }
+
+    function checkFixPick(pick, ok) {
+      const m = document.getElementById('fxMsg');
+      if (!m) return;
+      if (pick === ok) {
+        m.innerHTML = `<span class="badge-strong">STRONG</span> Clean sentence repair! <button class="pill-btn active" style="margin-left:10px;" onclick="fxIdx++;renderStage()">Next Card &rarr;</button>`;
+      } else {
+        m.innerHTML = `<span class="badge-notquite">NOT QUITE</span> Look closely at capitals, verb endings, and punctuation marks.`;
+      }
+    }
+
+    function renderClassroomLauncher(u, st) {
+      const cards = (u.lessons || []).map(ls => {
+        const url = `./assign.html?book=${DATA.code_low}&pages=${ls.pages}&title=${encodeURIComponent('Book ' + DATA.code + ' — ' + ls.label)}`;
+        return `<div class="gc-card">
+          <div>
+            <div style="font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;">Digital Workbook Assignment</div>
+            <div style="font-family:'SourceSerif4',Georgia,serif;font-size:17.5px;font-weight:700;margin-top:4px;">${escH(ls.label)}</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="pill-btn active" href="${url}">Open Digital Pages &rarr;</a>
+          </div>
+        </div>`;
+      }).join('');
+
+      st.innerHTML = `<div class="reading-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <div>
+            <div style="font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;letter-spacing:0.06em;">Google Classroom Ready &middot; Chromebook, iPad &amp; PC</div>
+            <h2 style="margin:3px 0 4px;font-family:'SourceSerif4',Georgia,serif;font-size:23px;">${escH(u.tab_label)} Digital Workbook &amp; 1-Click PDF Turn-In</h2>
+          </div>
+          <a class="pill-btn pill-dark" href="./classroom_teacher.html?book=${DATA.code_low}">Teacher Custom Page-Range Builder</a>
+        </div>
+        <p style="color:#475569;font-size:15px;line-height:1.55;margin:8px 0 0;">
+          Enrolled APPLE English Academy students can complete assigned workbook pages directly in the browser (MCQs, word equations, rectangular graphic organizers, Sentence Doctor rewrites, Guided Writing drafts, and stylus sketch pad) and click <strong>Finish &amp; Save Turn-In PDF</strong> to attach in Google Classroom.
+        </p>
+        <div class="gc-grid">${cards}</div>
+      </div>`;
+    }
+
+    function applyHash() {
+      const h = (window.location.hash || '').toLowerCase();
+      const m = h.match(/^#u([1-7])$/);
+      if (m) selectUnit(parseInt(m[1], 10) - 1);
+      else selectUnit(0);
+    }
+    window.addEventListener('hashchange', applyHash);
+    applyHash();
+  </script>
+</body>
+</html>

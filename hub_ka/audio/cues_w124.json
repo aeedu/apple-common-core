@@ -1,0 +1,2631 @@
+{
+  "book_code": "KA",
+  "source_mode": "edge_tts_sentence_boundary",
+  "bgm_source_mode": "offline_harmonic_ambient_loop",
+  "tracks": {
+    "p08": {
+      "audio": "p08.mp3",
+      "folios": [
+        8
+      ],
+      "folio": 8,
+      "strand": "literature",
+      "title": "Sam and the Sun Hat",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 16.392,
+      "sig": "d8ccd66fad7a8f53",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Pam has a plump orange cat named Sam.",
+          "t0": 0.1,
+          "t1": 3.494
+        },
+        {
+          "idx": 1,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Pam sets a tan mat on the sunny porch.",
+          "t0": 3.494,
+          "t1": 6.989
+        },
+        {
+          "idx": 2,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "A wide straw hat is by the mat.",
+          "t0": 6.989,
+          "t1": 10.085
+        },
+        {
+          "idx": 3,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Sam gives the hat one soft tap.",
+          "t0": 10.085,
+          "t1": 13.196
+        },
+        {
+          "idx": 4,
+          "folio": 8,
+          "kind": "sentence",
+          "text": "Now Sam curls up for a happy nap!",
+          "t0": 13.196,
+          "t1": 16.321
+        }
+      ]
+    },
+    "p10": {
+      "audio": "p10.mp3",
+      "folios": [
+        10
+      ],
+      "folio": 10,
+      "strand": "informational",
+      "title": "An Ant by the Bench Map",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 13.536,
+      "sig": "fdd85c4b5f5ccc05",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "A tiny brown ant walks on a flat wood bench.",
+          "t0": 0.1,
+          "t1": 3.246
+        },
+        {
+          "idx": 1,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "It stops by a rolled map.",
+          "t0": 3.246,
+          "t1": 5.178
+        },
+        {
+          "idx": 2,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "A crisp green apple snack sits near the map.",
+          "t0": 5.178,
+          "t1": 8.345
+        },
+        {
+          "idx": 3,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "The ant lifts one sweet apple bit.",
+          "t0": 8.345,
+          "t1": 10.675
+        },
+        {
+          "idx": 4,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "It is strong.",
+          "t0": 10.675,
+          "t1": 11.953
+        },
+        {
+          "idx": 5,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "It carries it home!",
+          "t0": 11.953,
+          "t1": 13.516
+        }
+      ]
+    },
+    "p18": {
+      "audio": "p18.mp3",
+      "folios": [
+        18
+      ],
+      "folio": 18,
+      "strand": "stop_think",
+      "title": "Pam at the Jam Table",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 17.712,
+      "sig": "8c271b5954314232",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Pam stands behind a neat wood table.",
+          "t0": 0.1,
+          "t1": 3.452
+        },
+        {
+          "idx": 1,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Sweet jam jars rest on top.",
+          "t0": 3.452,
+          "t1": 6.804
+        },
+        {
+          "idx": 2,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "A tin pan and a flat mat sit there too.",
+          "t0": 6.804,
+          "t1": 10.597
+        },
+        {
+          "idx": 3,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "A friendly cat walks past the stand.",
+          "t0": 10.597,
+          "t1": 14.148
+        },
+        {
+          "idx": 4,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Pam gives the happy cat a soft pat!",
+          "t0": 14.148,
+          "t1": 17.656
+        }
+      ]
+    },
+    "p24": {
+      "audio": "p24.mp3",
+      "folios": [
+        24
+      ],
+      "folio": 24,
+      "strand": "literature",
+      "title": "Tim and Pip the Pig",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 18.36,
+      "sig": "00aa7a4104ee03ab",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Tim has a spotted tan pig named Pip.",
+          "t0": 0.1,
+          "t1": 3.679
+        },
+        {
+          "idx": 1,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Pip sits in a cool mud pit.",
+          "t0": 3.679,
+          "t1": 6.719
+        },
+        {
+          "idx": 2,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "The pit is near the red barn.",
+          "t0": 6.719,
+          "t1": 9.616
+        },
+        {
+          "idx": 3,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Tim brings ripe figs in a shiny tin dish.",
+          "t0": 9.616,
+          "t1": 13.395
+        },
+        {
+          "idx": 4,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "Pip eats six figs.",
+          "t0": 13.395,
+          "t1": 15.98
+        },
+        {
+          "idx": 5,
+          "folio": 24,
+          "kind": "sentence",
+          "text": "He wags his tail!",
+          "t0": 15.98,
+          "t1": 18.295
+        }
+      ]
+    },
+    "p26": {
+      "audio": "p26.mp3",
+      "folios": [
+        26
+      ],
+      "folio": 26,
+      "strand": "informational",
+      "title": "Silver Fish in the Creek",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 18.336,
+      "sig": "f8f5fc49af8af5ea",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "A green mesh net rests in a clear sunny creek.",
+          "t0": 0.1,
+          "t1": 3.935
+        },
+        {
+          "idx": 1,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Three silver fish swim in the creek.",
+          "t0": 3.935,
+          "t1": 7.287
+        },
+        {
+          "idx": 2,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "They glide past smooth gray stones.",
+          "t0": 7.287,
+          "t1": 10.469
+        },
+        {
+          "idx": 3,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Kim dips the green net in.",
+          "t0": 10.469,
+          "t1": 13.295
+        },
+        {
+          "idx": 4,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "She looks at one fish.",
+          "t0": 13.295,
+          "t1": 15.895
+        },
+        {
+          "idx": 5,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Then she lets it go!",
+          "t0": 15.895,
+          "t1": 18.281
+        }
+      ]
+    },
+    "p34": {
+      "audio": "p34.mp3",
+      "folios": [
+        34
+      ],
+      "folio": 34,
+      "strand": "stop_think",
+      "title": "Meg and the Red Tin Kit",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 18.36,
+      "sig": "044794841b409a9d",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Meg opens a red tin kit on the table.",
+          "t0": 0.1,
+          "t1": 3.722
+        },
+        {
+          "idx": 1,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "She lifts the flat lid up.",
+          "t0": 3.722,
+          "t1": 6.563
+        },
+        {
+          "idx": 2,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "A shiny pin sits under the open lid.",
+          "t0": 6.563,
+          "t1": 10.142
+        },
+        {
+          "idx": 3,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Her gray kitten hops up.",
+          "t0": 10.142,
+          "t1": 12.798
+        },
+        {
+          "idx": 4,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "It taps the tin lid gently.",
+          "t0": 12.798,
+          "t1": 15.781
+        },
+        {
+          "idx": 5,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Meg grins at her pet!",
+          "t0": 15.781,
+          "t1": 18.295
+        }
+      ]
+    },
+    "p40": {
+      "audio": "p40.mp3",
+      "folios": [
+        40
+      ],
+      "folio": 40,
+      "strand": "literature",
+      "title": "Red Fox on a Forest Log",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 17.064,
+      "sig": "e19a22786dc514cc",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Morning sun shines into the quiet oak woods.",
+          "t0": 0.1,
+          "t1": 3.864
+        },
+        {
+          "idx": 1,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "A small red fox rests on a fallen log.",
+          "t0": 3.864,
+          "t1": 7.599
+        },
+        {
+          "idx": 2,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "One brown bug hops across green moss.",
+          "t0": 7.599,
+          "t1": 11.179
+        },
+        {
+          "idx": 3,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "Up top, a blue jay perches high.",
+          "t0": 11.179,
+          "t1": 14.503
+        },
+        {
+          "idx": 4,
+          "folio": 40,
+          "kind": "sentence",
+          "text": "It sings a sweet song!",
+          "t0": 14.503,
+          "t1": 17.003
+        }
+      ]
+    },
+    "p42": {
+      "audio": "p42.mp3",
+      "folios": [
+        42
+      ],
+      "folio": 42,
+      "strand": "informational",
+      "title": "Pea Soup in a Copper Pot",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 14.76,
+      "sig": "de9452edcb3989c8",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Mom pours clear broth into a shiny copper pot.",
+          "t0": 0.1,
+          "t1": 3.53
+        },
+        {
+          "idx": 1,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "She stirs green peas into the pot.",
+          "t0": 3.53,
+          "t1": 6.115
+        },
+        {
+          "idx": 2,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Soon gentle steam rises from the top.",
+          "t0": 6.115,
+          "t1": 8.757
+        },
+        {
+          "idx": 3,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Mom fills each soup cup on the table.",
+          "t0": 8.757,
+          "t1": 11.328
+        },
+        {
+          "idx": 4,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "It cools down fast.",
+          "t0": 11.328,
+          "t1": 13.189
+        },
+        {
+          "idx": 5,
+          "folio": 42,
+          "kind": "sentence",
+          "text": "Now I take a sip!",
+          "t0": 13.189,
+          "t1": 14.738
+        }
+      ]
+    },
+    "p50": {
+      "audio": "p50.mp3",
+      "folios": [
+        50
+      ],
+      "folio": 50,
+      "strand": "stop_think",
+      "title": "Dan and the Big Wood Box",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 18.72,
+      "sig": "f8c6e2fdc2062f9a",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Dan spots an old wood box on the sunny porch.",
+          "t0": 0.1,
+          "t1": 4.105
+        },
+        {
+          "idx": 1,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "He kneels down by the box.",
+          "t0": 4.105,
+          "t1": 6.903
+        },
+        {
+          "idx": 2,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Then he lifts the top.",
+          "t0": 6.903,
+          "t1": 9.46
+        },
+        {
+          "idx": 3,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "A clean mop rests inside.",
+          "t0": 9.46,
+          "t1": 12.472
+        },
+        {
+          "idx": 4,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "A green toy frog sits there too!",
+          "t0": 12.472,
+          "t1": 15.639
+        },
+        {
+          "idx": 5,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Dan sets the frog on a cot.",
+          "t0": 15.639,
+          "t1": 18.651
+        }
+      ]
+    },
+    "p56": {
+      "audio": "p56.mp3",
+      "folios": [
+        56
+      ],
+      "folio": 56,
+      "strand": "literature",
+      "title": "Bud the Pup in the Sun",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 16.08,
+      "sig": "97f35083c76d520c",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Golden Bud is a happy pup.",
+          "t0": 0.1,
+          "t1": 2.969
+        },
+        {
+          "idx": 1,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "In morning sun he jumps right up!",
+          "t0": 2.969,
+          "t1": 6.222
+        },
+        {
+          "idx": 2,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "He runs across the grassy lawn.",
+          "t0": 6.222,
+          "t1": 9.29
+        },
+        {
+          "idx": 3,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "One blue ball rolls out in the sun.",
+          "t0": 9.29,
+          "t1": 12.528
+        },
+        {
+          "idx": 4,
+          "folio": 56,
+          "kind": "sentence",
+          "text": "Bud grabs that ball and has big fun!",
+          "t0": 12.528,
+          "t1": 16.023
+        }
+      ]
+    },
+    "p58": {
+      "audio": "p58.mp3",
+      "folios": [
+        58
+      ],
+      "folio": 58,
+      "strand": "informational",
+      "title": "Two Bugs and the Nut Hut",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 16.56,
+      "sig": "cf87f3838dac60f6",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "First, four shiny nuts drop on damp mud.",
+          "t0": 0.1,
+          "t1": 3.892
+        },
+        {
+          "idx": 1,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Next, two brown bugs roll the nuts.",
+          "t0": 3.892,
+          "t1": 7.415
+        },
+        {
+          "idx": 2,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Last, they make a hut of oak leaves.",
+          "t0": 7.415,
+          "t1": 10.639
+        },
+        {
+          "idx": 3,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "They push all four nuts in.",
+          "t0": 10.639,
+          "t1": 13.423
+        },
+        {
+          "idx": 4,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "The bugs stay snug and safe!",
+          "t0": 13.423,
+          "t1": 16.491
+        }
+      ]
+    },
+    "p66": {
+      "audio": "p66.mp3",
+      "folios": [
+        66
+      ],
+      "folio": 66,
+      "strand": "stop_think",
+      "title": "Two Cubs in a Wood Tub",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 17.4,
+      "sig": "c6f866fc5a95ae1f",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Two fuzzy brown cubs sit in a round wood tub.",
+          "t0": 0.1,
+          "t1": 3.991
+        },
+        {
+          "idx": 1,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "They splash and rub in white suds!",
+          "t0": 3.991,
+          "t1": 7.358
+        },
+        {
+          "idx": 2,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Mama Bear holds one yellow mug.",
+          "t0": 7.358,
+          "t1": 10.597
+        },
+        {
+          "idx": 3,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "She pours rinse water on them.",
+          "t0": 10.597,
+          "t1": 13.58
+        },
+        {
+          "idx": 4,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Then she wraps both cubs in a dry towel.",
+          "t0": 13.58,
+          "t1": 17.33
+        }
+      ]
+    },
+    "p72": {
+      "audio": "p72.mp3",
+      "folios": [
+        72
+      ],
+      "folio": 72,
+      "strand": "literature",
+      "title": "Red Hen in the Warm Coop",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 16.224,
+      "sig": "a80d7b11370fb637",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Red Hen builds a snug bed inside the wood coop.",
+          "t0": 0.1,
+          "t1": 3.977
+        },
+        {
+          "idx": 1,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Brown Duck helps her pal.",
+          "t0": 3.977,
+          "t1": 6.662
+        },
+        {
+          "idx": 2,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "He brings clean golden straw.",
+          "t0": 6.662,
+          "t1": 9.446
+        },
+        {
+          "idx": 3,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "Red Hen tucks straw round one smooth egg.",
+          "t0": 9.446,
+          "t1": 13.068
+        },
+        {
+          "idx": 4,
+          "folio": 72,
+          "kind": "sentence",
+          "text": "She clucks to thank her kind pal!",
+          "t0": 13.068,
+          "t1": 16.151
+        }
+      ]
+    },
+    "p74": {
+      "audio": "p74.mp3",
+      "folios": [
+        74
+      ],
+      "folio": 74,
+      "strand": "informational",
+      "title": "A Kind Vet Helps Pets",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-12%",
+      "duration": 14.952,
+      "sig": "9c499f947f1f2543",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "A kind vet works at the pet clinic.",
+          "t0": 0.1,
+          "t1": 2.451
+        },
+        {
+          "idx": 1,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "She wears a clean teal smock.",
+          "t0": 2.451,
+          "t1": 4.652
+        },
+        {
+          "idx": 2,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Today a brown pup sits on her mat.",
+          "t0": 4.652,
+          "t1": 7.238
+        },
+        {
+          "idx": 3,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "First, the vet checks his heart.",
+          "t0": 7.238,
+          "t1": 9.738
+        },
+        {
+          "idx": 4,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Next, she checks his four paws.",
+          "t0": 9.738,
+          "t1": 12.294
+        },
+        {
+          "idx": 5,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "She pats him, and he wags with joy!",
+          "t0": 12.294,
+          "t1": 14.951
+        }
+      ]
+    },
+    "p82": {
+      "audio": "p82.mp3",
+      "folios": [
+        82
+      ],
+      "folio": 82,
+      "strand": "stop_think",
+      "title": "Meg and the Red Toy Jet",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 17.832,
+      "sig": "b16c0ddb9deccc46",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Meg sets her red wood jet near a wall peg.",
+          "t0": 0.1,
+          "t1": 3.835
+        },
+        {
+          "idx": 1,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "The peg is by her bed.",
+          "t0": 3.835,
+          "t1": 6.349
+        },
+        {
+          "idx": 2,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "A breeze tips the toy jet down!",
+          "t0": 6.349,
+          "t1": 9.489
+        },
+        {
+          "idx": 3,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "It lands softly on a woven rug.",
+          "t0": 9.489,
+          "t1": 12.813
+        },
+        {
+          "idx": 4,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Meg picks up her red jet.",
+          "t0": 12.813,
+          "t1": 15.767
+        },
+        {
+          "idx": 5,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "She grins!",
+          "t0": 15.767,
+          "t1": 17.77
+        }
+      ]
+    },
+    "p88": {
+      "audio": "p88.mp3",
+      "folios": [
+        88
+      ],
+      "folio": 88,
+      "strand": "literature",
+      "title": "Max and the Hilltop Bell",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 18.672,
+      "sig": "0dd2fb219517e74f",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Max climbs a steep green hill.",
+          "t0": 0.1,
+          "t1": 3.253
+        },
+        {
+          "idx": 1,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "His little duck walks with him.",
+          "t0": 3.253,
+          "t1": 6.009
+        },
+        {
+          "idx": 2,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "An old shiny bell hangs on a wood post.",
+          "t0": 6.009,
+          "t1": 9.844
+        },
+        {
+          "idx": 3,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Max tugs the thick rope once.",
+          "t0": 9.844,
+          "t1": 13.026
+        },
+        {
+          "idx": 4,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "Ding, dong!",
+          "t0": 13.026,
+          "t1": 15.256
+        },
+        {
+          "idx": 5,
+          "folio": 88,
+          "kind": "sentence",
+          "text": "It calls the whole town for snack time!",
+          "t0": 15.256,
+          "t1": 18.608
+        }
+      ]
+    },
+    "p90": {
+      "audio": "p90.mp3",
+      "folios": [
+        90
+      ],
+      "folio": 90,
+      "strand": "informational",
+      "title": "Across the Calm Pond",
+      "voice": "en-US-GuyNeural",
+      "rate": "-12%",
+      "duration": 18.312,
+      "sig": "d6e845b7e135fbd1",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "One green turtle sits on the north stone.",
+          "t0": 0.1,
+          "t1": 3.622
+        },
+        {
+          "idx": 1,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Soft moss grows beside it.",
+          "t0": 3.622,
+          "t1": 6.534
+        },
+        {
+          "idx": 2,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Tall green reeds fill the west edge.",
+          "t0": 6.534,
+          "t1": 9.716
+        },
+        {
+          "idx": 3,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Will two gold bugs cross to the east bank?",
+          "t0": 9.716,
+          "t1": 13.281
+        },
+        {
+          "idx": 4,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Yes!",
+          "t0": 13.281,
+          "t1": 14.972
+        },
+        {
+          "idx": 5,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "They buzz fast across the still water.",
+          "t0": 14.972,
+          "t1": 18.253
+        }
+      ]
+    },
+    "p98": {
+      "audio": "p98.mp3",
+      "folios": [
+        98
+      ],
+      "folio": 98,
+      "strand": "stop_think",
+      "title": "Ann and the Red Wool Sock",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 16.608,
+      "sig": "1117e8d7afcc5aa3",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Ann misses one striped red wool sock.",
+          "t0": 0.1,
+          "t1": 3.651
+        },
+        {
+          "idx": 1,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Is it by her wood doll?",
+          "t0": 3.651,
+          "t1": 5.952
+        },
+        {
+          "idx": 2,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Is it by the clear glass dish?",
+          "t0": 5.952,
+          "t1": 8.835
+        },
+        {
+          "idx": 3,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "No!",
+          "t0": 8.835,
+          "t1": 10.44
+        },
+        {
+          "idx": 4,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Her pup Bud trots right in holding it.",
+          "t0": 10.44,
+          "t1": 13.906
+        },
+        {
+          "idx": 5,
+          "folio": 98,
+          "kind": "sentence",
+          "text": "Ann laughs and hugs Bud!",
+          "t0": 13.906,
+          "t1": 16.534
+        }
+      ]
+    },
+    "p102": {
+      "audio": "p102.mp3",
+      "folios": [
+        102
+      ],
+      "folio": 102,
+      "strand": "checkpoint",
+      "title": "Dan's Sunny Picnic Box",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 16.632,
+      "sig": "87ad25466ad86e1f",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Dan packs a tan wood box for lunch outdoors.",
+          "t0": 0.1,
+          "t1": 3.963
+        },
+        {
+          "idx": 1,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "He puts in a ripe fig. He adds an apple and an egg.",
+          "t0": 3.963,
+          "t1": 9.332
+        },
+        {
+          "idx": 2,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "His spotted dog Dot sits beside an oak log.",
+          "t0": 9.332,
+          "t1": 13.224
+        },
+        {
+          "idx": 3,
+          "folio": 102,
+          "kind": "sentence",
+          "text": "Dan shares one apple slice with Dot!",
+          "t0": 13.224,
+          "t1": 16.577
+        }
+      ]
+    },
+    "p106": {
+      "audio": "p106.mp3",
+      "folios": [
+        106
+      ],
+      "folio": 106,
+      "strand": "checkpoint",
+      "title": "Ten Ducks by the Red Wheel",
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 18.432,
+      "sig": "403ef53ed8002fa1",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Ten little ducks swim past a red wood waterwheel.",
+          "t0": 0.1,
+          "t1": 4.162
+        },
+        {
+          "idx": 1,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Tall green reeds grow near the bank.",
+          "t0": 4.162,
+          "t1": 7.429
+        },
+        {
+          "idx": 2,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "One tiny beetle buzzes up top.",
+          "t0": 7.429,
+          "t1": 10.696
+        },
+        {
+          "idx": 3,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "Will the ducks chase that bug?",
+          "t0": 10.696,
+          "t1": 13.409
+        },
+        {
+          "idx": 4,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "No!",
+          "t0": 13.409,
+          "t1": 15.014
+        },
+        {
+          "idx": 5,
+          "folio": 106,
+          "kind": "sentence",
+          "text": "They dip their bills in water and quack.",
+          "t0": 15.014,
+          "t1": 18.366
+        }
+      ]
+    },
+    "p110": {
+      "audio": "p110.mp3",
+      "folios": [
+        110
+      ],
+      "folio": 110,
+      "strand": "grand_review",
+      "title": "Max Waters the Garden Pot",
+      "voice": "en-US-JennyNeural",
+      "rate": "-12%",
+      "duration": 18.312,
+      "sig": "5b2aa2c66d67eea1",
+      "source_mode": "edge_tts_sentence_boundary",
+      "sentences": [
+        {
+          "idx": 0,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Max walks on a stone garden path.",
+          "t0": 0.1,
+          "t1": 3.295
+        },
+        {
+          "idx": 1,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "He holds a blue watering can.",
+          "t0": 3.295,
+          "t1": 6.108
+        },
+        {
+          "idx": 2,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "One green plant sits inside a clay pot.",
+          "t0": 6.108,
+          "t1": 9.716
+        },
+        {
+          "idx": 3,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Max tips the spout down.",
+          "t0": 9.716,
+          "t1": 12.443
+        },
+        {
+          "idx": 4,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Fresh water soaks the roots.",
+          "t0": 12.443,
+          "t1": 15.313
+        },
+        {
+          "idx": 5,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "A bird chirps on a wood birdhouse!",
+          "t0": 15.313,
+          "t1": 18.253
+        }
+      ]
+    }
+  },
+  "openers": {
+    "u1_opener": {
+      "audio": "u1_opener.mp3",
+      "video": "u1_opener.mp4",
+      "unit_num": 1,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 9.12,
+      "text": "Unit 1: Short a Words and Naming People. How do short a words and people nouns help us read and write stories?",
+      "sig": "081084af84b77cd6",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "ka_u1_opener_apple_picnic.jpg"
+    },
+    "u2_opener": {
+      "audio": "u2_opener.mp3",
+      "video": "u2_opener.mp4",
+      "unit_num": 2,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 9.552,
+      "text": "Unit 2: Short i Words and Animal Names. How do short i words and animal nouns help us describe living things?",
+      "sig": "528dfdae641b4fd3",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "ka_u2_opener_pig_farm.jpg"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "video": "u3_opener.mp4",
+      "unit_num": 3,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 8.136,
+      "text": "Unit 3: Short o Words and Using a or an. When do we use a or an before naming words?",
+      "sig": "657f5e76628e43ba",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "ka_u3_opener_sunny_woods.jpg"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "video": "u4_opener.mp4",
+      "unit_num": 4,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 9.24,
+      "text": "Unit 4: Short u Words and More Than One. How do plural -s nouns and number words help us count things in nature?",
+      "sig": "d8c4faa6afbdddad",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "ka_u4_opener_sunny_bug.jpg"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "video": "u5_opener.mp4",
+      "unit_num": 5,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 8.544,
+      "text": "Unit 5: Short e Words and Action Verbs. How do action verbs tell what people and animals do?",
+      "sig": "5bf698396dab91a6",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "ka_u5_opener_farm_morning.jpg"
+    },
+    "u6_opener": {
+      "audio": "u6_opener.mp3",
+      "video": "u6_opener.mp4",
+      "unit_num": 6,
+      "voice": "en-US-AriaNeural",
+      "rate": "-12%",
+      "duration": 9.144,
+      "text": "Unit 6: Double Endings and Asking Sentences. How do we ask and answer clear questions about our world?",
+      "sig": "8876d01df2ebcca5",
+      "source_mode": "edge_tts_opener",
+      "video_source_mode": "ffmpeg_ken_burns_720p",
+      "art_file": "ka_u6_opener_classroom_desk.jpg"
+    }
+  },
+  "p08": {
+    "audio": "p08.mp3",
+    "folios": [
+      8
+    ],
+    "folio": 8,
+    "strand": "literature",
+    "title": "Sam and the Sun Hat",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 16.392,
+    "sig": "d8ccd66fad7a8f53",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Pam has a plump orange cat named Sam.",
+        "t0": 0.1,
+        "t1": 3.494
+      },
+      {
+        "idx": 1,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Pam sets a tan mat on the sunny porch.",
+        "t0": 3.494,
+        "t1": 6.989
+      },
+      {
+        "idx": 2,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "A wide straw hat is by the mat.",
+        "t0": 6.989,
+        "t1": 10.085
+      },
+      {
+        "idx": 3,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Sam gives the hat one soft tap.",
+        "t0": 10.085,
+        "t1": 13.196
+      },
+      {
+        "idx": 4,
+        "folio": 8,
+        "kind": "sentence",
+        "text": "Now Sam curls up for a happy nap!",
+        "t0": 13.196,
+        "t1": 16.321
+      }
+    ]
+  },
+  "p10": {
+    "audio": "p10.mp3",
+    "folios": [
+      10
+    ],
+    "folio": 10,
+    "strand": "informational",
+    "title": "An Ant by the Bench Map",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 13.536,
+    "sig": "fdd85c4b5f5ccc05",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "A tiny brown ant walks on a flat wood bench.",
+        "t0": 0.1,
+        "t1": 3.246
+      },
+      {
+        "idx": 1,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "It stops by a rolled map.",
+        "t0": 3.246,
+        "t1": 5.178
+      },
+      {
+        "idx": 2,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "A crisp green apple snack sits near the map.",
+        "t0": 5.178,
+        "t1": 8.345
+      },
+      {
+        "idx": 3,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "The ant lifts one sweet apple bit.",
+        "t0": 8.345,
+        "t1": 10.675
+      },
+      {
+        "idx": 4,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "It is strong.",
+        "t0": 10.675,
+        "t1": 11.953
+      },
+      {
+        "idx": 5,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "It carries it home!",
+        "t0": 11.953,
+        "t1": 13.516
+      }
+    ]
+  },
+  "p18": {
+    "audio": "p18.mp3",
+    "folios": [
+      18
+    ],
+    "folio": 18,
+    "strand": "stop_think",
+    "title": "Pam at the Jam Table",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 17.712,
+    "sig": "8c271b5954314232",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Pam stands behind a neat wood table.",
+        "t0": 0.1,
+        "t1": 3.452
+      },
+      {
+        "idx": 1,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Sweet jam jars rest on top.",
+        "t0": 3.452,
+        "t1": 6.804
+      },
+      {
+        "idx": 2,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "A tin pan and a flat mat sit there too.",
+        "t0": 6.804,
+        "t1": 10.597
+      },
+      {
+        "idx": 3,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "A friendly cat walks past the stand.",
+        "t0": 10.597,
+        "t1": 14.148
+      },
+      {
+        "idx": 4,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Pam gives the happy cat a soft pat!",
+        "t0": 14.148,
+        "t1": 17.656
+      }
+    ]
+  },
+  "p24": {
+    "audio": "p24.mp3",
+    "folios": [
+      24
+    ],
+    "folio": 24,
+    "strand": "literature",
+    "title": "Tim and Pip the Pig",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 18.36,
+    "sig": "00aa7a4104ee03ab",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Tim has a spotted tan pig named Pip.",
+        "t0": 0.1,
+        "t1": 3.679
+      },
+      {
+        "idx": 1,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Pip sits in a cool mud pit.",
+        "t0": 3.679,
+        "t1": 6.719
+      },
+      {
+        "idx": 2,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "The pit is near the red barn.",
+        "t0": 6.719,
+        "t1": 9.616
+      },
+      {
+        "idx": 3,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Tim brings ripe figs in a shiny tin dish.",
+        "t0": 9.616,
+        "t1": 13.395
+      },
+      {
+        "idx": 4,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "Pip eats six figs.",
+        "t0": 13.395,
+        "t1": 15.98
+      },
+      {
+        "idx": 5,
+        "folio": 24,
+        "kind": "sentence",
+        "text": "He wags his tail!",
+        "t0": 15.98,
+        "t1": 18.295
+      }
+    ]
+  },
+  "p26": {
+    "audio": "p26.mp3",
+    "folios": [
+      26
+    ],
+    "folio": 26,
+    "strand": "informational",
+    "title": "Silver Fish in the Creek",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 18.336,
+    "sig": "f8f5fc49af8af5ea",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "A green mesh net rests in a clear sunny creek.",
+        "t0": 0.1,
+        "t1": 3.935
+      },
+      {
+        "idx": 1,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Three silver fish swim in the creek.",
+        "t0": 3.935,
+        "t1": 7.287
+      },
+      {
+        "idx": 2,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "They glide past smooth gray stones.",
+        "t0": 7.287,
+        "t1": 10.469
+      },
+      {
+        "idx": 3,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Kim dips the green net in.",
+        "t0": 10.469,
+        "t1": 13.295
+      },
+      {
+        "idx": 4,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "She looks at one fish.",
+        "t0": 13.295,
+        "t1": 15.895
+      },
+      {
+        "idx": 5,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Then she lets it go!",
+        "t0": 15.895,
+        "t1": 18.281
+      }
+    ]
+  },
+  "p34": {
+    "audio": "p34.mp3",
+    "folios": [
+      34
+    ],
+    "folio": 34,
+    "strand": "stop_think",
+    "title": "Meg and the Red Tin Kit",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 18.36,
+    "sig": "044794841b409a9d",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Meg opens a red tin kit on the table.",
+        "t0": 0.1,
+        "t1": 3.722
+      },
+      {
+        "idx": 1,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "She lifts the flat lid up.",
+        "t0": 3.722,
+        "t1": 6.563
+      },
+      {
+        "idx": 2,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "A shiny pin sits under the open lid.",
+        "t0": 6.563,
+        "t1": 10.142
+      },
+      {
+        "idx": 3,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Her gray kitten hops up.",
+        "t0": 10.142,
+        "t1": 12.798
+      },
+      {
+        "idx": 4,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "It taps the tin lid gently.",
+        "t0": 12.798,
+        "t1": 15.781
+      },
+      {
+        "idx": 5,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Meg grins at her pet!",
+        "t0": 15.781,
+        "t1": 18.295
+      }
+    ]
+  },
+  "p40": {
+    "audio": "p40.mp3",
+    "folios": [
+      40
+    ],
+    "folio": 40,
+    "strand": "literature",
+    "title": "Red Fox on a Forest Log",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 17.064,
+    "sig": "e19a22786dc514cc",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Morning sun shines into the quiet oak woods.",
+        "t0": 0.1,
+        "t1": 3.864
+      },
+      {
+        "idx": 1,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "A small red fox rests on a fallen log.",
+        "t0": 3.864,
+        "t1": 7.599
+      },
+      {
+        "idx": 2,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "One brown bug hops across green moss.",
+        "t0": 7.599,
+        "t1": 11.179
+      },
+      {
+        "idx": 3,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "Up top, a blue jay perches high.",
+        "t0": 11.179,
+        "t1": 14.503
+      },
+      {
+        "idx": 4,
+        "folio": 40,
+        "kind": "sentence",
+        "text": "It sings a sweet song!",
+        "t0": 14.503,
+        "t1": 17.003
+      }
+    ]
+  },
+  "p42": {
+    "audio": "p42.mp3",
+    "folios": [
+      42
+    ],
+    "folio": 42,
+    "strand": "informational",
+    "title": "Pea Soup in a Copper Pot",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 14.76,
+    "sig": "de9452edcb3989c8",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Mom pours clear broth into a shiny copper pot.",
+        "t0": 0.1,
+        "t1": 3.53
+      },
+      {
+        "idx": 1,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "She stirs green peas into the pot.",
+        "t0": 3.53,
+        "t1": 6.115
+      },
+      {
+        "idx": 2,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Soon gentle steam rises from the top.",
+        "t0": 6.115,
+        "t1": 8.757
+      },
+      {
+        "idx": 3,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Mom fills each soup cup on the table.",
+        "t0": 8.757,
+        "t1": 11.328
+      },
+      {
+        "idx": 4,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "It cools down fast.",
+        "t0": 11.328,
+        "t1": 13.189
+      },
+      {
+        "idx": 5,
+        "folio": 42,
+        "kind": "sentence",
+        "text": "Now I take a sip!",
+        "t0": 13.189,
+        "t1": 14.738
+      }
+    ]
+  },
+  "p50": {
+    "audio": "p50.mp3",
+    "folios": [
+      50
+    ],
+    "folio": 50,
+    "strand": "stop_think",
+    "title": "Dan and the Big Wood Box",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 18.72,
+    "sig": "f8c6e2fdc2062f9a",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Dan spots an old wood box on the sunny porch.",
+        "t0": 0.1,
+        "t1": 4.105
+      },
+      {
+        "idx": 1,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "He kneels down by the box.",
+        "t0": 4.105,
+        "t1": 6.903
+      },
+      {
+        "idx": 2,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Then he lifts the top.",
+        "t0": 6.903,
+        "t1": 9.46
+      },
+      {
+        "idx": 3,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "A clean mop rests inside.",
+        "t0": 9.46,
+        "t1": 12.472
+      },
+      {
+        "idx": 4,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "A green toy frog sits there too!",
+        "t0": 12.472,
+        "t1": 15.639
+      },
+      {
+        "idx": 5,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Dan sets the frog on a cot.",
+        "t0": 15.639,
+        "t1": 18.651
+      }
+    ]
+  },
+  "p56": {
+    "audio": "p56.mp3",
+    "folios": [
+      56
+    ],
+    "folio": 56,
+    "strand": "literature",
+    "title": "Bud the Pup in the Sun",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 16.08,
+    "sig": "97f35083c76d520c",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Golden Bud is a happy pup.",
+        "t0": 0.1,
+        "t1": 2.969
+      },
+      {
+        "idx": 1,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "In morning sun he jumps right up!",
+        "t0": 2.969,
+        "t1": 6.222
+      },
+      {
+        "idx": 2,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "He runs across the grassy lawn.",
+        "t0": 6.222,
+        "t1": 9.29
+      },
+      {
+        "idx": 3,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "One blue ball rolls out in the sun.",
+        "t0": 9.29,
+        "t1": 12.528
+      },
+      {
+        "idx": 4,
+        "folio": 56,
+        "kind": "sentence",
+        "text": "Bud grabs that ball and has big fun!",
+        "t0": 12.528,
+        "t1": 16.023
+      }
+    ]
+  },
+  "p58": {
+    "audio": "p58.mp3",
+    "folios": [
+      58
+    ],
+    "folio": 58,
+    "strand": "informational",
+    "title": "Two Bugs and the Nut Hut",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 16.56,
+    "sig": "cf87f3838dac60f6",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "First, four shiny nuts drop on damp mud.",
+        "t0": 0.1,
+        "t1": 3.892
+      },
+      {
+        "idx": 1,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Next, two brown bugs roll the nuts.",
+        "t0": 3.892,
+        "t1": 7.415
+      },
+      {
+        "idx": 2,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Last, they make a hut of oak leaves.",
+        "t0": 7.415,
+        "t1": 10.639
+      },
+      {
+        "idx": 3,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "They push all four nuts in.",
+        "t0": 10.639,
+        "t1": 13.423
+      },
+      {
+        "idx": 4,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "The bugs stay snug and safe!",
+        "t0": 13.423,
+        "t1": 16.491
+      }
+    ]
+  },
+  "p66": {
+    "audio": "p66.mp3",
+    "folios": [
+      66
+    ],
+    "folio": 66,
+    "strand": "stop_think",
+    "title": "Two Cubs in a Wood Tub",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 17.4,
+    "sig": "c6f866fc5a95ae1f",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Two fuzzy brown cubs sit in a round wood tub.",
+        "t0": 0.1,
+        "t1": 3.991
+      },
+      {
+        "idx": 1,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "They splash and rub in white suds!",
+        "t0": 3.991,
+        "t1": 7.358
+      },
+      {
+        "idx": 2,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Mama Bear holds one yellow mug.",
+        "t0": 7.358,
+        "t1": 10.597
+      },
+      {
+        "idx": 3,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "She pours rinse water on them.",
+        "t0": 10.597,
+        "t1": 13.58
+      },
+      {
+        "idx": 4,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Then she wraps both cubs in a dry towel.",
+        "t0": 13.58,
+        "t1": 17.33
+      }
+    ]
+  },
+  "p72": {
+    "audio": "p72.mp3",
+    "folios": [
+      72
+    ],
+    "folio": 72,
+    "strand": "literature",
+    "title": "Red Hen in the Warm Coop",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 16.224,
+    "sig": "a80d7b11370fb637",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Red Hen builds a snug bed inside the wood coop.",
+        "t0": 0.1,
+        "t1": 3.977
+      },
+      {
+        "idx": 1,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Brown Duck helps her pal.",
+        "t0": 3.977,
+        "t1": 6.662
+      },
+      {
+        "idx": 2,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "He brings clean golden straw.",
+        "t0": 6.662,
+        "t1": 9.446
+      },
+      {
+        "idx": 3,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "Red Hen tucks straw round one smooth egg.",
+        "t0": 9.446,
+        "t1": 13.068
+      },
+      {
+        "idx": 4,
+        "folio": 72,
+        "kind": "sentence",
+        "text": "She clucks to thank her kind pal!",
+        "t0": 13.068,
+        "t1": 16.151
+      }
+    ]
+  },
+  "p74": {
+    "audio": "p74.mp3",
+    "folios": [
+      74
+    ],
+    "folio": 74,
+    "strand": "informational",
+    "title": "A Kind Vet Helps Pets",
+    "voice": "en-US-AndrewNeural",
+    "rate": "-12%",
+    "duration": 14.952,
+    "sig": "9c499f947f1f2543",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "A kind vet works at the pet clinic.",
+        "t0": 0.1,
+        "t1": 2.451
+      },
+      {
+        "idx": 1,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "She wears a clean teal smock.",
+        "t0": 2.451,
+        "t1": 4.652
+      },
+      {
+        "idx": 2,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Today a brown pup sits on her mat.",
+        "t0": 4.652,
+        "t1": 7.238
+      },
+      {
+        "idx": 3,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "First, the vet checks his heart.",
+        "t0": 7.238,
+        "t1": 9.738
+      },
+      {
+        "idx": 4,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Next, she checks his four paws.",
+        "t0": 9.738,
+        "t1": 12.294
+      },
+      {
+        "idx": 5,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "She pats him, and he wags with joy!",
+        "t0": 12.294,
+        "t1": 14.951
+      }
+    ]
+  },
+  "p82": {
+    "audio": "p82.mp3",
+    "folios": [
+      82
+    ],
+    "folio": 82,
+    "strand": "stop_think",
+    "title": "Meg and the Red Toy Jet",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 17.832,
+    "sig": "b16c0ddb9deccc46",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Meg sets her red wood jet near a wall peg.",
+        "t0": 0.1,
+        "t1": 3.835
+      },
+      {
+        "idx": 1,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "The peg is by her bed.",
+        "t0": 3.835,
+        "t1": 6.349
+      },
+      {
+        "idx": 2,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "A breeze tips the toy jet down!",
+        "t0": 6.349,
+        "t1": 9.489
+      },
+      {
+        "idx": 3,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "It lands softly on a woven rug.",
+        "t0": 9.489,
+        "t1": 12.813
+      },
+      {
+        "idx": 4,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Meg picks up her red jet.",
+        "t0": 12.813,
+        "t1": 15.767
+      },
+      {
+        "idx": 5,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "She grins!",
+        "t0": 15.767,
+        "t1": 17.77
+      }
+    ]
+  },
+  "p88": {
+    "audio": "p88.mp3",
+    "folios": [
+      88
+    ],
+    "folio": 88,
+    "strand": "literature",
+    "title": "Max and the Hilltop Bell",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 18.672,
+    "sig": "0dd2fb219517e74f",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Max climbs a steep green hill.",
+        "t0": 0.1,
+        "t1": 3.253
+      },
+      {
+        "idx": 1,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "His little duck walks with him.",
+        "t0": 3.253,
+        "t1": 6.009
+      },
+      {
+        "idx": 2,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "An old shiny bell hangs on a wood post.",
+        "t0": 6.009,
+        "t1": 9.844
+      },
+      {
+        "idx": 3,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Max tugs the thick rope once.",
+        "t0": 9.844,
+        "t1": 13.026
+      },
+      {
+        "idx": 4,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "Ding, dong!",
+        "t0": 13.026,
+        "t1": 15.256
+      },
+      {
+        "idx": 5,
+        "folio": 88,
+        "kind": "sentence",
+        "text": "It calls the whole town for snack time!",
+        "t0": 15.256,
+        "t1": 18.608
+      }
+    ]
+  },
+  "p90": {
+    "audio": "p90.mp3",
+    "folios": [
+      90
+    ],
+    "folio": 90,
+    "strand": "informational",
+    "title": "Across the Calm Pond",
+    "voice": "en-US-GuyNeural",
+    "rate": "-12%",
+    "duration": 18.312,
+    "sig": "d6e845b7e135fbd1",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "One green turtle sits on the north stone.",
+        "t0": 0.1,
+        "t1": 3.622
+      },
+      {
+        "idx": 1,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Soft moss grows beside it.",
+        "t0": 3.622,
+        "t1": 6.534
+      },
+      {
+        "idx": 2,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Tall green reeds fill the west edge.",
+        "t0": 6.534,
+        "t1": 9.716
+      },
+      {
+        "idx": 3,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Will two gold bugs cross to the east bank?",
+        "t0": 9.716,
+        "t1": 13.281
+      },
+      {
+        "idx": 4,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Yes!",
+        "t0": 13.281,
+        "t1": 14.972
+      },
+      {
+        "idx": 5,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "They buzz fast across the still water.",
+        "t0": 14.972,
+        "t1": 18.253
+      }
+    ]
+  },
+  "p98": {
+    "audio": "p98.mp3",
+    "folios": [
+      98
+    ],
+    "folio": 98,
+    "strand": "stop_think",
+    "title": "Ann and the Red Wool Sock",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 16.608,
+    "sig": "1117e8d7afcc5aa3",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Ann misses one striped red wool sock.",
+        "t0": 0.1,
+        "t1": 3.651
+      },
+      {
+        "idx": 1,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Is it by her wood doll?",
+        "t0": 3.651,
+        "t1": 5.952
+      },
+      {
+        "idx": 2,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Is it by the clear glass dish?",
+        "t0": 5.952,
+        "t1": 8.835
+      },
+      {
+        "idx": 3,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "No!",
+        "t0": 8.835,
+        "t1": 10.44
+      },
+      {
+        "idx": 4,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Her pup Bud trots right in holding it.",
+        "t0": 10.44,
+        "t1": 13.906
+      },
+      {
+        "idx": 5,
+        "folio": 98,
+        "kind": "sentence",
+        "text": "Ann laughs and hugs Bud!",
+        "t0": 13.906,
+        "t1": 16.534
+      }
+    ]
+  },
+  "p102": {
+    "audio": "p102.mp3",
+    "folios": [
+      102
+    ],
+    "folio": 102,
+    "strand": "checkpoint",
+    "title": "Dan's Sunny Picnic Box",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 16.632,
+    "sig": "87ad25466ad86e1f",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Dan packs a tan wood box for lunch outdoors.",
+        "t0": 0.1,
+        "t1": 3.963
+      },
+      {
+        "idx": 1,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "He puts in a ripe fig. He adds an apple and an egg.",
+        "t0": 3.963,
+        "t1": 9.332
+      },
+      {
+        "idx": 2,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "His spotted dog Dot sits beside an oak log.",
+        "t0": 9.332,
+        "t1": 13.224
+      },
+      {
+        "idx": 3,
+        "folio": 102,
+        "kind": "sentence",
+        "text": "Dan shares one apple slice with Dot!",
+        "t0": 13.224,
+        "t1": 16.577
+      }
+    ]
+  },
+  "p106": {
+    "audio": "p106.mp3",
+    "folios": [
+      106
+    ],
+    "folio": 106,
+    "strand": "checkpoint",
+    "title": "Ten Ducks by the Red Wheel",
+    "voice": "en-US-AriaNeural",
+    "rate": "-12%",
+    "duration": 18.432,
+    "sig": "403ef53ed8002fa1",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Ten little ducks swim past a red wood waterwheel.",
+        "t0": 0.1,
+        "t1": 4.162
+      },
+      {
+        "idx": 1,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Tall green reeds grow near the bank.",
+        "t0": 4.162,
+        "t1": 7.429
+      },
+      {
+        "idx": 2,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "One tiny beetle buzzes up top.",
+        "t0": 7.429,
+        "t1": 10.696
+      },
+      {
+        "idx": 3,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "Will the ducks chase that bug?",
+        "t0": 10.696,
+        "t1": 13.409
+      },
+      {
+        "idx": 4,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "No!",
+        "t0": 13.409,
+        "t1": 15.014
+      },
+      {
+        "idx": 5,
+        "folio": 106,
+        "kind": "sentence",
+        "text": "They dip their bills in water and quack.",
+        "t0": 15.014,
+        "t1": 18.366
+      }
+    ]
+  },
+  "p110": {
+    "audio": "p110.mp3",
+    "folios": [
+      110
+    ],
+    "folio": 110,
+    "strand": "grand_review",
+    "title": "Max Waters the Garden Pot",
+    "voice": "en-US-JennyNeural",
+    "rate": "-12%",
+    "duration": 18.312,
+    "sig": "5b2aa2c66d67eea1",
+    "source_mode": "edge_tts_sentence_boundary",
+    "sentences": [
+      {
+        "idx": 0,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Max walks on a stone garden path.",
+        "t0": 0.1,
+        "t1": 3.295
+      },
+      {
+        "idx": 1,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "He holds a blue watering can.",
+        "t0": 3.295,
+        "t1": 6.108
+      },
+      {
+        "idx": 2,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "One green plant sits inside a clay pot.",
+        "t0": 6.108,
+        "t1": 9.716
+      },
+      {
+        "idx": 3,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Max tips the spout down.",
+        "t0": 9.716,
+        "t1": 12.443
+      },
+      {
+        "idx": 4,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Fresh water soaks the roots.",
+        "t0": 12.443,
+        "t1": 15.313
+      },
+      {
+        "idx": 5,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "A bird chirps on a wood birdhouse!",
+        "t0": 15.313,
+        "t1": 18.253
+      }
+    ]
+  }
+}

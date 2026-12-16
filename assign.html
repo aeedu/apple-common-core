@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>APPLE English Common Core — Digital Workbook Assignment</title>
+  <style>
+    
+    @font-face { font-family: 'Andika'; src: url('./assets/fonts/Andika-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Andika'; src: url('./assets/fonts/Andika-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Andika'; src: url('./assets/fonts/Andika-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'SourceSans3'; src: url('./assets/fonts/SourceSans3-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSans3'; src: url('./assets/fonts/SourceSans3-Semibold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSans3'; src: url('./assets/fonts/SourceSans3-Bold.ttf') format('truetype'); font-weight: 700 800; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSerif4'; src: url('./assets/fonts/SourceSerif4-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSerif4'; src: url('./assets/fonts/SourceSerif4-Semibold.ttf') format('truetype'); font-weight: 600 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'SourceSerif4'; src: url('./assets/fonts/SourceSerif4-It.ttf') format('truetype'); font-weight: 400 700; font-style: italic; font-display: swap; }
+    
+    :root {
+      --col: #0D9488;
+      --tint: #ECF8F7;
+      --col-dark: #0A5852;
+      --ink: #0F172A;
+      --body-font: 'SourceSans3', 'Segoe UI', system-ui, sans-serif;
+      --passage-font: 'SourceSerif4', Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--body-font); background: #F1F5F9; color: var(--ink); font-size: 16px; line-height: 1.55; }
+    body.is-k2 { --body-font: 'Andika', 'SourceSans3', sans-serif; --passage-font: 'Andika', 'SourceSans3', sans-serif; font-size: 17px; }
+    .assign-bar { background: #FFFFFF; border-bottom: 3px solid var(--col); padding: 10px 18px; position: sticky; top: 0; z-index: 40; box-shadow: 0 3px 12px rgba(15,23,42,0.08); display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .brand-mini { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); margin-right: 6px; }
+    .brand-mini img { height: 30px; width: auto; display: block; }
+    .brand-mini-txt { font-family: 'SourceSerif4', Georgia, serif; font-weight: 700; font-size: 17px; }
+    .brand-mini-txt span { color: var(--col); }
+    .stu-input { padding: 7px 11px; border: 1.5px solid #94A3B8; border-radius: 8px; font-family: var(--body-font); font-size: 14px; font-weight: 600; min-width: 155px; }
+    .stu-input:focus { outline: none; border-color: var(--col); box-shadow: 0 0 0 3px var(--tint); }
+    .stu-input.missing { border-color: #DC2626; box-shadow: 0 0 0 3px #FEE2E2; }
+    .prog-pill { background: var(--tint); border: 1.5px solid var(--col); color: var(--col-dark); font-family: 'SourceSans3', sans-serif; font-weight: 800; font-size: 13.5px; padding: 6px 13px; border-radius: 999px; white-space: nowrap; }
+    .btn { border: 1.5px solid var(--col); background: #FFFFFF; color: var(--ink); padding: 7px 14px; border-radius: 999px; font-family: 'SourceSans3', sans-serif; font-weight: 700; font-size: 13.5px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; }
+    .btn:hover { background: var(--col); color: #FFFFFF; }
+    .btn-finish { background: #059669; border-color: #059669; color: #FFFFFF; font-size: 14px; padding: 8px 16px; box-shadow: 0 3px 10px rgba(5,150,105,0.25); }
+    .btn-finish:hover { background: #047857; border-color: #047857; color: #FFFFFF; }
+    .wrap { max-width: 960px; margin: 20px auto 64px; padding: 0 16px; }
+    .assign-banner { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-left: 7px solid var(--col); border-radius: 13px; padding: 16px 20px; margin-bottom: 18px; box-shadow: 0 3px 10px rgba(15,23,42,0.04); }
+    .wb-page { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px; overflow: hidden; margin-bottom: 24px; box-shadow: 0 4px 16px rgba(15,23,42,0.05); }
+    .wb-page-hdr { background: var(--col); color: #FFFFFF; padding: 10px 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-family: 'SourceSans3', sans-serif; }
+    .wb-folio-badge { background: #FFFFFF; color: var(--col-dark); font-weight: 800; font-size: 13px; padding: 3px 11px; border-radius: 999px; }
+    .wb-page-body { padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; }
+    .skill-pill { align-self: flex-start; background: var(--col); color: #FFFFFF; font-family: 'SourceSans3', sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 12px; border-radius: 6px; }
+    .part-bar { display: flex; align-items: baseline; gap: 10px; border-bottom: 2px solid var(--tint); padding-bottom: 6px; margin-top: 4px; }
+    .part-badge { background: var(--col-dark); color: #FFFFFF; font-family: 'SourceSans3', sans-serif; font-size: 12.5px; font-weight: 800; padding: 2px 10px; border-radius: 5px; white-space: nowrap; }
+    .rule-box { border: 1.5px solid var(--col); border-radius: 10px; overflow: hidden; background: #FFFFFF; }
+    .rule-head { background: var(--col); color: #FFFFFF; font-family: 'SourceSans3', sans-serif; font-weight: 700; font-size: 14px; padding: 8px 14px; display: flex; justify-content: space-between; }
+    .rule-intro { background: var(--tint); padding: 9px 14px; font-size: 14.5px; border-bottom: 1px solid #CBD5E1; }
+    .rule-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+    .rule-table th { background: #F8FAFC; text-align: left; padding: 8px 12px; border-bottom: 1.5px solid #CBD5E1; font-family: 'SourceSans3', sans-serif; font-size: 12.5px; text-transform: uppercase; color: var(--col-dark); }
+    .rule-table td { padding: 8px 12px; border-bottom: 1px solid #E2E8F0; vertical-align: top; }
+    .worked-box { background: #1E293B; color: #F8FAFC; border: 2px solid var(--col); border-radius: 10px; padding: 12px 16px; font-size: 14.5px; }
+    .art-box { background: var(--tint); border: 1px solid #CBD5E1; border-radius: 10px; padding: 10px; text-align: center; }
+    .art-box img { max-height: 280px; max-width: 100%; width: auto; object-fit: contain; border-radius: 7px; background: #FFFFFF; display: block; margin: 0 auto; }
+    .kw-card { background: var(--tint); border: 1px solid var(--col); border-radius: 10px; padding: 11px 15px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 7px 14px; font-size: 14.5px; }
+    .passage-box { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-left: 5px solid var(--col); border-radius: 10px; padding: 16px 20px; font-family: var(--passage-font); font-size: 17.5px; line-height: 1.8; }
+    .mcq-block { border: 1px solid #E2E8F0; border-radius: 10px; padding: 13px 15px; background: #FAFBFD; }
+    .mcq-opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 9px; }
+    body.is-k1 .mcq-opts { grid-template-columns: 1fr; }
+    @media (max-width: 640px) { .mcq-opts { grid-template-columns: 1fr; } }
+    .mcq-opt { border: 1.5px solid #CBD5E1; background: #FFFFFF; border-radius: 9px; padding: 10px 12px; cursor: pointer; display: flex; align-items: flex-start; gap: 9px; text-align: left; font-family: var(--body-font); font-size: 15px; line-height: 1.4; transition: all 0.12s ease; }
+    .mcq-opt:hover { border-color: var(--col); }
+    .mcq-opt.selected { background: var(--tint); border: 2px solid var(--col); font-weight: 700; box-shadow: 0 2px 6px rgba(15,23,42,0.06); }
+    .mcq-let { width: 25px; height: 25px; border-radius: 999px; border: 1.5px solid var(--col); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; color: var(--col-dark); flex-shrink: 0; background: #FFFFFF; }
+    .mcq-opt.selected .mcq-let { background: var(--col); color: #FFFFFF; }
+    .choice-group { display: inline-flex; flex-wrap: wrap; gap: 6px; vertical-align: middle; margin: 2px 4px; }
+    .choice-pill { border: 1.5px solid #94A3B8; background: #FFFFFF; color: #0F172A; padding: 4px 12px; border-radius: 999px; font-family: var(--body-font); font-size: 14.5px; font-weight: 600; cursor: pointer; }
+    .choice-pill.selected { background: var(--col); border-color: var(--col); color: #FFFFFF; font-weight: 700; }
+    .wb-input { border: none; border-bottom: 2px solid var(--col); background: var(--tint); padding: 5px 10px; border-radius: 6px 6px 0 0; font-family: var(--body-font); font-size: 16px; color: #0F172A; min-width: 140px; }
+    .wb-input:focus { outline: none; background: #FFFFFF; box-shadow: 0 2px 0 var(--col-dark); }
+    .stave-input { width: 100%; padding: 8px 12px; border: 1.5px solid var(--col); border-radius: 8px; font-family: 'Andika', 'SourceSans3', sans-serif; font-size: 18px; background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 48%, #CBD5E1 49%, #FFFFFF 51%, #FFFFFF 100%); }
+    .wb-textarea { width: 100%; min-height: 74px; padding: 10px 13px; border: 1.5px solid #94A3B8; border-left: 4px solid var(--col); border-radius: 8px; font-family: var(--body-font); font-size: 16px; line-height: 1.65; color: #0F172A; resize: vertical; background: #FFFFFF; }
+    .wb-textarea:focus { outline: none; border-color: var(--col); box-shadow: 0 0 0 3px var(--tint); }
+    .org-card { background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 11px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .org-row { background: #FFFFFF; border: 1px solid #CBD5E1; border-left: 4px solid var(--col); border-radius: 9px; padding: 11px 14px; }
+    .ex-badge { display: inline-block; background: var(--col); color: #FFFFFF; font-family: 'SourceSans3', sans-serif; font-size: 11.5px; font-weight: 800; padding: 2px 8px; border-radius: 5px; margin-right: 7px; text-transform: uppercase; }
+    .wb-bank { background: var(--tint); border: 1px solid var(--col); border-radius: 9px; padding: 9px 14px; font-weight: 700; font-size: 14.5px; }
+    .check-pill { display: inline-flex; align-items: center; gap: 7px; background: #FFFFFF; border: 1.5px solid var(--col); padding: 6px 12px; border-radius: 8px; cursor: pointer; font-weight: 700; font-size: 14px; user-select: none; }
+    .check-pill input { width: 17px; height: 17px; accent-color: var(--col); }
+    .sketch-wrap { border: 1.5px dashed var(--col); border-radius: 10px; padding: 10px; background: #FFFFFF; margin-top: 4px; }
+    .sketch-canvas { width: 100%; height: 200px; background: #FAFBFD; border: 1px solid #CBD5E1; border-radius: 7px; touch-action: none; cursor: crosshair; display: block; }
+    .print-mirror { display: none; white-space: pre-wrap; word-break: break-word; border: 1.5px solid #64748B; border-left: 4px solid var(--col); border-radius: 7px; padding: 9px 12px; background: #FFFFFF; min-height: 36px; font-size: 14.5px; line-height: 1.55; }
+    .print-inline-mirror { display: none; font-weight: 700; text-decoration: underline; padding: 0 6px; color: #0F172A; }
+    .print-grading-sheet { display: none; }
+    .gate-overlay { position: fixed; inset: 0; background: rgba(15,23,42,0.72); display: flex; align-items: center; justify-content: center; z-index: 100; padding: 18px; }
+    .modal-box { background: #FFFFFF; border-top: 6px solid var(--col); border-radius: 16px; max-width: 500px; width: 100%; padding: 26px 24px; box-shadow: 0 18px 44px rgba(15,23,42,0.30); }
+
+    @media print {
+      @page { size: A4 portrait; margin: 11mm; }
+      body { background: #FFFFFF !important; font-size: 11.5pt !important; }
+      .no-print, .assign-bar, .gate-overlay, .sketch-controls { display: none !important; }
+      .wrap { max-width: 100% !important; margin: 0 !important; padding: 0 !important; }
+      .print-grading-sheet { display: block !important; border: 2px solid #0F172A; border-top: 6px solid var(--col); border-radius: 10px; padding: 12px 16px; margin-bottom: 14px; page-break-inside: avoid; }
+      .wb-page { box-shadow: none !important; border: 1.5px solid #94A3B8 !important; margin-bottom: 16px !important; break-inside: auto; }
+      .wb-textarea { display: none !important; }
+      .wb-input, .stave-input { display: none !important; }
+      .print-mirror { display: block !important; }
+      .print-inline-mirror { display: inline-block !important; }
+      .mcq-opt.selected { background: #E2E8F0 !important; border: 2px solid #0F172A !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .choice-pill.selected { background: #0F172A !important; color: #FFFFFF !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .sketch-wrap.empty-sketch { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <audio id="assignAudio" preload="none"></audio>
+
+  <!-- Student Class Access Code Gate -->
+  <div id="studentGate" class="gate-overlay no-print">
+    <div class="modal-box" style="text-align:center;max-width:430px;">
+      <img src="./apple_logo_ringless_trimmed.png" draggable="false" alt="APPLE" style="height:42px;margin:0 auto 10px;display:block;"/>
+      <h2 style="margin:0 0 6px;font-family:'SourceSerif4',Georgia,serif;font-size:23px;">APPLE Student Class Access</h2>
+      <p style="color:#475569;font-size:14.5px;margin:0 0 15px;line-height:1.45;">Enter your APPLE English Academy Class Code once to open your Google Classroom digital workbook.</p>
+      <input type="text" id="stuCodeInp" class="stu-input" style="width:100%;text-align:center;font-size:17px;letter-spacing:0.06em;" placeholder="Enter Class Code..." onkeydown="if(event.key==='Enter')unlockStudent()"/>
+      <div id="stuGateErr" style="color:#DC2626;font-size:13.5px;font-weight:700;margin-top:8px;min-height:18px;"></div>
+      <div style="display:flex;justify-content:center;gap:10px;margin-top:10px;">
+        <button class="btn btn-finish" onclick="unlockStudent()">Open My Assignment</button>
+        <a class="btn" href="./index.html">Audio/Video Hub</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2-Step Google Classroom Turn-In Modal -->
+  <div id="turnInModal" class="gate-overlay no-print" style="display:none;">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <span style="font-size:12px;font-weight:800;color:#059669;text-transform:uppercase;letter-spacing:0.06em;">Ready for Google Classroom Turn-In</span>
+        <button class="btn" style="padding:3px 10px;font-size:12px;" onclick="closeTurnInModal()">Close</button>
+      </div>
+      <h2 style="margin:0 0 8px;font-family:'SourceSerif4',Georgia,serif;font-size:22px;">Turn In Your Completed Work in 2 Easy Steps</h2>
+      <div id="modalSummary" style="background:var(--tint);border:1px solid var(--col);border-radius:9px;padding:10px 13px;font-size:14px;font-weight:700;margin-bottom:14px;"></div>
+
+      <div style="background:#F8FAFC;border:1px solid #CBD5E1;border-radius:10px;padding:12px 14px;margin-bottom:10px;">
+        <div style="font-weight:800;color:#0F172A;margin-bottom:4px;">Step 1 &middot; Save Your Grading Sheet PDF</div>
+        <div style="font-size:14px;color:#334155;">Click <strong>Save PDF Now</strong> below. In the print window, set Destination to <strong>Save as PDF</strong> and save <code id="suggestedPdfName" style="background:#E2E8F0;padding:2px 6px;border-radius:4px;"></code>.</div>
+      </div>
+
+      <div style="background:#F8FAFC;border:1px solid #CBD5E1;border-radius:10px;padding:12px 14px;margin-bottom:16px;">
+        <div style="font-weight:800;color:#0F172A;margin-bottom:4px;">Step 2 &middot; Attach &amp; Turn In on Google Classroom</div>
+        <div style="font-size:14px;color:#334155;">Return to your Google Classroom assignment tab, click <strong>+ Add or create &rarr; File</strong>, select your saved PDF, and click <strong>Turn in</strong>!</div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;">
+        <button class="btn" onclick="exportWorkJson()">Download Backup (.applework.json)</button>
+        <button class="btn btn-finish" onclick="triggerPrintNow()">Step 1: Save PDF Now &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Student Topbar -->
+  <div class="assign-bar no-print">
+    <a class="brand-mini" id="backBookLink" href="./index.html">
+      <img src="./apple_logo_ringless_trimmed.png" draggable="false" alt="APPLE"/>
+      <div class="brand-mini-txt">APPLE <span>Common Core</span></div>
+    </a>
+    <input type="text" id="studentNameInp" class="stu-input" placeholder="Student Full Name *" oninput="saveMetaAndRefresh()"/>
+    <input type="text" id="classNameInp" class="stu-input" style="min-width:125px;" placeholder="Class (e.g. MWF 4:00)" oninput="saveMetaAndRefresh()"/>
+    <div class="prog-pill" id="progressPill">Answered: 0 / 0 items</div>
+    <div style="margin-left:auto;display:flex;flex-wrap:wrap;gap:7px;align-items:center;">
+      <button class="btn" onclick="exportWorkJson()" title="Download raw backup file">Save .applework.json</button>
+      <label class="btn" style="cursor:pointer;" title="Reload a saved .applework.json file">
+        Load .applework.json
+        <input type="file" accept=".json" style="display:none;" onchange="importWorkJson(event)"/>
+      </label>
+      <button class="btn btn-finish" onclick="openTurnInFlow()">Finish &amp; Save Turn-In PDF</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <!-- Dedicated @media print Grading Header -->
+    <div class="print-grading-sheet" id="printGradingHeader">
+      <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px solid #CBD5E1;padding-bottom:8px;margin-bottom:8px;">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <img src="./apple_logo_ringless_trimmed.png" alt="APPLE" style="height:30px;width:auto;"/>
+          <div>
+            <div style="font-family:'SourceSerif4',Georgia,serif;font-size:16pt;font-weight:700;">APPLE English Common Core &middot; Google Classroom Submission</div>
+            <div id="printSubTitle" style="font-size:10pt;font-weight:700;color:#475569;"></div>
+          </div>
+        </div>
+        <div style="border:1.5px solid #0F172A;border-radius:8px;padding:6px 14px;text-align:center;">
+          <div style="font-size:9pt;font-weight:800;text-transform:uppercase;color:#475569;">Teacher Score</div>
+          <div style="font-size:14pt;font-weight:800;">______ / ______</div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:10px;font-size:10.5pt;">
+        <div><strong>Student:</strong> <span id="pStuName"></span></div>
+        <div><strong>Class:</strong> <span id="pClsName"></span></div>
+        <div><strong>Items Completed:</strong> <span id="pProgress"></span></div>
+        <div><strong>Submitted:</strong> <span id="pTimestamp"></span></div>
+      </div>
+    </div>
+
+    <div class="assign-banner no-print" id="assignBanner">Loading digital assignment...</div>
+    <div id="pagesContainer"></div>
+  </div>
+
+  <script>
+    
+function sha256Hex(ascii) {
+  function rightRotate(value, amount) { return (value >>> amount) | (value << (32 - amount)); }
+  var mathPow = Math.pow, maxWord = mathPow(2, 32), lengthProperty = 'length', i, j, result = '';
+  var words = [], asciiBitLength = ascii[lengthProperty] * 8;
+  var hash = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  var k = [
+    0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+    0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+    0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+    0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+    0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+    0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+    0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+    0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+  ];
+  ascii += '\x80';
+  while (ascii[lengthProperty] % 64 - 56) ascii += '\x00';
+  for (i = 0; i < ascii[lengthProperty]; i++) {
+    j = ascii.charCodeAt(i);
+    words[i >> 2] |= j << ((3 - i) % 4) * 8;
+  }
+  words[words[lengthProperty]] = ((asciiBitLength / maxWord) | 0);
+  words[words[lengthProperty]] = (asciiBitLength);
+  for (j = 0; j < words[lengthProperty];) {
+    var w = words.slice(j, j += 16), oldHash = hash.slice(0);
+    for (i = 0; i < 64; i++) {
+      var w15 = w[i - 15], w2 = w[i - 2];
+      var a = hash[0], e = hash[4];
+      var temp1 = hash[7]
+        + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25))
+        + ((e & hash[5]) ^ ((~e) & hash[6]))
+        + k[i]
+        + (w[i] = (i < 16) ? w[i] : (
+            w[i - 16]
+            + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3))
+            + w[i - 7]
+            + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))
+          ) | 0);
+      var temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22))
+        + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [(temp1 + temp2) | 0].concat(hash);
+      hash[4] = (hash[4] + temp1) | 0;
+      hash.pop();
+    }
+    for (i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+  }
+  for (i = 0; i < 8; i++) {
+    for (j = 3; j + 1; j--) {
+      var b = (hash[i] >> (j * 8)) & 255;
+      result += ((b < 16) ? 0 : '') + b.toString(16);
+    }
+  }
+  return result;
+}
+
+    const STUDENT_HASH = "144607c782653f04c22b5c4e472fe1fa5ecc4d385e940ec20694ba545196b70e";
+    const TEACHER_HASH = "56282cfbede2abd6ae936553a15bb22025fa115c4be022f7f8b126469a232237";
+    let BOOK_DATA = null;
+    let ASSIGN_KEY = "default";
+    let STATE = { studentName: "", className: "", answers: {}, checks: {}, sketches: {} };
+    let ITEM_IDS = [];
+    const aud = document.getElementById('assignAudio');
+
+    function escH(s) { const d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }
+
+    // Safe inline HTML formatter allowing only <b>, <i>, <em>, <u>, <br/>
+    function fmtSafeHtml(raw) {
+      let s = escH(raw || '');
+      s = s.replace(/&lt;b&gt;(.*?)&lt;\/b&gt;/gi, '<strong>$1</strong>');
+      s = s.replace(/&lt;i&gt;(.*?)&lt;\/i&gt;/gi, '<em>$1</em>');
+      s = s.replace(/&lt;em&gt;(.*?)&lt;\/em&gt;/gi, '<em>$1</em>');
+      s = s.replace(/&lt;u&gt;(.*?)&lt;\/u&gt;/gi, '<u>$1</u>');
+      s = s.replace(/&amp;bull;/g, '&bull;').replace(/&amp;rarr;/g, '&rarr;').replace(/&amp;mdash;/g, '&mdash;');
+      return s;
+    }
+
+    function checkStudentGate() {
+      try {
+        const tok = localStorage.getItem('apple_cc_student_gate_v1');
+        const tTok = localStorage.getItem('apple_cc_teacher_gate_v1');
+        if (tok === STUDENT_HASH || tTok === TEACHER_HASH) {
+          document.getElementById('studentGate').style.display = 'none';
+        }
+      } catch(e) {}
+    }
+
+    function unlockStudent() {
+      const v = (document.getElementById('stuCodeInp').value || '').trim().toUpperCase();
+      const h = sha256Hex(v);
+      if (h === STUDENT_HASH || h === TEACHER_HASH) {
+        try { localStorage.setItem('apple_cc_student_gate_v1', STUDENT_HASH); } catch(e) {}
+        document.getElementById('studentGate').style.display = 'none';
+      } else {
+        document.getElementById('stuGateErr').textContent = 'Incorrect Class Access Code. Check your Google Classroom stream for the APPLE Class Code.';
+      }
+    }
+
+    function parseTargetRange(bookData) {
+      const params = new URLSearchParams(window.location.search);
+      const total = bookData.total_pages || 120;
+      const rawPages = (params.get('pages') || '').trim();
+      const rawUnit = parseInt(params.get('unit') || '0', 10);
+      let start = 4, end = 19;
+      if (rawPages) {
+        const m = rawPages.match(/^(\d+)(?:\s*[-–]\s*(\d+))?$/);
+        if (m) {
+          start = parseInt(m[1], 10);
+          end = m[2] ? parseInt(m[2], 10) : start;
+        }
+      } else if (rawUnit >= 1 && rawUnit <= 6) {
+        start = 4 + (rawUnit - 1) * 16;
+        end = start + 15;
+      } else if (rawUnit === 7) {
+        start = 100; end = total;
+      }
+      start = Math.max(4, Math.min(total, start));
+      end = Math.max(start, Math.min(total, end));
+      return {
+        start,
+        end,
+        customTitle: (params.get('title') || '').trim(),
+        customNote: (params.get('note') || '').trim()
+      };
+    }
+
+    function loadSavedState() {
+      try {
+        const globalName = localStorage.getItem('apple_cc_stu_name') || '';
+        const globalCls = localStorage.getItem('apple_cc_stu_cls') || '';
+        const raw = localStorage.getItem(ASSIGN_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          STATE = Object.assign({ studentName: globalName, className: globalCls, answers: {}, checks: {}, sketches: {} }, parsed);
+        } else {
+          STATE.studentName = globalName;
+          STATE.className = globalCls;
+        }
+      } catch(e) {}
+      document.getElementById('studentNameInp').value = STATE.studentName || '';
+      document.getElementById('classNameInp').value = STATE.className || '';
+    }
+
+    function persistState() {
+      try {
+        localStorage.setItem(ASSIGN_KEY, JSON.stringify(STATE));
+        if (STATE.studentName) localStorage.setItem('apple_cc_stu_name', STATE.studentName);
+        if (STATE.className) localStorage.setItem('apple_cc_stu_cls', STATE.className);
+      } catch(e) {}
+    }
+
+    function saveMetaAndRefresh() {
+      const nEl = document.getElementById('studentNameInp');
+      STATE.studentName = nEl.value;
+      STATE.className = document.getElementById('classNameInp').value;
+      if (STATE.studentName.trim()) nEl.classList.remove('missing');
+      persistState();
+      refreshPrintHeader();
+    }
+
+    function regItem(id) {
+      if (!ITEM_IDS.includes(id)) ITEM_IDS.push(id);
+      return id;
+    }
+
+    function setAnswer(id, val, rerenderChoiceGroupId) {
+      STATE.answers[id] = val;
+      persistState();
+      if (rerenderChoiceGroupId) {
+        const grp = document.getElementById(rerenderChoiceGroupId);
+        if (grp) {
+          grp.querySelectorAll('[data-optval]').forEach(btn => {
+            btn.classList.toggle('selected', btn.getAttribute('data-optval') === String(val));
+          });
+        }
+      }
+      const mir = document.getElementById('mir_' + id);
+      if (mir) mir.textContent = val || ' ';
+      const wc = document.getElementById('wc_' + id);
+      if (wc) {
+        const words = String(val || '').trim().split(/\s+/).filter(Boolean).length;
+        wc.textContent = `Words written: ${words}`;
+      }
+      updateProgress();
+    }
+
+    function toggleSelfCheck(cid, checked) {
+      STATE.checks[cid] = !!checked;
+      persistState();
+    }
+
+    function updateProgress() {
+      let done = 0;
+      ITEM_IDS.forEach(id => {
+        const v = STATE.answers[id];
+        if (v !== undefined && v !== null && String(v).trim() !== '') done++;
+      });
+      const txt = `Answered: ${done} / ${ITEM_IDS.length} items`;
+      document.getElementById('progressPill').textContent = txt;
+      refreshPrintHeader(done, ITEM_IDS.length);
+    }
+
+    function refreshPrintHeader(doneCount, totalCount) {
+      if (!BOOK_DATA) return;
+      const rg = window._ASSIGN_RANGE || { start: 4, end: 19 };
+      const sName = (STATE.studentName || '').trim() || '(Name Not Entered)';
+      const cName = (STATE.className || '').trim() || '—';
+      document.getElementById('pStuName').textContent = sName;
+      document.getElementById('pClsName').textContent = cName;
+      document.getElementById('pProgress').textContent = `${doneCount != null ? doneCount : 0} / ${totalCount != null ? totalCount : ITEM_IDS.length}`;
+      document.getElementById('pTimestamp').textContent = new Date().toLocaleString();
+      document.getElementById('printSubTitle').textContent = `Book ${BOOK_DATA.code} (${BOOK_DATA.short_title}) · Assigned Pages pp. ${rg.start}–${rg.end}`;
+    }
+
+    function renderTextInput(id, placeholder, extraClass, starterText) {
+      regItem(id);
+      const cur = STATE.answers[id] !== undefined ? STATE.answers[id] : (starterText || '');
+      if (starterText && STATE.answers[id] === undefined) {
+        // Do not count pre-filled starter alone as answered until modified
+      }
+      return `<input type="text" class="${extraClass || 'wb-input'}" value="${escH(cur)}" placeholder="${escH(placeholder || 'Type here...')}" oninput="setAnswer('${id}', this.value)"/><span class="print-inline-mirror" id="mir_${id}">${escH(cur || '________')}</span>`;
+    }
+
+    function renderTextArea(id, rows, placeholder, showWordCount, starterText) {
+      regItem(id);
+      const cur = STATE.answers[id] !== undefined ? STATE.answers[id] : '';
+      const words = String(cur).trim().split(/\s+/).filter(Boolean).length;
+      const starterHint = starterText ? `<div style="font-size:13.5px;color:var(--col-dark);font-weight:700;margin-bottom:4px;">Sentence Starter: <em>${escH(starterText)}</em></div>` : '';
+      const wcBar = showWordCount ? `<div style="display:flex;justify-content:space-between;font-size:12.5px;color:#64748B;margin-top:4px;"><span>Write in complete sentences.</span><span id="wc_${id}" style="font-weight:700;color:var(--col-dark);">Words written: ${words}</span></div>` : '';
+      return `${starterHint}<textarea class="wb-textarea" rows="${Math.max(2, rows || 3)}" placeholder="${escH(placeholder || (starterText ? starterText + '...' : 'Write your response here...'))}" oninput="setAnswer('${id}', this.value)">${escH(cur)}</textarea><div class="print-mirror" id="mir_${id}">${escH(cur || ' ')}</div>${wcBar}`;
+    }
+
+    function renderChoicePills(id, choices) {
+      regItem(id);
+      const cur = STATE.answers[id] || '';
+      const grpId = 'cgrp_' + id;
+      return `<span class="choice-group" id="${grpId}">` + choices.map(ch => {
+        const sel = cur === String(ch) ? 'selected' : '';
+        return `<button type="button" class="choice-pill ${sel}" data-optval="${escH(ch)}" onclick="setAnswer('${id}', this.getAttribute('data-optval'), '${grpId}')">${fmtSafeHtml(ch)}</button>`;
+      }).join('') + `</span>`;
+    }
+
+    function renderOrganizerCell(cellObj, idPrefix, defaultLines) {
+      if (cellObj && cellObj.example) {
+        return `<div style="font-size:14.5px;color:var(--col-dark);font-weight:700;"><span class="ex-badge">Example</span>${fmtSafeHtml(cellObj.example)}</div>`;
+      }
+      const nLines = (cellObj && cellObj.lines) ? cellObj.lines : (defaultLines || 2);
+      const starter = (cellObj && cellObj.starter) ? cellObj.starter : '';
+      return renderTextArea(idPrefix, nLines, 'Type details from the text...', false, starter);
+    }
+
+    function renderBlock(b, pFolio, bIdx) {
+      const bt = b.type || '';
+      const pid = `p${pFolio}_b${bIdx}`;
+
+      if (bt === 'skill_pill') {
+        return `<div class="skill-pill">${escH(b.text || b.label || '')}</div>`;
+      }
+      if (bt === 'teacher_text') {
+        const paras = b.paragraphs || (b.text ? [b.text] : []);
+        return paras.map(p => `<p style="margin:0;color:#1E293B;font-size:15.5px;">${fmtSafeHtml(p)}</p>`).join('');
+      }
+      if (bt === 'prompt') {
+        return `<p style="margin:0;font-weight:700;">${fmtSafeHtml(b.text)}</p>`;
+      }
+      if (bt === 'activity_header') {
+        return `<div><div style="font-size:13px;font-weight:800;color:var(--col);text-transform:uppercase;">${escH(b.label || 'Activity')}</div><div style="font-weight:700;">${fmtSafeHtml(b.prompt || '')}</div></div>`;
+      }
+      if (bt === 'section_part_header') {
+        return `<div class="part-bar"><span class="part-badge">${escH(b.part)}</span><span style="font-weight:700;">${fmtSafeHtml(b.prompt)}</span></div>`;
+      }
+      if (bt === 'art' || bt === 'mini_picture_ref') {
+        if (!b.src) return '';
+        const cap = b.caption || b.label || '';
+        return `<div class="art-box"><img src="${escH(b.src)}" draggable="false" alt=""/><div style="font-size:13.5px;color:#475569;margin-top:6px;">${escH(cap)}</div></div>`;
+      }
+      if (bt === 'unit_goals_grid') {
+        return `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;">` +
+          (b.goals || []).map(g => `<div style="background:var(--tint);border:1px solid var(--col);border-top:4px solid var(--col);border-radius:9px;padding:10px 12px;"><div style="font-weight:800;font-size:13px;color:var(--col-dark);">${escH(g.strand)}</div><div style="font-size:14.5px;margin-top:3px;">${escH(g.goal)}</div></div>`).join('') + `</div>`;
+      }
+      if (bt === 'say_it_aloud') {
+        const st = (b.starters || []).length ? `<div style="margin-top:5px;font-size:14px;color:var(--col-dark);"><strong>Sentence Frames:</strong> ${(b.starters || []).map(s => `<em>${escH(s)}</em>`).join(' &bull; ')}</div>` : '';
+        return `<div style="background:var(--tint);border:1px solid var(--col);border-radius:9px;padding:11px 14px;font-size:14.5px;"><strong>Say It Aloud:</strong> ${escH(b.prompt || '')}${st}</div>`;
+      }
+      if (bt === 'rule_table' || bt === 'grammar_rule_box') {
+        const hdrs = (b.headers || []).length ? `<thead><tr>${b.headers.map(h => `<th>${escH(h)}</th>`).join('')}</tr></thead>` : '';
+        const rows = (b.rows || []).map(r => `<tr>${r.map((c, ci) => `<td style="${ci===0 && r.length>1 ? 'font-weight:700;color:var(--col-dark);' : ''}">${fmtSafeHtml(c)}</td>`).join('')}</tr>`).join('');
+        const intro = (b.intro || b.rule) ? `<div class="rule-intro">${fmtSafeHtml(b.intro || b.rule)}</div>` : '';
+        return `<div class="rule-box"><div class="rule-head"><span>${escH(b.heading || b.title || 'Rule & Examples')}</span><span>${escH(b.tag || '')}</span></div>${intro}<table class="rule-table">${hdrs}<tbody>${rows}</tbody></table></div>`;
+      }
+      if (bt === 'worked_example_card') {
+        return `<div class="worked-box"><div style="font-family:'SourceSerif4',Georgia,serif;font-weight:700;color:#FEF08A;margin-bottom:5px;">${escH(b.title || 'Worked Example')}</div>${(b.steps || []).map(s => `<div style="margin-top:3px;">${fmtSafeHtml(s)}</div>`).join('')}</div>`;
+      }
+      if (bt === 'watch_out') {
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">Watch Out! &middot; Common Mistake Fixer</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;"><div style="background:#FFFFFF;border:1px dashed #94A3B8;border-radius:8px;padding:10px;"><span class="ex-badge" style="background:#D97706;">NOT QUITE</span>${fmtSafeHtml(b.wrong)}</div><div style="background:#FFFFFF;border:1.5px solid var(--col);border-radius:8px;padding:10px;"><span class="ex-badge">STRONG</span>${fmtSafeHtml(b.right)}</div></div>${b.tip ? `<div style="font-size:14px;color:#334155;"><strong>Why:</strong> ${fmtSafeHtml(b.tip)}</div>` : ''}</div>`;
+      }
+      if (bt === 'word_builder') {
+        const words = (b.words || []).map(pair => `<strong>${escH(pair[0])}</strong> (${escH(pair[1])})`).join(' &bull; ');
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.heading || 'Word Builder')} &mdash; ${escH(b.focus || '')}</div><div style="font-size:15px;">${words}</div></div>`;
+      }
+      if (bt === 'guide_words_diagram') {
+        const entries = (b.sample_entries || []).map(e => `<span style="padding:3px 10px;border-radius:6px;font-weight:700;${e[1] ? 'background:var(--col);color:#FFF;' : 'background:#FFF;border:1px solid #CBD5E1;'}">${escH(e[0])}</span>`).join(' ');
+        return `<div class="org-card"><div style="display:flex;justify-content:space-between;font-weight:800;color:var(--col-dark);"><span>&larr; Left Guide Word: <u>${escH(b.left_word)}</u></span><span>Right Guide Word: <u>${escH(b.right_word)}</u> &rarr;</span></div><div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0;">${entries}</div><div style="font-size:14px;text-align:center;color:#334155;">${escH(b.note || '')}</div></div>`;
+      }
+      if (bt === 'guided_writing_model' || bt === 'writing_model_box') {
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.heading || 'Mentor Writing Model')}</div>` +
+          (b.parts || []).map(pt => `<div class="org-row"><span class="ex-badge">${escH(pt.tag || pt.label || 'Part')}</span>${fmtSafeHtml(pt.text)}</div>`).join('') + `</div>`;
+      }
+      if (bt === 'mind_map_web') {
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.heading || 'Brainstorm Web')} &mdash; Center: ${escH(b.center || '')}</div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">` +
+          (b.nodes || []).map(nd => `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);">${escH(nd.label)}</div><div style="font-size:14px;margin-top:3px;">${(nd.words || []).map(escH).join(' &bull; ')}</div></div>`).join('') + `</div></div>`;
+      }
+      if (bt === 'transition_bank') {
+        return `<div class="org-card" style="background:var(--tint);border-color:var(--col);"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.heading || 'Transition Words Bank')}</div>` +
+          (b.categories || []).map(c => `<div style="font-size:14.5px;"><strong style="color:var(--col-dark);">${escH(c.label)}:</strong> ${(c.words || []).map(escH).join(' &bull; ')}</div>`).join('') + `</div>`;
+      }
+      if (bt === 'sound_boxes') {
+        return `<div style="display:flex;flex-direction:column;gap:10px;">` + (b.items || []).map((it, idx) => {
+          const boxes = (it.phonemes || []).map(ph => `<span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:2px solid var(--col);border-radius:7px;background:#FFF;font-weight:800;">${escH(ph)}</span>`).join('');
+          const img = it.img ? `<img src="${escH(it.img)}" draggable="false" alt="" style="width:58px;height:58px;object-fit:contain;border-radius:8px;border:1px solid #CBD5E1;background:#FFF;"/>` : '';
+          if (it.is_example) {
+            const exWord = (it.choices || [])[it.example_idx || 0] || '';
+            return `<div class="org-row" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--tint);">${img}<div style="display:flex;gap:5px;">${boxes}</div><div style="margin-left:auto;"><span class="ex-badge">Example</span><strong>${escH(exWord)}</strong></div></div>`;
+          }
+          return `<div class="org-row" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">${img}<div style="display:flex;gap:5px;">${boxes}</div><div style="margin-left:auto;"><strong>${escH(it.num || idx)}.</strong> ${renderChoicePills(`${pid}_sb_${idx}`, it.choices || [])}</div></div>`;
+        }).join('') + `</div>`;
+      }
+      if (bt === 'minimal_pair_items') {
+        return `<div style="display:flex;flex-direction:column;gap:10px;">` + (b.items || []).map((it, idx) => {
+          const img = it.img ? `<img src="${escH(it.img)}" draggable="false" alt="" style="width:56px;height:56px;object-fit:contain;border-radius:8px;border:1px solid #CBD5E1;background:#FFF;flex-shrink:0;"/>` : '';
+          if (it.is_example) {
+            const exWord = (it.choices || [])[it.example_idx || 0] || '';
+            const txt = fmtSafeHtml(it.html || '').replace(/_{3,}/, `<u><strong>${escH(exWord)}</strong></u>`);
+            return `<div class="org-row" style="display:flex;align-items:center;gap:12px;background:var(--tint);">${img}<div><span class="ex-badge">Example</span>${txt}</div></div>`;
+          }
+          const ctrl = (it.choices && it.choices.length) ? renderChoicePills(`${pid}_mp_${idx}`, it.choices) : renderTextInput(`${pid}_mp_${idx}`, 'Type word...');
+          const raw = fmtSafeHtml(it.html || '');
+          const body = /_{3,}/.test(raw) ? raw.replace(/_{3,}/, ctrl) : (raw + ' ' + ctrl);
+          return `<div class="org-row" style="display:flex;align-items:center;gap:12px;">${img}<div><strong style="color:var(--col);">${escH(it.num || idx)}.</strong> ${body}</div></div>`;
+        }).join('') + `</div>`;
+      }
+      if (bt === 'fill_items') {
+        const mode = (b.mode || 'inline_circle').toLowerCase();
+        const wb = (b.word_bank && b.word_bank.length) ? `<div class="wb-bank" style="margin-bottom:8px;">Word Bank: ${b.word_bank.map(escH).join(' &bull; ')}</div>` : '';
+        const rows = (b.items || []).map((it, idx) => {
+          if (it.is_example) {
+            const solved = it.example_text || ((it.choices || [])[it.example_idx || 0]) || '';
+            const txt = fmtSafeHtml(it.html || '').replace(/_{3,}/, `<u><strong>${escH(solved)}</strong></u>`);
+            return `<div class="org-row" style="background:var(--tint);"><span class="ex-badge">Example</span>${txt}</div>`;
+          }
+          const raw = fmtSafeHtml(it.html || '');
+          let body = '';
+          if (mode === 'circle_and_write' && it.choices && it.choices.length) {
+            const pillHtml = renderChoicePills(`${pid}_fi_${idx}`, it.choices);
+            body = /_{3,}/.test(raw) ? raw.replace(/_{3,}/, pillHtml) : (raw + ' ' + pillHtml);
+          } else if (it.choices && it.choices.length) {
+            const pillHtml = renderChoicePills(`${pid}_fi_${idx}`, it.choices);
+            body = /_{3,}/.test(raw) ? raw.replace(/_{3,}/, pillHtml) : (raw + ' ' + pillHtml);
+          } else {
+            const inpHtml = renderTextInput(`${pid}_fi_${idx}`, 'Type answer...');
+            body = /_{3,}/.test(raw) ? raw.replace(/_{3,}/, inpHtml) : (raw + ' ' + inpHtml);
+          }
+          return `<div class="org-row"><strong style="color:var(--col);">${escH(it.num || idx)}.</strong> ${body}</div>`;
+        }).join('');
+        return `<div>${wb}<div style="display:flex;flex-direction:column;gap:8px;">${rows}</div></div>`;
+      }
+      if (bt === 'word_trace_list') {
+        return `<div style="display:flex;flex-direction:column;gap:10px;">` + (b.words || []).map((w, idx) => `
+          <div class="org-row" style="display:grid;grid-template-columns:110px 1fr 1fr;gap:10px;align-items:center;">
+            <div style="font-size:20px;font-weight:700;color:var(--col-dark);">${idx+1}. ${escH(w)}</div>
+            <div>${renderTextInput(`${pid}_wt_${idx}_1`, `Write 1: ${w}`, 'stave-input')}</div>
+            <div>${renderTextInput(`${pid}_wt_${idx}_2`, `Write 2: ${w}`, 'stave-input')}</div>
+          </div>`).join('') + `</div>`;
+      }
+      if (bt === 'sentence_trace') {
+        return `<div class="org-card">
+          <div style="font-size:18px;font-weight:700;color:var(--col-dark);letter-spacing:0.01em;">Model Sentence: ${escH(b.sentence)}</div>
+          <div>${renderTextInput(`${pid}_st`, 'Type the model sentence neatly with capital letter and end mark...', 'stave-input')}</div>
+        </div>`;
+      }
+      if (bt === 'word_equations') {
+        return `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;">` + (b.items || []).map((it, idx) => {
+          if (it.is_example) {
+            return `<div class="org-row" style="grid-column:1 / -1;background:var(--tint);"><span class="ex-badge">Example</span><strong>${escH(it.stem)}</strong> &rarr; <strong style="color:var(--col-dark);">${escH(it.example_text || '')}</strong></div>`;
+          }
+          return `<div class="org-row" style="display:flex;align-items:center;gap:8px;"><strong style="color:var(--col);">${escH(it.num || idx)}.</strong> <span style="font-weight:700;white-space:nowrap;">${escH(it.stem)}</span> ${renderTextInput(`${pid}_we_${idx}`, 'Build word...')}</div>`;
+        }).join('') + `</div>`;
+      }
+      if (bt === 'full_width_sort' || bt === 'word_bank_sort') {
+        const bank = (b.bank || []).map(escH).join(' &bull; ');
+        const cats = b.categories || b.columns || [];
+        return `<div class="org-card"><div class="wb-bank">Word Bank: ${bank}</div>` +
+          cats.map((c, ci) => {
+            const ex = c.example ? `<span style="margin-left:8px;font-size:13.5px;color:var(--col-dark);">(Example: <strong>${escH(c.example)}</strong>)</span>` : '';
+            return `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:6px;">${escH(c.title)}${ex}</div>${renderTextInput(`${pid}_sort_${ci}`, 'Type matching Word Bank words separated by commas...', 'stave-input')}</div>`;
+          }).join('') + `</div>`;
+      }
+      if (bt === 'mc_questions' || bt === 'mc_questions_compact') {
+        return `<div style="display:flex;flex-direction:column;gap:12px;">` + (b.questions || []).map((q, qi) => {
+          const qid = regItem(`${pid}_mcq_${q.num || qi}`);
+          const cur = STATE.answers[qid] || '';
+          const grpId = 'mcgrp_' + qid;
+          const opts = (q.options || []).map((opt, oi) => {
+            const letStr = String.fromCharCode(65 + oi);
+            const sel = cur === letStr ? 'selected' : '';
+            return `<button type="button" class="mcq-opt ${sel}" data-optval="${letStr}" onclick="setAnswer('${qid}', '${letStr}', '${grpId}')"><span class="mcq-let">${letStr}</span><span>${fmtSafeHtml(opt)}</span></button>`;
+          }).join('');
+          return `<div class="mcq-block"><div style="font-weight:700;"><span style="color:var(--col);">${escH(q.num || (qi+1))}.</span> ${fmtSafeHtml(q.q)}</div><div class="mcq-opts" id="${grpId}">${opts}</div></div>`;
+        }).join('') + `</div>`;
+      }
+      if (bt === 'sentence_doctor' || bt === 'rewrite_items') {
+        const docHdr = bt === 'sentence_doctor' ? `<div style="background:#1E293B;color:#F8FAFC;padding:8px 14px;border-radius:8px;font-size:13.5px;font-weight:700;">Sentence Doctor Proofreading &middot; Fix capitals, spelling, word order, and punctuation:</div>` : '';
+        return `<div style="display:flex;flex-direction:column;gap:10px;">${docHdr}` + (b.items || []).map((it, idx) => `
+          <div class="org-row">
+            <div style="margin-bottom:6px;"><strong style="color:var(--col);">${escH(it.num || (idx+1))}.</strong> <span style="font-family:'SourceSerif4',Georgia,serif;background:#F1F5F9;padding:3px 9px;border-radius:5px;">${fmtSafeHtml(it.stem || '')}</span></div>
+            ${renderTextArea(`${pid}_rw_${idx}`, it.lines || 2, 'Type your corrected complete sentence here...', false)}
+          </div>`).join('') + `</div>`;
+      }
+
+      // 10 Rectangular Graphic Organizers
+      if (bt === 'main_idea_organizer') {
+        const wb = (b.word_bank && b.word_bank.length) ? `<div class="wb-bank">Word Bank: ${b.word_bank.map(escH).join(' &bull; ')}</div>` : '';
+        const miBox = b.main_idea
+          ? `<div style="background:var(--tint);border:1.5px solid var(--col);border-radius:9px;padding:10px 14px;"><strong>Main Idea:</strong> ${escH(b.main_idea)}</div>`
+          : `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:5px;">Main Idea</div>${renderTextArea(`${pid}_mi_top`, b.main_lines || 2, 'State the main idea...')}</div>`;
+        const legs = (b.details || []).map((slot, si) => {
+          const pic = slot.picture_clue ? `<img src="${escH(slot.picture_clue)}" draggable="false" alt="" style="width:54px;height:54px;object-fit:contain;border-radius:7px;border:1px solid #CBD5E1;background:#FFF;"/>` : '';
+          return `<div class="org-row" style="display:flex;gap:12px;align-items:flex-start;">${pic}<div style="flex:1;"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;">${escH(slot.label)}</div>${renderOrganizerCell(slot, `${pid}_mi_${si}`, 2)}</div></div>`;
+        }).join('');
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.title || 'Main Idea & Supporting Details')}</div>${wb}${miBox}${legs}</div>`;
+      }
+      if (bt === 'full_width_swbst' || bt === 'swbst_organizer') {
+        const rows = b.rows || [
+          {letter:'S', label:'Somebody (Main Character)', example:b.somebody || '', lines:2},
+          {letter:'W', label:'Wanted (Goal)', example:b.wanted || '', lines:b.wanted_lines || 2},
+          {letter:'B', label:'But (Problem)', example:b.but || '', lines:b.but_lines || 2},
+          {letter:'S', label:'So (Action Taken)', example:b.so || '', lines:b.so_lines || 2},
+          {letter:'T', label:'Then (Resolution)', example:b.then || '', lines:2},
+        ];
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.title || 'S.W.B.S.T. Plot Summary Organizer')}</div>` +
+          rows.map((r, ri) => `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:5px;"><span class="ex-badge">${escH((r.letter || r.tag || 'S')[0])}</span>${escH(r.label || '')}</div>${renderOrganizerCell(r, `${pid}_sw_${ri}`, 2)}</div>`).join('') + `</div>`;
+      }
+      if (bt === 'science_stages_matrix') {
+        const mi = b.main_idea ? `<div style="background:var(--tint);border:1px solid var(--col);border-radius:8px;padding:9px 13px;font-size:14.5px;"><strong>Main Idea:</strong> ${escH(b.main_idea)}</div>` : '';
+        const stages = b.stages || b.rows || [];
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.title || 'Science Sequence & Matrix')}</div>${mi}` +
+          stages.map((st, si) => `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;">${escH(st.stage || st.label || '')} ${st.clue ? `<span style="font-weight:400;color:#64748B;">(${escH(st.clue)})</span>` : ''}</div>${renderOrganizerCell(st, `${pid}_sci_${si}`, 2)}</div>`).join('') + `</div>`;
+      }
+      if (bt === 'comparison_matrix_3row') {
+        const rows = b.rows || [
+          {badge:'TEXT A ONLY', title:b.text_a_title || 'Text A Unique Details', example:b.text_a_example || '', starter:b.text_a_starter || '', lines:2},
+          {badge:'SHARED BY BOTH', title:b.shared_title || 'Shared by Both Texts', example:b.shared_example || '', starter:b.shared_starter || '', lines:b.shared_lines || 2},
+          {badge:'TEXT B ONLY', title:b.text_b_title || 'Text B Unique Details', example:b.text_b_example || '', starter:b.text_b_starter || '', lines:b.text_b_lines || 2},
+        ];
+        const synth = (b.synthesis_lines || b.synthesis_label) ? `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;">${escH(b.synthesis_label || 'Synthesis Takeaway:')}</div>${renderTextArea(`${pid}_cmp_syn`, b.synthesis_lines || 2)}</div>` : '';
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.title || 'Two-Text Comparison Matrix')}</div>` +
+          rows.map((r, ri) => `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;"><span class="ex-badge">${escH(r.badge || ('Row ' + (ri+1)))}</span>${escH(r.title || r.label || '')}</div>${renderOrganizerCell(r, `${pid}_cmp_${ri}`, 2)}</div>`).join('') + `${synth}</div>`;
+      }
+      if (bt === 'cause_effect_chain') {
+        const pairs = b.pairs || b.rows || b.links || [];
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.title || 'Cause & Effect Chain')}</div>` +
+          pairs.map((pr, pi) => {
+            const c = pr.cause || pr.cause_example || '';
+            const e = pr.effect || pr.effect_example || '';
+            if (c && e) return `<div class="org-row" style="background:var(--tint);"><span class="ex-badge">Example</span><strong>Cause:</strong> ${escH(c)} &rarr; <strong>Effect:</strong> ${escH(e)}</div>`;
+            if (c) return `<div class="org-row"><div style="margin-bottom:6px;"><strong>Cause ${pi+1}:</strong> ${escH(c)}</div><div style="font-weight:700;color:var(--col);margin-bottom:4px;">&rarr; Effect (What happened as a result?):</div>${renderOrganizerCell(pr, `${pid}_ce_${pi}`, 2)}</div>`;
+            if (e) return `<div class="org-row"><div style="margin-bottom:6px;"><strong>Effect ${pi+1}:</strong> ${escH(e)}</div><div style="font-weight:700;color:var(--col);margin-bottom:4px;">&larr; Cause (Why did this happen?):</div>${renderOrganizerCell(pr, `${pid}_ce_${pi}`, 2)}</div>`;
+            return `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;">${escH(pr.label || ('Cause & Effect Link ' + (pi+1)))}</div>${renderOrganizerCell(pr, `${pid}_ce_${pi}`, 2)}</div>`;
+          }).join('') + `</div>`;
+      }
+      if (bt === 'character_evidence_matrix' || bt === 'poem_craft_map' || bt === 'timeline_matrix') {
+        const rows = b.rows || b.elements || b.events || [];
+        const focus = b.character ? `<div style="font-weight:700;color:var(--col-dark);">Focus Character: ${escH(b.character)}</div>` : (b.poem_title ? `<div style="font-weight:700;color:var(--col-dark);">Poem Focus: <em>${escH(b.poem_title)}</em></div>` : '');
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.title || b.heading || 'Text Evidence Matrix')}</div>${focus}` +
+          rows.map((r, ri) => {
+            const lbl = r.aspect || r.element || r.time || r.year || r.step || r.label || r.trait || ('Item ' + (ri+1));
+            const clue = r.clue || r.quote || r.event || r.prompt || '';
+            return `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;">${escH(lbl)} ${clue ? `<span style="font-weight:400;color:#64748B;">&mdash; ${escH(clue)}</span>` : ''}</div>${renderOrganizerCell(r, `${pid}_mat_${ri}`, 2)}</div>`;
+          }).join('') + `</div>`;
+      }
+      if (bt === 'cer_argument_matrix') {
+        const rows = b.rows || [
+          {tag:'C · Claim', hint:'State your clear claim or position.', example:b.claim || '', lines:2},
+          {tag:'E · Text Evidence', hint:'Cite specific facts or quotes from the text.', lines:2},
+          {tag:'R · Reasoning', hint:'Explain how the evidence proves your claim.', lines:2},
+        ];
+        const qh = b.question ? `<div style="background:var(--tint);border:1px solid var(--col);border-radius:8px;padding:9px 13px;font-weight:700;">Guiding Question: ${escH(b.question)}</div>` : '';
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.title || 'C.E.R. Argument Matrix')}</div>${qh}` +
+          rows.map((r, ri) => `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;"><span class="ex-badge">${escH(r.tag || r.label || 'Step')}</span>${escH(r.hint || '')}</div>${renderOrganizerCell(r, `${pid}_cer_${ri}`, 2)}</div>`).join('') + `</div>`;
+      }
+      if (bt === 'compass_map_matrix') {
+        const leg = (b.legend || []).map(it => {
+          const s = Array.isArray(it) ? it[0] : (it.symbol || '');
+          const m = Array.isArray(it) ? it[1] : (it.meaning || '');
+          return `<span style="background:#FFF;border:1px solid #CBD5E1;padding:3px 10px;border-radius:6px;font-size:13.5px;"><strong>${escH(s)}:</strong> ${escH(m)}</span>`;
+        }).join(' ');
+        const tasks = b.tasks || b.rows || [];
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.title || 'Compass Directions & Map Matrix (North · East · South · West)')}</div>${leg ? `<div style="display:flex;flex-wrap:wrap;gap:6px;">${leg}</div>` : ''}` +
+          tasks.map((tk, ti) => `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;">${escH(tk.label || tk.route || tk.feature || ('Route ' + (ti+1)))} ${tk.clue ? `<span style="font-weight:400;color:#64748B;">(${escH(tk.clue)})</span>` : ''}</div>${renderOrganizerCell(tk, `${pid}_map_${ti}`, 2)}</div>`).join('') + `</div>`;
+      }
+
+      // Guided Writing & Exam Workshop Blocks
+      if (bt === 'writing_planner' || bt === 'writing_blueprint') {
+        const badge = b.framework_badge ? `<span class="ex-badge">${escH(b.framework_badge)}</span>` : '';
+        const pic = b.picture_prompt ? `<img src="${escH(b.picture_prompt)}" draggable="false" alt="" style="height:80px;border-radius:7px;border:1px solid #CBD5E1;background:#FFF;"/>` : '';
+        return `<div class="org-card"><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">${pic}<div>${badge}<strong>${escH(b.picture_label || 'Writing Plan & Blueprint')}</strong></div></div>` +
+          (b.boxes || []).map((bx, bi) => `<div class="org-row"><div style="font-weight:800;color:var(--col-dark);margin-bottom:4px;">${escH(bx.label)} ${bx.hint ? `<span style="font-weight:400;color:#64748B;">&mdash; ${escH(bx.hint)}</span>` : ''}</div>${renderTextArea(`${pid}_plan_${bi}`, bx.lines || 2, 'Plan your ideas here...', false, bx.starter || '')}</div>`).join('') + `</div>`;
+      }
+      if (bt === 'exam_topic_box') {
+        return `<div class="org-card" style="background:var(--tint);border-color:var(--col);"><div style="font-weight:800;color:var(--col-dark);">${escH(b.label || 'Exam Writing Topic:')} <span style="font-weight:400;color:#475569;font-size:14px;">(${escH(b.hint || 'Write the topic assigned by your teacher')})</span></div>${renderTextArea(`${pid}_topic`, b.lines || 2, 'Enter teacher-assigned writing topic...')}</div>`;
+      }
+      if (bt === 'open_brainstorm') {
+        const corners = (b.corners || ['Ideas', 'Key Words', 'Details', 'Examples']).join(' · ');
+        return `<div class="org-card"><div style="font-weight:800;color:var(--col-dark);">${escH(b.heading || 'Brainstorming Notes')} <span style="font-weight:400;color:#64748B;font-size:14px;">(${escH(corners)})</span></div>${renderTextArea(`${pid}_bs`, 5, 'Jot down brainstorming ideas, key words, and examples (or open the Stylus Sketch Pad below)...', true)}</div>`;
+      }
+      if (bt === 'writing_lines') {
+        const cnt = parseInt(b.count || 4, 10);
+        return `<div class="org-card"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">Writing Draft (${cnt} Lines)</div>${renderTextArea(`${pid}_wl`, Math.min(14, Math.max(3, Math.round(cnt * 0.75))), 'Write your complete sentences or paragraphs here...', true)}</div>`;
+      }
+      if (bt === 'think_and_write') {
+        return `<div class="org-card" style="background:var(--tint);border-color:var(--col);"><div style="font-weight:800;color:var(--col-dark);">${escH(b.heading || 'Think and Write')}</div><div style="font-weight:600;margin-bottom:4px;">${escH(b.prompt || '')}</div>${renderTextArea(`${pid}_tw`, b.lines || 3, 'Write your complete response...', true, b.starter || '')}</div>`;
+      }
+      if (bt === 'self_check') {
+        const items = b.items || ['Capitals', 'Word order', 'Punctuation', 'Spelling'];
+        return `<div class="org-card" style="background:var(--tint);border-color:var(--col);"><div style="font-size:13px;font-weight:800;color:var(--col-dark);text-transform:uppercase;">${escH(b.label || "Writer's Self-Check")}</div><div style="display:flex;flex-wrap:wrap;gap:10px;">` +
+          items.map((it, ii) => {
+            const cid = `${pid}_chk_${ii}`;
+            const chk = STATE.checks[cid] ? 'checked' : '';
+            return `<label class="check-pill"><input type="checkbox" ${chk} onchange="toggleSelfCheck('${cid}', this.checked)"/><span>${escH(it)}</span></label>`;
+          }).join('') + `</div></div>`;
+      }
+      if (bt === 'teacher_feedback_box') {
+        return `<div class="org-row" style="border-style:dashed;"><div style="font-size:13px;font-weight:800;color:#64748B;text-transform:uppercase;">${escH(b.heading || 'Teacher Conference & Feedback Box (For Teacher Use)')}</div><div style="height:44px;"></div></div>`;
+      }
+      if (bt === 'score_bar' || bt === 'score_box') {
+        return `<div style="display:flex;justify-content:space-between;align-items:center;border-top:1.5px solid #CBD5E1;padding-top:10px;font-size:14px;color:#475569;"><span><strong>Cumulative Check</strong></span><span style="background:#F8FAFC;border:1px solid #94A3B8;padding:4px 12px;border-radius:6px;font-weight:800;">Teacher Score: _____ / ${escH(b.total || 10)}</span></div>`;
+      }
+      return '';
+    }
+
+    function renderAssignedPages(range) {
+      ITEM_IDS = [];
+      const pages = (BOOK_DATA.pages || []).filter(p => p.folio >= range.start && p.folio <= range.end);
+      const titleTxt = range.customTitle || `APPLE English Common Core · Book ${BOOK_DATA.code} (pp. ${range.start}–${range.end})`;
+      const noteHtml = range.customNote ? `<div style="margin-top:6px;background:var(--tint);border:1px solid var(--col);padding:8px 12px;border-radius:8px;font-weight:600;font-size:14.5px;"><strong>Teacher Note:</strong> ${escH(range.customNote)}</div>` : '';
+
+      document.getElementById('assignBanner').innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <div>
+            <div style="font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;letter-spacing:0.06em;">Book ${escH(BOOK_DATA.code)} &middot; Assigned Pages pp. ${range.start}&ndash;${range.end} (${pages.length} ${pages.length===1?'Page':'Pages'})</div>
+            <h1 style="margin:2px 0 0;font-family:'SourceSerif4',Georgia,serif;font-size:23px;">${escH(titleTxt)}</h1>
+          </div>
+          <a class="btn" href="./${BOOK_DATA.code.toLowerCase()}.html">Open Audio &amp; Video Hub &nearr;</a>
+        </div>
+        ${noteHtml}
+      `;
+
+      const container = document.getElementById('pagesContainer');
+      container.innerHTML = pages.map(pg => {
+        const hasReading = pg.paragraphs && pg.paragraphs.length > 0;
+        const artHtml = pg.art ? `<div class="art-box"><img src="${escH(pg.art)}" draggable="false" alt="${escH(pg.title)}"/>${pg.art_caption ? `<div style="font-size:13.5px;color:#475569;margin-top:5px;">${escH(pg.art_caption)}</div>` : ''}</div>` : '';
+        const kwHtml = (pg.key_words && pg.key_words.length) ? `<div class="kw-card">${pg.key_words.map(kw => `<div><strong style="color:var(--col-dark);">${escH(kw[0])}:</strong> ${escH(kw[1])}</div>`).join('')}</div>` : '';
+        const rhHtml = (pg.reading_helper && pg.reading_helper.length) ? `<div style="background:#F8FAFC;border:1px solid #CBD5E1;border-radius:9px;padding:9px 14px;font-size:14px;"><strong>Reading Helper:</strong> ${pg.reading_helper.map(h => `<strong>${escH(h[0])}</strong> (${escH(h[1])})`).join(' &bull; ')}</div>` : '';
+
+        let passageHtml = '';
+        if (hasReading) {
+          const audioFolio = pg.page_type === 'reading_cont' ? (pg.folio - 1) : pg.folio;
+          const mp3Path = `./hub_${BOOK_DATA.code.toLowerCase()}/audio/p${String(audioFolio).padStart(2, '0')}.mp3`;
+          const titleBar = pg.title ? `
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+              <div>
+                ${pg.genre ? `<div style="font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;">${escH(pg.genre)}</div>` : ''}
+                <h2 style="margin:2px 0 0;font-family:'SourceSerif4',Georgia,serif;font-size:22px;">${escH(pg.title)}${pg.page_type==='reading_cont' ? ' (continued)' : ''}</h2>
+              </div>
+              <div class="no-print" style="display:flex;gap:6px;">
+                <button type="button" class="btn" onclick="playPageMp3('${mp3Path}', 1.0)">&#9654; Listen 1.0x</button>
+                <button type="button" class="btn" onclick="playPageMp3('${mp3Path}', 0.85)">0.85x</button>
+                <button type="button" class="btn" onclick="aud.pause()">Stop</button>
+              </div>
+            </div>` : '';
+
+          const pBody = pg.paragraphs.map(p => {
+            if (p.stanza_break) return `<div style="height:12px;"></div>`;
+            const sh = p.subheading ? `<div style="font-family:'SourceSans3',sans-serif;font-size:14.5px;font-weight:800;color:var(--col-dark);text-transform:uppercase;margin-top:10px;">${escH(p.subheading)}</div>` : '';
+            return `${sh}<p style="margin:0 0 ${pg.is_poem ? '4px' : '12px'};">${escH(p.text)}</p>`;
+          }).join('');
+          passageHtml = `${titleBar}${artHtml}${kwHtml}<div class="passage-box">${pBody}</div>${rhHtml}`;
+        }
+
+        const blocksHtml = (pg.blocks || []).map((b, bi) => renderBlock(b, pg.folio, bi)).join('');
+        const hasSavedSketch = !!(STATE.sketches && STATE.sketches[pg.folio]);
+
+        return `<section class="wb-page" id="folio-${pg.folio}">
+          <div class="wb-page-hdr">
+            <div>
+              <div style="font-size:11.5px;font-weight:700;opacity:0.92;text-transform:uppercase;letter-spacing:0.05em;">${escH(pg.strand_label)}</div>
+              <div style="font-size:16px;font-weight:800;">${escH(pg.header)}</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <button type="button" class="btn no-print" style="padding:4px 11px;font-size:12.5px;" onclick="toggleSketchPad(${pg.folio})">Stylus / Sketch Pad</button>
+              <span class="wb-folio-badge">Page ${pg.folio}</span>
+            </div>
+          </div>
+          <div class="wb-page-body">
+            ${passageHtml}
+            ${blocksHtml}
+            <div id="sketch_wrap_${pg.folio}" class="sketch-wrap ${hasSavedSketch ? '' : 'empty-sketch'}" style="display:${hasSavedSketch ? 'block' : 'none'};">
+              <div class="sketch-controls" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:13px;font-weight:700;color:var(--col-dark);">
+                <span>Page ${pg.folio} Stylus / Freehand Notes</span>
+                <div style="display:flex;gap:6px;">
+                  <button type="button" class="btn" style="padding:3px 10px;font-size:12px;" onclick="setSketchTool(${pg.folio}, 'pen')">Pen</button>
+                  <button type="button" class="btn" style="padding:3px 10px;font-size:12px;" onclick="setSketchTool(${pg.folio}, 'erase')">Eraser</button>
+                  <button type="button" class="btn" style="padding:3px 10px;font-size:12px;" onclick="clearSketch(${pg.folio})">Clear</button>
+                </div>
+              </div>
+              <canvas id="sketch_cv_${pg.folio}" class="sketch-canvas" width="860" height="200"></canvas>
+            </div>
+          </div>
+        </section>`;
+      }).join('');
+
+      pages.forEach(pg => initSketchCanvas(pg.folio));
+      updateProgress();
+    }
+
+    function playPageMp3(url, rate) {
+      aud.src = url;
+      aud.playbackRate = rate;
+      aud.play().catch(() => {});
+    }
+
+    const SKETCH_MODES = {};
+    function toggleSketchPad(folio) {
+      const w = document.getElementById('sketch_wrap_' + folio);
+      if (!w) return;
+      w.style.display = w.style.display === 'none' ? 'block' : 'none';
+    }
+    function setSketchTool(folio, mode) { SKETCH_MODES[folio] = mode; }
+    function clearSketch(folio) {
+      const cv = document.getElementById('sketch_cv_' + folio);
+      if (!cv) return;
+      const ctx = cv.getContext('2d');
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      delete STATE.sketches[folio];
+      document.getElementById('sketch_wrap_' + folio).classList.add('empty-sketch');
+      persistState();
+    }
+    function initSketchCanvas(folio) {
+      const cv = document.getElementById('sketch_cv_' + folio);
+      if (!cv) return;
+      const ctx = cv.getContext('2d');
+      if (STATE.sketches && STATE.sketches[folio]) {
+        const im = new Image();
+        im.onload = () => ctx.drawImage(im, 0, 0);
+        im.src = STATE.sketches[folio];
+      }
+      let drawing = false;
+      function pos(e) {
+        const r = cv.getBoundingClientRect();
+        return {
+          x: (e.clientX - r.left) * (cv.width / r.width),
+          y: (e.clientY - r.top) * (cv.height / r.height)
+        };
+      }
+      cv.addEventListener('pointerdown', e => {
+        drawing = true;
+        cv.setPointerCapture(e.pointerId);
+        const p = pos(e);
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+      });
+      cv.addEventListener('pointermove', e => {
+        if (!drawing) return;
+        const p = pos(e);
+        const erase = SKETCH_MODES[folio] === 'erase';
+        ctx.globalCompositeOperation = erase ? 'destination-out' : 'source-over';
+        ctx.strokeStyle = BOOK_DATA ? BOOK_DATA.color : '#0F172A';
+        ctx.lineWidth = erase ? 18 : 2.6;
+        ctx.lineCap = 'round';
+        ctx.lineTo(p.x, p.y);
+        ctx.stroke();
+      });
+      cv.addEventListener('pointerup', () => {
+        if (!drawing) return;
+        drawing = false;
+        ctx.globalCompositeOperation = 'source-over';
+        STATE.sketches[folio] = cv.toDataURL('image/png');
+        document.getElementById('sketch_wrap_' + folio).classList.remove('empty-sketch');
+        persistState();
+      });
+    }
+
+    function suggestedFilename() {
+      const rg = window._ASSIGN_RANGE || { start: 4, end: 19 };
+      const code = BOOK_DATA ? BOOK_DATA.code : '3A';
+      const safeName = (STATE.studentName || 'Student').trim().replace(/[^A-Za-z0-9_-]+/g, '_') || 'Student';
+      return `APPLE_${code}_pp${rg.start}-${rg.end}_${safeName}`;
+    }
+
+    function openTurnInFlow() {
+      const nEl = document.getElementById('studentNameInp');
+      if (!(STATE.studentName || '').trim()) {
+        nEl.classList.add('missing');
+        nEl.focus();
+        alert('Please enter your Student Full Name in the top bar before creating your Turn-In PDF.');
+        return;
+      }
+      refreshPrintHeader();
+      const fn = suggestedFilename();
+      document.title = fn;
+      document.getElementById('suggestedPdfName').textContent = fn + '.pdf';
+      document.getElementById('modalSummary').textContent = `${STATE.studentName} · ${STATE.className || 'APPLE English'} · ${document.getElementById('progressPill').textContent}`;
+      document.getElementById('turnInModal').style.display = 'flex';
+    }
+
+    function closeTurnInModal() {
+      document.getElementById('turnInModal').style.display = 'none';
+    }
+
+    function triggerPrintNow() {
+      document.title = suggestedFilename();
+      window.print();
+    }
+
+    function exportWorkJson() {
+      const blob = new Blob([JSON.stringify({
+        book: BOOK_DATA ? BOOK_DATA.code : '',
+        range: window._ASSIGN_RANGE,
+        savedAt: new Date().toISOString(),
+        state: STATE
+      }, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = suggestedFilename() + '.applework.json';
+      a.click();
+    }
+
+    function importWorkJson(ev) {
+      const file = ev.target.files && ev.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const obj = JSON.parse(String(reader.result));
+          if (obj && obj.state) {
+            STATE = Object.assign({ studentName: '', className: '', answers: {}, checks: {}, sketches: {} }, obj.state);
+            document.getElementById('studentNameInp').value = STATE.studentName || '';
+            document.getElementById('classNameInp').value = STATE.className || '';
+            persistState();
+            renderAssignedPages(window._ASSIGN_RANGE);
+          }
+        } catch(e) {
+          alert('Could not read .applework.json file.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    async function boot() {
+      checkStudentGate();
+      const params = new URLSearchParams(window.location.search);
+      const bookLow = (params.get('book') || '3a').toLowerCase().replace(/[^a-z0-9]/g, '');
+      try {
+        const resp = await fetch(`./hub_${bookLow}/assign_pages.json`);
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        BOOK_DATA = await resp.json();
+      } catch(err) {
+        document.getElementById('assignBanner').innerHTML = `<strong style="color:#DC2626;">Could not load Book data (${escH(bookLow)}). Please open via the APPLE English Hub.</strong>`;
+        return;
+      }
+
+      document.documentElement.style.setProperty('--col', BOOK_DATA.color);
+      document.documentElement.style.setProperty('--tint', BOOK_DATA.tint);
+      document.body.classList.toggle('is-k2', !!BOOK_DATA.is_k2);
+      document.body.classList.toggle('is-k1', !!BOOK_DATA.use_staves);
+      document.getElementById('backBookLink').href = `./${BOOK_DATA.code.toLowerCase()}.html`;
+
+      const range = parseTargetRange(BOOK_DATA);
+      window._ASSIGN_RANGE = range;
+      ASSIGN_KEY = `apple_cc_work_v1_${BOOK_DATA.code}_${range.start}_${range.end}`;
+      loadSavedState();
+      renderAssignedPages(range);
+    }
+
+    boot();
+  </script>
+</body>
+</html>
