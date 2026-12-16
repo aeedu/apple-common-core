@@ -721,69 +721,53 @@
         58
       ],
       "folio": 58,
-      "strand": "informational",
-      "title": "White Swan on Still Water",
-      "voice": "en-US-GuyNeural",
+      "strand": "literature",
+      "title": "Little Gray Bird Becomes a White Swan",
+      "voice": "en-US-JennyNeural",
       "rate": "-12%",
-      "duration": 25.2,
-      "sig": "fca1f4149e66ce86",
+      "duration": 21.84,
+      "sig": "7e8bc64faabe63f2",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 58,
           "kind": "sentence",
-          "text": "At evening dusk, golden stars shine above a calm pond.",
+          "text": "All spring, a shy gray bird hid near tall pond reeds.",
           "t0": 0.1,
-          "t1": 4.659
+          "t1": 4.688
         },
         {
           "idx": 1,
           "folio": 58,
           "kind": "sentence",
-          "text": "Smooth stones rest below the mirror surface.",
-          "t0": 4.659,
-          "t1": 8.509
+          "text": "Loud ducks swam past and teased his plain feathers.",
+          "t0": 4.688,
+          "t1": 8.963
         },
         {
           "idx": 2,
           "folio": 58,
           "kind": "sentence",
-          "text": "Not one splash breaks the water.",
-          "t0": 8.509,
-          "t1": 11.605
+          "text": "At summer dusk, gold stars shone on still water.",
+          "t0": 8.963,
+          "t1": 13.125
         },
         {
           "idx": 3,
           "folio": 58,
           "kind": "sentence",
-          "text": "A graceful white swan glides past tall dark reeds.",
-          "t0": 11.605,
-          "t1": 15.71
+          "text": "He looked down and saw snowy wings!",
+          "t0": 13.125,
+          "t1": 16.477
         },
         {
           "idx": 4,
           "folio": 58,
           "kind": "sentence",
-          "text": "Her wide webbed feet push gently.",
-          "t0": 15.71,
-          "t1": 18.793
-        },
-        {
-          "idx": 5,
-          "folio": 58,
-          "kind": "sentence",
-          "text": "They leave gentle ripples behind her.",
-          "t0": 18.793,
-          "t1": 22.088
-        },
-        {
-          "idx": 6,
-          "folio": 58,
-          "kind": "sentence",
-          "text": "Soon she tucks her bill to rest.",
-          "t0": 22.088,
-          "t1": 25.142
+          "text": "Two white swans swam close across soft ripples to welcome their new friend.",
+          "t0": 16.477,
+          "t1": 21.776
         }
       ]
     },
@@ -2290,69 +2274,53 @@
       58
     ],
     "folio": 58,
-    "strand": "informational",
-    "title": "White Swan on Still Water",
-    "voice": "en-US-GuyNeural",
+    "strand": "literature",
+    "title": "Little Gray Bird Becomes a White Swan",
+    "voice": "en-US-JennyNeural",
     "rate": "-12%",
-    "duration": 25.2,
-    "sig": "fca1f4149e66ce86",
+    "duration": 21.84,
+    "sig": "7e8bc64faabe63f2",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 58,
         "kind": "sentence",
-        "text": "At evening dusk, golden stars shine above a calm pond.",
+        "text": "All spring, a shy gray bird hid near tall pond reeds.",
         "t0": 0.1,
-        "t1": 4.659
+        "t1": 4.688
       },
       {
         "idx": 1,
         "folio": 58,
         "kind": "sentence",
-        "text": "Smooth stones rest below the mirror surface.",
-        "t0": 4.659,
-        "t1": 8.509
+        "text": "Loud ducks swam past and teased his plain feathers.",
+        "t0": 4.688,
+        "t1": 8.963
       },
       {
         "idx": 2,
         "folio": 58,
         "kind": "sentence",
-        "text": "Not one splash breaks the water.",
-        "t0": 8.509,
-        "t1": 11.605
+        "text": "At summer dusk, gold stars shone on still water.",
+        "t0": 8.963,
+        "t1": 13.125
       },
       {
         "idx": 3,
         "folio": 58,
         "kind": "sentence",
-        "text": "A graceful white swan glides past tall dark reeds.",
-        "t0": 11.605,
-        "t1": 15.71
+        "text": "He looked down and saw snowy wings!",
+        "t0": 13.125,
+        "t1": 16.477
       },
       {
         "idx": 4,
         "folio": 58,
         "kind": "sentence",
-        "text": "Her wide webbed feet push gently.",
-        "t0": 15.71,
-        "t1": 18.793
-      },
-      {
-        "idx": 5,
-        "folio": 58,
-        "kind": "sentence",
-        "text": "They leave gentle ripples behind her.",
-        "t0": 18.793,
-        "t1": 22.088
-      },
-      {
-        "idx": 6,
-        "folio": 58,
-        "kind": "sentence",
-        "text": "Soon she tucks her bill to rest.",
-        "t0": 22.088,
-        "t1": 25.142
+        "text": "Two white swans swam close across soft ripples to welcome their new friend.",
+        "t0": 16.477,
+        "t1": 21.776
       }
     ]
   },

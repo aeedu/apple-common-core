@@ -409,101 +409,93 @@
         26
       ],
       "folio": 26,
-      "strand": "informational",
-      "title": "Earthworms Build Rich Garden Dirt",
-      "voice": "en-US-GuyNeural",
+      "strand": "literature",
+      "title": "The Dog and His Bone by the Brook",
+      "voice": "en-US-JennyNeural",
       "rate": "-12%",
-      "duration": 49.272,
-      "sig": "ace3785c09d3448c",
+      "duration": 46.08,
+      "sig": "1279c9e4eed03591",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 26,
           "kind": "sentence",
-          "text": "Down beneath each green garden bed, busy brown worms stay at work out of sight.",
+          "text": "One bright morning, a brown dog named Kip trotted home with a fine meaty bone in his jaws.",
           "t0": 0.1,
-          "t1": 5.71
+          "t1": 6.676
         },
         {
           "idx": 1,
           "folio": 26,
           "kind": "sentence",
-          "text": "When yard dirt gets packed too tight, rain pools on top and cannot sink in.",
-          "t0": 5.71,
-          "t1": 11.25
+          "text": "His path crossed a low wood plank bridge above a clear meadow brook.",
+          "t0": 6.676,
+          "t1": 11.506
         },
         {
           "idx": 2,
           "folio": 26,
           "kind": "sentence",
-          "text": "Soft brown worms fix this as they dig thin dark tunnels deep below.",
-          "t0": 11.25,
-          "t1": 16.25
+          "text": "Down below, the cool water lay still like glass between mossy stones.",
+          "t0": 11.506,
+          "t1": 17.116
         },
         {
           "idx": 3,
           "folio": 26,
           "kind": "sentence",
-          "text": "Those narrow paths let fresh air and cool rain reach down low.",
-          "t0": 16.25,
-          "t1": 20.739
+          "text": "Kip paused at the center of the plank and peered down into the brook.",
+          "t0": 17.116,
+          "t1": 21.605
         },
         {
           "idx": 4,
           "folio": 26,
           "kind": "sentence",
-          "text": "Dry soil turns loose and damp.",
-          "t0": 20.739,
-          "t1": 23.75
+          "text": "Staring back up was his own reflection holding a big white bone!",
+          "t0": 21.605,
+          "t1": 26.406
         },
         {
           "idx": 5,
           "folio": 26,
           "kind": "sentence",
-          "text": "As worms chew dry fallen leaves, they leave rich plant food in the ground.",
-          "t0": 23.75,
-          "t1": 28.977
+          "text": "Greedy Kip thought he saw another dog with an even bigger prize.",
+          "t0": 26.406,
+          "t1": 31.236
         },
         {
           "idx": 6,
           "folio": 26,
           "kind": "sentence",
-          "text": "Soon a plump bean seed softens.",
-          "t0": 28.977,
-          "t1": 32.102
+          "text": "Wanting two bones at once, Kip opened his jaws wide to snap and bark.",
+          "t0": 31.236,
+          "t1": 36.634
         },
         {
           "idx": 7,
           "folio": 26,
           "kind": "sentence",
-          "text": "Then its coat cracks wide!",
-          "t0": 32.102,
-          "t1": 34.83
+          "text": "Splash!",
+          "t0": 36.634,
+          "t1": 38.395
         },
         {
           "idx": 8,
           "folio": 26,
           "kind": "sentence",
-          "text": "First, white roots push downward in loose dirt to drink cool water.",
-          "t0": 34.83,
-          "t1": 39.844
+          "text": "His real bone fell straight into the brook and sank out of sight.",
+          "t0": 38.395,
+          "t1": 42.898
         },
         {
           "idx": 9,
           "folio": 26,
           "kind": "sentence",
-          "text": "Next, sturdy green shoots stretch upward toward warm golden sunshine.",
-          "t0": 39.844,
-          "t1": 45.142
-        },
-        {
-          "idx": 10,
-          "folio": 26,
-          "kind": "sentence",
-          "text": "Quiet helpers down low help yard plants grow tall!",
-          "t0": 45.142,
-          "t1": 49.205
+          "text": "Being grateful beats greedy grabbing!",
+          "t0": 42.898,
+          "t1": 46.023
         }
       ]
     },
@@ -2570,101 +2562,93 @@
       26
     ],
     "folio": 26,
-    "strand": "informational",
-    "title": "Earthworms Build Rich Garden Dirt",
-    "voice": "en-US-GuyNeural",
+    "strand": "literature",
+    "title": "The Dog and His Bone by the Brook",
+    "voice": "en-US-JennyNeural",
     "rate": "-12%",
-    "duration": 49.272,
-    "sig": "ace3785c09d3448c",
+    "duration": 46.08,
+    "sig": "1279c9e4eed03591",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 26,
         "kind": "sentence",
-        "text": "Down beneath each green garden bed, busy brown worms stay at work out of sight.",
+        "text": "One bright morning, a brown dog named Kip trotted home with a fine meaty bone in his jaws.",
         "t0": 0.1,
-        "t1": 5.71
+        "t1": 6.676
       },
       {
         "idx": 1,
         "folio": 26,
         "kind": "sentence",
-        "text": "When yard dirt gets packed too tight, rain pools on top and cannot sink in.",
-        "t0": 5.71,
-        "t1": 11.25
+        "text": "His path crossed a low wood plank bridge above a clear meadow brook.",
+        "t0": 6.676,
+        "t1": 11.506
       },
       {
         "idx": 2,
         "folio": 26,
         "kind": "sentence",
-        "text": "Soft brown worms fix this as they dig thin dark tunnels deep below.",
-        "t0": 11.25,
-        "t1": 16.25
+        "text": "Down below, the cool water lay still like glass between mossy stones.",
+        "t0": 11.506,
+        "t1": 17.116
       },
       {
         "idx": 3,
         "folio": 26,
         "kind": "sentence",
-        "text": "Those narrow paths let fresh air and cool rain reach down low.",
-        "t0": 16.25,
-        "t1": 20.739
+        "text": "Kip paused at the center of the plank and peered down into the brook.",
+        "t0": 17.116,
+        "t1": 21.605
       },
       {
         "idx": 4,
         "folio": 26,
         "kind": "sentence",
-        "text": "Dry soil turns loose and damp.",
-        "t0": 20.739,
-        "t1": 23.75
+        "text": "Staring back up was his own reflection holding a big white bone!",
+        "t0": 21.605,
+        "t1": 26.406
       },
       {
         "idx": 5,
         "folio": 26,
         "kind": "sentence",
-        "text": "As worms chew dry fallen leaves, they leave rich plant food in the ground.",
-        "t0": 23.75,
-        "t1": 28.977
+        "text": "Greedy Kip thought he saw another dog with an even bigger prize.",
+        "t0": 26.406,
+        "t1": 31.236
       },
       {
         "idx": 6,
         "folio": 26,
         "kind": "sentence",
-        "text": "Soon a plump bean seed softens.",
-        "t0": 28.977,
-        "t1": 32.102
+        "text": "Wanting two bones at once, Kip opened his jaws wide to snap and bark.",
+        "t0": 31.236,
+        "t1": 36.634
       },
       {
         "idx": 7,
         "folio": 26,
         "kind": "sentence",
-        "text": "Then its coat cracks wide!",
-        "t0": 32.102,
-        "t1": 34.83
+        "text": "Splash!",
+        "t0": 36.634,
+        "t1": 38.395
       },
       {
         "idx": 8,
         "folio": 26,
         "kind": "sentence",
-        "text": "First, white roots push downward in loose dirt to drink cool water.",
-        "t0": 34.83,
-        "t1": 39.844
+        "text": "His real bone fell straight into the brook and sank out of sight.",
+        "t0": 38.395,
+        "t1": 42.898
       },
       {
         "idx": 9,
         "folio": 26,
         "kind": "sentence",
-        "text": "Next, sturdy green shoots stretch upward toward warm golden sunshine.",
-        "t0": 39.844,
-        "t1": 45.142
-      },
-      {
-        "idx": 10,
-        "folio": 26,
-        "kind": "sentence",
-        "text": "Quiet helpers down low help yard plants grow tall!",
-        "t0": 45.142,
-        "t1": 49.205
+        "text": "Being grateful beats greedy grabbing!",
+        "t0": 42.898,
+        "t1": 46.023
       }
     ]
   },

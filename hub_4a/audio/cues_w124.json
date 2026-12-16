@@ -532,236 +532,252 @@
       ],
       "folio": 22,
       "strand": "literature",
-      "title": "Relay Anchor on a Rainy Track",
+      "title": "The Happy Prince and the Little Swallow",
       "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 150.024,
-      "sig": "a6da69fc802359dd",
+      "duration": 132.048,
+      "sig": "2f436751ae3e4353",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 22,
           "kind": "sentence",
-          "text": "Cool spring rain had just stopped, leaving small bright pools across the red lanes of Westside Track.",
+          "text": "High above the town square, on a tall stone post, stood the statue of the Happy Prince.",
           "t0": 0.1,
-          "t1": 6.463
+          "t1": 5.763
         },
         {
           "idx": 1,
           "folio": 22,
           "kind": "sentence",
-          "text": "Oliver wiped his damp palms on his blue shorts and walked into the fourth pass zone.",
-          "t0": 6.463,
-          "t1": 11.613
+          "text": "Thin leaves of bright gold gilded his coat from neck to boots.",
+          "t0": 5.763,
+          "t1": 9.675
         },
         {
           "idx": 2,
           "folio": 22,
           "kind": "sentence",
-          "text": "As the last sprinter, or anchor, on Oakwood's relay squad, he carried the team's big hope.",
-          "t0": 11.613,
-          "t1": 17.837
+          "text": "Two blue sapphires shone for his eyes.",
+          "t0": 9.675,
+          "t1": 12.65
         },
         {
           "idx": 3,
           "folio": 22,
           "kind": "sentence",
-          "text": "His job was to bring the light tube baton cleanly home across the white finish tape.",
-          "t0": 17.837,
-          "t1": 22.912
+          "text": "A red ruby glowed on his sword hilt.",
+          "t0": 12.65,
+          "t1": 15.575
         },
         {
           "idx": 4,
           "folio": 22,
           "kind": "sentence",
-          "text": "Six fast school teams waited around the wet red oval in the brisk April breeze.",
-          "t0": 22.913,
-          "t1": 28.163
+          "text": "Folks walking home from market smiled up at him.",
+          "t0": 15.575,
+          "t1": 18.912
         },
         {
           "idx": 5,
           "folio": 22,
           "kind": "sentence",
-          "text": "Through a white megaphone on the grass infield, the head judge called runners to their blocks.",
-          "t0": 28.163,
-          "t1": 33.6
+          "text": "Everyone thought his life looked full of joy and peace.",
+          "t0": 18.913,
+          "t1": 22.45
         },
         {
           "idx": 6,
           "folio": 22,
           "kind": "sentence",
-          "text": "All week long Oliver had worried about Ridgeview's tall anchor waiting over in lane four.",
-          "t0": 33.6,
-          "t1": 38.888
+          "text": "One cool fall night, a small swallow flew down to rest between the golden feet.",
+          "t0": 22.45,
+          "t1": 27.65
         },
         {
           "idx": 7,
           "folio": 22,
           "kind": "sentence",
-          "text": "That quick sprinter always bolted off the white chalk line like a sharp silver dart.",
-          "t0": 38.888,
-          "t1": 44.038
+          "text": "His fast flock had flown south to warm Nile reeds.",
+          "t0": 27.65,
+          "t1": 31.462
         },
         {
           "idx": 8,
           "folio": 22,
           "kind": "sentence",
-          "text": "\"If I start two steps back, I must surge right past him on the turn!\"",
-          "t0": 44.038,
-          "t1": 48.562
+          "text": "Cold wind shook the bare elm boughs near the roofs.",
+          "t0": 31.462,
+          "t1": 34.8
         },
         {
           "idx": 9,
           "folio": 22,
           "kind": "sentence",
-          "text": "Oliver had bragged.",
-          "t0": 48.562,
-          "t1": 50.5
+          "text": "Just as the tired bird tucked his wings, three warm drops fell on his back!",
+          "t0": 34.8,
+          "t1": 39.762
         },
         {
           "idx": 10,
           "folio": 22,
           "kind": "sentence",
-          "text": "Dr. Lim, who helped coach Oakwood's after-school track club, had tapped her silver watch gently.",
-          "t0": 50.5,
-          "t1": 56.862
+          "text": "Not one dark cloud crossed the clear night sky.",
+          "t0": 39.763,
+          "t1": 43.15
         },
         {
           "idx": 11,
           "folio": 22,
           "kind": "sentence",
-          "text": "\"Wild early bursts on wet rubber waste good breath and make your neck stiff,\" she had warned.",
-          "t0": 56.862,
-          "t1": 62.587
+          "text": "Looking up, the bird saw tears roll down the golden cheeks.",
+          "t0": 43.15,
+          "t1": 47.163
         },
         {
           "idx": 12,
           "folio": 22,
           "kind": "sentence",
-          "text": "\"Trust your smooth handoff with Somin as soon as she reaches our chalk check mark.",
-          "t0": 62.587,
-          "t1": 67.3
+          "text": "\"When I lived inside high palace walls, I never saw poor folks outside my gate,\" the Prince said softly.",
+          "t0": 47.163,
+          "t1": 53.837
         },
         {
           "idx": 13,
           "folio": 22,
           "kind": "sentence",
-          "text": "Draw cool air deep into your low ribs and keep one calm, even running beat.\"",
-          "t0": 67.3,
-          "t1": 72.525
+          "text": "\"Up on this tall stone, I see real need down each lane, yet my feet cannot move.",
+          "t0": 53.837,
+          "t1": 59.188
         },
         {
           "idx": 14,
-          "folio": 23,
+          "folio": 22,
           "kind": "sentence",
-          "text": "A sharp horn blast rang out across the damp wood bleachers to start the spring race.",
-          "t0": 72.525,
-          "t1": 77.612
+          "text": "Little bird, please stay one night!",
+          "t0": 59.188,
+          "t1": 62.062
         },
         {
           "idx": 15,
-          "folio": 23,
+          "folio": 22,
           "kind": "sentence",
-          "text": "Oakwood's first two runners held second place well, and then Somin took the curved third leg.",
-          "t0": 77.612,
-          "t1": 83.562
+          "text": "Carry my red gem to the tired seamstress whose sick boy needs hot soup and fruit.\"",
+          "t0": 62.062,
+          "t1": 67.162
         },
         {
           "idx": 16,
           "folio": 23,
           "kind": "sentence",
-          "text": "Rounding the slick far turn hard, Somin splashed through a wide puddle and lost half a step.",
-          "t0": 83.562,
-          "t1": 89.463
+          "text": "Moved by that kind plea, the bird pried the red gem from the hilt.",
+          "t0": 67.162,
+          "t1": 71.637
         },
         {
           "idx": 17,
           "folio": 23,
           "kind": "sentence",
-          "text": "By the time she neared the zone, Ridgeview's tall anchor had dashed three full strides ahead!",
-          "t0": 89.463,
-          "t1": 94.912
+          "text": "He flew fast over steep gray roofs in the dark.",
+          "t0": 71.638,
+          "t1": 75.188
         },
         {
           "idx": 18,
           "folio": 23,
           "kind": "sentence",
-          "text": "Sudden hot panic jumped in Oliver's chest, tempting him to bolt early and look back.",
-          "t0": 94.912,
-          "t1": 100.462
+          "text": "Through an open attic pane, he set the bright stone by the sleeping mom's silver thimble.",
+          "t0": 75.188,
+          "t1": 80.575
         },
         {
           "idx": 19,
           "folio": 23,
           "kind": "sentence",
-          "text": "Instead, he thought of Dr. Lim's quiet advice from Wednesday afternoon practice on the wet oval.",
-          "t0": 100.463,
-          "t1": 106.625
+          "text": "Then he fanned the boy's warm brow with soft wings.",
+          "t0": 80.575,
+          "t1": 84.188
         },
         {
           "idx": 20,
           "folio": 23,
           "kind": "sentence",
-          "text": "Keeping both eyes straight down his lane, he took off when Somin hit their white mark.",
-          "t0": 106.625,
-          "t1": 111.688
+          "text": "Soon the sick child sank into cool, sweet sleep.",
+          "t0": 84.188,
+          "t1": 87.737
         },
         {
           "idx": 21,
           "folio": 23,
           "kind": "sentence",
-          "text": "He reached one flat open palm straight back behind his left hip for the pass.",
-          "t0": 111.688,
-          "t1": 116.763
+          "text": "On the next two cold nights, the Prince begged his small friend to give both blue sapphires away.",
+          "t0": 87.737,
+          "t1": 93.587
         },
         {
           "idx": 22,
           "folio": 23,
           "kind": "sentence",
-          "text": "Somin placed the cool baton firmly into his hand without breaking stride for even one beat.",
-          "t0": 116.763,
-          "t1": 122.425
+          "text": "One gem bought dry wood for a cold young writer.",
+          "t0": 93.588,
+          "t1": 96.862
         },
         {
           "idx": 23,
           "folio": 23,
           "kind": "sentence",
-          "text": "Down the long home stretch, Ridgeview's lead boy swung both arms wide and began to fade.",
-          "t0": 122.425,
-          "t1": 128.137
+          "text": "The next gem cheered a small match girl on the bridge.",
+          "t0": 96.862,
+          "t1": 100.487
         },
         {
           "idx": 24,
           "folio": 23,
           "kind": "sentence",
-          "text": "Tight, tired leg muscles shortened every wild step he tried to take near the end.",
-          "t0": 128.137,
-          "t1": 133.412
+          "text": "Now blind in the chill wind, the Prince could not see the lanes.",
+          "t0": 100.487,
+          "t1": 104.688
         },
         {
           "idx": 25,
           "folio": 23,
           "kind": "sentence",
-          "text": "Oliver kept his jaw loose, lifted his knees smoothly, and drew deep slow breaths of air.",
-          "t0": 133.412,
-          "t1": 139.188
+          "text": "Still, he asked the loyal bird to peel leaf after leaf of his gold coat for hungry homes.",
+          "t0": 104.688,
+          "t1": 110.55
         },
         {
           "idx": 26,
           "folio": 23,
           "kind": "sentence",
-          "text": "Ten yards from home, his long even stride swept him cleanly past through the white tape!",
-          "t0": 139.188,
-          "t1": 144.8
+          "text": "By winter frost, the statue looked plain gray lead!",
+          "t0": 110.55,
+          "t1": 114.337
         },
         {
           "idx": 27,
           "folio": 23,
           "kind": "sentence",
-          "text": "At the fence rail, Oliver handed Somin the baton first to share their hard-earned win.",
-          "t0": 144.8,
-          "t1": 149.975
+          "text": "Yet small homes across town glowed with warm bread and glad smiles.",
+          "t0": 114.338,
+          "t1": 118.875
+        },
+        {
+          "idx": 28,
+          "folio": 23,
+          "kind": "sentence",
+          "text": "When proud town lords melted the gray statue down, its lead heart did not break in the hot stove.",
+          "t0": 118.875,
+          "t1": 124.975
+        },
+        {
+          "idx": 29,
+          "folio": 23,
+          "kind": "sentence",
+          "text": "In the old tale, that kind lead heart and the brave bird were prized above gold, proving true beauty lives in giving.",
+          "t0": 124.975,
+          "t1": 131.987
         }
       ]
     },
@@ -916,140 +932,140 @@
       ],
       "folio": 34,
       "strand": "stop_think",
-      "title": "Morning Practice on the Outfield Grass",
+      "title": "Roberto Clemente: Hero Beyond the Baseball Field",
       "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 81.168,
-      "sig": "081d01ab5e05eb8d",
+      "duration": 72.456,
+      "sig": "c6cdb930129b18d5",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 34,
           "kind": "sentence",
-          "text": "One full hour before Saturday's big title game, Julian walked into Riverpark Field at bright dawn.",
+          "text": "Growing up on a warm island in Puerto Rico, young Roberto Clemente loved baseball with all his heart.",
           "t0": 0.1,
-          "t1": 6.463
+          "t1": 6.263
         },
         {
           "idx": 1,
           "folio": 34,
           "kind": "sentence",
-          "text": "Cool gray morning mist still hung low across the damp green outfield grass by the fence.",
-          "t0": 6.463,
-          "t1": 12.0
+          "text": "He played ball down dusty lanes from dawn till dusk.",
+          "t0": 6.263,
+          "t1": 10.0
         },
         {
           "idx": 2,
           "folio": 34,
           "kind": "sentence",
-          "text": "From the wood dugout bench, Julian watched his older cousin Hajun practice.",
-          "t0": 12.0,
-          "t1": 17.05
+          "text": "His kind parents worked hard yet could not buy leather gloves or store bats.",
+          "t0": 10.0,
+          "t1": 14.887
         },
         {
           "idx": 3,
           "folio": 34,
           "kind": "sentence",
-          "text": "Hajun tossed twenty white balls at the brick wall.",
-          "t0": 17.05,
-          "t1": 20.525
+          "text": "Roberto did not complain or quit!",
+          "t0": 14.887,
+          "t1": 17.775
         },
         {
           "idx": 4,
           "folio": 34,
           "kind": "sentence",
-          "text": "Each hard throw made a sharp ricochet off the rough red bricks in right field.",
-          "t0": 20.525,
-          "t1": 25.237
+          "text": "He squeezed small rubber balls all day to build a strong right wrist.",
+          "t0": 17.775,
+          "t1": 22.2
         },
         {
           "idx": 5,
           "folio": 34,
           "kind": "sentence",
-          "text": "Hajun set both feet square and fired a crisp one-hop throw straight to second base.",
-          "t0": 25.238,
-          "t1": 30.75
+          "text": "At home, he swung smooth tree branches at tossed tin caps.",
+          "t0": 22.2,
+          "t1": 26.688
         },
         {
           "idx": 6,
           "folio": 34,
           "kind": "sentence",
-          "text": "\"Shouldn't you rest your throwing arm for long home runs instead of showing off?\"",
-          "t0": 30.75,
-          "t1": 35.2
+          "text": "Years of grit turned Clemente into a star right outfielder in Pittsburgh.",
+          "t0": 26.688,
+          "t1": 31.337
         },
         {
           "idx": 7,
           "folio": 34,
           "kind": "sentence",
-          "text": "Julian called through a small megaphone.",
-          "t0": 35.2,
-          "t1": 37.975
+          "text": "Fans cheered his long throws from deep green grass!",
+          "t0": 31.337,
+          "t1": 34.962
         },
         {
           "idx": 8,
           "folio": 34,
           "kind": "sentence",
-          "text": "Hajun grinned wide and jogged back over with wet green blades stuck to his shoes.",
-          "t0": 37.975,
-          "t1": 43.237
+          "text": "In fall 1972, he reached a rare batting milestone with his three thousandth hit.",
+          "t0": 34.962,
+          "t1": 40.788
         },
         {
           "idx": 9,
           "folio": 34,
           "kind": "sentence",
-          "text": "\"Long home runs look great from the high stands, Julian,\" Hajun told his young cousin kindly.",
-          "t0": 43.237,
-          "t1": 49.275
+          "text": "Yet Clemente said sports fame meant little unless a player lifted folks up.",
+          "t0": 40.788,
+          "t1": 45.625
         },
         {
           "idx": 10,
           "folio": 34,
           "kind": "sentence",
-          "text": "\"Quiet daily fundamentals are the real secret that saves tight ball games in late frames.\"",
-          "t0": 49.275,
-          "t1": 54.85
+          "text": "Each winter break, he ran free youth clinics and brought food boxes to poor homes.",
+          "t0": 45.625,
+          "t1": 51.125
         },
         {
           "idx": 11,
           "folio": 34,
           "kind": "sentence",
-          "text": "Later that same morning in the last frame, two fast base runners dashed hard toward home plate.",
-          "t0": 54.85,
-          "t1": 60.925
+          "text": "That winter, a strong quake shook towns across Nicaragua.",
+          "t0": 51.125,
+          "t1": 55.175
         },
         {
           "idx": 12,
           "folio": 34,
           "kind": "sentence",
-          "text": "A deep line drive banged high off that very same corner of the red brick wall!",
-          "t0": 60.925,
-          "t1": 65.737
+          "text": "Earlier aid boxes had been held back at the port.",
+          "t0": 55.175,
+          "t1": 58.662
         },
         {
           "idx": 13,
           "folio": 34,
           "kind": "sentence",
-          "text": "Since Hajun had tracked that tricky wall bounce twenty times at dawn, he did not guess.",
-          "t0": 65.737,
-          "t1": 71.487
+          "text": "Clemente packed a relief plane with food and medicine right away.",
+          "t0": 58.663,
+          "t1": 62.775
         },
         {
           "idx": 14,
           "folio": 34,
           "kind": "sentence",
-          "text": "He caught the fast carom on a dime and spun round in one smooth motion.",
-          "t0": 71.487,
-          "t1": 76.075
+          "text": "He boarded that plane in person to guard the boxes for sick kids.",
+          "t0": 62.775,
+          "t1": 67.075
         },
         {
           "idx": 15,
           "folio": 34,
           "kind": "sentence",
-          "text": "His flat throw reached home plate with clean accuracy to tag the runner and win!",
-          "t0": 76.075,
-          "t1": 81.112
+          "text": "Though his plane was lost at sea that dark night, schools still prize his brave heart.",
+          "t0": 67.075,
+          "t1": 72.388
         }
       ]
     },
@@ -1581,213 +1597,181 @@
         55
       ],
       "folio": 54,
-      "strand": "informational",
-      "title": "Winter Greenhouse Harvest",
-      "voice": "en-US-GuyNeural",
+      "strand": "literature",
+      "title": "Harvest Moon Over Grandma's Courtyard",
+      "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 125.856,
-      "sig": "25ff887d99e7a0d2",
+      "duration": 127.848,
+      "sig": "c94ae20fb82592ac",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 54,
           "kind": "sentence",
-          "text": "January 14: Outside our school yard this morning, hard white snow covered every wood bench in sight.",
+          "text": "Each autumn when the eighth lunar month brings a bright full moon, my family drives south to Grandma's rural home for Chuseok, Korea's harvest holiday!",
           "t0": 0.1,
-          "t1": 6.312
+          "t1": 8.887
         },
         {
           "idx": 1,
           "folio": 54,
           "kind": "sentence",
-          "text": "Inside our curved glass conservatory, though, warm air wrapped round my coat.",
-          "t0": 6.312,
-          "t1": 11.338
+          "text": "Golden rice fields shine beside the highway, and when I stepped into her sunny courtyard yesterday afternoon, cool air smelled of toasted sesame and green pine while ripe orange persimmons hung above the low stone wall like glowing little suns.",
+          "t0": 8.887,
+          "t1": 22.35
         },
         {
           "idx": 2,
           "folio": 54,
           "kind": "sentence",
-          "text": "I felt cozy right at the door!",
-          "t0": 11.338,
-          "t1": 14.0
+          "text": "Before supper, Grandma unrolled a clean woven mat across the wide wooden veranda after we washed our hands at the garden tap.",
+          "t0": 22.35,
+          "t1": 29.725
         },
         {
           "idx": 3,
           "folio": 54,
           "kind": "sentence",
-          "text": "Both lenses of my glasses fogged up with fine drops of condensation in one brief blink.",
-          "t0": 14.0,
-          "t1": 19.413
+          "text": "She set out three ceramic bowls of warm soft rice dough, one glowing pale green from wild mugwort leaf and another shining gold from sweet autumn pumpkin!",
+          "t0": 29.725,
+          "t1": 39.0
         },
         {
           "idx": 4,
           "folio": 54,
           "kind": "sentence",
-          "text": "Ms. Seo smiled and handed Oliver and me two clean woven harvest baskets by the sink.",
-          "t0": 19.413,
-          "t1": 24.837
+          "text": "Sitting beside my older cousins, I kneaded a smooth dough ball in my palms and pressed my thumb inward to form a neat round pocket.",
+          "t0": 39.0,
+          "t1": 46.625
         },
         {
           "idx": 5,
           "folio": 54,
           "kind": "sentence",
-          "text": "Even in dead winter, bright rows of kale, mint, and green spinach stood tall beside the stone walk.",
-          "t0": 24.837,
-          "t1": 30.85
+          "text": "Into each hollow pocket we spooned crushed sesame, warm wildflower honey, and finely chopped chestnuts before pinching the soft rim shut into a half-moon cake called songpyeon.",
+          "t0": 46.625,
+          "t1": 57.225
         },
         {
           "idx": 6,
           "folio": 54,
           "kind": "sentence",
-          "text": "I knelt down by Bed Three first to check the small basil sprouts.",
-          "t0": 30.85,
-          "t1": 35.0
+          "text": "When my first rice cake slumped flat like a sleepy pancake on the tray, Uncle Min smiled kindly without teasing and showed me how gentle thumb taps keep the curved edge firm.",
+          "t0": 57.225,
+          "t1": 67.263
         },
         {
           "idx": 7,
-          "folio": 54,
+          "folio": 55,
           "kind": "sentence",
-          "text": "We had helped transplant them in late fall.",
-          "t0": 35.0,
-          "t1": 38.15
+          "text": "Soon our wood trays held sixty neat green, white, and gold cakes!",
+          "t0": 67.263,
+          "t1": 71.95
         },
         {
           "idx": 8,
-          "folio": 54,
+          "folio": 55,
           "kind": "sentence",
-          "text": "Six weeks back, each thin stem had held just two pale leaves no wider than my small nail.",
-          "t0": 38.15,
-          "t1": 43.775
+          "text": "Together we spread fresh green pine needles inside a wide pot.",
+          "t0": 71.95,
+          "t1": 76.287
         },
         {
           "idx": 9,
-          "folio": 54,
+          "folio": 55,
           "kind": "sentence",
-          "text": "Today wide dark leaves filled the entire wood box.",
-          "t0": 43.775,
-          "t1": 47.45
+          "text": "Then we lined our rice cakes neatly on top so none would stick.",
+          "t0": 76.287,
+          "t1": 80.45
         },
         {
           "idx": 10,
-          "folio": 54,
+          "folio": 55,
           "kind": "sentence",
-          "text": "Their sweet fresh scent drifted up to my nose!",
-          "t0": 47.45,
-          "t1": 50.6
+          "text": "\"Grandma, why do we shape Chuseok cakes like half-moons instead of round full moons?\"",
+          "t0": 80.45,
+          "t1": 85.8
         },
         {
           "idx": 11,
-          "folio": 54,
+          "folio": 55,
           "kind": "sentence",
-          "text": "Bright winter sun shining through curved roof glass had kept our damp beds safe through icy nights.",
-          "t0": 50.6,
-          "t1": 56.25
+          "text": "I asked.",
+          "t0": 85.8,
+          "t1": 87.412
         },
         {
           "idx": 12,
-          "folio": 54,
+          "folio": 55,
           "kind": "sentence",
-          "text": "Oliver called me over to the mist hose so we could water the young green lettuce rows side by side.",
-          "t0": 56.25,
-          "t1": 61.862
+          "text": "Grandma smiled and brushed white rice flour off her palms.",
+          "t0": 87.412,
+          "t1": 91.462
         },
         {
           "idx": 13,
-          "folio": 54,
+          "folio": 55,
           "kind": "sentence",
-          "text": "When I pressed the dark soil gently with one thumb, it felt soft and warm like fresh bread.",
-          "t0": 61.862,
-          "t1": 67.263
+          "text": "\"Think of the night sky, Jiwon,\" she said in a warm voice.",
+          "t0": 91.463,
+          "t1": 95.662
         },
         {
           "idx": 14,
           "folio": 55,
           "kind": "sentence",
-          "text": "January 16: Today our fourth-period garden club clipped six full pounds of crisp spinach for Friday lunch!",
-          "t0": 67.263,
-          "t1": 73.938
+          "text": "\"A round full moon can only shrink smaller the next night.",
+          "t0": 95.662,
+          "t1": 99.575
         },
         {
           "idx": 15,
           "folio": 55,
           "kind": "sentence",
-          "text": "Ms. Seo showed me how to snip just the wide outer leaves one neat inch above the base.",
-          "t0": 73.938,
-          "t1": 79.138
+          "text": "A growing half-moon shines brighter night after night!",
+          "t0": 99.575,
+          "t1": 103.138
         },
         {
           "idx": 16,
           "folio": 55,
           "kind": "sentence",
-          "text": "Leaving the tight center heart untouched lets each live root push up a fresh green bunch in two weeks.",
-          "t0": 79.138,
-          "t1": 84.825
+          "text": "That curved shape holds our fond wish for a fuller, kinder year ahead.\"",
+          "t0": 103.138,
+          "t1": 107.575
         },
         {
           "idx": 17,
           "folio": 55,
           "kind": "sentence",
-          "text": "Both of my thumbs turned pale green from leaf sap.",
-          "t0": 84.825,
-          "t1": 88.325
+          "text": "In twenty minutes, white steam filled the yard with fresh wood pine scent.",
+          "t0": 107.575,
+          "t1": 112.175
         },
         {
           "idx": 18,
           "folio": 55,
           "kind": "sentence",
-          "text": "Still, I did not mind one small bit.",
-          "t0": 88.325,
-          "t1": 91.4
+          "text": "I helped bring plates of warm songpyeon and crisp sliced pears out to our wide table.",
+          "t0": 112.175,
+          "t1": 117.475
         },
         {
           "idx": 19,
           "folio": 55,
           "kind": "sentence",
-          "text": "Before we rolled our full crates down the hall, we stirred one cup of sea kelp mix into the water tank.",
-          "t0": 91.4,
-          "t1": 97.412
+          "text": "Soon the bright harvest moon rose high over the dark pine ridge.",
+          "t0": 117.475,
+          "t1": 121.612
         },
         {
           "idx": 20,
           "folio": 55,
           "kind": "sentence",
-          "text": "Fast-growing winter greens need rich natural nutrients in their drink so stems stay firm instead of limp.",
-          "t0": 97.412,
-          "t1": 103.45
-        },
-        {
-          "idx": 21,
-          "folio": 55,
-          "kind": "sentence",
-          "text": "Oliver checked the tank warmth with a red glass tube and wrote sixty-eight degrees in our log.",
-          "t0": 103.45,
-          "t1": 108.725
-        },
-        {
-          "idx": 22,
-          "folio": 55,
-          "kind": "sentence",
-          "text": "At noon I scooped bright spinach straight from my own basket onto warm brown rice on my tray.",
-          "t0": 108.725,
-          "t1": 114.188
-        },
-        {
-          "idx": 23,
-          "folio": 55,
-          "kind": "sentence",
-          "text": "Every clean green leaf crunched sweet and fresh, far better than soft greens hauled days through snow.",
-          "t0": 114.188,
-          "t1": 119.862
-        },
-        {
-          "idx": 24,
-          "folio": 55,
-          "kind": "sentence",
-          "text": "Growing real winter food with my own two hands made cold grey January feel warm and full of life!",
-          "t0": 119.862,
-          "t1": 125.8
+          "text": "Under its soft glow, our whole family shared deep gratitude for farm work and for being close.",
+          "t0": 121.612,
+          "t1": 127.8
         }
       ]
     },
@@ -2375,132 +2359,124 @@
       ],
       "folio": 82,
       "strand": "stop_think",
-      "title": "Signals Along the Copper Telegraph Line",
+      "title": "How Samuel Morse Built the Electric Telegraph",
       "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 77.784,
-      "sig": "ccbd05174e938584",
+      "duration": 75.528,
+      "sig": "f138292b93618a6b",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 82,
           "kind": "sentence",
-          "text": "Before thin copper wires linked rail towns in the 1840s, news moved no faster than a horse.",
+          "text": "Before 1844, news moved no faster than a fast horse or a loud steam train.",
           "t0": 0.1,
-          "t1": 6.662
+          "t1": 6.188
         },
         {
           "idx": 1,
           "folio": 82,
           "kind": "sentence",
-          "text": "If a spring rockslide blocked steep mountain tracks, crews had zero warning.",
-          "t0": 6.662,
-          "t1": 11.688
+          "text": "Suppose a wild storm washed big rocks onto a rail track at night!",
+          "t0": 6.188,
+          "t1": 10.662
         },
         {
           "idx": 2,
           "folio": 82,
           "kind": "sentence",
-          "text": "Trains ten miles back rolled toward danger!",
-          "t0": 11.688,
-          "t1": 14.85
+          "text": "Riders on horses took long hours to warn the next town down the line.",
+          "t0": 10.662,
+          "t1": 15.212
         },
         {
           "idx": 3,
           "folio": 82,
           "kind": "sentence",
-          "text": "Smart builders fixed that hard problem with the telegraph, joining Greek tele for far and graph for write.",
-          "t0": 14.85,
-          "t1": 21.438
+          "text": "Painter and builder Samuel Morse fixed this hard problem with his wire telegraph.",
+          "t0": 15.213,
+          "t1": 20.312
         },
         {
           "idx": 4,
           "folio": 82,
           "kind": "sentence",
-          "text": "Soon tall pine poles held gleaming metal wire paths beside every main iron rail track.",
-          "t0": 21.438,
-          "t1": 27.275
+          "text": "When a clerk pressed a small spring tap key on his desk, battery power raced down a long copper wire circuit.",
+          "t0": 20.312,
+          "t1": 27.262
         },
         {
           "idx": 5,
           "folio": 82,
           "kind": "sentence",
-          "text": "Inside each wood train depot, a station clerk sat by a small metal switch called a key.",
-          "t0": 27.275,
-          "t1": 33.125
+          "text": "Far away in the next depot, that pulse clicked a small iron bar right away!",
+          "t0": 27.262,
+          "t1": 32.275
         },
         {
           "idx": 6,
           "folio": 82,
           "kind": "sentence",
-          "text": "Pressing that key down closed the loop on a long wire path.",
-          "t0": 33.125,
-          "t1": 37.15
+          "text": "With friend Alfred Vail, Samuel Morse built a smart alphabet called Morse code.",
+          "t0": 32.275,
+          "t1": 37.487
         },
         {
           "idx": 7,
           "folio": 82,
           "kind": "sentence",
-          "text": "Wet cell jars fed power to the line.",
-          "t0": 37.15,
-          "t1": 40.163
+          "text": "Their code matched each letter and number to clear sets of short pulses and long pulses.",
+          "t0": 37.487,
+          "t1": 42.925
         },
         {
           "idx": 8,
           "folio": 82,
           "kind": "sentence",
-          "text": "Short and long pulses of live charge zipped down the copper line in less than a single blink!",
-          "t0": 40.163,
-          "t1": 45.837
+          "text": "Folks called those short and long clicks dots and dashes!",
+          "t0": 42.925,
+          "t1": 46.712
         },
         {
           "idx": 9,
           "folio": 82,
           "kind": "sentence",
-          "text": "Rain or shine, coded words crossed fifty miles of hills while steam trains barely left the yard.",
-          "t0": 45.837,
-          "t1": 52.125
+          "text": "Common letters like E used just one quick dot to save time.",
+          "t0": 46.712,
+          "t1": 50.85
         },
         {
           "idx": 10,
           "folio": 82,
           "kind": "sentence",
-          "text": "At the next town desk, each fast pulse woke up a small iron coil called an electromagnet.",
-          "t0": 52.125,
-          "t1": 58.2
+          "text": "Less common letters used three or four clicks, while S used three dots and O used three dashes.",
+          "t0": 50.85,
+          "t1": 57.275
         },
         {
           "idx": 11,
           "folio": 82,
           "kind": "sentence",
-          "text": "That strong magnetic pull snapped a light steel bar down against a stop with a crisp loud click.",
-          "t0": 58.2,
-          "t1": 64.138
+          "text": "In May 1844, Morse tapped his first big public dispatch forty miles from Washington to Baltimore.",
+          "t0": 57.275,
+          "t1": 64.425
         },
         {
           "idx": 12,
           "folio": 82,
           "kind": "sentence",
-          "text": "Trained clerks read those rapid and slow clicks by ear.",
-          "t0": 64.138,
-          "t1": 67.963
+          "text": "Crowds cheered as words crossed that long wire in mere seconds!",
+          "t0": 64.425,
+          "t1": 68.562
         },
         {
           "idx": 13,
           "folio": 82,
           "kind": "sentence",
-          "text": "Then they wrote each message on pale paper slips.",
-          "t0": 67.963,
-          "t1": 71.362
-        },
-        {
-          "idx": 14,
-          "folio": 82,
-          "kind": "sentence",
-          "text": "One quick wire dispatch stopped fast night trains miles ahead of fallen rocks and washed-out bridges.",
-          "t0": 71.362,
-          "t1": 77.725
+          "text": "Soon train lines strung poles by tracks across the land so clerks could warn night crews of storm slides ahead.",
+          "t0": 68.562,
+          "t1": 75.463
         }
       ]
     },
@@ -3024,116 +3000,84 @@
       ],
       "folio": 102,
       "strand": "checkpoint",
-      "title": "Outrigger Canoes on Pacific Swells",
+      "title": "Polynesian Wayfinders and Hawaiian Ocean Culture",
       "voice": "en-US-AriaNeural",
       "rate": "+0%",
-      "duration": 71.208,
-      "sig": "9edb6ece00f8a279",
+      "duration": 56.376,
+      "sig": "383d6335f536c37a",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 102,
           "kind": "sentence",
-          "text": "For thousands of years, Pacific island boat crews solved a rough sea puzzle that stumped big stone ports.",
+          "text": "Long before shop compasses reached the wide blue sea, brave island wayfinders crossed vast waves in twin boats.",
           "t0": 0.1,
-          "t1": 6.8
+          "t1": 7.438
         },
         {
           "idx": 1,
           "folio": 102,
           "kind": "sentence",
-          "text": "A slim carved log canoe hull cuts fast through calm blue bays like a wooden dart.",
-          "t0": 6.8,
-          "t1": 12.188
+          "text": "They tied a smooth wood outrigger float out to one side so rough water could not tip the hull.",
+          "t0": 7.438,
+          "t1": 13.275
         },
         {
           "idx": 2,
           "folio": 102,
           "kind": "sentence",
-          "text": "When a tall sea swell hits sideways, though, one narrow round log can roll over in two blinks!",
-          "t0": 12.188,
-          "t1": 18.663
+          "text": "Treating sky and sea as a living classroom, wise elders taught young crews clear night star paths.",
+          "t0": 13.275,
+          "t1": 19.825
         },
         {
           "idx": 3,
           "folio": 102,
           "kind": "sentence",
-          "text": "How could open-sea crews keep swift paddling speed without capsizing miles from shore?",
-          "t0": 18.663,
-          "t1": 24.238
+          "text": "By day, pilots rested one palm on the wood side to feel long east swells roll past.",
+          "t0": 19.825,
+          "t1": 25.913
         },
         {
           "idx": 4,
           "folio": 102,
           "kind": "sentence",
-          "text": "Island builders solved that roll risk with the outrigger, a light buoyant wood log beside the hull.",
-          "t0": 24.238,
-          "t1": 30.25
+          "text": "At dusk, white sea terns flying home with fish proved a green shore stood near!",
+          "t0": 25.913,
+          "t1": 31.325
         },
         {
           "idx": 5,
           "folio": 102,
           "kind": "sentence",
-          "text": "Two tough curved wood booms lash that side float parallel to the canoe.",
-          "t0": 30.25,
-          "t1": 34.9
+          "text": "In Hawaii, elders also taught kids glad board riding on bay waves and strict care for sea life.",
+          "t0": 31.325,
+          "t1": 37.987
         },
         {
           "idx": 6,
           "folio": 102,
           "kind": "sentence",
-          "text": "Both parts ride waves as one unit.",
-          "t0": 34.9,
-          "t1": 37.987
+          "text": "Years later, fast swimmer Duke Kahanamoku shared wood surfboards and warm aloha care around the globe.",
+          "t0": 37.987,
+          "t1": 44.912
         },
         {
           "idx": 7,
           "folio": 102,
           "kind": "sentence",
-          "text": "Each time a steep wave shoves the side float down, the light wood pushes straight back up on top!",
-          "t0": 37.987,
-          "t1": 44.087
+          "text": "He saved boat crews from rough surf and greeted guests with a kind smile.",
+          "t0": 44.913,
+          "t1": 49.725
         },
         {
           "idx": 8,
           "folio": 102,
           "kind": "sentence",
-          "text": "That wide twin frame rides high and steady across rolling white ocean swells.",
-          "t0": 44.087,
-          "t1": 49.288
-        },
-        {
-          "idx": 9,
-          "folio": 102,
-          "kind": "sentence",
-          "text": "Out past the shoal, the lead steerer watches water lines to read the swells.",
-          "t0": 49.288,
-          "t1": 54.562
-        },
-        {
-          "idx": 10,
-          "folio": 102,
-          "kind": "sentence",
-          "text": "He holds a true straight course.",
-          "t0": 54.562,
-          "t1": 57.175
-        },
-        {
-          "idx": 11,
-          "folio": 102,
-          "kind": "sentence",
-          "text": "Six paddlers dip carved wood blades in one smooth beat, then switch sides on count twelve so arms stay fresh.",
-          "t0": 57.175,
-          "t1": 64.7
-        },
-        {
-          "idx": 12,
-          "folio": 102,
-          "kind": "sentence",
-          "text": "Smart twin-hull balance and rhythmic crew work let slim wood craft cross wide deep seas in safety.",
-          "t0": 64.7,
-          "t1": 71.15
+          "text": "Today, youth clubs still tie wood floats and read bright stars, keeping proud sea skills alive.",
+          "t0": 49.725,
+          "t1": 56.312
         }
       ]
     },
@@ -3272,124 +3216,164 @@
       ],
       "folio": 110,
       "strand": "grand_review",
-      "title": "Sending News Across the 1849 Rail Depot",
+      "title": "Samuel Morse's Code Saves the Night Train",
       "voice": "en-US-AriaNeural",
       "rate": "+0%",
-      "duration": 74.184,
-      "sig": "a63470881eb9ea34",
+      "duration": 80.52,
+      "sig": "ac68a5d8a49c72fd",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 110,
-          "kind": "sentence",
-          "text": "November 12, 1849.",
+          "kind": "letter_date",
+          "text": "November 12, 1849",
           "t0": 0.1,
-          "t1": 3.275
+          "t1": 1.379
         },
         {
           "idx": 1,
           "folio": 110,
-          "kind": "sentence",
-          "text": "Dear Sister Hannah, Tonight marks my sixth full week as a young telegraph apprentice at Miller's Depot!",
-          "t0": 3.275,
-          "t1": 10.1
+          "kind": "letter_greeting",
+          "text": "Dear Sister Hannah,",
+          "t0": 1.379,
+          "t1": 2.841
         },
         {
           "idx": 2,
           "folio": 110,
           "kind": "sentence",
-          "text": "Across my wide oak desk sit a round copper wire drum, a spring tap key, and my blue codebook.",
-          "t0": 10.1,
-          "t1": 16.738
+          "text": "Tonight marks my sixth week as a young telegraph apprentice at Miller's Depot!",
+          "t0": 2.841,
+          "t1": 8.637
         },
         {
           "idx": 3,
           "folio": 110,
           "kind": "sentence",
-          "text": "Past the glass pane, green glass insulators shine atop tall pine poles running forty miles west toward the deep gorge.",
-          "t0": 16.738,
-          "t1": 24.688
+          "text": "Five years ago, Samuel Morse sent his first wire in 1844.",
+          "t0": 8.637,
+          "t1": 14.075
         },
         {
           "idx": 4,
           "folio": 110,
           "kind": "sentence",
-          "text": "In my first week my cold thumb tapped way too stiff.",
-          "t0": 24.688,
-          "t1": 28.4
+          "text": "Now tall pine poles with green glass insulators hold our copper wire forty miles west to Summit Pass.",
+          "t0": 14.075,
+          "t1": 20.987
         },
         {
           "idx": 5,
           "folio": 110,
           "kind": "sentence",
-          "text": "Fast wire clicks sounded like wild hail on tin.",
-          "t0": 28.4,
-          "t1": 32.2
+          "text": "Each message uses Morse code.",
+          "t0": 20.988,
+          "t1": 23.688
         },
         {
           "idx": 6,
           "folio": 110,
           "kind": "sentence",
-          "text": "\"Slow and steady wins the race, Sam,\" Chief Clerk Brooks told me with a warm nod each bright dawn.",
-          "t0": 32.2,
-          "t1": 38.775
+          "text": "It turns plain letters into quick clicks of short dots and long dashes.",
+          "t0": 23.688,
+          "t1": 28.575
         },
         {
           "idx": 7,
           "folio": 110,
           "kind": "sentence",
-          "text": "By drilling twenty quiet minutes before the six o'clock mail train rolled in, my ears soon caught the beat.",
-          "t0": 38.775,
-          "t1": 45.462
+          "text": "In week one, my stiff thumb tapped way too slow on the desk key!",
+          "t0": 28.575,
+          "t1": 33.112
         },
         {
           "idx": 8,
           "folio": 110,
           "kind": "sentence",
-          "text": "Before October ended, I could read short dots and long dashes by ear alone without peeking at my chart!",
-          "t0": 45.462,
-          "t1": 52.275
+          "text": "Fast clicks from town sounded like wild hail on a tin roof.",
+          "t0": 33.112,
+          "t1": 37.512
         },
         {
           "idx": 9,
           "folio": 110,
           "kind": "sentence",
-          "text": "Tonight after dark that quiet morning drill saved lives down the line!",
-          "t0": 52.275,
-          "t1": 56.85
+          "text": "\"Slow and steady wins the race, Sam,\" Chief Clerk Brooks told me each dawn.",
+          "t0": 37.513,
+          "t1": 42.9
         },
         {
           "idx": 10,
           "folio": 110,
           "kind": "sentence",
-          "text": "A fast wire clicked in from Summit Pass.",
-          "t0": 56.85,
-          "t1": 60.2
+          "text": "So I came in early and drilled for twenty quiet minutes before the six o'clock train.",
+          "t0": 42.9,
+          "t1": 48.212
         },
         {
           "idx": 11,
           "folio": 110,
           "kind": "sentence",
-          "text": "Hard rain had slid huge boulders across the west bridge track!",
-          "t0": 60.2,
-          "t1": 64.65
+          "text": "Soon I read Morse code by ear alone without peeking at my wall chart!",
+          "t0": 48.212,
+          "t1": 52.875
         },
         {
           "idx": 12,
           "folio": 110,
           "kind": "sentence",
-          "text": "In two quick minutes I tapped the code forward down the valley.",
-          "t0": 64.65,
-          "t1": 68.588
+          "text": "Tonight that drill showed why Samuel Morse's code saves real lives.",
+          "t0": 52.875,
+          "t1": 57.525
         },
         {
           "idx": 13,
           "folio": 110,
           "kind": "sentence",
-          "text": "Track crews raced out to clear the main line and flag down the fast night train in time!",
-          "t0": 68.588,
-          "t1": 74.125
+          "text": "At eight o'clock in hard rain, sharp dots and dashes clicked in from Summit Pass.",
+          "t0": 57.525,
+          "t1": 63.087
+        },
+        {
+          "idx": 14,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Huge boulders had slid onto the gorge bridge right ahead of the fast night train!",
+          "t0": 63.087,
+          "t1": 68.263
+        },
+        {
+          "idx": 15,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "In one minute I tapped the Morse code warning down the line to Pine Junction.",
+          "t0": 68.263,
+          "t1": 73.05
+        },
+        {
+          "idx": 16,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Flagmen waved red lamps and stopped the train safe before the dark curve!",
+          "t0": 73.05,
+          "t1": 78.025
+        },
+        {
+          "idx": 17,
+          "folio": 110,
+          "kind": "letter_closing",
+          "text": "Your proud brother,",
+          "t0": 78.025,
+          "t1": 80.067
+        },
+        {
+          "idx": 18,
+          "folio": 110,
+          "kind": "letter_signature",
+          "text": "Sam",
+          "t0": 80.067,
+          "t1": 80.45
         }
       ]
     }
@@ -4003,236 +3987,252 @@
     ],
     "folio": 22,
     "strand": "literature",
-    "title": "Relay Anchor on a Rainy Track",
+    "title": "The Happy Prince and the Little Swallow",
     "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 150.024,
-    "sig": "a6da69fc802359dd",
+    "duration": 132.048,
+    "sig": "2f436751ae3e4353",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 22,
         "kind": "sentence",
-        "text": "Cool spring rain had just stopped, leaving small bright pools across the red lanes of Westside Track.",
+        "text": "High above the town square, on a tall stone post, stood the statue of the Happy Prince.",
         "t0": 0.1,
-        "t1": 6.463
+        "t1": 5.763
       },
       {
         "idx": 1,
         "folio": 22,
         "kind": "sentence",
-        "text": "Oliver wiped his damp palms on his blue shorts and walked into the fourth pass zone.",
-        "t0": 6.463,
-        "t1": 11.613
+        "text": "Thin leaves of bright gold gilded his coat from neck to boots.",
+        "t0": 5.763,
+        "t1": 9.675
       },
       {
         "idx": 2,
         "folio": 22,
         "kind": "sentence",
-        "text": "As the last sprinter, or anchor, on Oakwood's relay squad, he carried the team's big hope.",
-        "t0": 11.613,
-        "t1": 17.837
+        "text": "Two blue sapphires shone for his eyes.",
+        "t0": 9.675,
+        "t1": 12.65
       },
       {
         "idx": 3,
         "folio": 22,
         "kind": "sentence",
-        "text": "His job was to bring the light tube baton cleanly home across the white finish tape.",
-        "t0": 17.837,
-        "t1": 22.912
+        "text": "A red ruby glowed on his sword hilt.",
+        "t0": 12.65,
+        "t1": 15.575
       },
       {
         "idx": 4,
         "folio": 22,
         "kind": "sentence",
-        "text": "Six fast school teams waited around the wet red oval in the brisk April breeze.",
-        "t0": 22.913,
-        "t1": 28.163
+        "text": "Folks walking home from market smiled up at him.",
+        "t0": 15.575,
+        "t1": 18.912
       },
       {
         "idx": 5,
         "folio": 22,
         "kind": "sentence",
-        "text": "Through a white megaphone on the grass infield, the head judge called runners to their blocks.",
-        "t0": 28.163,
-        "t1": 33.6
+        "text": "Everyone thought his life looked full of joy and peace.",
+        "t0": 18.913,
+        "t1": 22.45
       },
       {
         "idx": 6,
         "folio": 22,
         "kind": "sentence",
-        "text": "All week long Oliver had worried about Ridgeview's tall anchor waiting over in lane four.",
-        "t0": 33.6,
-        "t1": 38.888
+        "text": "One cool fall night, a small swallow flew down to rest between the golden feet.",
+        "t0": 22.45,
+        "t1": 27.65
       },
       {
         "idx": 7,
         "folio": 22,
         "kind": "sentence",
-        "text": "That quick sprinter always bolted off the white chalk line like a sharp silver dart.",
-        "t0": 38.888,
-        "t1": 44.038
+        "text": "His fast flock had flown south to warm Nile reeds.",
+        "t0": 27.65,
+        "t1": 31.462
       },
       {
         "idx": 8,
         "folio": 22,
         "kind": "sentence",
-        "text": "\"If I start two steps back, I must surge right past him on the turn!\"",
-        "t0": 44.038,
-        "t1": 48.562
+        "text": "Cold wind shook the bare elm boughs near the roofs.",
+        "t0": 31.462,
+        "t1": 34.8
       },
       {
         "idx": 9,
         "folio": 22,
         "kind": "sentence",
-        "text": "Oliver had bragged.",
-        "t0": 48.562,
-        "t1": 50.5
+        "text": "Just as the tired bird tucked his wings, three warm drops fell on his back!",
+        "t0": 34.8,
+        "t1": 39.762
       },
       {
         "idx": 10,
         "folio": 22,
         "kind": "sentence",
-        "text": "Dr. Lim, who helped coach Oakwood's after-school track club, had tapped her silver watch gently.",
-        "t0": 50.5,
-        "t1": 56.862
+        "text": "Not one dark cloud crossed the clear night sky.",
+        "t0": 39.763,
+        "t1": 43.15
       },
       {
         "idx": 11,
         "folio": 22,
         "kind": "sentence",
-        "text": "\"Wild early bursts on wet rubber waste good breath and make your neck stiff,\" she had warned.",
-        "t0": 56.862,
-        "t1": 62.587
+        "text": "Looking up, the bird saw tears roll down the golden cheeks.",
+        "t0": 43.15,
+        "t1": 47.163
       },
       {
         "idx": 12,
         "folio": 22,
         "kind": "sentence",
-        "text": "\"Trust your smooth handoff with Somin as soon as she reaches our chalk check mark.",
-        "t0": 62.587,
-        "t1": 67.3
+        "text": "\"When I lived inside high palace walls, I never saw poor folks outside my gate,\" the Prince said softly.",
+        "t0": 47.163,
+        "t1": 53.837
       },
       {
         "idx": 13,
         "folio": 22,
         "kind": "sentence",
-        "text": "Draw cool air deep into your low ribs and keep one calm, even running beat.\"",
-        "t0": 67.3,
-        "t1": 72.525
+        "text": "\"Up on this tall stone, I see real need down each lane, yet my feet cannot move.",
+        "t0": 53.837,
+        "t1": 59.188
       },
       {
         "idx": 14,
-        "folio": 23,
+        "folio": 22,
         "kind": "sentence",
-        "text": "A sharp horn blast rang out across the damp wood bleachers to start the spring race.",
-        "t0": 72.525,
-        "t1": 77.612
+        "text": "Little bird, please stay one night!",
+        "t0": 59.188,
+        "t1": 62.062
       },
       {
         "idx": 15,
-        "folio": 23,
+        "folio": 22,
         "kind": "sentence",
-        "text": "Oakwood's first two runners held second place well, and then Somin took the curved third leg.",
-        "t0": 77.612,
-        "t1": 83.562
+        "text": "Carry my red gem to the tired seamstress whose sick boy needs hot soup and fruit.\"",
+        "t0": 62.062,
+        "t1": 67.162
       },
       {
         "idx": 16,
         "folio": 23,
         "kind": "sentence",
-        "text": "Rounding the slick far turn hard, Somin splashed through a wide puddle and lost half a step.",
-        "t0": 83.562,
-        "t1": 89.463
+        "text": "Moved by that kind plea, the bird pried the red gem from the hilt.",
+        "t0": 67.162,
+        "t1": 71.637
       },
       {
         "idx": 17,
         "folio": 23,
         "kind": "sentence",
-        "text": "By the time she neared the zone, Ridgeview's tall anchor had dashed three full strides ahead!",
-        "t0": 89.463,
-        "t1": 94.912
+        "text": "He flew fast over steep gray roofs in the dark.",
+        "t0": 71.638,
+        "t1": 75.188
       },
       {
         "idx": 18,
         "folio": 23,
         "kind": "sentence",
-        "text": "Sudden hot panic jumped in Oliver's chest, tempting him to bolt early and look back.",
-        "t0": 94.912,
-        "t1": 100.462
+        "text": "Through an open attic pane, he set the bright stone by the sleeping mom's silver thimble.",
+        "t0": 75.188,
+        "t1": 80.575
       },
       {
         "idx": 19,
         "folio": 23,
         "kind": "sentence",
-        "text": "Instead, he thought of Dr. Lim's quiet advice from Wednesday afternoon practice on the wet oval.",
-        "t0": 100.463,
-        "t1": 106.625
+        "text": "Then he fanned the boy's warm brow with soft wings.",
+        "t0": 80.575,
+        "t1": 84.188
       },
       {
         "idx": 20,
         "folio": 23,
         "kind": "sentence",
-        "text": "Keeping both eyes straight down his lane, he took off when Somin hit their white mark.",
-        "t0": 106.625,
-        "t1": 111.688
+        "text": "Soon the sick child sank into cool, sweet sleep.",
+        "t0": 84.188,
+        "t1": 87.737
       },
       {
         "idx": 21,
         "folio": 23,
         "kind": "sentence",
-        "text": "He reached one flat open palm straight back behind his left hip for the pass.",
-        "t0": 111.688,
-        "t1": 116.763
+        "text": "On the next two cold nights, the Prince begged his small friend to give both blue sapphires away.",
+        "t0": 87.737,
+        "t1": 93.587
       },
       {
         "idx": 22,
         "folio": 23,
         "kind": "sentence",
-        "text": "Somin placed the cool baton firmly into his hand without breaking stride for even one beat.",
-        "t0": 116.763,
-        "t1": 122.425
+        "text": "One gem bought dry wood for a cold young writer.",
+        "t0": 93.588,
+        "t1": 96.862
       },
       {
         "idx": 23,
         "folio": 23,
         "kind": "sentence",
-        "text": "Down the long home stretch, Ridgeview's lead boy swung both arms wide and began to fade.",
-        "t0": 122.425,
-        "t1": 128.137
+        "text": "The next gem cheered a small match girl on the bridge.",
+        "t0": 96.862,
+        "t1": 100.487
       },
       {
         "idx": 24,
         "folio": 23,
         "kind": "sentence",
-        "text": "Tight, tired leg muscles shortened every wild step he tried to take near the end.",
-        "t0": 128.137,
-        "t1": 133.412
+        "text": "Now blind in the chill wind, the Prince could not see the lanes.",
+        "t0": 100.487,
+        "t1": 104.688
       },
       {
         "idx": 25,
         "folio": 23,
         "kind": "sentence",
-        "text": "Oliver kept his jaw loose, lifted his knees smoothly, and drew deep slow breaths of air.",
-        "t0": 133.412,
-        "t1": 139.188
+        "text": "Still, he asked the loyal bird to peel leaf after leaf of his gold coat for hungry homes.",
+        "t0": 104.688,
+        "t1": 110.55
       },
       {
         "idx": 26,
         "folio": 23,
         "kind": "sentence",
-        "text": "Ten yards from home, his long even stride swept him cleanly past through the white tape!",
-        "t0": 139.188,
-        "t1": 144.8
+        "text": "By winter frost, the statue looked plain gray lead!",
+        "t0": 110.55,
+        "t1": 114.337
       },
       {
         "idx": 27,
         "folio": 23,
         "kind": "sentence",
-        "text": "At the fence rail, Oliver handed Somin the baton first to share their hard-earned win.",
-        "t0": 144.8,
-        "t1": 149.975
+        "text": "Yet small homes across town glowed with warm bread and glad smiles.",
+        "t0": 114.338,
+        "t1": 118.875
+      },
+      {
+        "idx": 28,
+        "folio": 23,
+        "kind": "sentence",
+        "text": "When proud town lords melted the gray statue down, its lead heart did not break in the hot stove.",
+        "t0": 118.875,
+        "t1": 124.975
+      },
+      {
+        "idx": 29,
+        "folio": 23,
+        "kind": "sentence",
+        "text": "In the old tale, that kind lead heart and the brave bird were prized above gold, proving true beauty lives in giving.",
+        "t0": 124.975,
+        "t1": 131.987
       }
     ]
   },
@@ -4387,140 +4387,140 @@
     ],
     "folio": 34,
     "strand": "stop_think",
-    "title": "Morning Practice on the Outfield Grass",
+    "title": "Roberto Clemente: Hero Beyond the Baseball Field",
     "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 81.168,
-    "sig": "081d01ab5e05eb8d",
+    "duration": 72.456,
+    "sig": "c6cdb930129b18d5",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 34,
         "kind": "sentence",
-        "text": "One full hour before Saturday's big title game, Julian walked into Riverpark Field at bright dawn.",
+        "text": "Growing up on a warm island in Puerto Rico, young Roberto Clemente loved baseball with all his heart.",
         "t0": 0.1,
-        "t1": 6.463
+        "t1": 6.263
       },
       {
         "idx": 1,
         "folio": 34,
         "kind": "sentence",
-        "text": "Cool gray morning mist still hung low across the damp green outfield grass by the fence.",
-        "t0": 6.463,
-        "t1": 12.0
+        "text": "He played ball down dusty lanes from dawn till dusk.",
+        "t0": 6.263,
+        "t1": 10.0
       },
       {
         "idx": 2,
         "folio": 34,
         "kind": "sentence",
-        "text": "From the wood dugout bench, Julian watched his older cousin Hajun practice.",
-        "t0": 12.0,
-        "t1": 17.05
+        "text": "His kind parents worked hard yet could not buy leather gloves or store bats.",
+        "t0": 10.0,
+        "t1": 14.887
       },
       {
         "idx": 3,
         "folio": 34,
         "kind": "sentence",
-        "text": "Hajun tossed twenty white balls at the brick wall.",
-        "t0": 17.05,
-        "t1": 20.525
+        "text": "Roberto did not complain or quit!",
+        "t0": 14.887,
+        "t1": 17.775
       },
       {
         "idx": 4,
         "folio": 34,
         "kind": "sentence",
-        "text": "Each hard throw made a sharp ricochet off the rough red bricks in right field.",
-        "t0": 20.525,
-        "t1": 25.237
+        "text": "He squeezed small rubber balls all day to build a strong right wrist.",
+        "t0": 17.775,
+        "t1": 22.2
       },
       {
         "idx": 5,
         "folio": 34,
         "kind": "sentence",
-        "text": "Hajun set both feet square and fired a crisp one-hop throw straight to second base.",
-        "t0": 25.238,
-        "t1": 30.75
+        "text": "At home, he swung smooth tree branches at tossed tin caps.",
+        "t0": 22.2,
+        "t1": 26.688
       },
       {
         "idx": 6,
         "folio": 34,
         "kind": "sentence",
-        "text": "\"Shouldn't you rest your throwing arm for long home runs instead of showing off?\"",
-        "t0": 30.75,
-        "t1": 35.2
+        "text": "Years of grit turned Clemente into a star right outfielder in Pittsburgh.",
+        "t0": 26.688,
+        "t1": 31.337
       },
       {
         "idx": 7,
         "folio": 34,
         "kind": "sentence",
-        "text": "Julian called through a small megaphone.",
-        "t0": 35.2,
-        "t1": 37.975
+        "text": "Fans cheered his long throws from deep green grass!",
+        "t0": 31.337,
+        "t1": 34.962
       },
       {
         "idx": 8,
         "folio": 34,
         "kind": "sentence",
-        "text": "Hajun grinned wide and jogged back over with wet green blades stuck to his shoes.",
-        "t0": 37.975,
-        "t1": 43.237
+        "text": "In fall 1972, he reached a rare batting milestone with his three thousandth hit.",
+        "t0": 34.962,
+        "t1": 40.788
       },
       {
         "idx": 9,
         "folio": 34,
         "kind": "sentence",
-        "text": "\"Long home runs look great from the high stands, Julian,\" Hajun told his young cousin kindly.",
-        "t0": 43.237,
-        "t1": 49.275
+        "text": "Yet Clemente said sports fame meant little unless a player lifted folks up.",
+        "t0": 40.788,
+        "t1": 45.625
       },
       {
         "idx": 10,
         "folio": 34,
         "kind": "sentence",
-        "text": "\"Quiet daily fundamentals are the real secret that saves tight ball games in late frames.\"",
-        "t0": 49.275,
-        "t1": 54.85
+        "text": "Each winter break, he ran free youth clinics and brought food boxes to poor homes.",
+        "t0": 45.625,
+        "t1": 51.125
       },
       {
         "idx": 11,
         "folio": 34,
         "kind": "sentence",
-        "text": "Later that same morning in the last frame, two fast base runners dashed hard toward home plate.",
-        "t0": 54.85,
-        "t1": 60.925
+        "text": "That winter, a strong quake shook towns across Nicaragua.",
+        "t0": 51.125,
+        "t1": 55.175
       },
       {
         "idx": 12,
         "folio": 34,
         "kind": "sentence",
-        "text": "A deep line drive banged high off that very same corner of the red brick wall!",
-        "t0": 60.925,
-        "t1": 65.737
+        "text": "Earlier aid boxes had been held back at the port.",
+        "t0": 55.175,
+        "t1": 58.662
       },
       {
         "idx": 13,
         "folio": 34,
         "kind": "sentence",
-        "text": "Since Hajun had tracked that tricky wall bounce twenty times at dawn, he did not guess.",
-        "t0": 65.737,
-        "t1": 71.487
+        "text": "Clemente packed a relief plane with food and medicine right away.",
+        "t0": 58.663,
+        "t1": 62.775
       },
       {
         "idx": 14,
         "folio": 34,
         "kind": "sentence",
-        "text": "He caught the fast carom on a dime and spun round in one smooth motion.",
-        "t0": 71.487,
-        "t1": 76.075
+        "text": "He boarded that plane in person to guard the boxes for sick kids.",
+        "t0": 62.775,
+        "t1": 67.075
       },
       {
         "idx": 15,
         "folio": 34,
         "kind": "sentence",
-        "text": "His flat throw reached home plate with clean accuracy to tag the runner and win!",
-        "t0": 76.075,
-        "t1": 81.112
+        "text": "Though his plane was lost at sea that dark night, schools still prize his brave heart.",
+        "t0": 67.075,
+        "t1": 72.388
       }
     ]
   },
@@ -5052,213 +5052,181 @@
       55
     ],
     "folio": 54,
-    "strand": "informational",
-    "title": "Winter Greenhouse Harvest",
-    "voice": "en-US-GuyNeural",
+    "strand": "literature",
+    "title": "Harvest Moon Over Grandma's Courtyard",
+    "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 125.856,
-    "sig": "25ff887d99e7a0d2",
+    "duration": 127.848,
+    "sig": "c94ae20fb82592ac",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 54,
         "kind": "sentence",
-        "text": "January 14: Outside our school yard this morning, hard white snow covered every wood bench in sight.",
+        "text": "Each autumn when the eighth lunar month brings a bright full moon, my family drives south to Grandma's rural home for Chuseok, Korea's harvest holiday!",
         "t0": 0.1,
-        "t1": 6.312
+        "t1": 8.887
       },
       {
         "idx": 1,
         "folio": 54,
         "kind": "sentence",
-        "text": "Inside our curved glass conservatory, though, warm air wrapped round my coat.",
-        "t0": 6.312,
-        "t1": 11.338
+        "text": "Golden rice fields shine beside the highway, and when I stepped into her sunny courtyard yesterday afternoon, cool air smelled of toasted sesame and green pine while ripe orange persimmons hung above the low stone wall like glowing little suns.",
+        "t0": 8.887,
+        "t1": 22.35
       },
       {
         "idx": 2,
         "folio": 54,
         "kind": "sentence",
-        "text": "I felt cozy right at the door!",
-        "t0": 11.338,
-        "t1": 14.0
+        "text": "Before supper, Grandma unrolled a clean woven mat across the wide wooden veranda after we washed our hands at the garden tap.",
+        "t0": 22.35,
+        "t1": 29.725
       },
       {
         "idx": 3,
         "folio": 54,
         "kind": "sentence",
-        "text": "Both lenses of my glasses fogged up with fine drops of condensation in one brief blink.",
-        "t0": 14.0,
-        "t1": 19.413
+        "text": "She set out three ceramic bowls of warm soft rice dough, one glowing pale green from wild mugwort leaf and another shining gold from sweet autumn pumpkin!",
+        "t0": 29.725,
+        "t1": 39.0
       },
       {
         "idx": 4,
         "folio": 54,
         "kind": "sentence",
-        "text": "Ms. Seo smiled and handed Oliver and me two clean woven harvest baskets by the sink.",
-        "t0": 19.413,
-        "t1": 24.837
+        "text": "Sitting beside my older cousins, I kneaded a smooth dough ball in my palms and pressed my thumb inward to form a neat round pocket.",
+        "t0": 39.0,
+        "t1": 46.625
       },
       {
         "idx": 5,
         "folio": 54,
         "kind": "sentence",
-        "text": "Even in dead winter, bright rows of kale, mint, and green spinach stood tall beside the stone walk.",
-        "t0": 24.837,
-        "t1": 30.85
+        "text": "Into each hollow pocket we spooned crushed sesame, warm wildflower honey, and finely chopped chestnuts before pinching the soft rim shut into a half-moon cake called songpyeon.",
+        "t0": 46.625,
+        "t1": 57.225
       },
       {
         "idx": 6,
         "folio": 54,
         "kind": "sentence",
-        "text": "I knelt down by Bed Three first to check the small basil sprouts.",
-        "t0": 30.85,
-        "t1": 35.0
+        "text": "When my first rice cake slumped flat like a sleepy pancake on the tray, Uncle Min smiled kindly without teasing and showed me how gentle thumb taps keep the curved edge firm.",
+        "t0": 57.225,
+        "t1": 67.263
       },
       {
         "idx": 7,
-        "folio": 54,
+        "folio": 55,
         "kind": "sentence",
-        "text": "We had helped transplant them in late fall.",
-        "t0": 35.0,
-        "t1": 38.15
+        "text": "Soon our wood trays held sixty neat green, white, and gold cakes!",
+        "t0": 67.263,
+        "t1": 71.95
       },
       {
         "idx": 8,
-        "folio": 54,
+        "folio": 55,
         "kind": "sentence",
-        "text": "Six weeks back, each thin stem had held just two pale leaves no wider than my small nail.",
-        "t0": 38.15,
-        "t1": 43.775
+        "text": "Together we spread fresh green pine needles inside a wide pot.",
+        "t0": 71.95,
+        "t1": 76.287
       },
       {
         "idx": 9,
-        "folio": 54,
+        "folio": 55,
         "kind": "sentence",
-        "text": "Today wide dark leaves filled the entire wood box.",
-        "t0": 43.775,
-        "t1": 47.45
+        "text": "Then we lined our rice cakes neatly on top so none would stick.",
+        "t0": 76.287,
+        "t1": 80.45
       },
       {
         "idx": 10,
-        "folio": 54,
+        "folio": 55,
         "kind": "sentence",
-        "text": "Their sweet fresh scent drifted up to my nose!",
-        "t0": 47.45,
-        "t1": 50.6
+        "text": "\"Grandma, why do we shape Chuseok cakes like half-moons instead of round full moons?\"",
+        "t0": 80.45,
+        "t1": 85.8
       },
       {
         "idx": 11,
-        "folio": 54,
+        "folio": 55,
         "kind": "sentence",
-        "text": "Bright winter sun shining through curved roof glass had kept our damp beds safe through icy nights.",
-        "t0": 50.6,
-        "t1": 56.25
+        "text": "I asked.",
+        "t0": 85.8,
+        "t1": 87.412
       },
       {
         "idx": 12,
-        "folio": 54,
+        "folio": 55,
         "kind": "sentence",
-        "text": "Oliver called me over to the mist hose so we could water the young green lettuce rows side by side.",
-        "t0": 56.25,
-        "t1": 61.862
+        "text": "Grandma smiled and brushed white rice flour off her palms.",
+        "t0": 87.412,
+        "t1": 91.462
       },
       {
         "idx": 13,
-        "folio": 54,
+        "folio": 55,
         "kind": "sentence",
-        "text": "When I pressed the dark soil gently with one thumb, it felt soft and warm like fresh bread.",
-        "t0": 61.862,
-        "t1": 67.263
+        "text": "\"Think of the night sky, Jiwon,\" she said in a warm voice.",
+        "t0": 91.463,
+        "t1": 95.662
       },
       {
         "idx": 14,
         "folio": 55,
         "kind": "sentence",
-        "text": "January 16: Today our fourth-period garden club clipped six full pounds of crisp spinach for Friday lunch!",
-        "t0": 67.263,
-        "t1": 73.938
+        "text": "\"A round full moon can only shrink smaller the next night.",
+        "t0": 95.662,
+        "t1": 99.575
       },
       {
         "idx": 15,
         "folio": 55,
         "kind": "sentence",
-        "text": "Ms. Seo showed me how to snip just the wide outer leaves one neat inch above the base.",
-        "t0": 73.938,
-        "t1": 79.138
+        "text": "A growing half-moon shines brighter night after night!",
+        "t0": 99.575,
+        "t1": 103.138
       },
       {
         "idx": 16,
         "folio": 55,
         "kind": "sentence",
-        "text": "Leaving the tight center heart untouched lets each live root push up a fresh green bunch in two weeks.",
-        "t0": 79.138,
-        "t1": 84.825
+        "text": "That curved shape holds our fond wish for a fuller, kinder year ahead.\"",
+        "t0": 103.138,
+        "t1": 107.575
       },
       {
         "idx": 17,
         "folio": 55,
         "kind": "sentence",
-        "text": "Both of my thumbs turned pale green from leaf sap.",
-        "t0": 84.825,
-        "t1": 88.325
+        "text": "In twenty minutes, white steam filled the yard with fresh wood pine scent.",
+        "t0": 107.575,
+        "t1": 112.175
       },
       {
         "idx": 18,
         "folio": 55,
         "kind": "sentence",
-        "text": "Still, I did not mind one small bit.",
-        "t0": 88.325,
-        "t1": 91.4
+        "text": "I helped bring plates of warm songpyeon and crisp sliced pears out to our wide table.",
+        "t0": 112.175,
+        "t1": 117.475
       },
       {
         "idx": 19,
         "folio": 55,
         "kind": "sentence",
-        "text": "Before we rolled our full crates down the hall, we stirred one cup of sea kelp mix into the water tank.",
-        "t0": 91.4,
-        "t1": 97.412
+        "text": "Soon the bright harvest moon rose high over the dark pine ridge.",
+        "t0": 117.475,
+        "t1": 121.612
       },
       {
         "idx": 20,
         "folio": 55,
         "kind": "sentence",
-        "text": "Fast-growing winter greens need rich natural nutrients in their drink so stems stay firm instead of limp.",
-        "t0": 97.412,
-        "t1": 103.45
-      },
-      {
-        "idx": 21,
-        "folio": 55,
-        "kind": "sentence",
-        "text": "Oliver checked the tank warmth with a red glass tube and wrote sixty-eight degrees in our log.",
-        "t0": 103.45,
-        "t1": 108.725
-      },
-      {
-        "idx": 22,
-        "folio": 55,
-        "kind": "sentence",
-        "text": "At noon I scooped bright spinach straight from my own basket onto warm brown rice on my tray.",
-        "t0": 108.725,
-        "t1": 114.188
-      },
-      {
-        "idx": 23,
-        "folio": 55,
-        "kind": "sentence",
-        "text": "Every clean green leaf crunched sweet and fresh, far better than soft greens hauled days through snow.",
-        "t0": 114.188,
-        "t1": 119.862
-      },
-      {
-        "idx": 24,
-        "folio": 55,
-        "kind": "sentence",
-        "text": "Growing real winter food with my own two hands made cold grey January feel warm and full of life!",
-        "t0": 119.862,
-        "t1": 125.8
+        "text": "Under its soft glow, our whole family shared deep gratitude for farm work and for being close.",
+        "t0": 121.612,
+        "t1": 127.8
       }
     ]
   },
@@ -5846,132 +5814,124 @@
     ],
     "folio": 82,
     "strand": "stop_think",
-    "title": "Signals Along the Copper Telegraph Line",
+    "title": "How Samuel Morse Built the Electric Telegraph",
     "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 77.784,
-    "sig": "ccbd05174e938584",
+    "duration": 75.528,
+    "sig": "f138292b93618a6b",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 82,
         "kind": "sentence",
-        "text": "Before thin copper wires linked rail towns in the 1840s, news moved no faster than a horse.",
+        "text": "Before 1844, news moved no faster than a fast horse or a loud steam train.",
         "t0": 0.1,
-        "t1": 6.662
+        "t1": 6.188
       },
       {
         "idx": 1,
         "folio": 82,
         "kind": "sentence",
-        "text": "If a spring rockslide blocked steep mountain tracks, crews had zero warning.",
-        "t0": 6.662,
-        "t1": 11.688
+        "text": "Suppose a wild storm washed big rocks onto a rail track at night!",
+        "t0": 6.188,
+        "t1": 10.662
       },
       {
         "idx": 2,
         "folio": 82,
         "kind": "sentence",
-        "text": "Trains ten miles back rolled toward danger!",
-        "t0": 11.688,
-        "t1": 14.85
+        "text": "Riders on horses took long hours to warn the next town down the line.",
+        "t0": 10.662,
+        "t1": 15.212
       },
       {
         "idx": 3,
         "folio": 82,
         "kind": "sentence",
-        "text": "Smart builders fixed that hard problem with the telegraph, joining Greek tele for far and graph for write.",
-        "t0": 14.85,
-        "t1": 21.438
+        "text": "Painter and builder Samuel Morse fixed this hard problem with his wire telegraph.",
+        "t0": 15.213,
+        "t1": 20.312
       },
       {
         "idx": 4,
         "folio": 82,
         "kind": "sentence",
-        "text": "Soon tall pine poles held gleaming metal wire paths beside every main iron rail track.",
-        "t0": 21.438,
-        "t1": 27.275
+        "text": "When a clerk pressed a small spring tap key on his desk, battery power raced down a long copper wire circuit.",
+        "t0": 20.312,
+        "t1": 27.262
       },
       {
         "idx": 5,
         "folio": 82,
         "kind": "sentence",
-        "text": "Inside each wood train depot, a station clerk sat by a small metal switch called a key.",
-        "t0": 27.275,
-        "t1": 33.125
+        "text": "Far away in the next depot, that pulse clicked a small iron bar right away!",
+        "t0": 27.262,
+        "t1": 32.275
       },
       {
         "idx": 6,
         "folio": 82,
         "kind": "sentence",
-        "text": "Pressing that key down closed the loop on a long wire path.",
-        "t0": 33.125,
-        "t1": 37.15
+        "text": "With friend Alfred Vail, Samuel Morse built a smart alphabet called Morse code.",
+        "t0": 32.275,
+        "t1": 37.487
       },
       {
         "idx": 7,
         "folio": 82,
         "kind": "sentence",
-        "text": "Wet cell jars fed power to the line.",
-        "t0": 37.15,
-        "t1": 40.163
+        "text": "Their code matched each letter and number to clear sets of short pulses and long pulses.",
+        "t0": 37.487,
+        "t1": 42.925
       },
       {
         "idx": 8,
         "folio": 82,
         "kind": "sentence",
-        "text": "Short and long pulses of live charge zipped down the copper line in less than a single blink!",
-        "t0": 40.163,
-        "t1": 45.837
+        "text": "Folks called those short and long clicks dots and dashes!",
+        "t0": 42.925,
+        "t1": 46.712
       },
       {
         "idx": 9,
         "folio": 82,
         "kind": "sentence",
-        "text": "Rain or shine, coded words crossed fifty miles of hills while steam trains barely left the yard.",
-        "t0": 45.837,
-        "t1": 52.125
+        "text": "Common letters like E used just one quick dot to save time.",
+        "t0": 46.712,
+        "t1": 50.85
       },
       {
         "idx": 10,
         "folio": 82,
         "kind": "sentence",
-        "text": "At the next town desk, each fast pulse woke up a small iron coil called an electromagnet.",
-        "t0": 52.125,
-        "t1": 58.2
+        "text": "Less common letters used three or four clicks, while S used three dots and O used three dashes.",
+        "t0": 50.85,
+        "t1": 57.275
       },
       {
         "idx": 11,
         "folio": 82,
         "kind": "sentence",
-        "text": "That strong magnetic pull snapped a light steel bar down against a stop with a crisp loud click.",
-        "t0": 58.2,
-        "t1": 64.138
+        "text": "In May 1844, Morse tapped his first big public dispatch forty miles from Washington to Baltimore.",
+        "t0": 57.275,
+        "t1": 64.425
       },
       {
         "idx": 12,
         "folio": 82,
         "kind": "sentence",
-        "text": "Trained clerks read those rapid and slow clicks by ear.",
-        "t0": 64.138,
-        "t1": 67.963
+        "text": "Crowds cheered as words crossed that long wire in mere seconds!",
+        "t0": 64.425,
+        "t1": 68.562
       },
       {
         "idx": 13,
         "folio": 82,
         "kind": "sentence",
-        "text": "Then they wrote each message on pale paper slips.",
-        "t0": 67.963,
-        "t1": 71.362
-      },
-      {
-        "idx": 14,
-        "folio": 82,
-        "kind": "sentence",
-        "text": "One quick wire dispatch stopped fast night trains miles ahead of fallen rocks and washed-out bridges.",
-        "t0": 71.362,
-        "t1": 77.725
+        "text": "Soon train lines strung poles by tracks across the land so clerks could warn night crews of storm slides ahead.",
+        "t0": 68.562,
+        "t1": 75.463
       }
     ]
   },
@@ -6495,116 +6455,84 @@
     ],
     "folio": 102,
     "strand": "checkpoint",
-    "title": "Outrigger Canoes on Pacific Swells",
+    "title": "Polynesian Wayfinders and Hawaiian Ocean Culture",
     "voice": "en-US-AriaNeural",
     "rate": "+0%",
-    "duration": 71.208,
-    "sig": "9edb6ece00f8a279",
+    "duration": 56.376,
+    "sig": "383d6335f536c37a",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 102,
         "kind": "sentence",
-        "text": "For thousands of years, Pacific island boat crews solved a rough sea puzzle that stumped big stone ports.",
+        "text": "Long before shop compasses reached the wide blue sea, brave island wayfinders crossed vast waves in twin boats.",
         "t0": 0.1,
-        "t1": 6.8
+        "t1": 7.438
       },
       {
         "idx": 1,
         "folio": 102,
         "kind": "sentence",
-        "text": "A slim carved log canoe hull cuts fast through calm blue bays like a wooden dart.",
-        "t0": 6.8,
-        "t1": 12.188
+        "text": "They tied a smooth wood outrigger float out to one side so rough water could not tip the hull.",
+        "t0": 7.438,
+        "t1": 13.275
       },
       {
         "idx": 2,
         "folio": 102,
         "kind": "sentence",
-        "text": "When a tall sea swell hits sideways, though, one narrow round log can roll over in two blinks!",
-        "t0": 12.188,
-        "t1": 18.663
+        "text": "Treating sky and sea as a living classroom, wise elders taught young crews clear night star paths.",
+        "t0": 13.275,
+        "t1": 19.825
       },
       {
         "idx": 3,
         "folio": 102,
         "kind": "sentence",
-        "text": "How could open-sea crews keep swift paddling speed without capsizing miles from shore?",
-        "t0": 18.663,
-        "t1": 24.238
+        "text": "By day, pilots rested one palm on the wood side to feel long east swells roll past.",
+        "t0": 19.825,
+        "t1": 25.913
       },
       {
         "idx": 4,
         "folio": 102,
         "kind": "sentence",
-        "text": "Island builders solved that roll risk with the outrigger, a light buoyant wood log beside the hull.",
-        "t0": 24.238,
-        "t1": 30.25
+        "text": "At dusk, white sea terns flying home with fish proved a green shore stood near!",
+        "t0": 25.913,
+        "t1": 31.325
       },
       {
         "idx": 5,
         "folio": 102,
         "kind": "sentence",
-        "text": "Two tough curved wood booms lash that side float parallel to the canoe.",
-        "t0": 30.25,
-        "t1": 34.9
+        "text": "In Hawaii, elders also taught kids glad board riding on bay waves and strict care for sea life.",
+        "t0": 31.325,
+        "t1": 37.987
       },
       {
         "idx": 6,
         "folio": 102,
         "kind": "sentence",
-        "text": "Both parts ride waves as one unit.",
-        "t0": 34.9,
-        "t1": 37.987
+        "text": "Years later, fast swimmer Duke Kahanamoku shared wood surfboards and warm aloha care around the globe.",
+        "t0": 37.987,
+        "t1": 44.912
       },
       {
         "idx": 7,
         "folio": 102,
         "kind": "sentence",
-        "text": "Each time a steep wave shoves the side float down, the light wood pushes straight back up on top!",
-        "t0": 37.987,
-        "t1": 44.087
+        "text": "He saved boat crews from rough surf and greeted guests with a kind smile.",
+        "t0": 44.913,
+        "t1": 49.725
       },
       {
         "idx": 8,
         "folio": 102,
         "kind": "sentence",
-        "text": "That wide twin frame rides high and steady across rolling white ocean swells.",
-        "t0": 44.087,
-        "t1": 49.288
-      },
-      {
-        "idx": 9,
-        "folio": 102,
-        "kind": "sentence",
-        "text": "Out past the shoal, the lead steerer watches water lines to read the swells.",
-        "t0": 49.288,
-        "t1": 54.562
-      },
-      {
-        "idx": 10,
-        "folio": 102,
-        "kind": "sentence",
-        "text": "He holds a true straight course.",
-        "t0": 54.562,
-        "t1": 57.175
-      },
-      {
-        "idx": 11,
-        "folio": 102,
-        "kind": "sentence",
-        "text": "Six paddlers dip carved wood blades in one smooth beat, then switch sides on count twelve so arms stay fresh.",
-        "t0": 57.175,
-        "t1": 64.7
-      },
-      {
-        "idx": 12,
-        "folio": 102,
-        "kind": "sentence",
-        "text": "Smart twin-hull balance and rhythmic crew work let slim wood craft cross wide deep seas in safety.",
-        "t0": 64.7,
-        "t1": 71.15
+        "text": "Today, youth clubs still tie wood floats and read bright stars, keeping proud sea skills alive.",
+        "t0": 49.725,
+        "t1": 56.312
       }
     ]
   },
@@ -6743,124 +6671,164 @@
     ],
     "folio": 110,
     "strand": "grand_review",
-    "title": "Sending News Across the 1849 Rail Depot",
+    "title": "Samuel Morse's Code Saves the Night Train",
     "voice": "en-US-AriaNeural",
     "rate": "+0%",
-    "duration": 74.184,
-    "sig": "a63470881eb9ea34",
+    "duration": 80.52,
+    "sig": "ac68a5d8a49c72fd",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 110,
-        "kind": "sentence",
-        "text": "November 12, 1849.",
+        "kind": "letter_date",
+        "text": "November 12, 1849",
         "t0": 0.1,
-        "t1": 3.275
+        "t1": 1.379
       },
       {
         "idx": 1,
         "folio": 110,
-        "kind": "sentence",
-        "text": "Dear Sister Hannah, Tonight marks my sixth full week as a young telegraph apprentice at Miller's Depot!",
-        "t0": 3.275,
-        "t1": 10.1
+        "kind": "letter_greeting",
+        "text": "Dear Sister Hannah,",
+        "t0": 1.379,
+        "t1": 2.841
       },
       {
         "idx": 2,
         "folio": 110,
         "kind": "sentence",
-        "text": "Across my wide oak desk sit a round copper wire drum, a spring tap key, and my blue codebook.",
-        "t0": 10.1,
-        "t1": 16.738
+        "text": "Tonight marks my sixth week as a young telegraph apprentice at Miller's Depot!",
+        "t0": 2.841,
+        "t1": 8.637
       },
       {
         "idx": 3,
         "folio": 110,
         "kind": "sentence",
-        "text": "Past the glass pane, green glass insulators shine atop tall pine poles running forty miles west toward the deep gorge.",
-        "t0": 16.738,
-        "t1": 24.688
+        "text": "Five years ago, Samuel Morse sent his first wire in 1844.",
+        "t0": 8.637,
+        "t1": 14.075
       },
       {
         "idx": 4,
         "folio": 110,
         "kind": "sentence",
-        "text": "In my first week my cold thumb tapped way too stiff.",
-        "t0": 24.688,
-        "t1": 28.4
+        "text": "Now tall pine poles with green glass insulators hold our copper wire forty miles west to Summit Pass.",
+        "t0": 14.075,
+        "t1": 20.987
       },
       {
         "idx": 5,
         "folio": 110,
         "kind": "sentence",
-        "text": "Fast wire clicks sounded like wild hail on tin.",
-        "t0": 28.4,
-        "t1": 32.2
+        "text": "Each message uses Morse code.",
+        "t0": 20.988,
+        "t1": 23.688
       },
       {
         "idx": 6,
         "folio": 110,
         "kind": "sentence",
-        "text": "\"Slow and steady wins the race, Sam,\" Chief Clerk Brooks told me with a warm nod each bright dawn.",
-        "t0": 32.2,
-        "t1": 38.775
+        "text": "It turns plain letters into quick clicks of short dots and long dashes.",
+        "t0": 23.688,
+        "t1": 28.575
       },
       {
         "idx": 7,
         "folio": 110,
         "kind": "sentence",
-        "text": "By drilling twenty quiet minutes before the six o'clock mail train rolled in, my ears soon caught the beat.",
-        "t0": 38.775,
-        "t1": 45.462
+        "text": "In week one, my stiff thumb tapped way too slow on the desk key!",
+        "t0": 28.575,
+        "t1": 33.112
       },
       {
         "idx": 8,
         "folio": 110,
         "kind": "sentence",
-        "text": "Before October ended, I could read short dots and long dashes by ear alone without peeking at my chart!",
-        "t0": 45.462,
-        "t1": 52.275
+        "text": "Fast clicks from town sounded like wild hail on a tin roof.",
+        "t0": 33.112,
+        "t1": 37.512
       },
       {
         "idx": 9,
         "folio": 110,
         "kind": "sentence",
-        "text": "Tonight after dark that quiet morning drill saved lives down the line!",
-        "t0": 52.275,
-        "t1": 56.85
+        "text": "\"Slow and steady wins the race, Sam,\" Chief Clerk Brooks told me each dawn.",
+        "t0": 37.513,
+        "t1": 42.9
       },
       {
         "idx": 10,
         "folio": 110,
         "kind": "sentence",
-        "text": "A fast wire clicked in from Summit Pass.",
-        "t0": 56.85,
-        "t1": 60.2
+        "text": "So I came in early and drilled for twenty quiet minutes before the six o'clock train.",
+        "t0": 42.9,
+        "t1": 48.212
       },
       {
         "idx": 11,
         "folio": 110,
         "kind": "sentence",
-        "text": "Hard rain had slid huge boulders across the west bridge track!",
-        "t0": 60.2,
-        "t1": 64.65
+        "text": "Soon I read Morse code by ear alone without peeking at my wall chart!",
+        "t0": 48.212,
+        "t1": 52.875
       },
       {
         "idx": 12,
         "folio": 110,
         "kind": "sentence",
-        "text": "In two quick minutes I tapped the code forward down the valley.",
-        "t0": 64.65,
-        "t1": 68.588
+        "text": "Tonight that drill showed why Samuel Morse's code saves real lives.",
+        "t0": 52.875,
+        "t1": 57.525
       },
       {
         "idx": 13,
         "folio": 110,
         "kind": "sentence",
-        "text": "Track crews raced out to clear the main line and flag down the fast night train in time!",
-        "t0": 68.588,
-        "t1": 74.125
+        "text": "At eight o'clock in hard rain, sharp dots and dashes clicked in from Summit Pass.",
+        "t0": 57.525,
+        "t1": 63.087
+      },
+      {
+        "idx": 14,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Huge boulders had slid onto the gorge bridge right ahead of the fast night train!",
+        "t0": 63.087,
+        "t1": 68.263
+      },
+      {
+        "idx": 15,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "In one minute I tapped the Morse code warning down the line to Pine Junction.",
+        "t0": 68.263,
+        "t1": 73.05
+      },
+      {
+        "idx": 16,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Flagmen waved red lamps and stopped the train safe before the dark curve!",
+        "t0": 73.05,
+        "t1": 78.025
+      },
+      {
+        "idx": 17,
+        "folio": 110,
+        "kind": "letter_closing",
+        "text": "Your proud brother,",
+        "t0": 78.025,
+        "t1": 80.067
+      },
+      {
+        "idx": 18,
+        "folio": 110,
+        "kind": "letter_signature",
+        "text": "Sam",
+        "t0": 80.067,
+        "t1": 80.45
       }
     ]
   }

@@ -820,108 +820,140 @@
       ],
       "folio": 34,
       "strand": "stop_think",
-      "title": "Strong Folds in Paper Cranes",
+      "title": "Folding One Thousand Paper Cranes",
       "voice": "en-US-JennyNeural",
       "rate": "-5%",
-      "duration": 64.008,
-      "sig": "601d341be63c2797",
+      "duration": 70.488,
+      "sig": "04854f48d42e524c",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 34,
           "kind": "sentence",
-          "text": "One thin square sheet of plain white paper bends easily when waved in room air.",
+          "text": "In Japan, a warm old story says that folding one thousand paper cranes brings hope and health.",
           "t0": 0.1,
-          "t1": 5.303
+          "t1": 6.303
         },
         {
           "idx": 1,
           "folio": 34,
           "kind": "sentence",
-          "text": "Yet the traditional art of origami turns soft flat sheets into sturdy standing shapes!",
-          "t0": 5.303,
-          "t1": 11.158
+          "text": "Families call this the senbazuru custom.",
+          "t0": 6.303,
+          "t1": 9.539
         },
         {
           "idx": 2,
           "folio": 34,
           "kind": "sentence",
-          "text": "Straight neat creases give plain thin paper surprising strength.",
-          "t0": 11.158,
-          "t1": 15.539
+          "text": "Grandparents still teach the steps to young kids at home.",
+          "t0": 9.539,
+          "t1": 13.447
         },
         {
           "idx": 3,
           "folio": 34,
           "kind": "sentence",
-          "text": "On rainy Thursday afternoons, Elena shows young kids how to fold balanced paper cranes at the oak art desk.",
-          "t0": 15.539,
-          "t1": 22.645
+          "text": "In traditional origami, each bird starts as one flat square sheet of paper.",
+          "t0": 13.447,
+          "t1": 18.961
         },
         {
           "idx": 4,
           "folio": 34,
           "kind": "sentence",
-          "text": "First, Elena brings two far corners together on the board so both flaps form true mirror halves.",
-          "t0": 22.645,
-          "t1": 29.461
+          "text": "Folders never use scissors or drops of glue!",
+          "t0": 18.961,
+          "t1": 22.408
         },
         {
           "idx": 5,
           "folio": 34,
           "kind": "sentence",
-          "text": "Next, she rubs each fold line hard with her thumbnail.",
-          "t0": 29.461,
-          "t1": 33.526
+          "text": "Instead, neat fingers press sharp creases corner to corner.",
+          "t0": 22.408,
+          "t1": 26.842
         },
         {
           "idx": 6,
           "folio": 34,
           "kind": "sentence",
-          "text": "Firm pressure scores crisp edges across the blue square!",
-          "t0": 33.526,
-          "t1": 37.447
+          "text": "Step by step, slim wings and a tall neck take shape.",
+          "t0": 26.842,
+          "t1": 31.342
         },
         {
           "idx": 7,
           "folio": 34,
           "kind": "sentence",
-          "text": "Unlike fast messy work, exact symmetry keeps the bird's slim neck and tail straight.",
-          "t0": 37.447,
-          "t1": 43.487
+          "text": "Last, a gentle pull opens the wide paper wings.",
+          "t0": 31.342,
+          "t1": 35.368
         },
         {
           "idx": 8,
           "folio": 34,
           "kind": "sentence",
-          "text": "Both halves of its wide wingspan stay level in the air.",
-          "t0": 43.487,
-          "t1": 47.408
+          "text": "This spring, classmate Jiho broke his collarbone in a park fall.",
+          "t0": 35.368,
+          "t1": 40.184
         },
         {
           "idx": 9,
           "folio": 34,
           "kind": "sentence",
-          "text": "Today, smart space engineers study those exact paper lines to build real flight gear!",
-          "t0": 47.408,
-          "t1": 53.447
+          "text": "He spent two quiet weeks resting at home.",
+          "t0": 40.184,
+          "t1": 43.474
         },
         {
           "idx": 10,
           "folio": 34,
           "kind": "sentence",
-          "text": "Workers fold wide solar wings flat like pleated squares on Earth.",
-          "t0": 53.447,
-          "t1": 58.105
+          "text": "Missing their friend, Hana shared a kind class idea at lunch.",
+          "t0": 43.474,
+          "t1": 47.974
         },
         {
           "idx": 11,
           "folio": 34,
           "kind": "sentence",
-          "text": "Once slim tall rockets reach orbit, the folded wings open smoothly in bright sun.",
-          "t0": 58.105,
-          "t1": 63.934
+          "text": "Every student picked bright sheets from the art shelf.",
+          "t0": 47.974,
+          "t1": 51.632
+        },
+        {
+          "idx": 12,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Twenty-five students folded forty blue, green, and gold birds each!",
+          "t0": 51.632,
+          "t1": 56.684
+        },
+        {
+          "idx": 13,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Together they strung every bird onto a long garland of goodwill.",
+          "t0": 56.684,
+          "t1": 60.947
+        },
+        {
+          "idx": 14,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Then Hana hung the bright cranes by Jiho's sunny window.",
+          "t0": 60.947,
+          "t1": 64.908
+        },
+        {
+          "idx": 15,
+          "folio": 34,
+          "kind": "sentence",
+          "text": "Seeing those thousand paper wings reminded Jiho each day that his whole class cared.",
+          "t0": 64.908,
+          "t1": 70.408
         }
       ]
     },
@@ -1374,212 +1406,220 @@
       ],
       "folio": 54,
       "strand": "literature",
-      "title": "Town Hall Debate: The Stone Bridge Greenway",
+      "title": "Cinderella and the Glass Slipper",
       "voice": "en-US-JennyNeural",
       "rate": "-5%",
-      "duration": 135.048,
-      "sig": "9313644da5292b33",
+      "duration": 129.192,
+      "sig": "56e669fd301918a4",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 54,
           "kind": "sentence",
-          "text": "[Scene: Saturday morning inside Oakridge Town Hall.",
+          "text": "Once upon a time, a gentle girl named Ella worked from dawn until dark by the kitchen hearth.",
           "t0": 0.1,
-          "t1": 4.118
+          "t1": 6.079
         },
         {
           "idx": 1,
           "folio": 54,
           "kind": "sentence",
-          "text": "A large painted map of the old stone bridge sits on a tall wooden easel for a public hearing.",
-          "t0": 4.118,
-          "t1": 9.895
+          "text": "She swept gray ashes, scrubbed pots, and carried dry wood indoors.",
+          "t0": 6.079,
+          "t1": 11.184
         },
         {
           "idx": 2,
           "folio": 54,
           "kind": "sentence",
-          "text": "Friendly neighbors fill four neat rows of wooden chairs.]",
-          "t0": 9.895,
-          "t1": 13.789
+          "text": "Her two haughty stepsisters asked for silk bows all day long.",
+          "t0": 11.184,
+          "t1": 15.671
         },
         {
           "idx": 3,
           "folio": 54,
           "kind": "sentence",
-          "text": "MAYOR CHO: Good morning, kind neighbors and young guests!",
-          "t0": 13.789,
-          "t1": 18.895
+          "text": "They teased the gray cinders on her dress and called her 'Cinderella.'",
+          "t0": 15.671,
+          "t1": 20.053
         },
         {
           "idx": 4,
           "folio": 54,
           "kind": "sentence",
-          "text": "Today our town board will vote on turning the unused two-mile rail bed into the Stone Bridge Greenway.",
-          "t0": 18.895,
-          "t1": 25.013
+          "text": "Even so, Ella never lost her warm smile.",
+          "t0": 20.053,
+          "t1": 23.868
         },
         {
           "idx": 5,
           "folio": 54,
           "kind": "sentence",
-          "text": "Let us hear calm community facts before raising our hands to vote.",
-          "t0": 25.013,
-          "t1": 29.539
+          "text": "She spoke kindly to every worker, mended torn cloth neatly, and shared bread crumbs with little yard birds.",
+          "t0": 23.868,
+          "t1": 31.184
         },
         {
           "idx": 6,
           "folio": 54,
           "kind": "sentence",
-          "text": "MR. HAN [standing up in row two]: Madam Mayor, I admire thrifty town budgets, yet paving a new park walk sounds costly.",
-          "t0": 29.539,
-          "t1": 38.895
+          "text": "One crisp fall day, royal riders brought glad news to every door in town.",
+          "t0": 31.184,
+          "t1": 36.658
         },
         {
           "idx": 7,
           "folio": 54,
           "kind": "sentence",
-          "text": "Tall dry weeds hide those old train stones right now!",
-          "t0": 38.895,
-          "t1": 42.605
+          "text": "The stone palace on the hill would host a grand ball!",
+          "t0": 36.658,
+          "t1": 40.303
         },
         {
           "idx": 8,
           "folio": 54,
           "kind": "sentence",
-          "text": "Rusted wire fence posts lean near the creek too.",
-          "t0": 42.605,
-          "t1": 46.408
+          "text": "Both stepsisters rode off in fine red coats without looking back.",
+          "t0": 40.303,
+          "t1": 44.855
         },
         {
           "idx": 9,
           "folio": 54,
           "kind": "sentence",
-          "text": "Should our town spend good park funds on rough empty ground?",
-          "t0": 46.408,
-          "t1": 50.329
+          "text": "Left alone, Ella sat quietly under a green hazel tree near round pumpkins.",
+          "t0": 44.855,
+          "t1": 50.566
         },
         {
           "idx": 10,
           "folio": 54,
           "kind": "sentence",
-          "text": "NARI [stepping up to the front desk with a bright chart]: Thank you, Mayor Cho and Mr. Han.",
-          "t0": 50.329,
-          "t1": 56.829
+          "text": "Tears shone on her cheeks in the cool dusk air.",
+          "t0": 50.566,
+          "t1": 53.855
         },
         {
           "idx": 11,
           "folio": 54,
           "kind": "sentence",
-          "text": "Actually, the hardest heavy building work is already finished!",
-          "t0": 56.829,
-          "t1": 61.303
+          "text": "Just then a soft gold light filled the yard, and her kind fairy godmother stood beside her.",
+          "t0": 53.855,
+          "t1": 59.816
         },
         {
           "idx": 12,
           "folio": 54,
           "kind": "sentence",
-          "text": "Eighty years back, railroad crews packed a level gravel base.",
-          "t0": 61.303,
-          "t1": 65.868
+          "text": "With three light taps of her wand, the godmother turned a big garden pumpkin into a carved gold coach!",
+          "t0": 59.816,
+          "t1": 66.355
         },
         {
           "idx": 13,
           "folio": 54,
           "kind": "sentence",
-          "text": "Those builders also raised a sturdy stone arch trestle across the brook!",
-          "t0": 65.868,
-          "t1": 70.763
+          "text": "Six gray mice became tall white horses.",
+          "t0": 66.355,
+          "t1": 69.882
         },
         {
           "idx": 14,
-          "folio": 55,
-          "kind": "subhead",
-          "text": "Scene 2: Weighing Safety and Stewardship",
-          "t0": 70.763,
-          "t1": 74.421
+          "folio": 54,
+          "kind": "sentence",
+          "text": "Last of all, Ella's patched dress changed into a bright gown with two clear glass slippers.",
+          "t0": 69.882,
+          "t1": 76.013
         },
         {
           "idx": 15,
           "folio": 55,
-          "kind": "sentence",
-          "text": "CALEB [pointing to the green map strip]: Each weekday morning, kids riding bikes to Oakridge School roll right beside loud fast trucks on narrow Elm Road.",
-          "t0": 74.421,
-          "t1": 84.118
+          "kind": "subhead",
+          "text": "The Midnight Warning",
+          "t0": 76.013,
+          "t1": 78.066
         },
         {
           "idx": 16,
           "folio": 55,
           "kind": "sentence",
-          "text": "Opening a car-free greenway gives young cyclists, parents, and walking pedestrians a safe shady lane straight across town.",
-          "t0": 84.118,
-          "t1": 92.276
+          "text": "\"Dance with a glad heart, dear child,\" her godmother warned softly.",
+          "t0": 78.066,
+          "t1": 83.039
         },
         {
           "idx": 17,
           "folio": 55,
-          "kind": "subhead",
-          "text": "Answering Neighbor Concerns",
-          "t0": 92.276,
-          "t1": 94.842
+          "kind": "sentence",
+          "text": "\"Yet leave before the high tower strikes the last chime of midnight, when every spell ends!\"",
+          "t0": 83.039,
+          "t1": 88.868
         },
         {
           "idx": 18,
           "folio": 55,
           "kind": "sentence",
-          "text": "ELENA [holding up a clean signed list]: Mr. Han asked a fair smart question about yearly park upkeep costs.",
-          "t0": 94.842,
-          "t1": 102.684
+          "text": "Inside the bright hall, the prince admired this kind guest who spoke warmly to everyone.",
+          "t0": 88.868,
+          "t1": 94.763
         },
         {
           "idx": 19,
           "folio": 55,
-          "kind": "sentence",
-          "text": "Last week, thirty older Trail Club helpers signed up for free Saturday workdays!",
-          "t0": 102.684,
-          "t1": 108.224
+          "kind": "subhead",
+          "text": "One Slipper on the Stone Steps",
+          "t0": 94.763,
+          "t1": 97.526
         },
         {
           "idx": 20,
           "folio": 55,
           "kind": "sentence",
-          "text": "They pledged to pull weeds, paint wood benches, and water young oak trees all summer.",
-          "t0": 108.224,
-          "t1": 113.974
+          "text": "Soon the deep tower clock struck its first chime of twelve!",
+          "t0": 97.526,
+          "t1": 101.671
         },
         {
           "idx": 21,
           "folio": 55,
           "kind": "sentence",
-          "text": "MR. HAN [nodding with a wide warm smile]: Well now, student teamwork and safer bike lanes change my whole view!",
-          "t0": 113.974,
-          "t1": 121.987
+          "text": "Ella bowed fast and ran down the wide marble stairs.",
+          "t0": 101.671,
+          "t1": 105.711
         },
         {
           "idx": 22,
           "folio": 55,
           "kind": "sentence",
-          "text": "Keeping a sound stone bridge in use is wise care, not waste.",
-          "t0": 121.987,
-          "t1": 126.566
+          "text": "On the middle step, one smooth glass slipper slipped off just as her grand coach turned back into a round pumpkin.",
+          "t0": 105.711,
+          "t1": 113.013
         },
         {
           "idx": 23,
           "folio": 55,
           "kind": "sentence",
-          "text": "MAYOR CHO: Thank you, speakers!",
-          "t0": 126.566,
-          "t1": 130.184
+          "text": "The next morning, the young prince carried that slender glass shoe to every house in the valley.",
+          "t0": 113.013,
+          "t1": 119.026
         },
         {
           "idx": 24,
           "folio": 55,
           "kind": "sentence",
-          "text": "With clear proof and kind listening, our greenway vote wins in full.",
-          "t0": 130.184,
-          "t1": 134.974
+          "text": "Haughty bragging could not make the small shoe fit either stepsister.",
+          "t0": 119.026,
+          "t1": 123.263
+        },
+        {
+          "idx": 25,
+          "folio": 55,
+          "kind": "sentence",
+          "text": "Yet it slid with ease onto Ella's foot, showing that gentle grace outshines proud boasts.",
+          "t0": 123.263,
+          "t1": 129.105
         }
       ]
     },
@@ -1589,109 +1629,109 @@
         58
       ],
       "folio": 58,
-      "strand": "informational",
-      "title": "Restoring Willow Pond Along the Greenway",
-      "voice": "en-US-AndrewNeural",
+      "strand": "literature",
+      "title": "Yeh-Shen and the Magic Golden Fish",
+      "voice": "en-US-AriaNeural",
       "rate": "-5%",
-      "duration": 54.888,
-      "sig": "29bacd7152980828",
+      "duration": 65.568,
+      "sig": "311bd4f08085daef",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 58,
           "kind": "sentence",
-          "text": "Halfway down the new Stone Bridge Trail lies calm Willow Pond under green boughs.",
+          "text": "Told in China centuries earlier than old European books, the tale of Yeh-Shen honors a kind girl.",
           "t0": 0.1,
-          "t1": 4.761
+          "t1": 6.934
         },
         {
           "idx": 1,
           "folio": 58,
           "kind": "sentence",
-          "text": "Cool mossy rocks line its quiet shore!",
-          "t0": 4.761,
-          "t1": 7.326
+          "text": "Day after day, she hauled cold well water and dry wood for a mean stepmother.",
+          "t0": 6.934,
+          "t1": 12.421
         },
         {
           "idx": 2,
           "folio": 58,
           "kind": "sentence",
-          "text": "For forty years, bright golden carp, green frogs, and pond bugs lived safely near wide lotus leaves.",
-          "t0": 7.326,
-          "t1": 14.445
+          "text": "She had no toys or fine silk coats of her own.",
+          "t0": 12.421,
+          "t1": 16.132
         },
         {
           "idx": 3,
           "folio": 58,
           "kind": "sentence",
-          "text": "This past year, though, muddy rain runoff from paved side streets washed grit down to the bank.",
-          "t0": 14.445,
-          "t1": 19.958
+          "text": "Yeh-Shen's best friend was a bright gold carp swimming by green lotus leaves in a clear pond.",
+          "t0": 16.132,
+          "t1": 22.171
         },
         {
           "idx": 4,
           "folio": 58,
           "kind": "sentence",
-          "text": "Loose wrappers and street mud now cloud the north edge after storms.",
-          "t0": 19.958,
-          "t1": 24.063
+          "text": "Each dusk, she walked down to the bank and saved half of her small rice bowl to feed that fish.",
+          "t0": 22.171,
+          "t1": 28.5
         },
         {
           "idx": 5,
           "folio": 58,
           "kind": "sentence",
-          "text": "Our school club asks the town board to plant a wide green filter strip on the upper bank.",
-          "t0": 24.063,
-          "t1": 29.313
+          "text": "After her stepmother caught the carp, a wise old man told sad Yeh-Shen to keep its clean white bones safe.",
+          "t0": 28.5,
+          "t1": 35.539
         },
         {
           "idx": 6,
           "folio": 58,
           "kind": "sentence",
-          "text": "Thick rows of tall native reeds and yellow wild irises will catch road dirt in storms.",
-          "t0": 29.313,
-          "t1": 34.642
+          "text": "Those bones held quiet magic!",
+          "t0": 35.539,
+          "t1": 38.539
         },
         {
           "idx": 7,
           "folio": 58,
           "kind": "sentence",
-          "text": "Clean drops will slip slowly through those tight roots.",
-          "t0": 34.642,
-          "t1": 37.774
+          "text": "Soon the town Spring Festival opened at the hill pavilion.",
+          "t0": 38.539,
+          "t1": 42.737
         },
         {
           "idx": 8,
           "folio": 58,
           "kind": "sentence",
-          "text": "Then fresh rainwater can enter the blue pond cleanly!",
-          "t0": 37.774,
-          "t1": 41.011
+          "text": "Yeh-Shen wished softly to go see the music and bright flags.",
+          "t0": 42.737,
+          "t1": 47.066
         },
         {
           "idx": 9,
           "folio": 58,
           "kind": "sentence",
-          "text": "Neat stone walks and two oak benches will keep boots off soft moss too.",
-          "t0": 41.011,
-          "t1": 45.247
+          "text": "At once a gown of kingfisher blue shone on her shoulders with tiny shoes spun from threads of gold!",
+          "t0": 47.066,
+          "t1": 53.487
         },
         {
           "idx": 10,
           "folio": 58,
           "kind": "sentence",
-          "text": "Planting strong bank roots this spring costs less than scooping deep mud out later.",
-          "t0": 45.247,
-          "t1": 50.037
+          "text": "Running home fast before her stepmother saw her, Yeh-Shen lost one gold shoe on the dirt road.",
+          "t0": 53.487,
+          "t1": 59.961
         },
         {
           "idx": 11,
           "folio": 58,
           "kind": "sentence",
-          "text": "Best of all, school classes gain a live outdoor lab beside the bike trail!",
-          "t0": 50.037,
-          "t1": 54.879
+          "text": "When the king tested that light shoe across the land, it fitted only kind Yeh-Shen.",
+          "t0": 59.961,
+          "t1": 65.5
         }
       ]
     },
@@ -2800,108 +2840,84 @@
       ],
       "folio": 106,
       "strand": "checkpoint",
-      "title": "Costumes and Coaches in Folktale Plays",
+      "title": "Folktale Play Day Along the Greenway",
       "voice": "en-US-JennyNeural",
       "rate": "-5%",
-      "duration": 63.312,
-      "sig": "80d27e59950a64c7",
+      "duration": 45.072,
+      "sig": "e943e913f6572621",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 106,
           "kind": "sentence",
-          "text": "How do young school crews roll a grand gold pumpkin coach across a wooden floor without cracking thin boards?",
+          "text": "Every May, Oakridge Drama Club puts on old tales at an open-air stage by the shaded Stone Bridge Greenway.",
           "t0": 0.1,
-          "t1": 6.737
+          "t1": 7.0
         },
         {
           "idx": 1,
           "folio": 106,
           "kind": "sentence",
-          "text": "Guests watching the moonlit play see dappled toy horses and tall gold wheels roll toward a lighted hall!",
-          "t0": 6.737,
-          "t1": 13.145
+          "text": "Families roll bikes down the smooth path and spread soft rugs on the grass.",
+          "t0": 7.0,
+          "t1": 12.237
         },
         {
           "idx": 2,
           "folio": 106,
           "kind": "sentence",
-          "text": "Behind thick red drapes, though, smart stage magic comes from light, thrifty craft tricks.",
-          "t0": 13.145,
-          "t1": 19.803
+          "text": "Kids sit close to the wood steps to watch each scene.",
+          "t0": 12.237,
+          "t1": 15.816
         },
         {
           "idx": 3,
           "folio": 106,
           "kind": "sentence",
-          "text": "Instead of heavy oak planks or thick iron bars, play teams bend slim green willow sticks and light tubes.",
-          "t0": 19.803,
-          "t1": 27.039
+          "text": "This spring, young actors put on 'Yeh-Shen' with light props painted by art club friends.",
+          "t0": 15.816,
+          "t1": 21.632
         },
         {
           "idx": 4,
           "folio": 106,
           "kind": "sentence",
-          "text": "Those thin curved ribs lock tight to form strong lightweight frames!",
-          "t0": 27.039,
-          "t1": 31.579
+          "text": "Ten minutes before the Saturday show, a strong gust tipped the painted pond screen during final rehearsal!",
+          "t0": 21.632,
+          "t1": 28.487
         },
         {
           "idx": 5,
           "folio": 106,
           "kind": "sentence",
-          "text": "Two young students can lift the whole frame with ease.",
-          "t0": 31.579,
-          "t1": 35.197
+          "text": "Nobody yelled or gave up.",
+          "t0": 28.487,
+          "t1": 30.908
         },
         {
           "idx": 6,
           "folio": 106,
           "kind": "sentence",
-          "text": "Next, art friends brush warm gold paint over dry paper strips.",
-          "t0": 35.197,
-          "t1": 40.145
+          "text": "Two boys held the wood frame steady right away.",
+          "t0": 30.908,
+          "t1": 34.224
         },
         {
           "idx": 7,
           "folio": 106,
           "kind": "sentence",
-          "text": "Under bright top lamps, the round coach shines like rich metal!",
-          "t0": 40.145,
-          "t1": 44.658
+          "text": "Helpers set heavy sandbags on the wood legs and tied tight corner cords.",
+          "t0": 34.224,
+          "t1": 39.355
         },
         {
           "idx": 8,
           "folio": 106,
           "kind": "sentence",
-          "text": "Soft gray rubber wheels hide low near the wood floor.",
-          "t0": 44.658,
-          "t1": 48.526
-        },
-        {
-          "idx": 9,
-          "folio": 106,
-          "kind": "sentence",
-          "text": "Tall painted wooden spokes cover those rollers from sight!",
-          "t0": 48.526,
-          "t1": 52.526
-        },
-        {
-          "idx": 10,
-          "folio": 106,
-          "kind": "sentence",
-          "text": "Those quiet rollers let two backstage helpers push the light cart out right on cue.",
-          "t0": 52.526,
-          "t1": 57.895
-        },
-        {
-          "idx": 11,
-          "folio": 106,
-          "kind": "sentence",
-          "text": "Smart theater design proves simple gear and keen hands can build grand play fun!",
-          "t0": 57.895,
-          "t1": 63.25
+          "text": "Thanks to quick teamwork, each scene stood firm and won loud applause across the park.",
+          "t0": 39.355,
+          "t1": 45.0
         }
       ]
     },
@@ -3056,9 +3072,9 @@
       "unit_num": 4,
       "voice": "en-US-JennyNeural",
       "rate": "-5%",
-      "duration": 12.912,
-      "text": "Unit 4: Shades of Connotation, Firsthand Accounts, and Comma Rules. How do respectful evidence, smart tone, and volunteer teamwork turn good civic ideas into real action?",
-      "sig": "203b18d256a59a92",
+      "duration": 10.896,
+      "text": "Unit 4: Two Cinderellas, Word Shades, and Comparative Reading. Why do distant cultures tell parallel stories where humble kindness overcomes pride?",
+      "sig": "46d4e96e8b2912a8",
       "source_mode": "edge_tts_opener",
       "video_source_mode": "ffmpeg_ken_burns_720p",
       "art_file": "3b_u4_opener_storybook_castle.jpg"
@@ -3907,108 +3923,140 @@
     ],
     "folio": 34,
     "strand": "stop_think",
-    "title": "Strong Folds in Paper Cranes",
+    "title": "Folding One Thousand Paper Cranes",
     "voice": "en-US-JennyNeural",
     "rate": "-5%",
-    "duration": 64.008,
-    "sig": "601d341be63c2797",
+    "duration": 70.488,
+    "sig": "04854f48d42e524c",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 34,
         "kind": "sentence",
-        "text": "One thin square sheet of plain white paper bends easily when waved in room air.",
+        "text": "In Japan, a warm old story says that folding one thousand paper cranes brings hope and health.",
         "t0": 0.1,
-        "t1": 5.303
+        "t1": 6.303
       },
       {
         "idx": 1,
         "folio": 34,
         "kind": "sentence",
-        "text": "Yet the traditional art of origami turns soft flat sheets into sturdy standing shapes!",
-        "t0": 5.303,
-        "t1": 11.158
+        "text": "Families call this the senbazuru custom.",
+        "t0": 6.303,
+        "t1": 9.539
       },
       {
         "idx": 2,
         "folio": 34,
         "kind": "sentence",
-        "text": "Straight neat creases give plain thin paper surprising strength.",
-        "t0": 11.158,
-        "t1": 15.539
+        "text": "Grandparents still teach the steps to young kids at home.",
+        "t0": 9.539,
+        "t1": 13.447
       },
       {
         "idx": 3,
         "folio": 34,
         "kind": "sentence",
-        "text": "On rainy Thursday afternoons, Elena shows young kids how to fold balanced paper cranes at the oak art desk.",
-        "t0": 15.539,
-        "t1": 22.645
+        "text": "In traditional origami, each bird starts as one flat square sheet of paper.",
+        "t0": 13.447,
+        "t1": 18.961
       },
       {
         "idx": 4,
         "folio": 34,
         "kind": "sentence",
-        "text": "First, Elena brings two far corners together on the board so both flaps form true mirror halves.",
-        "t0": 22.645,
-        "t1": 29.461
+        "text": "Folders never use scissors or drops of glue!",
+        "t0": 18.961,
+        "t1": 22.408
       },
       {
         "idx": 5,
         "folio": 34,
         "kind": "sentence",
-        "text": "Next, she rubs each fold line hard with her thumbnail.",
-        "t0": 29.461,
-        "t1": 33.526
+        "text": "Instead, neat fingers press sharp creases corner to corner.",
+        "t0": 22.408,
+        "t1": 26.842
       },
       {
         "idx": 6,
         "folio": 34,
         "kind": "sentence",
-        "text": "Firm pressure scores crisp edges across the blue square!",
-        "t0": 33.526,
-        "t1": 37.447
+        "text": "Step by step, slim wings and a tall neck take shape.",
+        "t0": 26.842,
+        "t1": 31.342
       },
       {
         "idx": 7,
         "folio": 34,
         "kind": "sentence",
-        "text": "Unlike fast messy work, exact symmetry keeps the bird's slim neck and tail straight.",
-        "t0": 37.447,
-        "t1": 43.487
+        "text": "Last, a gentle pull opens the wide paper wings.",
+        "t0": 31.342,
+        "t1": 35.368
       },
       {
         "idx": 8,
         "folio": 34,
         "kind": "sentence",
-        "text": "Both halves of its wide wingspan stay level in the air.",
-        "t0": 43.487,
-        "t1": 47.408
+        "text": "This spring, classmate Jiho broke his collarbone in a park fall.",
+        "t0": 35.368,
+        "t1": 40.184
       },
       {
         "idx": 9,
         "folio": 34,
         "kind": "sentence",
-        "text": "Today, smart space engineers study those exact paper lines to build real flight gear!",
-        "t0": 47.408,
-        "t1": 53.447
+        "text": "He spent two quiet weeks resting at home.",
+        "t0": 40.184,
+        "t1": 43.474
       },
       {
         "idx": 10,
         "folio": 34,
         "kind": "sentence",
-        "text": "Workers fold wide solar wings flat like pleated squares on Earth.",
-        "t0": 53.447,
-        "t1": 58.105
+        "text": "Missing their friend, Hana shared a kind class idea at lunch.",
+        "t0": 43.474,
+        "t1": 47.974
       },
       {
         "idx": 11,
         "folio": 34,
         "kind": "sentence",
-        "text": "Once slim tall rockets reach orbit, the folded wings open smoothly in bright sun.",
-        "t0": 58.105,
-        "t1": 63.934
+        "text": "Every student picked bright sheets from the art shelf.",
+        "t0": 47.974,
+        "t1": 51.632
+      },
+      {
+        "idx": 12,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Twenty-five students folded forty blue, green, and gold birds each!",
+        "t0": 51.632,
+        "t1": 56.684
+      },
+      {
+        "idx": 13,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Together they strung every bird onto a long garland of goodwill.",
+        "t0": 56.684,
+        "t1": 60.947
+      },
+      {
+        "idx": 14,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Then Hana hung the bright cranes by Jiho's sunny window.",
+        "t0": 60.947,
+        "t1": 64.908
+      },
+      {
+        "idx": 15,
+        "folio": 34,
+        "kind": "sentence",
+        "text": "Seeing those thousand paper wings reminded Jiho each day that his whole class cared.",
+        "t0": 64.908,
+        "t1": 70.408
       }
     ]
   },
@@ -4461,212 +4509,220 @@
     ],
     "folio": 54,
     "strand": "literature",
-    "title": "Town Hall Debate: The Stone Bridge Greenway",
+    "title": "Cinderella and the Glass Slipper",
     "voice": "en-US-JennyNeural",
     "rate": "-5%",
-    "duration": 135.048,
-    "sig": "9313644da5292b33",
+    "duration": 129.192,
+    "sig": "56e669fd301918a4",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 54,
         "kind": "sentence",
-        "text": "[Scene: Saturday morning inside Oakridge Town Hall.",
+        "text": "Once upon a time, a gentle girl named Ella worked from dawn until dark by the kitchen hearth.",
         "t0": 0.1,
-        "t1": 4.118
+        "t1": 6.079
       },
       {
         "idx": 1,
         "folio": 54,
         "kind": "sentence",
-        "text": "A large painted map of the old stone bridge sits on a tall wooden easel for a public hearing.",
-        "t0": 4.118,
-        "t1": 9.895
+        "text": "She swept gray ashes, scrubbed pots, and carried dry wood indoors.",
+        "t0": 6.079,
+        "t1": 11.184
       },
       {
         "idx": 2,
         "folio": 54,
         "kind": "sentence",
-        "text": "Friendly neighbors fill four neat rows of wooden chairs.]",
-        "t0": 9.895,
-        "t1": 13.789
+        "text": "Her two haughty stepsisters asked for silk bows all day long.",
+        "t0": 11.184,
+        "t1": 15.671
       },
       {
         "idx": 3,
         "folio": 54,
         "kind": "sentence",
-        "text": "MAYOR CHO: Good morning, kind neighbors and young guests!",
-        "t0": 13.789,
-        "t1": 18.895
+        "text": "They teased the gray cinders on her dress and called her 'Cinderella.'",
+        "t0": 15.671,
+        "t1": 20.053
       },
       {
         "idx": 4,
         "folio": 54,
         "kind": "sentence",
-        "text": "Today our town board will vote on turning the unused two-mile rail bed into the Stone Bridge Greenway.",
-        "t0": 18.895,
-        "t1": 25.013
+        "text": "Even so, Ella never lost her warm smile.",
+        "t0": 20.053,
+        "t1": 23.868
       },
       {
         "idx": 5,
         "folio": 54,
         "kind": "sentence",
-        "text": "Let us hear calm community facts before raising our hands to vote.",
-        "t0": 25.013,
-        "t1": 29.539
+        "text": "She spoke kindly to every worker, mended torn cloth neatly, and shared bread crumbs with little yard birds.",
+        "t0": 23.868,
+        "t1": 31.184
       },
       {
         "idx": 6,
         "folio": 54,
         "kind": "sentence",
-        "text": "MR. HAN [standing up in row two]: Madam Mayor, I admire thrifty town budgets, yet paving a new park walk sounds costly.",
-        "t0": 29.539,
-        "t1": 38.895
+        "text": "One crisp fall day, royal riders brought glad news to every door in town.",
+        "t0": 31.184,
+        "t1": 36.658
       },
       {
         "idx": 7,
         "folio": 54,
         "kind": "sentence",
-        "text": "Tall dry weeds hide those old train stones right now!",
-        "t0": 38.895,
-        "t1": 42.605
+        "text": "The stone palace on the hill would host a grand ball!",
+        "t0": 36.658,
+        "t1": 40.303
       },
       {
         "idx": 8,
         "folio": 54,
         "kind": "sentence",
-        "text": "Rusted wire fence posts lean near the creek too.",
-        "t0": 42.605,
-        "t1": 46.408
+        "text": "Both stepsisters rode off in fine red coats without looking back.",
+        "t0": 40.303,
+        "t1": 44.855
       },
       {
         "idx": 9,
         "folio": 54,
         "kind": "sentence",
-        "text": "Should our town spend good park funds on rough empty ground?",
-        "t0": 46.408,
-        "t1": 50.329
+        "text": "Left alone, Ella sat quietly under a green hazel tree near round pumpkins.",
+        "t0": 44.855,
+        "t1": 50.566
       },
       {
         "idx": 10,
         "folio": 54,
         "kind": "sentence",
-        "text": "NARI [stepping up to the front desk with a bright chart]: Thank you, Mayor Cho and Mr. Han.",
-        "t0": 50.329,
-        "t1": 56.829
+        "text": "Tears shone on her cheeks in the cool dusk air.",
+        "t0": 50.566,
+        "t1": 53.855
       },
       {
         "idx": 11,
         "folio": 54,
         "kind": "sentence",
-        "text": "Actually, the hardest heavy building work is already finished!",
-        "t0": 56.829,
-        "t1": 61.303
+        "text": "Just then a soft gold light filled the yard, and her kind fairy godmother stood beside her.",
+        "t0": 53.855,
+        "t1": 59.816
       },
       {
         "idx": 12,
         "folio": 54,
         "kind": "sentence",
-        "text": "Eighty years back, railroad crews packed a level gravel base.",
-        "t0": 61.303,
-        "t1": 65.868
+        "text": "With three light taps of her wand, the godmother turned a big garden pumpkin into a carved gold coach!",
+        "t0": 59.816,
+        "t1": 66.355
       },
       {
         "idx": 13,
         "folio": 54,
         "kind": "sentence",
-        "text": "Those builders also raised a sturdy stone arch trestle across the brook!",
-        "t0": 65.868,
-        "t1": 70.763
+        "text": "Six gray mice became tall white horses.",
+        "t0": 66.355,
+        "t1": 69.882
       },
       {
         "idx": 14,
-        "folio": 55,
-        "kind": "subhead",
-        "text": "Scene 2: Weighing Safety and Stewardship",
-        "t0": 70.763,
-        "t1": 74.421
+        "folio": 54,
+        "kind": "sentence",
+        "text": "Last of all, Ella's patched dress changed into a bright gown with two clear glass slippers.",
+        "t0": 69.882,
+        "t1": 76.013
       },
       {
         "idx": 15,
         "folio": 55,
-        "kind": "sentence",
-        "text": "CALEB [pointing to the green map strip]: Each weekday morning, kids riding bikes to Oakridge School roll right beside loud fast trucks on narrow Elm Road.",
-        "t0": 74.421,
-        "t1": 84.118
+        "kind": "subhead",
+        "text": "The Midnight Warning",
+        "t0": 76.013,
+        "t1": 78.066
       },
       {
         "idx": 16,
         "folio": 55,
         "kind": "sentence",
-        "text": "Opening a car-free greenway gives young cyclists, parents, and walking pedestrians a safe shady lane straight across town.",
-        "t0": 84.118,
-        "t1": 92.276
+        "text": "\"Dance with a glad heart, dear child,\" her godmother warned softly.",
+        "t0": 78.066,
+        "t1": 83.039
       },
       {
         "idx": 17,
         "folio": 55,
-        "kind": "subhead",
-        "text": "Answering Neighbor Concerns",
-        "t0": 92.276,
-        "t1": 94.842
+        "kind": "sentence",
+        "text": "\"Yet leave before the high tower strikes the last chime of midnight, when every spell ends!\"",
+        "t0": 83.039,
+        "t1": 88.868
       },
       {
         "idx": 18,
         "folio": 55,
         "kind": "sentence",
-        "text": "ELENA [holding up a clean signed list]: Mr. Han asked a fair smart question about yearly park upkeep costs.",
-        "t0": 94.842,
-        "t1": 102.684
+        "text": "Inside the bright hall, the prince admired this kind guest who spoke warmly to everyone.",
+        "t0": 88.868,
+        "t1": 94.763
       },
       {
         "idx": 19,
         "folio": 55,
-        "kind": "sentence",
-        "text": "Last week, thirty older Trail Club helpers signed up for free Saturday workdays!",
-        "t0": 102.684,
-        "t1": 108.224
+        "kind": "subhead",
+        "text": "One Slipper on the Stone Steps",
+        "t0": 94.763,
+        "t1": 97.526
       },
       {
         "idx": 20,
         "folio": 55,
         "kind": "sentence",
-        "text": "They pledged to pull weeds, paint wood benches, and water young oak trees all summer.",
-        "t0": 108.224,
-        "t1": 113.974
+        "text": "Soon the deep tower clock struck its first chime of twelve!",
+        "t0": 97.526,
+        "t1": 101.671
       },
       {
         "idx": 21,
         "folio": 55,
         "kind": "sentence",
-        "text": "MR. HAN [nodding with a wide warm smile]: Well now, student teamwork and safer bike lanes change my whole view!",
-        "t0": 113.974,
-        "t1": 121.987
+        "text": "Ella bowed fast and ran down the wide marble stairs.",
+        "t0": 101.671,
+        "t1": 105.711
       },
       {
         "idx": 22,
         "folio": 55,
         "kind": "sentence",
-        "text": "Keeping a sound stone bridge in use is wise care, not waste.",
-        "t0": 121.987,
-        "t1": 126.566
+        "text": "On the middle step, one smooth glass slipper slipped off just as her grand coach turned back into a round pumpkin.",
+        "t0": 105.711,
+        "t1": 113.013
       },
       {
         "idx": 23,
         "folio": 55,
         "kind": "sentence",
-        "text": "MAYOR CHO: Thank you, speakers!",
-        "t0": 126.566,
-        "t1": 130.184
+        "text": "The next morning, the young prince carried that slender glass shoe to every house in the valley.",
+        "t0": 113.013,
+        "t1": 119.026
       },
       {
         "idx": 24,
         "folio": 55,
         "kind": "sentence",
-        "text": "With clear proof and kind listening, our greenway vote wins in full.",
-        "t0": 130.184,
-        "t1": 134.974
+        "text": "Haughty bragging could not make the small shoe fit either stepsister.",
+        "t0": 119.026,
+        "t1": 123.263
+      },
+      {
+        "idx": 25,
+        "folio": 55,
+        "kind": "sentence",
+        "text": "Yet it slid with ease onto Ella's foot, showing that gentle grace outshines proud boasts.",
+        "t0": 123.263,
+        "t1": 129.105
       }
     ]
   },
@@ -4676,109 +4732,109 @@
       58
     ],
     "folio": 58,
-    "strand": "informational",
-    "title": "Restoring Willow Pond Along the Greenway",
-    "voice": "en-US-AndrewNeural",
+    "strand": "literature",
+    "title": "Yeh-Shen and the Magic Golden Fish",
+    "voice": "en-US-AriaNeural",
     "rate": "-5%",
-    "duration": 54.888,
-    "sig": "29bacd7152980828",
+    "duration": 65.568,
+    "sig": "311bd4f08085daef",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 58,
         "kind": "sentence",
-        "text": "Halfway down the new Stone Bridge Trail lies calm Willow Pond under green boughs.",
+        "text": "Told in China centuries earlier than old European books, the tale of Yeh-Shen honors a kind girl.",
         "t0": 0.1,
-        "t1": 4.761
+        "t1": 6.934
       },
       {
         "idx": 1,
         "folio": 58,
         "kind": "sentence",
-        "text": "Cool mossy rocks line its quiet shore!",
-        "t0": 4.761,
-        "t1": 7.326
+        "text": "Day after day, she hauled cold well water and dry wood for a mean stepmother.",
+        "t0": 6.934,
+        "t1": 12.421
       },
       {
         "idx": 2,
         "folio": 58,
         "kind": "sentence",
-        "text": "For forty years, bright golden carp, green frogs, and pond bugs lived safely near wide lotus leaves.",
-        "t0": 7.326,
-        "t1": 14.445
+        "text": "She had no toys or fine silk coats of her own.",
+        "t0": 12.421,
+        "t1": 16.132
       },
       {
         "idx": 3,
         "folio": 58,
         "kind": "sentence",
-        "text": "This past year, though, muddy rain runoff from paved side streets washed grit down to the bank.",
-        "t0": 14.445,
-        "t1": 19.958
+        "text": "Yeh-Shen's best friend was a bright gold carp swimming by green lotus leaves in a clear pond.",
+        "t0": 16.132,
+        "t1": 22.171
       },
       {
         "idx": 4,
         "folio": 58,
         "kind": "sentence",
-        "text": "Loose wrappers and street mud now cloud the north edge after storms.",
-        "t0": 19.958,
-        "t1": 24.063
+        "text": "Each dusk, she walked down to the bank and saved half of her small rice bowl to feed that fish.",
+        "t0": 22.171,
+        "t1": 28.5
       },
       {
         "idx": 5,
         "folio": 58,
         "kind": "sentence",
-        "text": "Our school club asks the town board to plant a wide green filter strip on the upper bank.",
-        "t0": 24.063,
-        "t1": 29.313
+        "text": "After her stepmother caught the carp, a wise old man told sad Yeh-Shen to keep its clean white bones safe.",
+        "t0": 28.5,
+        "t1": 35.539
       },
       {
         "idx": 6,
         "folio": 58,
         "kind": "sentence",
-        "text": "Thick rows of tall native reeds and yellow wild irises will catch road dirt in storms.",
-        "t0": 29.313,
-        "t1": 34.642
+        "text": "Those bones held quiet magic!",
+        "t0": 35.539,
+        "t1": 38.539
       },
       {
         "idx": 7,
         "folio": 58,
         "kind": "sentence",
-        "text": "Clean drops will slip slowly through those tight roots.",
-        "t0": 34.642,
-        "t1": 37.774
+        "text": "Soon the town Spring Festival opened at the hill pavilion.",
+        "t0": 38.539,
+        "t1": 42.737
       },
       {
         "idx": 8,
         "folio": 58,
         "kind": "sentence",
-        "text": "Then fresh rainwater can enter the blue pond cleanly!",
-        "t0": 37.774,
-        "t1": 41.011
+        "text": "Yeh-Shen wished softly to go see the music and bright flags.",
+        "t0": 42.737,
+        "t1": 47.066
       },
       {
         "idx": 9,
         "folio": 58,
         "kind": "sentence",
-        "text": "Neat stone walks and two oak benches will keep boots off soft moss too.",
-        "t0": 41.011,
-        "t1": 45.247
+        "text": "At once a gown of kingfisher blue shone on her shoulders with tiny shoes spun from threads of gold!",
+        "t0": 47.066,
+        "t1": 53.487
       },
       {
         "idx": 10,
         "folio": 58,
         "kind": "sentence",
-        "text": "Planting strong bank roots this spring costs less than scooping deep mud out later.",
-        "t0": 45.247,
-        "t1": 50.037
+        "text": "Running home fast before her stepmother saw her, Yeh-Shen lost one gold shoe on the dirt road.",
+        "t0": 53.487,
+        "t1": 59.961
       },
       {
         "idx": 11,
         "folio": 58,
         "kind": "sentence",
-        "text": "Best of all, school classes gain a live outdoor lab beside the bike trail!",
-        "t0": 50.037,
-        "t1": 54.879
+        "text": "When the king tested that light shoe across the land, it fitted only kind Yeh-Shen.",
+        "t0": 59.961,
+        "t1": 65.5
       }
     ]
   },
@@ -5887,108 +5943,84 @@
     ],
     "folio": 106,
     "strand": "checkpoint",
-    "title": "Costumes and Coaches in Folktale Plays",
+    "title": "Folktale Play Day Along the Greenway",
     "voice": "en-US-JennyNeural",
     "rate": "-5%",
-    "duration": 63.312,
-    "sig": "80d27e59950a64c7",
+    "duration": 45.072,
+    "sig": "e943e913f6572621",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 106,
         "kind": "sentence",
-        "text": "How do young school crews roll a grand gold pumpkin coach across a wooden floor without cracking thin boards?",
+        "text": "Every May, Oakridge Drama Club puts on old tales at an open-air stage by the shaded Stone Bridge Greenway.",
         "t0": 0.1,
-        "t1": 6.737
+        "t1": 7.0
       },
       {
         "idx": 1,
         "folio": 106,
         "kind": "sentence",
-        "text": "Guests watching the moonlit play see dappled toy horses and tall gold wheels roll toward a lighted hall!",
-        "t0": 6.737,
-        "t1": 13.145
+        "text": "Families roll bikes down the smooth path and spread soft rugs on the grass.",
+        "t0": 7.0,
+        "t1": 12.237
       },
       {
         "idx": 2,
         "folio": 106,
         "kind": "sentence",
-        "text": "Behind thick red drapes, though, smart stage magic comes from light, thrifty craft tricks.",
-        "t0": 13.145,
-        "t1": 19.803
+        "text": "Kids sit close to the wood steps to watch each scene.",
+        "t0": 12.237,
+        "t1": 15.816
       },
       {
         "idx": 3,
         "folio": 106,
         "kind": "sentence",
-        "text": "Instead of heavy oak planks or thick iron bars, play teams bend slim green willow sticks and light tubes.",
-        "t0": 19.803,
-        "t1": 27.039
+        "text": "This spring, young actors put on 'Yeh-Shen' with light props painted by art club friends.",
+        "t0": 15.816,
+        "t1": 21.632
       },
       {
         "idx": 4,
         "folio": 106,
         "kind": "sentence",
-        "text": "Those thin curved ribs lock tight to form strong lightweight frames!",
-        "t0": 27.039,
-        "t1": 31.579
+        "text": "Ten minutes before the Saturday show, a strong gust tipped the painted pond screen during final rehearsal!",
+        "t0": 21.632,
+        "t1": 28.487
       },
       {
         "idx": 5,
         "folio": 106,
         "kind": "sentence",
-        "text": "Two young students can lift the whole frame with ease.",
-        "t0": 31.579,
-        "t1": 35.197
+        "text": "Nobody yelled or gave up.",
+        "t0": 28.487,
+        "t1": 30.908
       },
       {
         "idx": 6,
         "folio": 106,
         "kind": "sentence",
-        "text": "Next, art friends brush warm gold paint over dry paper strips.",
-        "t0": 35.197,
-        "t1": 40.145
+        "text": "Two boys held the wood frame steady right away.",
+        "t0": 30.908,
+        "t1": 34.224
       },
       {
         "idx": 7,
         "folio": 106,
         "kind": "sentence",
-        "text": "Under bright top lamps, the round coach shines like rich metal!",
-        "t0": 40.145,
-        "t1": 44.658
+        "text": "Helpers set heavy sandbags on the wood legs and tied tight corner cords.",
+        "t0": 34.224,
+        "t1": 39.355
       },
       {
         "idx": 8,
         "folio": 106,
         "kind": "sentence",
-        "text": "Soft gray rubber wheels hide low near the wood floor.",
-        "t0": 44.658,
-        "t1": 48.526
-      },
-      {
-        "idx": 9,
-        "folio": 106,
-        "kind": "sentence",
-        "text": "Tall painted wooden spokes cover those rollers from sight!",
-        "t0": 48.526,
-        "t1": 52.526
-      },
-      {
-        "idx": 10,
-        "folio": 106,
-        "kind": "sentence",
-        "text": "Those quiet rollers let two backstage helpers push the light cart out right on cue.",
-        "t0": 52.526,
-        "t1": 57.895
-      },
-      {
-        "idx": 11,
-        "folio": 106,
-        "kind": "sentence",
-        "text": "Smart theater design proves simple gear and keen hands can build grand play fun!",
-        "t0": 57.895,
-        "t1": 63.25
+        "text": "Thanks to quick teamwork, each scene stood firm and won loud applause across the park.",
+        "t0": 39.355,
+        "t1": 45.0
       }
     ]
   },

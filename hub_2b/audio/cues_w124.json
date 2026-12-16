@@ -1649,113 +1649,105 @@
       "title": "A Postcard Inside the Oak-Tree Mailbox",
       "voice": "en-US-AriaNeural",
       "rate": "-5%",
-      "duration": 63.768,
-      "sig": "6ba77be4c5414b59",
+      "duration": 56.88,
+      "sig": "0698e31259267c89",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 66,
           "kind": "sentence",
-          "text": "At nine on Saturday, Mailman Park walked briskly down shady Oak Lane.",
+          "text": "At nine o'clock on Saturday, Mailman Park walked briskly down shady Oak Lane while morning dew shone on green clover.",
           "t0": 0.1,
-          "t1": 5.526
+          "t1": 7.921
         },
         {
           "idx": 1,
           "folio": 66,
           "kind": "sentence",
-          "text": "Pretty blue wildflowers lined the wooden rail.",
-          "t0": 5.526,
-          "t1": 9.039
+          "text": "Stopping beside Miles's front gate, he slid a bright picture postcard inside the wood mailbox and raised the red tin flag.",
+          "t0": 7.921,
+          "t1": 16.368
         },
         {
           "idx": 2,
           "folio": 66,
           "kind": "sentence",
-          "text": "Morning sunshine warmed the dirt path.",
-          "t0": 9.039,
-          "t1": 12.303
+          "text": "Miles hurried down the stone steps, admired the coastal waves painted on the front, and turned the card over to read:",
+          "t0": 16.368,
+          "t1": 25.213
         },
         {
           "idx": 3,
           "folio": 66,
-          "kind": "sentence",
-          "text": "Dew shone bright on every green clover leaf.",
-          "t0": 12.303,
-          "t1": 15.803
+          "kind": "letter_date",
+          "text": "May 10, 2026",
+          "t0": 25.213,
+          "t1": 26.059
         },
         {
           "idx": 4,
           "folio": 66,
-          "kind": "sentence",
-          "text": "Birds chirped from white birch branches as he paused beside Miles's front gate.",
-          "t0": 15.803,
-          "t1": 21.224
+          "kind": "letter_greeting",
+          "text": "Dear Cousin Miles,",
+          "t0": 26.059,
+          "t1": 27.471
         },
         {
           "idx": 5,
           "folio": 66,
           "kind": "sentence",
-          "text": "Inside the wood mailbox by the oak, Mailman Park slid a bright picture postcard!",
-          "t0": 21.224,
-          "t1": 27.237
+          "text": "Greetings from sunny Busan, Korea!",
+          "t0": 27.471,
+          "t1": 30.105
         },
         {
           "idx": 6,
           "folio": 66,
           "kind": "sentence",
-          "text": "Then he raised the small red tin flag up straight.",
-          "t0": 27.237,
-          "t1": 31.171
+          "text": "Early this morning, Grandma and I walked along the wide wet mud flats at low tide.",
+          "t0": 30.105,
+          "t1": 36.026
         },
         {
           "idx": 7,
           "folio": 66,
           "kind": "sentence",
-          "text": "Miles ran down the stone steps, swung the tin door wide, and read the back.",
-          "t0": 31.171,
-          "t1": 36.921
+          "text": "We watched white herons, swift plovers, and gray gulls wading through shallow pools for tiny crabs.",
+          "t0": 36.026,
+          "t1": 43.026
         },
         {
           "idx": 8,
           "folio": 66,
           "kind": "sentence",
-          "text": "His cousin Iris had mailed that card on May 10, 2026, from Busan, Korea!",
-          "t0": 36.921,
-          "t1": 43.776
+          "text": "Keep filling your spring bird notebook back home, and tell me which songbirds nest in your oak tree!",
+          "t0": 43.026,
+          "t1": 49.158
         },
         {
           "idx": 9,
           "folio": 66,
-          "kind": "sentence",
-          "text": "On the front shone blue sea waves and white coast birds!",
-          "t0": 43.776,
-          "t1": 48.0
+          "kind": "letter_closing",
+          "text": "Your cousin,",
+          "t0": 49.158,
+          "t1": 49.99
         },
         {
           "idx": 10,
           "folio": 66,
-          "kind": "sentence",
-          "text": "Iris wrote about white herons, swift plovers, and gray gulls wading on wet mud flats.",
-          "t0": 48.0,
-          "t1": 54.579
+          "kind": "letter_signature",
+          "text": "Iris",
+          "t0": 49.99,
+          "t1": 50.323
         },
         {
           "idx": 11,
           "folio": 66,
           "kind": "sentence",
-          "text": "She wished Miles good luck with his spring bird log.",
-          "t0": 54.579,
-          "t1": 58.329
-        },
-        {
-          "idx": 12,
-          "folio": 66,
-          "kind": "sentence",
-          "text": "Glad for her news, Miles went right indoors to write a warm letter back!",
-          "t0": 58.329,
-          "t1": 63.697
+          "text": "Filled with gladness by her warm note, Miles went right indoors to write a friendly letter back!",
+          "t0": 50.323,
+          "t1": 56.816
         }
       ]
     },
@@ -4680,113 +4672,105 @@
     "title": "A Postcard Inside the Oak-Tree Mailbox",
     "voice": "en-US-AriaNeural",
     "rate": "-5%",
-    "duration": 63.768,
-    "sig": "6ba77be4c5414b59",
+    "duration": 56.88,
+    "sig": "0698e31259267c89",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 66,
         "kind": "sentence",
-        "text": "At nine on Saturday, Mailman Park walked briskly down shady Oak Lane.",
+        "text": "At nine o'clock on Saturday, Mailman Park walked briskly down shady Oak Lane while morning dew shone on green clover.",
         "t0": 0.1,
-        "t1": 5.526
+        "t1": 7.921
       },
       {
         "idx": 1,
         "folio": 66,
         "kind": "sentence",
-        "text": "Pretty blue wildflowers lined the wooden rail.",
-        "t0": 5.526,
-        "t1": 9.039
+        "text": "Stopping beside Miles's front gate, he slid a bright picture postcard inside the wood mailbox and raised the red tin flag.",
+        "t0": 7.921,
+        "t1": 16.368
       },
       {
         "idx": 2,
         "folio": 66,
         "kind": "sentence",
-        "text": "Morning sunshine warmed the dirt path.",
-        "t0": 9.039,
-        "t1": 12.303
+        "text": "Miles hurried down the stone steps, admired the coastal waves painted on the front, and turned the card over to read:",
+        "t0": 16.368,
+        "t1": 25.213
       },
       {
         "idx": 3,
         "folio": 66,
-        "kind": "sentence",
-        "text": "Dew shone bright on every green clover leaf.",
-        "t0": 12.303,
-        "t1": 15.803
+        "kind": "letter_date",
+        "text": "May 10, 2026",
+        "t0": 25.213,
+        "t1": 26.059
       },
       {
         "idx": 4,
         "folio": 66,
-        "kind": "sentence",
-        "text": "Birds chirped from white birch branches as he paused beside Miles's front gate.",
-        "t0": 15.803,
-        "t1": 21.224
+        "kind": "letter_greeting",
+        "text": "Dear Cousin Miles,",
+        "t0": 26.059,
+        "t1": 27.471
       },
       {
         "idx": 5,
         "folio": 66,
         "kind": "sentence",
-        "text": "Inside the wood mailbox by the oak, Mailman Park slid a bright picture postcard!",
-        "t0": 21.224,
-        "t1": 27.237
+        "text": "Greetings from sunny Busan, Korea!",
+        "t0": 27.471,
+        "t1": 30.105
       },
       {
         "idx": 6,
         "folio": 66,
         "kind": "sentence",
-        "text": "Then he raised the small red tin flag up straight.",
-        "t0": 27.237,
-        "t1": 31.171
+        "text": "Early this morning, Grandma and I walked along the wide wet mud flats at low tide.",
+        "t0": 30.105,
+        "t1": 36.026
       },
       {
         "idx": 7,
         "folio": 66,
         "kind": "sentence",
-        "text": "Miles ran down the stone steps, swung the tin door wide, and read the back.",
-        "t0": 31.171,
-        "t1": 36.921
+        "text": "We watched white herons, swift plovers, and gray gulls wading through shallow pools for tiny crabs.",
+        "t0": 36.026,
+        "t1": 43.026
       },
       {
         "idx": 8,
         "folio": 66,
         "kind": "sentence",
-        "text": "His cousin Iris had mailed that card on May 10, 2026, from Busan, Korea!",
-        "t0": 36.921,
-        "t1": 43.776
+        "text": "Keep filling your spring bird notebook back home, and tell me which songbirds nest in your oak tree!",
+        "t0": 43.026,
+        "t1": 49.158
       },
       {
         "idx": 9,
         "folio": 66,
-        "kind": "sentence",
-        "text": "On the front shone blue sea waves and white coast birds!",
-        "t0": 43.776,
-        "t1": 48.0
+        "kind": "letter_closing",
+        "text": "Your cousin,",
+        "t0": 49.158,
+        "t1": 49.99
       },
       {
         "idx": 10,
         "folio": 66,
-        "kind": "sentence",
-        "text": "Iris wrote about white herons, swift plovers, and gray gulls wading on wet mud flats.",
-        "t0": 48.0,
-        "t1": 54.579
+        "kind": "letter_signature",
+        "text": "Iris",
+        "t0": 49.99,
+        "t1": 50.323
       },
       {
         "idx": 11,
         "folio": 66,
         "kind": "sentence",
-        "text": "She wished Miles good luck with his spring bird log.",
-        "t0": 54.579,
-        "t1": 58.329
-      },
-      {
-        "idx": 12,
-        "folio": 66,
-        "kind": "sentence",
-        "text": "Glad for her news, Miles went right indoors to write a warm letter back!",
-        "t0": 58.329,
-        "t1": 63.697
+        "text": "Filled with gladness by her warm note, Miles went right indoors to write a friendly letter back!",
+        "t0": 50.323,
+        "t1": 56.816
       }
     ]
   },

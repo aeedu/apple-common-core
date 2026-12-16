@@ -299,108 +299,124 @@
       ],
       "folio": 10,
       "strand": "informational",
-      "title": "Subduction Trenches and Glacial Crustal Rebound",
+      "title": "Pacific Tsunami Warning Buoys: Minutes That Save Coastal Towns",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 83.64,
-      "sig": "816abe4646e20f90",
+      "duration": 89.088,
+      "sig": "19a1ad409f4f7beb",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 10,
           "kind": "sentence",
-          "text": "Though granite cliffs feel solid underfoot, Earth's stiff outer rock shell floats in slow balance atop hotter, denser mantle rock below.",
+          "text": "When a strong undersea earthquake jolts a deep Pacific subduction trench, coastal town leaders face a tense race against the clock.",
           "t0": 0.1,
-          "t1": 7.7
+          "t1": 7.388
         },
         {
           "idx": 1,
           "folio": 10,
           "kind": "sentence",
-          "text": "Along deep ocean rims, plate motion drives subduction as cold heavy seafloor dives beneath a lighter land plate and locks steep faults.",
-          "t0": 7.7,
-          "t1": 15.213
+          "text": "Not every offshore seabed tremor pushes ocean water straight upward!",
+          "t0": 7.388,
+          "t1": 11.762
         },
         {
           "idx": 2,
           "folio": 10,
           "kind": "sentence",
-          "text": "When pent-up rock strain breaks free along those trenches, coastal quakes strike while tall volcanic arcs rise inland above melting slabs.",
-          "t0": 15.213,
-          "t1": 22.812
+          "text": "Sounding loud harbor sirens when no wave exists causes costly panic and dangerous false-alarm fatigue.",
+          "t0": 11.762,
+          "t1": 18.212
         },
         {
           "idx": 3,
           "folio": 10,
           "kind": "sentence",
-          "text": "At the very same time, thick ice sheets bend solid continents straight downward without needing any sideways plate crash at all.",
-          "t0": 22.812,
-          "t1": 29.812
+          "text": "Soon tired neighbors might ignore the next real alert!",
+          "t0": 18.212,
+          "t1": 22.025
         },
         {
           "idx": 4,
           "folio": 10,
           "kind": "sentence",
-          "text": "At the height of the last ice age, frozen sheets three kilometers thick pressed northern lands deep into hot mantle rock below.",
-          "t0": 29.812,
-          "t1": 36.837
+          "text": "Yet waiting thirty extra minutes when a true tsunami forms can leave seaside schools and fishing docks zero time to climb safe hills.",
+          "t0": 22.025,
+          "t1": 29.4
         },
         {
           "idx": 5,
           "folio": 10,
           "kind": "sentence",
-          "text": "Heavy ice pushed Canada and northern Europe down much like loaded grain barges settling low into dark harbor water at dusk.",
-          "t0": 36.837,
-          "t1": 43.837
+          "text": "Spotting a deep-water tsunami from a ship deck or weather plane is nearly impossible.",
+          "t0": 29.4,
+          "t1": 34.575
         },
         {
           "idx": 6,
           "folio": 10,
           "kind": "sentence",
-          "text": "Once warmer skies melted ice back past stony moraines, slow viscous flow in the mantle pushed lightened crust up in isostatic rebound.",
-          "t0": 43.837,
-          "t1": 51.663
+          "text": "Out where the open Pacific drops three miles deep, a racing wave crest rises barely fifty centimeters high and slides beneath passing cargo hulls completely imperceptible to human eyes!",
+          "t0": 34.575,
+          "t1": 44.737
         },
         {
           "idx": 7,
           "folio": 10,
           "kind": "sentence",
-          "text": "Thick rock plates bend down slow under blue ice and rise back up once warm winds blow.",
-          "t0": 51.663,
-          "t1": 56.788
+          "text": "Even a keen lookout with strong field glasses sees only gentle blue ocean rollers.",
+          "t0": 44.737,
+          "t1": 49.825
         },
         {
           "idx": 8,
           "folio": 10,
           "kind": "sentence",
-          "text": "Old wave marks high on dry cliffs still show where cold sea surf once beat.",
-          "t0": 56.788,
-          "t1": 61.388
+          "text": "Fishing nets barely sway as that broad energy pulse speeds below at jet-plane pace!",
+          "t0": 49.825,
+          "t1": 54.95
         },
         {
           "idx": 9,
           "folio": 10,
           "kind": "sentence",
-          "text": "Bedrock GPS posts bolted along northern shores still log land rising faster than ten millimeters per year across rocky bays today.",
-          "t0": 61.388,
-          "t1": 69.275
+          "text": "Only when the wave enters shallow harbor water does it rear up into a towering wall.",
+          "t0": 54.95,
+          "t1": 60.038
         },
         {
           "idx": 10,
           "folio": 10,
           "kind": "sentence",
-          "text": "Tracking that steady rise lets earth teams measure deep mantle stiffness while separating local land lift from true global ocean rise.",
-          "t0": 69.275,
-          "t1": 76.625
+          "text": "To solve that life-saving challenge, ocean engineers anchored the DART buoy network across deep fault zones.",
+          "t0": 60.038,
+          "t1": 66.275
         },
         {
           "idx": 11,
           "folio": 10,
           "kind": "sentence",
-          "text": "Together, deep trench faults and rising northern shores prove that solid rock never stays still beneath shifting water and ice.",
-          "t0": 76.625,
-          "t1": 83.575
+          "text": "Heavy chains hold each bright station steady through winter gales!",
+          "t0": 66.275,
+          "t1": 70.362
+        },
+        {
+          "idx": 12,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "Resting flat on the dark sea floor sits a crystal bottom pressure recorder keen enough to sense a one-millimeter shift in water weight above it.",
+          "t0": 70.362,
+          "t1": 78.0
+        },
+        {
+          "idx": 13,
+          "folio": 10,
+          "kind": "sentence",
+          "text": "When a real tsunami swell passes, acoustic clicks shoot up to a yellow surface float that beams instant satellite telemetry ashore, giving coastal families trusted minutes for safe uphill evacuation.",
+          "t0": 78.0,
+          "t1": 89.025
         }
       ]
     },
@@ -411,108 +427,124 @@
       ],
       "folio": 18,
       "strand": "stop_think",
-      "title": "Seconds Before the Shear Wave Along the Coast",
+      "title": "Pliny's Harbor Rescue Beneath Mount Vesuvius",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 82.392,
-      "sig": "cbf06353ac3b6f39",
+      "duration": 85.944,
+      "sig": "fc1226f4c57f62ec",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 18,
           "kind": "sentence",
-          "text": "Bolted straight into gray coastal bedrock above an ocean trench, solar seismic posts watch locked fault zones day and night.",
+          "text": "On the warm afternoon of August 24, 79 CE, seventeen-year-old Pliny the Younger sat reading books across the wide Bay of Naples at Misenum.",
           "t0": 0.1,
-          "t1": 7.125
+          "t1": 9.037
         },
         {
           "idx": 1,
           "folio": 18,
           "kind": "sentence",
-          "text": "Whenever deep plate strain triggers a sudden seafloor rupture, two distinct wave fronts race out through solid rock at set speeds.",
-          "t0": 7.125,
-          "t1": 14.375
+          "text": "Around one o'clock, his mother called him out onto the stone terrace and pointed east toward Mount Vesuvius.",
+          "t0": 9.037,
+          "t1": 15.037
         },
         {
           "idx": 2,
           "folio": 18,
           "kind": "sentence",
-          "text": "Meanwhile, radio alerts leap from shore towers toward inland towns at the speed of light, beating slow ground waves by miles.",
-          "t0": 14.375,
-          "t1": 21.387
+          "text": "Rising miles above the green ridge stood a giant dark umbrella pine cloud!",
+          "t0": 15.037,
+          "t1": 19.762
         },
         {
           "idx": 3,
           "folio": 18,
           "kind": "sentence",
-          "text": "Anchoring sensors to unbroken rock rather than soft beach sand keeps wave readings crisp and free from local soil slosh.",
-          "t0": 21.387,
-          "t1": 28.325
+          "text": "A roaring straight trunk of hot gray ash shot high into the blue sky before branching wide like flat pine limbs.",
+          "t0": 19.762,
+          "t1": 25.962
         },
         {
           "idx": 4,
           "folio": 18,
           "kind": "sentence",
-          "text": "Fast compressional P-waves zip through crust at six kilometers per second and rattle sensitive shore transducers first without toppling walls.",
-          "t0": 28.325,
-          "t1": 36.263
+          "text": "Eager to study that rare earth event up close, his uncle, scholar and fleet admiral Pliny the Elder, ordered a light swift boat prepared at the pier.",
+          "t0": 25.962,
+          "t1": 34.312
         },
         {
           "idx": 5,
           "folio": 18,
           "kind": "sentence",
-          "text": "Slower side-to-side shear waves called S-waves lag behind at half that pace yet carry strong rolling force that snaps tall bridges.",
-          "t0": 36.263,
-          "t1": 43.438
+          "text": "Sailors ran down the stone steps to untie the bow ropes.",
+          "t0": 34.312,
+          "t1": 38.288
         },
         {
           "idx": 6,
           "folio": 18,
           "kind": "sentence",
-          "text": "Smart computers read the first two seconds of P-wave jolt to judge quake size long before heavy S-waves reach valley cities.",
-          "t0": 43.438,
-          "t1": 50.562
+          "text": "Fine gray flakes were already drifting onto harbor roofs across the water!",
+          "t0": 38.288,
+          "t1": 43.1
         },
         {
           "idx": 7,
           "folio": 18,
           "kind": "sentence",
-          "text": "Linked shore posts cross-check three stations at once so a passing heavy truck never sets off a false town alarm.",
-          "t0": 50.562,
-          "t1": 56.95
+          "text": "Just as he picked up his wax notes, however, a breathless runner handed him an urgent plea from Rectina, whose seaside home sat trapped under the mountain with escape possible solely by water.",
+          "t0": 43.1,
+          "t1": 53.375
         },
         {
           "idx": 8,
           "folio": 18,
           "kind": "sentence",
-          "text": "Even twenty-five seconds of clear warning lets fast rail lines brake hard while hospital power grids switch onto safe backup loops.",
-          "t0": 56.95,
-          "t1": 64.35
+          "text": "Without one second's delay, the elder Pliny turned study into rescue.",
+          "t0": 53.375,
+          "t1": 58.188
         },
         {
           "idx": 9,
           "folio": 18,
           "kind": "sentence",
-          "text": "Gas crews also trip steel pipeline valves shut automatically so broken street mains cannot spark fires after strong shaking arrives.",
-          "t0": 64.35,
-          "t1": 72.012
+          "text": "Right at the dock he moved to commandeer heavy four-decked naval warships to save every town along the dark coast!",
+          "t0": 58.188,
+          "t1": 64.537
         },
         {
           "idx": 10,
           "folio": 18,
           "kind": "sentence",
-          "text": "Quick light beams beat slow rock waves to town gates by ten or twenty full ticks of a watch.",
-          "t0": 72.013,
-          "t1": 77.263
+          "text": "Strong oarsmen pulled hard in even strokes straight toward the roaring mountain.",
+          "t0": 64.537,
+          "t1": 69.112
         },
         {
           "idx": 11,
           "folio": 18,
           "kind": "sentence",
-          "text": "Fast brakes and shut gas pipes save lives long before glass panes start to shake.",
-          "t0": 77.263,
-          "t1": 82.338
+          "text": "Hot falling pumice stones and thick black cinders pelted the wet wood decks!",
+          "t0": 69.112,
+          "t1": 73.638
+        },
+        {
+          "idx": 12,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Frightened pilots begged to swing the rudder back to safe open sea.",
+          "t0": 73.638,
+          "t1": 77.925
+        },
+        {
+          "idx": 13,
+          "folio": 18,
+          "kind": "sentence",
+          "text": "Even then Pliny kept calm composure to comfort families, and his nephew's two clear eyewitness letters later founded modern volcano science.",
+          "t0": 77.925,
+          "t1": 85.875
         }
       ]
     },
@@ -524,292 +556,316 @@
       ],
       "folio": 22,
       "strand": "literature",
-      "title": "The Committee for Straightening Brooks",
+      "title": "The Magistrate Who Tried to Straighten Willow River",
       "voice": "en-US-AriaNeural",
       "rate": "+0%",
-      "duration": 245.04,
-      "sig": "de15eb773a05e26b",
+      "duration": 258.6,
+      "sig": "f83c225453cc8c8a",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 22,
           "kind": "sentence",
-          "text": "Nothing annoyed Chairman Conrad of the Elmford Efficiency Board half so much as the crooked path of little Willow Brook.",
+          "text": "Newly sent out from the capital to quiet Reedhaven Valley, young Magistrate Kang unpacked three polished ivory rulers, a love of crisp straight lines, and zero patience for winding country ways.",
           "t0": 0.1,
-          "t1": 7.037
+          "t1": 12.55
         },
         {
           "idx": 1,
           "folio": 22,
           "kind": "sentence",
-          "text": "Seen from the high ridge road, the bright creek wandered across its green floodplain in seven wide S-shaped meanders past town.",
-          "t0": 7.037,
-          "t1": 15.025
+          "text": "Every morning he lined his ink brushes parallel to the millimeter before opening a single scroll!",
+          "t0": 12.55,
+          "t1": 18.475
         },
         {
           "idx": 2,
           "folio": 22,
           "kind": "sentence",
-          "text": "Worse yet, calm water paused around reed-lined oxbows as if a country stream had nowhere urgent to report before five o'clock.",
-          "t0": 15.025,
-          "t1": 23.275
+          "text": "Crooked garden paths made his left eyebrow twitch in annoyance.",
+          "t0": 18.475,
+          "t1": 22.887
         },
         {
           "idx": 3,
           "folio": 22,
           "kind": "sentence",
-          "text": "By Conrad's straight steel rule, Willow Brook wasted four full miles of lazy loops to cross a valley barely two miles wide.",
-          "t0": 23.275,
-          "t1": 31.512
+          "text": "Unrolling the county land chart across his wide oak desk on Monday morning, Kang frowned hard at Willow River.",
+          "t0": 22.887,
+          "t1": 29.975
         },
         {
           "idx": 4,
           "folio": 22,
           "kind": "sentence",
-          "text": "Such carefree wandering struck a man of neat charts and punctual bells as a sad breach of town office manners.",
-          "t0": 31.512,
-          "t1": 38.525
+          "text": "Rather than marching south in one neat straight line, the calm silver stream wandered in seven wide meandering loops past wet reed flats, green willow trees, and quiet duck ponds.",
+          "t0": 29.975,
+          "t1": 41.475
         },
         {
           "idx": 5,
           "folio": 22,
           "kind": "sentence",
-          "text": "Green frogs sat calm on wet moss logs while small brown trout swam slow loops under cool bank shade.",
-          "t0": 38.525,
-          "t1": 45.3
+          "text": "Kids fished for silver carp in those shady bends after class.",
+          "t0": 41.475,
+          "t1": 45.7
         },
         {
           "idx": 6,
           "folio": 22,
           "kind": "sentence",
-          "text": "\"Wild water simply lacks an executive calendar,\" Conrad told Tuesday's board while tapping a stiff blue chart with his silver pen.",
-          "t0": 45.3,
-          "t1": 53.487
+          "text": "Calling village elders up to the stone hall steps at noon, Kang rapped his longest ruler smartly against the painted map.",
+          "t0": 45.7,
+          "t1": 53.45
         },
         {
           "idx": 7,
           "folio": 22,
           "kind": "sentence",
-          "text": "Under his grand plan, yellow diggers would replace each shady bend north of town with one straight concrete chute toward bridge street.",
-          "t0": 53.487,
-          "t1": 61.575
+          "text": "Each elder stood quiet in clean woven straw shoes.",
+          "t0": 53.45,
+          "t1": 57.375
         },
         {
           "idx": 8,
           "folio": 22,
           "kind": "sentence",
-          "text": "If spring snowmelt marched straight down smooth gray walls without loitering among cattails, Elmford would trim creek travel time in half.",
-          "t0": 61.575,
-          "t1": 70.162
+          "text": "\"Look how lazily your old valley river wastes three full miles curving east and west through soft mud,\" he declared with proud hubris.",
+          "t0": 57.375,
+          "t1": 65.575
         },
         {
           "idx": 9,
           "folio": 22,
           "kind": "sentence",
-          "text": "Three board clerks nodded with pride at the crisp blue lines drawn dead straight across their old green pasture map.",
-          "t0": 70.162,
-          "t1": 77.087
+          "text": "\"Straight roads save horses an hour on market day!",
+          "t0": 65.575,
+          "t1": 69.287
         },
         {
           "idx": 10,
           "folio": 22,
           "kind": "sentence",
-          "text": "Straight blue ink pleased every stiff clerk.",
-          "t0": 77.088,
-          "t1": 80.388
+          "text": "Why let lazy water dawdle round wide green loops?",
+          "t0": 69.287,
+          "t1": 73.125
         },
         {
           "idx": 11,
           "folio": 22,
           "kind": "sentence",
-          "text": "Watershed intern Valerie raised one calm hand from the back oak bench while holding fifty years of local stream-gauge books.",
-          "t0": 80.388,
-          "t1": 88.175
+          "text": "This winter our crews will dig one arrow-straight stone channel straight down the valley floor!",
+          "t0": 73.125,
+          "t1": 78.75
         },
         {
           "idx": 12,
           "folio": 22,
           "kind": "sentence",
-          "text": "\"Sir,\" she asked politely, \"when all that snowmelt hits our narrow stone road culvert twice as fast, where will extra water park?\"",
-          "t0": 88.175,
-          "t1": 96.513
+          "text": "Spring rain will race out to sea in half an hour, and Reedhaven will look wonderfully tidy on capital charts.\"",
+          "t0": 78.75,
+          "t1": 85.65
         },
         {
           "idx": 13,
           "folio": 22,
           "kind": "sentence",
-          "text": "Old Joe from the mill shook his gray head slow and looked down at his dry wool boots.",
-          "t0": 96.513,
-          "t1": 101.963
+          "text": "Silver-haired Grandmother Suh, who had watched seventy spring snowmelts water Reedhaven's green rice fields in peace, bowed politely before speaking up.",
+          "t0": 85.65,
+          "t1": 95.15
         },
         {
           "idx": 14,
           "folio": 22,
           "kind": "sentence",
-          "text": "He knew how fast spring rain could roll off steep hills when warm south wind blew hard.",
-          "t0": 101.963,
-          "t1": 107.475
+          "text": "Every farmer in the crowd leaned close to hear her calm voice.",
+          "t0": 95.15,
+          "t1": 99.287
         },
         {
           "idx": 15,
-          "folio": 23,
-          "kind": "subhead",
-          "text": "Punctuality Along the Pilot Ditch",
-          "t0": 107.475,
-          "t1": 110.4
+          "folio": 22,
+          "kind": "sentence",
+          "text": "\"Honored Magistrate, wild water curves for the exact same reason mountain travelers walk switchbacks down a steep cliff,\" she explained gently.",
+          "t0": 99.287,
+          "t1": 108.438
         },
         {
           "idx": 16,
-          "folio": 23,
+          "folio": 22,
           "kind": "sentence",
-          "text": "Conrad replied briskly that tidy stream water, freed from frog weeds, would slip under the market arch and leave town on time.",
-          "t0": 110.4,
-          "t1": 118.537
+          "text": "\"Nobody runs straight down a rocky gorge with a heavy pack!",
+          "t0": 108.438,
+          "t1": 112.5
         },
         {
           "idx": 17,
-          "folio": 23,
+          "folio": 22,
           "kind": "sentence",
-          "text": "Outvoted six to one, town council funded a half-mile concrete chute across north meadow while leaving six lower bends green for spring.",
-          "t0": 118.537,
-          "t1": 127.275
+          "text": "Each wide bend and soft marshy floodplain brakes fast storm water so dark soil settles onto our crops and deep drinking wells refill.",
+          "t0": 112.5,
+          "t1": 121.075
         },
         {
           "idx": 18,
-          "folio": 23,
+          "folio": 22,
           "kind": "sentence",
-          "text": "Late in March, Conrad planted a neat white sign beside his gray trough that read Model Channel: Zero Loitering Allowed Here.",
-          "t0": 127.275,
-          "t1": 135.3
+          "text": "Lock the river inside a straight stone trough, and you turn an old friend into a battering ram.\"",
+          "t0": 121.075,
+          "t1": 127.213
         },
         {
           "idx": 19,
           "folio": 23,
           "kind": "sentence",
-          "text": "Local news crews snapped bright photos showing a light Tuesday rain trotting down slick gray cement in strict straight ranks.",
-          "t0": 135.3,
-          "t1": 143.05
+          "text": "Waving Grandmother Suh's warning aside as sleepy rural habit, Kang hired quarry teams all winter to block off three upper river loops behind a straight gray granite wall.",
+          "t0": 127.213,
+          "t1": 137.525
         },
         {
           "idx": 20,
           "folio": 23,
           "kind": "sentence",
-          "text": "Conrad framed that front-page clipping on his office wall beside plain tin cups won for punctual street sweeping.",
-          "t0": 143.05,
-          "t1": 150.2
+          "text": "Heavy carts hauled dressed stone blocks down from the hill pits each dawn.",
+          "t0": 137.525,
+          "t1": 142.338
         },
         {
           "idx": 21,
           "folio": 23,
           "kind": "sentence",
-          "text": "Not one blade of wild grass grew near the slick gray lip of that new straight ditch.",
-          "t0": 150.2,
-          "t1": 155.438
+          "text": "All through dry breezy March, Kang walked proudly beside his ruler-straight stone ditch with hands clasped behind his robe!",
+          "t0": 142.338,
+          "t1": 149.85
         },
         {
           "idx": 22,
           "folio": 23,
-          "kind": "subhead",
-          "text": "When April Snowmelt Read the Schedule",
-          "t0": 155.438,
-          "t1": 158.35
+          "kind": "sentence",
+          "text": "Not one wild reed poked through the tight mortar seams.",
+          "t0": 149.85,
+          "t1": 153.737
         },
         {
           "idx": 23,
           "folio": 23,
           "kind": "sentence",
-          "text": "Ten days later, three warm April suns melted forty centimeters of hill snow straight into the upper forks of Willow Brook.",
-          "t0": 158.35,
-          "t1": 166.062
+          "text": "Visiting town clerks admired how briskly shallow clear water zipped south without one crooked mud bank, frog pond, or leaning willow branch in sight.",
+          "t0": 153.738,
+          "t1": 163.275
         },
         {
           "idx": 24,
           "folio": 23,
           "kind": "sentence",
-          "text": "Down along the untouched bends south of town, high brown water spread gently across wide floodplain grass and thick alder roots.",
-          "t0": 166.062,
-          "t1": 174.425
+          "text": "Kang even built a painted wood viewing stand right at the bottom bend!",
+          "t0": 163.275,
+          "t1": 167.838
         },
         {
           "idx": 25,
           "folio": 23,
           "kind": "sentence",
-          "text": "Soft sandy gravel beds drank half the surge before noon while quiet side pools held the rest without harming one fence post.",
-          "t0": 174.425,
-          "t1": 182.375
+          "text": "In mid-April, however, three warm rainy nights melted deep mountain snowfields all at once above the pass!",
+          "t0": 167.838,
+          "t1": 175.0
         },
         {
           "idx": 26,
           "folio": 23,
           "kind": "sentence",
-          "text": "Up inside Conrad's slick concrete chute, however, fast water raced like a sled, jammed the narrow culvert, and flooded his board's lot.",
-          "t0": 182.375,
-          "t1": 191.588
+          "text": "Dark clouds poured sheets of rain across the steep upper ridges.",
+          "t0": 175.0,
+          "t1": 179.363
         },
         {
           "idx": 27,
           "folio": 23,
           "kind": "sentence",
-          "text": "Cold mud water rose six inches up the white board door of the town hall shed by ten.",
-          "t0": 191.588,
-          "t1": 197.275
+          "text": "Robbed of the wide winding marshes that had always spread and cushioned spring crests, brown storm water roared straight down Kang's tight stone chute like a loose wagon on a hill.",
+          "t0": 179.363,
+          "t1": 189.812
         },
         {
           "idx": 28,
           "folio": 23,
-          "kind": "subhead",
-          "text": "An Amendment to the Ruler",
-          "t0": 197.275,
-          "t1": 199.537
+          "kind": "sentence",
+          "text": "White foam leaped high over the top granite stones!",
+          "t0": 189.812,
+          "t1": 193.575
         },
         {
           "idx": 29,
           "folio": 23,
           "kind": "sentence",
-          "text": "Conrad stood quiet under his black umbrella for three long minutes while board cars sat hubcap-deep beside his floating wooden sign.",
-          "t0": 199.537,
-          "t1": 207.612
+          "text": "Shooting out the lower mouth at triple its old speed, the flood smashed through the market earthen dike and swept Kang's own painted viewing stand clean off its posts.",
+          "t0": 193.575,
+          "t1": 203.287
         },
         {
           "idx": 30,
           "folio": 23,
           "kind": "sentence",
-          "text": "Downstream past the old stone arch, untouched marsh meadows had already drained clear and green beneath bright midday sun.",
-          "t0": 207.613,
-          "t1": 215.35
+          "text": "Worse still, when sunny May returned, uphill farm wells sat strangely low because zero water had paused long enough to soak down into deep gravel beds.",
+          "t0": 203.287,
+          "t1": 213.062
         },
         {
           "idx": 31,
           "folio": 23,
           "kind": "sentence",
-          "text": "Valerie waded up in tall rubber boots carrying hot tea and unrolled her worn green map across a dry stone wall.",
-          "t0": 215.35,
-          "t1": 222.75
+          "text": "Standing ankle-deep in wet river mud outside his gate the next morning, a deeply chastened Magistrate Kang looked long at his broken viewing posts.",
+          "t0": 213.062,
+          "t1": 222.05
         },
         {
           "idx": 32,
           "folio": 23,
           "kind": "sentence",
-          "text": "\"To its credit, sir,\" she said gently, \"this year's snowmelt reached town thirty-four minutes ahead of last spring's schedule.\"",
-          "t0": 222.75,
-          "t1": 230.525
+          "text": "Pride melted clean away in the cool dawn air!",
+          "t0": 222.05,
+          "t1": 225.425
         },
         {
           "idx": 33,
           "folio": 23,
           "kind": "sentence",
-          "text": "Honest enough to learn from wet shoes, Conrad took out his red pen Thursday and moved to study roots before issuing subpoenas to gravity.",
-          "t0": 230.525,
-          "t1": 239.188
+          "text": "Picking up all three ivory rulers, he walked in person down the lane to Grandmother Suh's wood porch.",
+          "t0": 225.425,
+          "t1": 231.7
         },
         {
           "idx": 34,
           "folio": 23,
           "kind": "sentence",
-          "text": "Seven green bends had kept town streets dry for a hundred wet springs free of charge.",
-          "t0": 239.188,
-          "t1": 244.975
+          "text": "Bowing with genuine humility, he asked the wise elder to guide his repair crews!",
+          "t0": 231.7,
+          "t1": 237.25
+        },
+        {
+          "idx": 35,
+          "folio": 23,
+          "kind": "sentence",
+          "text": "Working side by side all summer, neighbors reopened the river's natural S-shaped bends and planted fresh willow cuttings along the soft floodplain.",
+          "t0": 237.25,
+          "t1": 246.363
+        },
+        {
+          "idx": 36,
+          "folio": 23,
+          "kind": "sentence",
+          "text": "Clear wells rose bright and full once more by autumn.",
+          "t0": 246.363,
+          "t1": 250.275
+        },
+        {
+          "idx": 37,
+          "folio": 23,
+          "kind": "sentence",
+          "text": "Ever since, Reedhaven's tale has reminded eager leaders to listen and understand how a living system works before redrawing it.",
+          "t0": 250.275,
+          "t1": 258.538
         }
       ]
     },
@@ -820,108 +876,116 @@
       ],
       "folio": 26,
       "strand": "informational",
-      "title": "Why Meandering Floodplains Outperform Concrete Channels",
+      "title": "Wangari Maathai and Kenya's Green Belt Movement",
       "voice": "en-US-AndrewNeural",
       "rate": "+0%",
-      "duration": 84.84,
-      "sig": "81d336a39f4b1fab",
+      "duration": 90.408,
+      "sig": "1fec0896255b83bc",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 26,
           "kind": "sentence",
-          "text": "For decades, city flood boards lined winding valley creeks with straight concrete walls meant to flush storm runoff out of town fast.",
+          "text": "Returning home to central Kenya's green hills after earning her advanced degree in biology, Professor Wangari Maathai sat down to listen closely to country mothers.",
           "t0": 0.1,
-          "t1": 7.55
+          "t1": 9.35
         },
         {
           "idx": 1,
           "folio": 26,
           "kind": "sentence",
-          "text": "Stream gauges across dozens of basins now show why smooth chutes made downstream floods worse during heavy spring thaws and rains.",
-          "t0": 7.55,
-          "t1": 14.938
+          "text": "Women described walking miles farther every dry season to find clean cooking wood.",
+          "t0": 9.35,
+          "t1": 14.062
         },
         {
           "idx": 2,
           "folio": 26,
           "kind": "sentence",
-          "text": "Scraping out bends, stones, and bank roots strips away hydraulic roughness, packing hours of slow flow into one wall of peak discharge.",
-          "t0": 14.938,
-          "t1": 23.363
+          "text": "Worse yet, once-clear brooks now ran red with mud!",
+          "t0": 14.062,
+          "t1": 17.225
         },
         {
           "idx": 3,
           "folio": 26,
           "kind": "sentence",
-          "text": "Fast water slams against narrow downstream bridge arches instead of spreading harmlessly across low wet grass where no houses stand.",
-          "t0": 23.363,
-          "t1": 30.637
+          "text": "Widespread deforestation had stripped deep native fig and acacia roots from steep slopes.",
+          "t0": 17.225,
+          "t1": 22.762
         },
         {
           "idx": 4,
           "folio": 26,
           "kind": "sentence",
-          "text": "Modern river teams rebuild watershed safety from steep hill ridges down to valley flats by linking tree planting with stream bends.",
-          "t0": 30.637,
-          "t1": 37.875
+          "text": "Heavy rains washed rich topsoil into clogged streams instead of refilling springs!",
+          "t0": 22.762,
+          "t1": 27.337
         },
         {
           "idx": 5,
           "folio": 26,
           "kind": "sentence",
-          "text": "High on bare slopes, crews plant contour rows of native fig and acacia saplings whose deep roots hold loose soil firm.",
-          "t0": 37.875,
-          "t1": 44.837
+          "text": "Rather than waiting years for distant city offices, Maathai started the grassroots Green Belt Movement on Earth Day 1977 by planting seven indigenous trees with neighbors.",
+          "t0": 27.337,
+          "t1": 37.575
         },
         {
           "idx": 6,
           "folio": 26,
           "kind": "sentence",
-          "text": "Porous root paths guide heavy rain deep into hillside aquifers long before mud sheets can race down into valley creeks.",
-          "t0": 44.837,
-          "t1": 51.862
+          "text": "Month after month, Maathai showed village women's groups how to collect seeds from wild forest trees and sprout thousands of sturdy saplings inside shaded backyard beds.",
+          "t0": 37.575,
+          "t1": 47.075
         },
         {
           "idx": 7,
           "folio": 26,
           "kind": "sentence",
-          "text": "Cooler shaded soil on planted hills also keeps young tree belts thriving without costly summer tank trucks or pipe lines.",
-          "t0": 51.862,
-          "t1": 58.938
+          "text": "Mothers dug neat rows with simple hand hoes and watered green shoots from tin cans at dawn!",
+          "t0": 47.075,
+          "t1": 52.237
         },
         {
           "idx": 8,
           "folio": 26,
           "kind": "sentence",
-          "text": "Down on the flat valley floor, wide oxbows and green riparian banks work like living sponges during sudden spring cloudbursts.",
-          "t0": 58.938,
-          "t1": 66.125
+          "text": "Young kids helped mulch tender roots with dry grass so noon sun could not bake the soil.",
+          "t0": 52.237,
+          "t1": 57.2
         },
         {
           "idx": 9,
           "folio": 26,
           "kind": "sentence",
-          "text": "Curving channels spread floodwater thin, trap rich farm silt, and feed cool steady groundwater back into dry August streams.",
-          "t0": 66.125,
-          "t1": 73.75
+          "text": "Even better, families earned a fair small payment for every young tree that took root and survived along bare creek banks!",
+          "t0": 57.2,
+          "t1": 64.287
         },
         {
           "idx": 10,
           "folio": 26,
           "kind": "sentence",
-          "text": "Cool shade from tall green bank trees keeps stream pools clear for young trout all through dry June weeks.",
-          "t0": 73.75,
-          "t1": 79.412
+          "text": "Whenever doubters claimed the land loss looked too huge for plain farmers to mend, Maathai shared her favorite African hummingbird parable.",
+          "t0": 64.287,
+          "t1": 72.062
         },
         {
           "idx": 11,
           "folio": 26,
           "kind": "sentence",
-          "text": "Wild bends and deep tree roots guard low farm fields far better than slick gray stone walls.",
-          "t0": 79.412,
-          "t1": 84.837
+          "text": "While giant beasts stood frozen watching a bush fire roar, one tiny bird carried drop after drop of creek water in its beak, saying simply, \"I am doing the best I can.\"",
+          "t0": 72.062,
+          "t1": 81.725
+        },
+        {
+          "idx": 12,
+          "folio": 26,
+          "kind": "sentence",
+          "text": "Over fifty-one million trees later, Nobel Peace Prize winner Wangari Maathai proved community care heals both a damaged watershed and human pride.",
+          "t0": 81.725,
+          "t1": 90.387
         }
       ]
     },
@@ -1045,284 +1109,284 @@
       ],
       "folio": 38,
       "strand": "literature",
-      "title": "The Highland Watershed Reserve Hearing",
+      "title": "Rangers of the Virunga Mist: Guarding Mountain Gorillas",
       "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 228.936,
-      "sig": "51cad81b541bda12",
+      "duration": 243.408,
+      "sig": "b071c1bcdb2c1582",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 38,
           "kind": "sentence",
-          "text": "SCENE: Three water judges sit inside an oak hall studying large green watershed maps of the Highland Bamboo Forest Reserve.",
+          "text": "Before dawn on the green volcanic slopes of East Africa's Virunga Mountains, senior ranger Jean-Paul laced his muddy boots tight and climbed into cool bamboo mist with two young vet helpers.",
           "t0": 0.1,
-          "t1": 7.7
+          "t1": 10.938
         },
         {
           "idx": 1,
           "folio": 38,
           "kind": "sentence",
-          "text": "High on those misty slopes, wild mountain gorillas feed above clear springs that supply four farming towns down on the plain.",
-          "t0": 7.7,
-          "t1": 15.162
+          "text": "Thin white cloud drifted through mossy branches high overhead.",
+          "t0": 10.938,
+          "t1": 14.838
         },
         {
           "idx": 2,
           "folio": 38,
           "kind": "sentence",
-          "text": "Bottling lawyer Mr. Vance stands beside bright charts facing youth water advocates Benedict and Genevieve across the long witness table.",
-          "t0": 15.162,
-          "t1": 23.075
+          "text": "Dew drops shone on broad wild leaves beside the steep trail.",
+          "t0": 14.838,
+          "t1": 18.75
         },
         {
           "idx": 3,
           "folio": 38,
           "kind": "sentence",
-          "text": "Town farmers and park rangers fill six wooden benches at the back, waiting to hear how the tribunal will guard August water.",
-          "t0": 23.075,
-          "t1": 30.5
+          "text": "Forty winters ago, rare mountain gorillas had dropped below three hundred animals across these high ridges, hemmed in by shrinking woods and wire traps along lower paths!",
+          "t0": 18.75,
+          "t1": 29.1
         },
         {
           "idx": 4,
           "folio": 38,
           "kind": "sentence",
-          "text": "Cool rain beat soft against tall glass panes while clerks laid thick green well books out in neat rows.",
-          "t0": 30.5,
-          "t1": 36.8
+          "text": "Many outside writers feared the great apes might vanish before the century ended.",
+          "t0": 29.1,
+          "t1": 33.987
         },
         {
           "idx": 5,
           "folio": 38,
           "kind": "sentence",
-          "text": "Every farm family down on the dry plain knew that cold hill mist fed their summer corn.",
-          "t0": 36.8,
-          "t1": 42.025
+          "text": "Today Jean-Paul knelt quietly by bent wild celery stems, reading fresh knuckle prints in soft black soil to check the health of Silverback Kaboko's family group.",
+          "t0": 33.987,
+          "t1": 43.637
         },
         {
           "idx": 6,
           "folio": 38,
           "kind": "sentence",
-          "text": "CHIEF MAGISTRATE: Counsel Vance, your firm asks leave to drill three deep commercial wells inside the upper bamboo buffer zone.",
-          "t0": 42.025,
-          "t1": 49.7
+          "text": "Stopping seven meters downwind behind wet ferns so nobody startled the troop, Jean-Paul gave a low, soft rumbling throat hum.",
+          "t0": 43.638,
+          "t1": 51.625
         },
         {
           "idx": 7,
           "folio": 38,
           "kind": "sentence",
-          "text": "Because state reserve law shields headwater springs, your side bears the first burden of proof to show zero dry-season harm.",
-          "t0": 49.7,
-          "t1": 57.062
+          "text": "Both young interns crouched still beside his boots and lowered their eyes politely.",
+          "t0": 51.625,
+          "t1": 56.65
         },
         {
           "idx": 8,
           "folio": 38,
           "kind": "sentence",
-          "text": "Tell this bench what physical field tests prove that pumping two million liters a day will leave valley streams whole.",
-          "t0": 57.062,
-          "t1": 63.825
+          "text": "That gentle greeting told habituated gorillas that trusted, peaceful friends stood nearby!",
+          "t0": 56.65,
+          "t1": 62.125
         },
         {
           "idx": 9,
           "folio": 38,
           "kind": "sentence",
-          "text": "Plain facts on signed sheets weigh far more in this room than loud talk or quick fear.",
-          "t0": 63.825,
-          "t1": 69.15
+          "text": "Out from the green leaves stepped four-hundred-pound Kaboko, leaning calmly on strong arms while two mothers peeled tender bamboo shoots.",
+          "t0": 62.125,
+          "t1": 69.938
         },
         {
           "idx": 10,
           "folio": 38,
           "kind": "sentence",
-          "text": "MR. VANCE: Madam Chair, look first at who fights our permit today: two young students who have never met a factory payroll.",
-          "t0": 69.15,
-          "t1": 76.85
+          "text": "Warm breath steamed from his wide nostrils in the morning chill.",
+          "t0": 69.938,
+          "t1": 73.912
         },
         {
           "idx": 11,
           "folio": 38,
           "kind": "sentence",
-          "text": "Calling a plain pipe a logical fallacy will not pay grocers when thirsty summer travelers buy bottled water from rival states.",
-          "t0": 76.85,
-          "t1": 84.512
+          "text": "Right behind him, a round fuzzy baby tumbled happily across Kaboko's wide silver back!",
+          "t0": 73.912,
+          "t1": 79.725
         },
         {
           "idx": 12,
           "folio": 38,
           "kind": "sentence",
-          "text": "Frankly, our county faces one stark choice: approve all three upper wells today, or watch every young worker flee a broke valley.",
-          "t0": 84.513,
-          "t1": 92.625
+          "text": "Watching that big father steady his little infant with one huge gentle palm, young vet intern Amina whispered in wonder at how false old monster tales looked beside real gorilla family care.",
+          "t0": 79.725,
+          "t1": 90.85
         },
         {
           "idx": 13,
           "folio": 38,
           "kind": "sentence",
-          "text": "He tapped three red marks on his glossy chart and looked back toward the quiet farm seats.",
-          "t0": 92.625,
-          "t1": 98.225
+          "text": "Fifty steps farther down the ridge path, however, Jean-Paul stopped short and pointed beneath tall stinging nettles.",
+          "t0": 90.85,
+          "t1": 98.262
         },
         {
           "idx": 14,
-          "folio": 39,
-          "kind": "subhead",
-          "text": "Separating Rhetoric from Record",
-          "t0": 98.225,
-          "t1": 100.787
+          "folio": 38,
+          "kind": "sentence",
+          "text": "His sharp eyes had spotted a bent green sapling tied tight under strain.",
+          "t0": 98.263,
+          "t1": 102.95
         },
         {
           "idx": 15,
-          "folio": 39,
+          "folio": 38,
           "kind": "sentence",
-          "text": "BENEDICT: With respect, Counsel Vance has opened with two textbook errors of logic rather than sharing a single well log.",
-          "t0": 100.787,
-          "t1": 108.575
+          "text": "Half hidden in brown leaves glinted a stiff loop of twisted metal wire!",
+          "t0": 102.95,
+          "t1": 107.425
         },
         {
           "idx": 16,
-          "folio": 39,
+          "folio": 38,
           "kind": "sentence",
-          "text": "Brushing aside our brief because we are students is an ad hominem dodge; state geologists logged our piezometer wells for twelve years.",
-          "t0": 108.575,
-          "t1": 116.838
+          "text": "Although set to catch wild bush antelope, that sharp snare could easily crush a curious young gorilla's wrist.",
+          "t0": 107.425,
+          "t1": 114.188
         },
         {
           "idx": 17,
-          "folio": 39,
+          "folio": 38,
           "kind": "sentence",
-          "text": "Second, warning that our county must drill inside delicate gorilla bamboo or go broke sets up a hollow false dilemma.",
-          "t0": 116.838,
-          "t1": 124.213
+          "text": "Pulling on thick leather gloves, Jean-Paul snapped the wooden spring stick and coiled the wire safely inside his canvas pack.",
+          "t0": 114.188,
+          "t1": 121.713
         },
         {
           "idx": 18,
-          "folio": 39,
+          "folio": 38,
           "kind": "sentence",
-          "text": "Our brief actually backs a practical third path: sinking two capped wells six miles downstream on cleared gravel beside the rail yard.",
-          "t0": 124.213,
-          "t1": 132.488
+          "text": "Expecting harsh anger in his voice, Amina looked up surprised when the veteran ranger spoke gently about the farming towns down in the valley.",
+          "t0": 121.713,
+          "t1": 129.838
         },
         {
           "idx": 19,
           "folio": 39,
           "kind": "sentence",
-          "text": "Gravel beds down there hold ample clean water without draining the steep misty ridge where mountain springs begin.",
-          "t0": 132.488,
-          "t1": 138.975
+          "text": "\"Twenty winters back, before anyone built fair work down along the foothills,\" Jean-Paul told both interns quietly, \"my own older cousin slipped into these woods to set traps so his kids could afford salt and school notebooks.\"",
+          "t0": 129.838,
+          "t1": 143.012
         },
         {
           "idx": 20,
           "folio": 39,
           "kind": "sentence",
-          "text": "Clean steel pipes set down by the rail tracks can pump cold drink water all year without risk.",
-          "t0": 138.975,
-          "t1": 144.938
+          "text": "Nobody in his small clay house had wished the forest apes harm!",
+          "t0": 143.012,
+          "t1": 147.112
         },
         {
           "idx": 21,
           "folio": 39,
-          "kind": "subhead",
-          "text": "Testing the Straw Man and Slippery Slope",
-          "t0": 144.938,
-          "t1": 147.912
+          "kind": "sentence",
+          "text": "That honest memory opened Amina's eyes on the spot.",
+          "t0": 147.113,
+          "t1": 150.688
         },
         {
           "idx": 22,
           "folio": 39,
           "kind": "sentence",
-          "text": "MR. VANCE: Hear where that tame-sounding deal leads next, Judges, once outside clubs start redrawing town work maps for apes!",
-          "t0": 147.912,
-          "t1": 156.137
+          "text": "Putting up park signs and walking fence lines alone could never stop wildlife poaching while hungry families next door saw zero benefit from the forest.",
+          "t0": 150.688,
+          "t1": 159.55
         },
         {
           "idx": 23,
           "folio": 39,
           "kind": "sentence",
-          "text": "Today these young speakers ask our plant to shift two pumps six miles downhill to please bamboo-eating gorillas in the mist.",
-          "t0": 156.137,
-          "t1": 163.387
+          "text": "Real healing took hold only when park leaders paired daily snare sweeps and mobile animal doctors with warm community reconciliation across neighboring villages.",
+          "t0": 159.55,
+          "t1": 169.012
         },
         {
           "idx": 24,
           "folio": 39,
           "kind": "sentence",
-          "text": "Next month they will demand closing every farm ditch, and within three years families will need permits to draw one bucket of water!",
-          "t0": 163.387,
-          "t1": 171.25
+          "text": "Riding down into the sunny valley market town that afternoon, Jean-Paul walked the interns through a busy cooperative yard!",
+          "t0": 169.012,
+          "t1": 176.0
         },
         {
           "idx": 25,
           "folio": 39,
           "kind": "sentence",
-          "text": "Give their group six miles of ridge today, and soon they will lock working people out of this whole green valley.",
-          "t0": 171.25,
-          "t1": 177.412
+          "text": "Bright honey jars stood stacked on clean pine tables by the road.",
+          "t0": 176.0,
+          "t1": 180.262
         },
         {
           "idx": 26,
           "folio": 39,
           "kind": "sentence",
-          "text": "Two farm elders raised their brows at that wild leap yet kept quiet hands folded on oak knees.",
-          "t0": 177.412,
-          "t1": 183.262
+          "text": "Former bush hunters now earned steady pay as trained mountain eco-guides, forest-edge honey beekeepers, and small water-wheel electricians lighting rural clinics and classrooms.",
+          "t0": 180.262,
+          "t1": 190.737
         },
         {
           "idx": 27,
           "folio": 39,
-          "kind": "subhead",
-          "text": "Precedent and Physical Proof",
-          "t0": 183.262,
-          "t1": 185.725
+          "kind": "sentence",
+          "text": "Mothers sewed warm school uniforms on foot-pedal machines next door!",
+          "t0": 190.738,
+          "t1": 195.213
         },
         {
           "idx": 28,
           "folio": 39,
           "kind": "sentence",
-          "text": "GENEVIEVE: Nobody in our filing asked to shut farm ditches; Counsel built a straw man and paired it with a wild slippery slope.",
-          "t0": 185.725,
-          "t1": 193.55
+          "text": "Even better, a clear revenue-sharing compact sent a fair slice of every visitor park permit straight into village clean-water tanks and youth scholarships, making living gorillas every neighbor's proud treasure.",
+          "t0": 195.213,
+          "t1": 207.275
         },
         {
           "idx": 29,
           "folio": 39,
           "kind": "sentence",
-          "text": "Under this court's 2018 Creek precedent, high cloud woods win strict care because bamboo roots trap mist feeding seventy percent of August ditches.",
-          "t0": 193.55,
-          "t1": 202.787
+          "text": "By uniting brave daily ranger care with honest valley livelihood partnerships, East African towns and trackers lifted mountain gorilla numbers past one thousand!",
+          "t0": 207.275,
+          "t1": 216.938
         },
         {
           "idx": 30,
           "folio": 39,
           "kind": "sentence",
-          "text": "Dropping ridge groundwater two meters would parch spring bamboo shoots for gorillas in May and shrink farm canal flow in late summer.",
-          "t0": 202.787,
-          "t1": 210.425
+          "text": "Today they stand as the only wild great ape population growing larger anywhere on Earth.",
+          "t0": 216.938,
+          "t1": 222.412
         },
         {
           "idx": 31,
           "folio": 39,
           "kind": "sentence",
-          "text": "Guarding the upper sponge guards farm harvests too.",
-          "t0": 210.425,
-          "t1": 213.938
+          "text": "Healthy twins were even spotted high on the bamboo ridge last spring!",
+          "t0": 222.412,
+          "t1": 226.85
         },
         {
           "idx": 32,
           "folio": 39,
           "kind": "sentence",
-          "text": "CHIEF MAGISTRATE: Slogans never meet a statutory burden of proof; upper permit denied, and Friday we review specs for the downstream gravel site.",
-          "t0": 213.938,
-          "t1": 223.25
+          "text": "Writing down Kaboko's healthy new baby inside her camp logbook by lamp light that night, Amina saw the deeper truth clearly.",
+          "t0": 226.85,
+          "t1": 234.438
         },
         {
           "idx": 33,
           "folio": 39,
           "kind": "sentence",
-          "text": "Clear well logs and calm law gave both wild hill apes and dry plain farms a fair path.",
-          "t0": 223.25,
-          "t1": 228.875
+          "text": "Lasting nature care never pits wild woods against struggling neighbors, because wise partnerships help forests and families thrive side by side.",
+          "t0": 234.438,
+          "t1": 243.338
         }
       ]
     },
@@ -1445,18 +1509,18 @@
       ],
       "folio": 50,
       "strand": "stop_think",
-      "title": "Forest Corridors and Fallacies in Highway Testimony",
+      "title": "Two Merchants and the Carved Oil Lamp",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 84.888,
-      "sig": "f07288d67e7c3335",
+      "duration": 84.12,
+      "sig": "5909628b06ca2be9",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 50,
           "kind": "sentence",
-          "text": "Shaded woodland corridors linking dry-forest tiger reserves across South Asia stop deadly road crashes and severe habitat fragmentation.",
+          "text": "Inside a stone caravanserai along the Silk Road oasis of Kashgar, young spice seller Tariq woke before sunrise to pack his mule bags.",
           "t0": 0.1,
           "t1": 8.113
         },
@@ -1464,89 +1528,97 @@
           "idx": 1,
           "folio": 50,
           "kind": "sentence",
-          "text": "When road crews planned to widen a busy two-lane freight route cutting right between two state parks, wildlife rangers raised clear maps.",
+          "text": "Reaching under his wool saddle blanket, he gasped to find his father's carved bronze oil lamp gone!",
           "t0": 8.113,
-          "t1": 15.637
+          "t1": 13.863
         },
         {
           "idx": 2,
           "folio": 50,
           "kind": "sentence",
-          "text": "Engineers proposed lifting three half-mile stretches of highway onto tall concrete piers to open wide green wildlife underpasses beneath the deck.",
-          "t0": 15.637,
-          "t1": 23.9
+          "text": "Seconds later he spotted that very lamp shining beside rich merchant Batur's tea pot across the yard.",
+          "t0": 13.863,
+          "t1": 19.775
         },
         {
           "idx": 3,
           "folio": 50,
           "kind": "sentence",
-          "text": "Early town hearings still sparked loud either-or speeches from speakers who had never read the bridge plans.",
-          "t0": 23.9,
-          "t1": 29.812
+          "text": "Standing before the respected oasis elder, smooth-talking Batur pointed to his twenty silk camels.",
+          "t0": 19.775,
+          "t1": 25.887
         },
         {
           "idx": 4,
           "folio": 50,
           "kind": "sentence",
-          "text": "One trucking agent warned that building three tiger bridges this spring would soon lead lawmakers to ban all freight trucks between states.",
-          "t0": 29.812,
-          "t1": 37.087
+          "text": "With a proud sneer, he called poor Tariq's claim a baseless assertion without one eyewitness.",
+          "t0": 25.887,
+          "t1": 31.375
         },
         {
           "idx": 5,
           "folio": 50,
           "kind": "sentence",
-          "text": "That leap mixed a textbook slippery slope with a false dilemma pitting timely food trucks against wild forest cats.",
-          "t0": 37.087,
-          "t1": 43.538
+          "text": "Unmoved by Batur's fine fur coat or loud speeches, the wise elder chose to let the object testify by checking hidden wicks and residue inside the metal bowl.",
+          "t0": 31.375,
+          "t1": 40.013
         },
         {
           "idx": 6,
           "folio": 50,
           "kind": "sentence",
-          "text": "Park biologists replied calmly with five years of trail-camera counts and steel bridge budgets from two neighboring mountain states.",
-          "t0": 43.538,
-          "t1": 50.825
+          "text": "Loud boasts cost nothing in a busy market yard.",
+          "t0": 40.013,
+          "t1": 43.638
         },
         {
           "idx": 7,
           "folio": 50,
           "kind": "sentence",
-          "text": "Their charts proved that raised spans kept heavy trucks rolling at full highway speed above while preventing genetic isolation between small tiger groups below.",
-          "t0": 50.825,
-          "t1": 59.388
+          "text": "Quiet wear marks inside old tools tell the plain truth!",
+          "t0": 43.638,
+          "t1": 47.337
         },
         {
           "idx": 8,
           "folio": 50,
           "kind": "sentence",
-          "text": "Convinced by three straight years of crash-drop data from sister highways, the state board approved all three raised underpass spans unanimously.",
-          "t0": 59.388,
-          "t1": 67.45
+          "text": "Calling each man forward out of earshot of the other, she asked how he tended the lamp on cold desert marches.",
+          "t0": 47.337,
+          "t1": 53.575
         },
         {
           "idx": 9,
           "folio": 50,
           "kind": "sentence",
-          "text": "Tested bridge engineering solved a conflict that loud fallacies had tried to paint as a hopeless war.",
-          "t0": 67.45,
-          "t1": 73.45
+          "text": "Batur smiled wide and boasted that he burned only sweet almond oil and fitted crisp white linen wicks every Monday.",
+          "t0": 53.575,
+          "t1": 60.05
         },
         {
           "idx": 10,
           "folio": 50,
           "kind": "sentence",
-          "text": "Wide dark shade under tall bridge piers lets shy striped cats walk safe on damp grass far below wheels.",
-          "t0": 73.45,
-          "t1": 79.35
+          "text": "Not once, he bragged, had his fine lamp ever leaked a drop!",
+          "t0": 60.05,
+          "t1": 64.125
         },
         {
           "idx": 11,
           "folio": 50,
           "kind": "sentence",
-          "text": "Good road plans keep heavy food trucks fast on top while old wild trails stay whole beneath.",
-          "t0": 79.35,
-          "t1": 84.837
+          "text": "Speaking softly next, Tariq explained that three winters back he had plugged a tiny pin leak inside the bottom rim with yellow beeswax and burned plain sesame oil around blue camel-wool yarn.",
+          "t0": 64.125,
+          "t1": 74.25
+        },
+        {
+          "idx": 12,
+          "folio": 50,
+          "kind": "sentence",
+          "text": "Tipping two warm drops onto a dish, the elder held up clear blue wool fibers and a beeswax dot inside the base, handing the heirloom back to Tariq through decisive physical proof.",
+          "t0": 74.25,
+          "t1": 84.062
         }
       ]
     },
@@ -1837,109 +1909,125 @@
         58
       ],
       "folio": 58,
-      "strand": "informational",
-      "title": "Tidal Resonances, Strait Currents, and Acoustic Buoys",
-      "voice": "en-US-AndrewNeural",
+      "strand": "literature",
+      "title": "Phaethon and the Chariot of the Sun",
+      "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 85.656,
-      "sig": "1dbdfa53a6bb4718",
+      "duration": 89.928,
+      "sig": "5f1b66aa312cd2b5",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 58,
           "kind": "sentence",
-          "text": "Ocean scientists studying narrow channels like Sicily's Messina Strait or Norway's Saltstraumen explain famed whirlpools through seabed bathymetry and tidal resonance.",
+          "text": "Stung by boasting classmates who doubted his high birth, proud youth Phaethon climbed east before dawn to the golden hall of his father Helios, driver of the Sun.",
           "t0": 0.1,
-          "t1": 9.475
+          "t1": 9.325
         },
         {
           "idx": 1,
           "folio": 58,
           "kind": "sentence",
-          "text": "Where a steep rock sill pinches two sea basins whose high-tide clocks run six hours apart, water surges across at five meters per second.",
-          "t0": 9.475,
-          "t1": 17.875
+          "text": "Glad to welcome his boy across the shining floor, Helios swore a rash oath by the dark River Styx to grant whatever gift Phaethon named!",
+          "t0": 9.325,
+          "t1": 16.962
         },
         {
           "idx": 2,
           "folio": 58,
           "kind": "sentence",
-          "text": "Along the sharp shear boundary between heavy cold bottom brine and lighter top flow, strong friction twists water into spinning funnels.",
-          "t0": 17.875,
-          "t1": 25.462
+          "text": "Seconds later the Sun god turned pale with dread when the boy demanded to drive the blazing sun chariot across heaven for one full day.",
+          "t0": 16.962,
+          "t1": 24.812
         },
         {
           "idx": 3,
           "folio": 58,
           "kind": "sentence",
-          "text": "Small wood boats caught near those outer rings feel sideways pull long before they see a dip at the center.",
-          "t0": 25.462,
-          "t1": 30.85
+          "text": "Stepping close with urgent love, Helios begged his son to take back that deadly wish and pick any safer prize on Earth.",
+          "t0": 24.812,
+          "t1": 32.075
         },
         {
           "idx": 4,
           "folio": 58,
           "kind": "sentence",
-          "text": "To watch fierce strait currents day and night, ship crews lower bright yellow telemetry buoys onto heavy concrete anchored moorings.",
-          "t0": 30.85,
-          "t1": 38.062
+          "text": "Tears stood bright in the Sun god's eyes as dawn drew near.",
+          "t0": 32.075,
+          "t1": 35.862
         },
         {
           "idx": 5,
           "folio": 58,
           "kind": "sentence",
-          "text": "Beneath each steel float, submerged acoustic transponders bounce crisp sound pings off drifting sea specks at forty separate water depths.",
-          "t0": 38.062,
-          "t1": 45.75
+          "text": "That heavy gold pole burned too hot for young mortal palms!",
+          "t0": 35.862,
+          "t1": 39.887
         },
         {
           "idx": 6,
           "folio": 58,
           "kind": "sentence",
-          "text": "Solar radios top-side beam live speed and direction charts straight to port screens every sixty seconds through storm fog or dark.",
-          "t0": 45.75,
-          "t1": 53.625
+          "text": "Steep sky climbs dizzy even old riders above the morning clouds.",
+          "t0": 39.888,
+          "t1": 44.362
         },
         {
           "idx": 7,
           "folio": 58,
           "kind": "sentence",
-          "text": "Pilots steering wide cargo ships check those live depth plots hours before entering narrow island passes.",
-          "t0": 53.625,
-          "t1": 59.788
+          "text": "Not even mighty Zeus on Olympus, Helios warned, possessed the practiced wrists required to hold four fire-breathing steeds steady along the steep middle road of heaven!",
+          "t0": 44.362,
+          "t1": 54.0
         },
         {
           "idx": 8,
           "folio": 58,
           "kind": "sentence",
-          "text": "Modern buoy curves confirm the core truth preserved inside three-thousand-year-old Mediterranean sailing chants across every lunar month.",
-          "t0": 59.788,
-          "t1": 67.513
+          "text": "Still the proud boy shook his head and reached out for the reins.",
+          "t0": 54.0,
+          "t1": 57.987
         },
         {
           "idx": 9,
           "folio": 58,
           "kind": "sentence",
-          "text": "Vortex force peaks twice each day at mid-tide and calms briefly at slack water when basin levels balance across the sill.",
-          "t0": 67.513,
-          "t1": 74.688
+          "text": "Shutting his ears to every plea for wise temperance, eager Phaethon leaped onto the gold axle as dawn gates swung wide.",
+          "t0": 57.987,
+          "t1": 65.2
         },
         {
           "idx": 10,
           "folio": 58,
           "kind": "sentence",
-          "text": "Bright float lamps blink clear through thick gray mist so night tugs stay wide of fast rock sills.",
-          "t0": 74.688,
-          "t1": 80.088
+          "text": "Right away the winged horses felt light, untrained hands on the leather reins and bolted wild off their old sky track!",
+          "t0": 65.2,
+          "t1": 72.125
         },
         {
           "idx": 11,
           "folio": 58,
           "kind": "sentence",
-          "text": "Sound beams deep under green waves now read the same sharp tide turns old crews watched from cliffs.",
-          "t0": 80.088,
-          "t1": 85.638
+          "text": "Flaming wheels careened high toward cold stars and then plunged low above dry fields.",
+          "t0": 72.125,
+          "t1": 77.7
+        },
+        {
+          "idx": 12,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "Mountain snow hissed to steam and wide rivers smoked inside dry banks!",
+          "t0": 77.7,
+          "t1": 82.15
+        },
+        {
+          "idx": 13,
+          "folio": 58,
+          "kind": "sentence",
+          "text": "At last Zeus struck the runaway axle down to save Earth, contrasting proud haste against disciplined leaders like Odysseus.",
+          "t0": 82.15,
+          "t1": 89.875
         }
       ]
     },
@@ -1950,108 +2038,116 @@
       ],
       "folio": 66,
       "strand": "stop_think",
-      "title": "Coastal Updrafts Above the Sea Parapet",
+      "title": "Daedalus and Icarus Above the Aegean Sea",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 78.744,
-      "sig": "96b13c246a955bae",
+      "duration": 81.12,
+      "sig": "d0145dcd3cf7f8aa",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 66,
           "kind": "sentence",
-          "text": "High on a white stone parapet above the blue sea off Crete, carved marble wings recall the old tale of Daedalus and young Icarus.",
+          "text": "Locked high atop Crete's stone sea parapet after building King Minos's maze, master builder Daedalus showed bold human ingenuity.",
           "t0": 0.1,
-          "t1": 7.35
+          "t1": 7.65
         },
         {
           "idx": 1,
           "folio": 66,
           "kind": "sentence",
-          "text": "Bronze Age poets warned flyers never to climb too near fierce noon sun or skim too low through damp ocean spray.",
-          "t0": 7.35,
-          "t1": 13.675
+          "text": "Gathering fallen gull quills week by week, he stitched neat rows with strong flax thread and sealed their bases onto light wood ribs with soft beeswax!",
+          "t0": 7.65,
+          "t1": 15.85
         },
         {
           "idx": 2,
           "folio": 66,
           "kind": "sentence",
-          "text": "Modern glider pilots soaring above those exact island bluffs find two real sky zones hidden inside that ancient Greek warning.",
-          "t0": 13.675,
-          "t1": 20.762
+          "text": "Before stepping off the windy ledge, he taught young Icarus the classic Greek rule of the golden mean.",
+          "t0": 15.85,
+          "t1": 21.637
         },
         {
           "idx": 3,
           "folio": 66,
           "kind": "sentence",
-          "text": "What sounded like pure magic to harbor listeners actually traced how sun and sea wind move across steep coastal rock.",
-          "t0": 20.762,
-          "t1": 27.475
+          "text": "A wise flyer holds a calm middle line, neither dipping low where wet sea spray weighs wings down nor climbing high where hot sun melts wax.",
+          "t0": 21.637,
+          "t1": 29.112
         },
         {
           "idx": 4,
           "folio": 66,
           "kind": "sentence",
-          "text": "When steady sea wind strikes a tall cliff face, air bends skyward in smooth updrafts that build strong reliable ridge lift.",
-          "t0": 27.475,
-          "t1": 34.375
+          "text": "Across the first five miles of bright blue waves, father and son glided forward in smooth, steady balance.",
+          "t0": 29.113,
+          "t1": 35.575
         },
         {
           "idx": 5,
           "folio": 66,
           "kind": "sentence",
-          "text": "At the same time, sun-baked stone ledges send up warm rising thermals that carry hawks and engineless gliders high without fuel.",
-          "t0": 34.375,
-          "t1": 41.55
+          "text": "Cool salt wind sang gently past their wide white wing tips!",
+          "t0": 35.575,
+          "t1": 39.562
         },
         {
           "idx": 6,
           "folio": 66,
           "kind": "sentence",
-          "text": "Gentle curved wing camber keeps air gliding smoothly across upper feathers as long as a pilot holds a clean forward nose tilt.",
-          "t0": 41.55,
-          "t1": 48.737
+          "text": "Fishermen standing in wood skiffs dropped their wet oars to point skyward.",
+          "t0": 39.562,
+          "t1": 44.1
         },
         {
           "idx": 7,
           "folio": 66,
           "kind": "sentence",
-          "text": "Pulling nose-up into sharp wind shear past a wing's critical stall angle breaks smooth lift and drops a craft fast.",
-          "t0": 48.737,
-          "t1": 55.262
+          "text": "Shepherds down on green hillsides looked up in awe at two mortals riding coastal air!",
+          "t0": 44.1,
+          "t1": 49.225
         },
         {
           "idx": 8,
           "folio": 66,
           "kind": "sentence",
-          "text": "Down near foaming surf, rough eddies curl inside the cliff's low wind shadow: a dead-air trap where low flyers sink fast.",
-          "t0": 55.263,
-          "t1": 62.1
+          "text": "So long as Icarus stayed right behind his father's shoulder, every wing stroke held firm and safe.",
+          "t0": 49.225,
+          "t1": 55.0
         },
         {
           "idx": 9,
           "folio": 66,
           "kind": "sentence",
-          "text": "Broad white gull wings ride smooth blue air high past warm cliff face ledges all through bright noon hours.",
-          "t0": 62.1,
-          "t1": 68.075
+          "text": "Minutes later, however, young Icarus grew intoxicated by easy height and tossed safe moderation aside.",
+          "t0": 55.0,
+          "t1": 61.45
         },
         {
           "idx": 10,
           "folio": 66,
           "kind": "sentence",
-          "text": "Watching where sea hawks bank and climb still shows young pilots how clean wind lifts curved wings safe and high.",
-          "t0": 68.075,
-          "t1": 74.15
+          "text": "Pride whispered that no bird on Earth could match his climb!",
+          "t0": 61.45,
+          "t1": 65.138
         },
         {
           "idx": 11,
           "folio": 66,
           "kind": "sentence",
-          "text": "Old stone art on that bright sea wall joins Greek verse to real sky wind.",
-          "t0": 74.15,
-          "t1": 78.688
+          "text": "Beating higher toward the noon blaze, he felt warm wax soften too late as loose quills scattered on the wind.",
+          "t0": 65.138,
+          "t1": 71.35
+        },
+        {
+          "idx": 12,
+          "folio": 66,
+          "kind": "sentence",
+          "text": "Read beside Phaethon's wild ride, Icarus reminds our modern world of fast jets and global tools why technology without restraint invites ruin unless paired with humble wisdom.",
+          "t0": 71.35,
+          "t1": 81.062
         }
       ]
     },
@@ -2351,108 +2447,124 @@
       ],
       "folio": 74,
       "strand": "informational",
-      "title": "Aqueduct Cisterns and Stone Drainage Along Roman Streets",
+      "title": "Alpine Villages and Shared Glacial Meltwater Channels",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 83.736,
-      "sig": "96cdae1eaf66aa3c",
+      "duration": 88.2,
+      "sig": "362e880f97b66848",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 74,
           "kind": "sentence",
-          "text": "Long before glass lenses showed tiny water microbes, Roman town builders curbed stomach sickness by keeping clean springs apart from street wash.",
+          "text": "High in Switzerland's Valais Alps, snow-capped peaks four thousand meters tall block wet ocean clouds from rolling east.",
           "t0": 0.1,
-          "t1": 8.363
+          "t1": 6.713
         },
         {
           "idx": 1,
           "folio": 74,
           "kind": "sentence",
-          "text": "At Pompeii's high north gate, a roofed brick water house caught cold hill spring flow brought miles through covered stone aqueducts.",
-          "t0": 8.363,
-          "t1": 15.4
+          "text": "As a result, sunny valley orchards and hay fields down below sit surprisingly dry inside a mountain rain-shadow!",
+          "t0": 6.713,
+          "t1": 13.512
         },
         {
           "idx": 2,
           "folio": 74,
           "kind": "sentence",
-          "text": "Inside cool dark storage cisterns, fast mountain water slowed across three gravel settling chambers so fine sand sank clean away.",
-          "t0": 15.4,
-          "t1": 23.05
+          "text": "Centuries ago, instead of fighting neighbors over tiny brook trickles, mountain towns treated summer ice melt as a shared civic commons.",
+          "t0": 13.512,
+          "t1": 21.175
         },
         {
           "idx": 3,
           "folio": 74,
           "kind": "sentence",
-          "text": "Sealed stone and clay conduits then carried clear drinking water down under sidewalks to forty public corner basins across town.",
-          "t0": 23.05,
-          "t1": 30.438
+          "text": "Working together on steep cliffs, villagers carved long wood and stone conduits known across Europe as the bisses of Valais.",
+          "t0": 21.175,
+          "t1": 28.262
         },
         {
           "idx": 4,
           "folio": 74,
           "kind": "sentence",
-          "text": "Out on paved basalt roadways, steady fountain overflow rinsed market scraps down sloped curbs toward covered river outfalls far below wells.",
-          "t0": 30.438,
-          "t1": 38.525
+          "text": "Resting on stout larch beams pinned into sheer rock walls, these gentle channels carried milky glacier snowmelt miles downstream to water green meadows, fruit slopes, and town stone troughs.",
+          "t0": 28.262,
+          "t1": 38.375
         },
         {
           "idx": 5,
           "folio": 74,
           "kind": "sentence",
-          "text": "Tall oval stepping blocks set at exact cart-wheel gaps let walkers cross wet washed lanes without soaking leather shoes in mud.",
-          "t0": 38.525,
-          "t1": 45.5
+          "text": "Narrow foot planks ran right beside the cold rushing stream!",
+          "t0": 38.375,
+          "t1": 42.275
         },
         {
           "idx": 6,
           "folio": 74,
           "kind": "sentence",
-          "text": "Fresh drinking water above and dirty storm wash below never mixed at a single pipe joint.",
-          "t0": 45.5,
-          "t1": 50.862
+          "text": "Brave guards walked those high cliff boards each week with wood mallets and pine pitch.",
+          "t0": 42.275,
+          "t1": 47.062
         },
         {
           "idx": 7,
           "folio": 74,
           "kind": "sentence",
-          "text": "Smooth cart tracks cut deep grooves between those tall gray stones without cracking the tight pipe roof underneath.",
-          "t0": 50.862,
-          "t1": 57.05
+          "text": "Whenever winter frost cracked a joint, crews mended the seam before dry July heat arrived.",
+          "t0": 47.062,
+          "t1": 52.5
         },
         {
           "idx": 8,
           "folio": 74,
           "kind": "sentence",
-          "text": "Clear hill water ran sweet and cold inside stone troughs all summer while street mud washed far out of sight.",
-          "t0": 57.05,
-          "t1": 63.175
+          "text": "Clear snow water reached every dry field down the sunny slope!",
+          "t0": 52.5,
+          "t1": 56.487
         },
         {
           "idx": 9,
           "folio": 74,
           "kind": "sentence",
-          "text": "Health historians contrast such upstream pipe design with late port closures ordered after fever has already entered crowded town wards.",
-          "t0": 63.175,
-          "t1": 70.7
+          "text": "To keep water sharing completely equitable without bitter arguments, chosen valley wardens opened wood gates on rotating hourly turns.",
+          "t0": 56.487,
+          "t1": 64.425
         },
         {
           "idx": 10,
           "folio": 74,
           "kind": "sentence",
-          "text": "Whereas hasty gates chase illness late, sealed spring conduits and separated street drains stop germs before the first morning cup.",
-          "t0": 70.7,
-          "t1": 78.037
+          "text": "Every family's time slot stood marked on carved wood tally sticks so small gardens drank fairly beside big farms!",
+          "t0": 64.425,
+          "t1": 70.938
         },
         {
           "idx": 11,
           "folio": 74,
           "kind": "sentence",
-          "text": "Strong stone roofs over clean spring pipes kept old town wells safe through long dry July weeks.",
-          "t0": 78.037,
-          "t1": 83.688
+          "text": "Up near the icy intake, builders set a small wheel lifting a wooden water-hammer.",
+          "t0": 70.938,
+          "t1": 76.213
+        },
+        {
+          "idx": 12,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Its steady clack echoed down through the pines to prove no rockslide had blocked the flow!",
+          "t0": 76.213,
+          "t1": 81.213
+        },
+        {
+          "idx": 13,
+          "folio": 74,
+          "kind": "sentence",
+          "text": "Like London's clean-water reforms, Valais's channels show whole towns prosper when neighbors govern water fairly together.",
+          "t0": 81.213,
+          "t1": 88.15
         }
       ]
     },
@@ -2463,108 +2575,116 @@
       ],
       "folio": 82,
       "strand": "stop_think",
-      "title": "Boiled Herbal Infusions and Hospital Wards in Samarkand",
+      "title": "The Traveler Under the Ancient Forest Oaks",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 85.128,
-      "sig": "c9442f50d6312d2d",
+      "duration": 79.128,
+      "sig": "d54336dd6dc2ea22",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 82,
           "kind": "sentence",
-          "text": "Centuries before modern labs grew single microbes in glass dishes, teaching hospitals in Samarkand and Damascus built care around strict ward cleanliness.",
+          "text": "Resting beside a cold mossy spring under three-hundred-year-old woodland oaks, a hurried young lumber dealer watched an old forester kneel along the quiet trail.",
           "t0": 0.1,
-          "t1": 8.787
+          "t1": 8.762
         },
         {
           "idx": 1,
           "folio": 82,
           "kind": "sentence",
-          "text": "Instead of packing every sick guest into one dim room, head doctors split tiled yards into bright separate pavilions by illness.",
-          "t0": 8.787,
-          "t1": 16.113
+          "text": "Using a smooth wood stick, the white-haired steward pressed sprouted acorns one by one into dark leaf soil!",
+          "t0": 8.762,
+          "t1": 15.025
         },
         {
           "idx": 2,
           "folio": 82,
           "kind": "sentence",
-          "text": "Eye rooms, bone clinics, and hot fever wards each kept their own clean cotton sheets, wash bowls, and trained night nurses.",
-          "t0": 16.113,
-          "t1": 23.175
+          "text": "Laughing with short-sighted amusement, the young traveler asked why an old man bent his knees planting slow oaks that need eighty summers to grow tall.",
+          "t0": 15.025,
+          "t1": 22.663
         },
         {
           "idx": 3,
           "folio": 82,
           "kind": "sentence",
-          "text": "Fresh fountain air moved through high stone arches while soiled cloths went straight to boiling courtyard vats each dawn.",
-          "t0": 23.175,
-          "t1": 29.512
+          "text": "Brushing damp earth from his palms, the forester pointed overhead where gold noon rays filtered through wide green boughs planted back in the 1720s by villagers neither man had ever known!",
+          "t0": 22.663,
+          "t1": 32.75
         },
         {
           "idx": 4,
           "folio": 82,
           "kind": "sentence",
-          "text": "Inside the tiled herb hall, young clerks steeped mint, willow bark, and citrus peel inside clean copper boiled vessels over hot coals.",
-          "t0": 29.512,
-          "t1": 37.413
+          "text": "Cool breeze rustled ten thousand broad leaves high above their heads.",
+          "t0": 32.75,
+          "t1": 37.0
         },
         {
           "idx": 5,
           "folio": 82,
           "kind": "sentence",
-          "text": "Nurses poured warm herbal infusions and strong root decoctions only after clear mountain water had rolled at a full brisk boil.",
-          "t0": 37.413,
-          "t1": 44.612
+          "text": "Sweet spring water stayed cold all July thanks to those deep old roots!",
+          "t0": 37.0,
+          "t1": 41.525
         },
         {
           "idx": 6,
           "folio": 82,
           "kind": "sentence",
-          "text": "Across the hall, wound doctors rinsed linen wraps in distilled rose-and-vinegar washes whose mild antiseptic bite kept cuts clean and calm.",
-          "t0": 44.612,
-          "t1": 52.438
+          "text": "Songbirds nested safe among the high mossy forks year after year.",
+          "t0": 41.525,
+          "t1": 46.0
         },
         {
           "idx": 7,
           "folio": 82,
           "kind": "sentence",
-          "text": "Simple heat and clean cloth stopped ward germs long before anyone knew their Latin names.",
-          "t0": 52.438,
-          "t1": 57.775
+          "text": "Every cool sip at the spring and every shady rest on the trail came thanks to those forgotten hands.",
+          "t0": 46.0,
+          "t1": 51.65
         },
         {
           "idx": 8,
           "folio": 82,
           "kind": "sentence",
-          "text": "Though medieval doctors lacked glass microscopes, clerks logged daily pulse, food, and fever counts inside bound hospital books with care; consequently, tested habits endured.",
-          "t0": 57.775,
-          "t1": 67.963
+          "text": "Modern woodland science confirms what that patient elder knew by heart.",
+          "t0": 51.65,
+          "t1": 56.112
         },
         {
           "idx": 9,
           "folio": 82,
           "kind": "sentence",
-          "text": "Clean stone floors, bright air courts, and hot herb cups gave tired guests calm rest far from dust roads.",
-          "t0": 67.963,
-          "t1": 74.188
+          "text": "Deep below the soft green moss, a cooperative forest web links old mother trees to shaded seedlings!",
+          "t0": 56.112,
+          "t1": 62.25
         },
         {
           "idx": 10,
           "folio": 82,
           "kind": "sentence",
-          "text": "Young ward clerks copied each good cure by hand so hill towns miles west could boil clean cups too.",
-          "t0": 74.188,
-          "t1": 80.05
+          "text": "Fine mycorrhizal fungal threads share water and carbon food underground until young crowns reach sun.",
+          "t0": 62.25,
+          "t1": 68.175
         },
         {
           "idx": 11,
           "folio": 82,
           "kind": "sentence",
-          "text": "Careful notes in bound ink books turned kind bedside care into firm health science.",
-          "t0": 80.05,
-          "t1": 85.062
+          "text": "Smiling kindly, the elder quoted the old proverb to plant trees whose shade you may never sit under.",
+          "t0": 68.175,
+          "t1": 74.1
+        },
+        {
+          "idx": 12,
+          "folio": 82,
+          "kind": "sentence",
+          "text": "Wise towns thrive when each age acts as a generous benefactor for tomorrow!",
+          "t0": 74.1,
+          "t1": 79.075
         }
       ]
     },
@@ -2856,108 +2976,172 @@
       ],
       "folio": 90,
       "strand": "informational",
-      "title": "From Rotary Signal Drums to Cryogenic Radio Correlators",
+      "title": "Letters Across Centuries: From Alexandria's Star Roof to Today",
       "voice": "en-US-AndrewNeural",
       "rate": "+0%",
-      "duration": 82.608,
-      "sig": "4958d57f7096b34f",
+      "duration": 84.432,
+      "sig": "db4a3c035de54ce6",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 90,
-          "kind": "sentence",
-          "text": "Every leap in sky science has grown from trimming clock error and wire static so faint star signals stand clear and sharp.",
+          "kind": "letter_date",
+          "text": "Autumn Equinox, 130 BCE · Alexandria",
           "t0": 0.1,
-          "t1": 7.237
+          "t1": 2.25
         },
         {
           "idx": 1,
           "folio": 90,
-          "kind": "sentence",
-          "text": "Late nineteenth-century domes replaced spoken clock counts with spinning drum timers where fine steel contact brushes swept a metal wheel.",
-          "t0": 7.237,
-          "t1": 14.537
+          "kind": "letter_greeting",
+          "text": "To Scholar Hipparchus at Rhodes,",
+          "t0": 2.25,
+          "t1": 4.252
         },
         {
           "idx": 2,
           "folio": 90,
           "kind": "sentence",
-          "text": "Each time an observer tapped a key at star transit, electric sparks marked paper tape beside clock ticks within one-hundredth of a second.",
-          "t0": 14.537,
-          "t1": 22.175
+          "text": "Last midnight from our stone harbor roof, I sighted bright white Spica through our carved copper ring astrolabe while sea waves murmured below.",
+          "t0": 4.252,
+          "t1": 13.025
         },
         {
           "idx": 3,
           "folio": 90,
           "kind": "sentence",
-          "text": "Removing slow ear-and-hand lag let meridian teams chart ten times more stars each clear winter month.",
-          "t0": 22.175,
-          "t1": 28.062
+          "text": "Clear dry wind off the dark water kept the night sky sharp!",
+          "t0": 13.025,
+          "t1": 16.325
         },
         {
           "idx": 4,
           "folio": 90,
           "kind": "sentence",
-          "text": "Modern radio arrays on high dry plains face a far steeper hurdle because space radio waves carry less power than one falling snow grain.",
-          "t0": 28.062,
-          "t1": 35.938
+          "text": "Two young scribes held a shielded oil lamp low by my slate.",
+          "t0": 16.325,
+          "t1": 19.762
         },
         {
           "idx": 5,
           "folio": 90,
           "kind": "sentence",
-          "text": "Unless crews chill dish receivers inside cryogenic helium cans near fifteen kelvins, random thermal noise in warm wires drowns faint sky hydrogen wavelengths.",
-          "t0": 35.938,
-          "t1": 45.55
+          "text": "Opening the dry pine scroll case beside my bench, I checked tonight's angle against Timocharis's old star catalogue written down one hundred sixty winters ago!",
+          "t0": 19.762,
+          "t1": 28.512
         },
         {
           "idx": 6,
           "folio": 90,
           "kind": "sentence",
-          "text": "Supercooled metal horns quiet down atomic wire jitters so distant gas clouds register clean voltage curves.",
-          "t0": 45.55,
-          "t1": 52.15
+          "text": "To my deep surprise, Spica's autumn mark has crept west by two full degrees since his watch.",
+          "t0": 28.512,
+          "t1": 33.987
         },
         {
           "idx": 7,
           "folio": 90,
           "kind": "sentence",
-          "text": "Timed by atomic clocks, fast digital correlators match wave crests from twenty-seven dishes within trillionths of a second across desert rails.",
-          "t0": 52.15,
-          "t1": 59.987
+          "text": "No single watcher in one short life could spot so slow a drift!",
+          "t0": 33.987,
+          "t1": 37.9
         },
         {
           "idx": 8,
           "folio": 90,
           "kind": "sentence",
-          "text": "Linked dishes resolve spinning millisecond pulsars and dark galaxy cores far sharper than any lone hilltop lens on Earth.",
-          "t0": 59.987,
-          "t1": 66.862
+          "text": "Only honest epistolary notes passed faithfully from hand to hand let brief mortal eyes spot the slow tilt wobble of Earth's pole.",
+          "t0": 37.9,
+          "t1": 45.05
         },
         {
           "idx": 9,
           "folio": 90,
-          "kind": "sentence",
-          "text": "Cold quiet chips and wide white bowls let earth crews map gas rings far past dark dust walls.",
-          "t0": 66.862,
-          "t1": 72.737
+          "kind": "letter_closing",
+          "text": "In shared inquiry,",
+          "t0": 45.05,
+          "t1": 46.151
         },
         {
           "idx": 10,
           "folio": 90,
-          "kind": "sentence",
-          "text": "Each crisp tick locked to clean clock time links old steel star drums to deep space dishes now.",
-          "t0": 72.737,
-          "t1": 77.888
+          "kind": "letter_signature",
+          "text": "Menelaus of the Library",
+          "t0": 46.151,
+          "t1": 47.619
         },
         {
           "idx": 11,
           "folio": 90,
+          "kind": "letter_date",
+          "text": "October 18, 2026 · Atacama Ridge",
+          "t0": 47.619,
+          "t1": 49.455
+        },
+        {
+          "idx": 12,
+          "folio": 90,
+          "kind": "letter_greeting",
+          "text": "Dear Dr. Lin at Seoul Observatory,",
+          "t0": 49.455,
+          "t1": 51.437
+        },
+        {
+          "idx": 13,
+          "folio": 90,
           "kind": "sentence",
-          "text": "Sharp wave maps prove that good clocks and cold wires open brand-new skies.",
-          "t0": 77.888,
-          "t1": 82.588
+          "text": "While testing our glass fiber spectrograph under crystal-clear mountain skies tonight, our young graduate crew checked long-term star drift against Hipparchus's ancient tables!",
+          "t0": 51.437,
+          "t1": 62.375
+        },
+        {
+          "idx": 14,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Frost shone white on the dome rail at two in the morning.",
+          "t0": 62.375,
+          "t1": 65.213
+        },
+        {
+          "idx": 15,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Every screen in our warm control room matched his old Greek sky marks!",
+          "t0": 65.213,
+          "t1": 69.1
+        },
+        {
+          "idx": 16,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "Seeing handheld sightings reach across twenty-two centuries to steady modern planet searches moved every heart in our dome.",
+          "t0": 69.1,
+          "t1": 75.712
+        },
+        {
+          "idx": 17,
+          "folio": 90,
+          "kind": "sentence",
+          "text": "True science shines through unbroken human continuity when watchers share clear truth across ages.",
+          "t0": 75.713,
+          "t1": 81.15
+        },
+        {
+          "idx": 18,
+          "folio": 90,
+          "kind": "letter_closing",
+          "text": "Warmest collegial regards,",
+          "t0": 81.15,
+          "t1": 83.178
+        },
+        {
+          "idx": 19,
+          "folio": 90,
+          "kind": "letter_signature",
+          "text": "Prof. Mateo Silva",
+          "t0": 83.178,
+          "t1": 84.413
         }
       ]
     },
@@ -3471,7 +3655,7 @@
       "sig": "9a14c50731893e09",
       "source_mode": "edge_tts_opener",
       "video_source_mode": "ffmpeg_ken_burns_720p",
-      "art_file": "7b_u4_r1_phaethon_sun.jpg"
+      "art_file": "7b_u1_st_quake_alarm.jpg"
     }
   },
   "p06": {
@@ -3770,108 +3954,124 @@
     ],
     "folio": 10,
     "strand": "informational",
-    "title": "Subduction Trenches and Glacial Crustal Rebound",
+    "title": "Pacific Tsunami Warning Buoys: Minutes That Save Coastal Towns",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 83.64,
-    "sig": "816abe4646e20f90",
+    "duration": 89.088,
+    "sig": "19a1ad409f4f7beb",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 10,
         "kind": "sentence",
-        "text": "Though granite cliffs feel solid underfoot, Earth's stiff outer rock shell floats in slow balance atop hotter, denser mantle rock below.",
+        "text": "When a strong undersea earthquake jolts a deep Pacific subduction trench, coastal town leaders face a tense race against the clock.",
         "t0": 0.1,
-        "t1": 7.7
+        "t1": 7.388
       },
       {
         "idx": 1,
         "folio": 10,
         "kind": "sentence",
-        "text": "Along deep ocean rims, plate motion drives subduction as cold heavy seafloor dives beneath a lighter land plate and locks steep faults.",
-        "t0": 7.7,
-        "t1": 15.213
+        "text": "Not every offshore seabed tremor pushes ocean water straight upward!",
+        "t0": 7.388,
+        "t1": 11.762
       },
       {
         "idx": 2,
         "folio": 10,
         "kind": "sentence",
-        "text": "When pent-up rock strain breaks free along those trenches, coastal quakes strike while tall volcanic arcs rise inland above melting slabs.",
-        "t0": 15.213,
-        "t1": 22.812
+        "text": "Sounding loud harbor sirens when no wave exists causes costly panic and dangerous false-alarm fatigue.",
+        "t0": 11.762,
+        "t1": 18.212
       },
       {
         "idx": 3,
         "folio": 10,
         "kind": "sentence",
-        "text": "At the very same time, thick ice sheets bend solid continents straight downward without needing any sideways plate crash at all.",
-        "t0": 22.812,
-        "t1": 29.812
+        "text": "Soon tired neighbors might ignore the next real alert!",
+        "t0": 18.212,
+        "t1": 22.025
       },
       {
         "idx": 4,
         "folio": 10,
         "kind": "sentence",
-        "text": "At the height of the last ice age, frozen sheets three kilometers thick pressed northern lands deep into hot mantle rock below.",
-        "t0": 29.812,
-        "t1": 36.837
+        "text": "Yet waiting thirty extra minutes when a true tsunami forms can leave seaside schools and fishing docks zero time to climb safe hills.",
+        "t0": 22.025,
+        "t1": 29.4
       },
       {
         "idx": 5,
         "folio": 10,
         "kind": "sentence",
-        "text": "Heavy ice pushed Canada and northern Europe down much like loaded grain barges settling low into dark harbor water at dusk.",
-        "t0": 36.837,
-        "t1": 43.837
+        "text": "Spotting a deep-water tsunami from a ship deck or weather plane is nearly impossible.",
+        "t0": 29.4,
+        "t1": 34.575
       },
       {
         "idx": 6,
         "folio": 10,
         "kind": "sentence",
-        "text": "Once warmer skies melted ice back past stony moraines, slow viscous flow in the mantle pushed lightened crust up in isostatic rebound.",
-        "t0": 43.837,
-        "t1": 51.663
+        "text": "Out where the open Pacific drops three miles deep, a racing wave crest rises barely fifty centimeters high and slides beneath passing cargo hulls completely imperceptible to human eyes!",
+        "t0": 34.575,
+        "t1": 44.737
       },
       {
         "idx": 7,
         "folio": 10,
         "kind": "sentence",
-        "text": "Thick rock plates bend down slow under blue ice and rise back up once warm winds blow.",
-        "t0": 51.663,
-        "t1": 56.788
+        "text": "Even a keen lookout with strong field glasses sees only gentle blue ocean rollers.",
+        "t0": 44.737,
+        "t1": 49.825
       },
       {
         "idx": 8,
         "folio": 10,
         "kind": "sentence",
-        "text": "Old wave marks high on dry cliffs still show where cold sea surf once beat.",
-        "t0": 56.788,
-        "t1": 61.388
+        "text": "Fishing nets barely sway as that broad energy pulse speeds below at jet-plane pace!",
+        "t0": 49.825,
+        "t1": 54.95
       },
       {
         "idx": 9,
         "folio": 10,
         "kind": "sentence",
-        "text": "Bedrock GPS posts bolted along northern shores still log land rising faster than ten millimeters per year across rocky bays today.",
-        "t0": 61.388,
-        "t1": 69.275
+        "text": "Only when the wave enters shallow harbor water does it rear up into a towering wall.",
+        "t0": 54.95,
+        "t1": 60.038
       },
       {
         "idx": 10,
         "folio": 10,
         "kind": "sentence",
-        "text": "Tracking that steady rise lets earth teams measure deep mantle stiffness while separating local land lift from true global ocean rise.",
-        "t0": 69.275,
-        "t1": 76.625
+        "text": "To solve that life-saving challenge, ocean engineers anchored the DART buoy network across deep fault zones.",
+        "t0": 60.038,
+        "t1": 66.275
       },
       {
         "idx": 11,
         "folio": 10,
         "kind": "sentence",
-        "text": "Together, deep trench faults and rising northern shores prove that solid rock never stays still beneath shifting water and ice.",
-        "t0": 76.625,
-        "t1": 83.575
+        "text": "Heavy chains hold each bright station steady through winter gales!",
+        "t0": 66.275,
+        "t1": 70.362
+      },
+      {
+        "idx": 12,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "Resting flat on the dark sea floor sits a crystal bottom pressure recorder keen enough to sense a one-millimeter shift in water weight above it.",
+        "t0": 70.362,
+        "t1": 78.0
+      },
+      {
+        "idx": 13,
+        "folio": 10,
+        "kind": "sentence",
+        "text": "When a real tsunami swell passes, acoustic clicks shoot up to a yellow surface float that beams instant satellite telemetry ashore, giving coastal families trusted minutes for safe uphill evacuation.",
+        "t0": 78.0,
+        "t1": 89.025
       }
     ]
   },
@@ -3882,108 +4082,124 @@
     ],
     "folio": 18,
     "strand": "stop_think",
-    "title": "Seconds Before the Shear Wave Along the Coast",
+    "title": "Pliny's Harbor Rescue Beneath Mount Vesuvius",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 82.392,
-    "sig": "cbf06353ac3b6f39",
+    "duration": 85.944,
+    "sig": "fc1226f4c57f62ec",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 18,
         "kind": "sentence",
-        "text": "Bolted straight into gray coastal bedrock above an ocean trench, solar seismic posts watch locked fault zones day and night.",
+        "text": "On the warm afternoon of August 24, 79 CE, seventeen-year-old Pliny the Younger sat reading books across the wide Bay of Naples at Misenum.",
         "t0": 0.1,
-        "t1": 7.125
+        "t1": 9.037
       },
       {
         "idx": 1,
         "folio": 18,
         "kind": "sentence",
-        "text": "Whenever deep plate strain triggers a sudden seafloor rupture, two distinct wave fronts race out through solid rock at set speeds.",
-        "t0": 7.125,
-        "t1": 14.375
+        "text": "Around one o'clock, his mother called him out onto the stone terrace and pointed east toward Mount Vesuvius.",
+        "t0": 9.037,
+        "t1": 15.037
       },
       {
         "idx": 2,
         "folio": 18,
         "kind": "sentence",
-        "text": "Meanwhile, radio alerts leap from shore towers toward inland towns at the speed of light, beating slow ground waves by miles.",
-        "t0": 14.375,
-        "t1": 21.387
+        "text": "Rising miles above the green ridge stood a giant dark umbrella pine cloud!",
+        "t0": 15.037,
+        "t1": 19.762
       },
       {
         "idx": 3,
         "folio": 18,
         "kind": "sentence",
-        "text": "Anchoring sensors to unbroken rock rather than soft beach sand keeps wave readings crisp and free from local soil slosh.",
-        "t0": 21.387,
-        "t1": 28.325
+        "text": "A roaring straight trunk of hot gray ash shot high into the blue sky before branching wide like flat pine limbs.",
+        "t0": 19.762,
+        "t1": 25.962
       },
       {
         "idx": 4,
         "folio": 18,
         "kind": "sentence",
-        "text": "Fast compressional P-waves zip through crust at six kilometers per second and rattle sensitive shore transducers first without toppling walls.",
-        "t0": 28.325,
-        "t1": 36.263
+        "text": "Eager to study that rare earth event up close, his uncle, scholar and fleet admiral Pliny the Elder, ordered a light swift boat prepared at the pier.",
+        "t0": 25.962,
+        "t1": 34.312
       },
       {
         "idx": 5,
         "folio": 18,
         "kind": "sentence",
-        "text": "Slower side-to-side shear waves called S-waves lag behind at half that pace yet carry strong rolling force that snaps tall bridges.",
-        "t0": 36.263,
-        "t1": 43.438
+        "text": "Sailors ran down the stone steps to untie the bow ropes.",
+        "t0": 34.312,
+        "t1": 38.288
       },
       {
         "idx": 6,
         "folio": 18,
         "kind": "sentence",
-        "text": "Smart computers read the first two seconds of P-wave jolt to judge quake size long before heavy S-waves reach valley cities.",
-        "t0": 43.438,
-        "t1": 50.562
+        "text": "Fine gray flakes were already drifting onto harbor roofs across the water!",
+        "t0": 38.288,
+        "t1": 43.1
       },
       {
         "idx": 7,
         "folio": 18,
         "kind": "sentence",
-        "text": "Linked shore posts cross-check three stations at once so a passing heavy truck never sets off a false town alarm.",
-        "t0": 50.562,
-        "t1": 56.95
+        "text": "Just as he picked up his wax notes, however, a breathless runner handed him an urgent plea from Rectina, whose seaside home sat trapped under the mountain with escape possible solely by water.",
+        "t0": 43.1,
+        "t1": 53.375
       },
       {
         "idx": 8,
         "folio": 18,
         "kind": "sentence",
-        "text": "Even twenty-five seconds of clear warning lets fast rail lines brake hard while hospital power grids switch onto safe backup loops.",
-        "t0": 56.95,
-        "t1": 64.35
+        "text": "Without one second's delay, the elder Pliny turned study into rescue.",
+        "t0": 53.375,
+        "t1": 58.188
       },
       {
         "idx": 9,
         "folio": 18,
         "kind": "sentence",
-        "text": "Gas crews also trip steel pipeline valves shut automatically so broken street mains cannot spark fires after strong shaking arrives.",
-        "t0": 64.35,
-        "t1": 72.012
+        "text": "Right at the dock he moved to commandeer heavy four-decked naval warships to save every town along the dark coast!",
+        "t0": 58.188,
+        "t1": 64.537
       },
       {
         "idx": 10,
         "folio": 18,
         "kind": "sentence",
-        "text": "Quick light beams beat slow rock waves to town gates by ten or twenty full ticks of a watch.",
-        "t0": 72.013,
-        "t1": 77.263
+        "text": "Strong oarsmen pulled hard in even strokes straight toward the roaring mountain.",
+        "t0": 64.537,
+        "t1": 69.112
       },
       {
         "idx": 11,
         "folio": 18,
         "kind": "sentence",
-        "text": "Fast brakes and shut gas pipes save lives long before glass panes start to shake.",
-        "t0": 77.263,
-        "t1": 82.338
+        "text": "Hot falling pumice stones and thick black cinders pelted the wet wood decks!",
+        "t0": 69.112,
+        "t1": 73.638
+      },
+      {
+        "idx": 12,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Frightened pilots begged to swing the rudder back to safe open sea.",
+        "t0": 73.638,
+        "t1": 77.925
+      },
+      {
+        "idx": 13,
+        "folio": 18,
+        "kind": "sentence",
+        "text": "Even then Pliny kept calm composure to comfort families, and his nephew's two clear eyewitness letters later founded modern volcano science.",
+        "t0": 77.925,
+        "t1": 85.875
       }
     ]
   },
@@ -3995,292 +4211,316 @@
     ],
     "folio": 22,
     "strand": "literature",
-    "title": "The Committee for Straightening Brooks",
+    "title": "The Magistrate Who Tried to Straighten Willow River",
     "voice": "en-US-AriaNeural",
     "rate": "+0%",
-    "duration": 245.04,
-    "sig": "de15eb773a05e26b",
+    "duration": 258.6,
+    "sig": "f83c225453cc8c8a",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 22,
         "kind": "sentence",
-        "text": "Nothing annoyed Chairman Conrad of the Elmford Efficiency Board half so much as the crooked path of little Willow Brook.",
+        "text": "Newly sent out from the capital to quiet Reedhaven Valley, young Magistrate Kang unpacked three polished ivory rulers, a love of crisp straight lines, and zero patience for winding country ways.",
         "t0": 0.1,
-        "t1": 7.037
+        "t1": 12.55
       },
       {
         "idx": 1,
         "folio": 22,
         "kind": "sentence",
-        "text": "Seen from the high ridge road, the bright creek wandered across its green floodplain in seven wide S-shaped meanders past town.",
-        "t0": 7.037,
-        "t1": 15.025
+        "text": "Every morning he lined his ink brushes parallel to the millimeter before opening a single scroll!",
+        "t0": 12.55,
+        "t1": 18.475
       },
       {
         "idx": 2,
         "folio": 22,
         "kind": "sentence",
-        "text": "Worse yet, calm water paused around reed-lined oxbows as if a country stream had nowhere urgent to report before five o'clock.",
-        "t0": 15.025,
-        "t1": 23.275
+        "text": "Crooked garden paths made his left eyebrow twitch in annoyance.",
+        "t0": 18.475,
+        "t1": 22.887
       },
       {
         "idx": 3,
         "folio": 22,
         "kind": "sentence",
-        "text": "By Conrad's straight steel rule, Willow Brook wasted four full miles of lazy loops to cross a valley barely two miles wide.",
-        "t0": 23.275,
-        "t1": 31.512
+        "text": "Unrolling the county land chart across his wide oak desk on Monday morning, Kang frowned hard at Willow River.",
+        "t0": 22.887,
+        "t1": 29.975
       },
       {
         "idx": 4,
         "folio": 22,
         "kind": "sentence",
-        "text": "Such carefree wandering struck a man of neat charts and punctual bells as a sad breach of town office manners.",
-        "t0": 31.512,
-        "t1": 38.525
+        "text": "Rather than marching south in one neat straight line, the calm silver stream wandered in seven wide meandering loops past wet reed flats, green willow trees, and quiet duck ponds.",
+        "t0": 29.975,
+        "t1": 41.475
       },
       {
         "idx": 5,
         "folio": 22,
         "kind": "sentence",
-        "text": "Green frogs sat calm on wet moss logs while small brown trout swam slow loops under cool bank shade.",
-        "t0": 38.525,
-        "t1": 45.3
+        "text": "Kids fished for silver carp in those shady bends after class.",
+        "t0": 41.475,
+        "t1": 45.7
       },
       {
         "idx": 6,
         "folio": 22,
         "kind": "sentence",
-        "text": "\"Wild water simply lacks an executive calendar,\" Conrad told Tuesday's board while tapping a stiff blue chart with his silver pen.",
-        "t0": 45.3,
-        "t1": 53.487
+        "text": "Calling village elders up to the stone hall steps at noon, Kang rapped his longest ruler smartly against the painted map.",
+        "t0": 45.7,
+        "t1": 53.45
       },
       {
         "idx": 7,
         "folio": 22,
         "kind": "sentence",
-        "text": "Under his grand plan, yellow diggers would replace each shady bend north of town with one straight concrete chute toward bridge street.",
-        "t0": 53.487,
-        "t1": 61.575
+        "text": "Each elder stood quiet in clean woven straw shoes.",
+        "t0": 53.45,
+        "t1": 57.375
       },
       {
         "idx": 8,
         "folio": 22,
         "kind": "sentence",
-        "text": "If spring snowmelt marched straight down smooth gray walls without loitering among cattails, Elmford would trim creek travel time in half.",
-        "t0": 61.575,
-        "t1": 70.162
+        "text": "\"Look how lazily your old valley river wastes three full miles curving east and west through soft mud,\" he declared with proud hubris.",
+        "t0": 57.375,
+        "t1": 65.575
       },
       {
         "idx": 9,
         "folio": 22,
         "kind": "sentence",
-        "text": "Three board clerks nodded with pride at the crisp blue lines drawn dead straight across their old green pasture map.",
-        "t0": 70.162,
-        "t1": 77.087
+        "text": "\"Straight roads save horses an hour on market day!",
+        "t0": 65.575,
+        "t1": 69.287
       },
       {
         "idx": 10,
         "folio": 22,
         "kind": "sentence",
-        "text": "Straight blue ink pleased every stiff clerk.",
-        "t0": 77.088,
-        "t1": 80.388
+        "text": "Why let lazy water dawdle round wide green loops?",
+        "t0": 69.287,
+        "t1": 73.125
       },
       {
         "idx": 11,
         "folio": 22,
         "kind": "sentence",
-        "text": "Watershed intern Valerie raised one calm hand from the back oak bench while holding fifty years of local stream-gauge books.",
-        "t0": 80.388,
-        "t1": 88.175
+        "text": "This winter our crews will dig one arrow-straight stone channel straight down the valley floor!",
+        "t0": 73.125,
+        "t1": 78.75
       },
       {
         "idx": 12,
         "folio": 22,
         "kind": "sentence",
-        "text": "\"Sir,\" she asked politely, \"when all that snowmelt hits our narrow stone road culvert twice as fast, where will extra water park?\"",
-        "t0": 88.175,
-        "t1": 96.513
+        "text": "Spring rain will race out to sea in half an hour, and Reedhaven will look wonderfully tidy on capital charts.\"",
+        "t0": 78.75,
+        "t1": 85.65
       },
       {
         "idx": 13,
         "folio": 22,
         "kind": "sentence",
-        "text": "Old Joe from the mill shook his gray head slow and looked down at his dry wool boots.",
-        "t0": 96.513,
-        "t1": 101.963
+        "text": "Silver-haired Grandmother Suh, who had watched seventy spring snowmelts water Reedhaven's green rice fields in peace, bowed politely before speaking up.",
+        "t0": 85.65,
+        "t1": 95.15
       },
       {
         "idx": 14,
         "folio": 22,
         "kind": "sentence",
-        "text": "He knew how fast spring rain could roll off steep hills when warm south wind blew hard.",
-        "t0": 101.963,
-        "t1": 107.475
+        "text": "Every farmer in the crowd leaned close to hear her calm voice.",
+        "t0": 95.15,
+        "t1": 99.287
       },
       {
         "idx": 15,
-        "folio": 23,
-        "kind": "subhead",
-        "text": "Punctuality Along the Pilot Ditch",
-        "t0": 107.475,
-        "t1": 110.4
+        "folio": 22,
+        "kind": "sentence",
+        "text": "\"Honored Magistrate, wild water curves for the exact same reason mountain travelers walk switchbacks down a steep cliff,\" she explained gently.",
+        "t0": 99.287,
+        "t1": 108.438
       },
       {
         "idx": 16,
-        "folio": 23,
+        "folio": 22,
         "kind": "sentence",
-        "text": "Conrad replied briskly that tidy stream water, freed from frog weeds, would slip under the market arch and leave town on time.",
-        "t0": 110.4,
-        "t1": 118.537
+        "text": "\"Nobody runs straight down a rocky gorge with a heavy pack!",
+        "t0": 108.438,
+        "t1": 112.5
       },
       {
         "idx": 17,
-        "folio": 23,
+        "folio": 22,
         "kind": "sentence",
-        "text": "Outvoted six to one, town council funded a half-mile concrete chute across north meadow while leaving six lower bends green for spring.",
-        "t0": 118.537,
-        "t1": 127.275
+        "text": "Each wide bend and soft marshy floodplain brakes fast storm water so dark soil settles onto our crops and deep drinking wells refill.",
+        "t0": 112.5,
+        "t1": 121.075
       },
       {
         "idx": 18,
-        "folio": 23,
+        "folio": 22,
         "kind": "sentence",
-        "text": "Late in March, Conrad planted a neat white sign beside his gray trough that read Model Channel: Zero Loitering Allowed Here.",
-        "t0": 127.275,
-        "t1": 135.3
+        "text": "Lock the river inside a straight stone trough, and you turn an old friend into a battering ram.\"",
+        "t0": 121.075,
+        "t1": 127.213
       },
       {
         "idx": 19,
         "folio": 23,
         "kind": "sentence",
-        "text": "Local news crews snapped bright photos showing a light Tuesday rain trotting down slick gray cement in strict straight ranks.",
-        "t0": 135.3,
-        "t1": 143.05
+        "text": "Waving Grandmother Suh's warning aside as sleepy rural habit, Kang hired quarry teams all winter to block off three upper river loops behind a straight gray granite wall.",
+        "t0": 127.213,
+        "t1": 137.525
       },
       {
         "idx": 20,
         "folio": 23,
         "kind": "sentence",
-        "text": "Conrad framed that front-page clipping on his office wall beside plain tin cups won for punctual street sweeping.",
-        "t0": 143.05,
-        "t1": 150.2
+        "text": "Heavy carts hauled dressed stone blocks down from the hill pits each dawn.",
+        "t0": 137.525,
+        "t1": 142.338
       },
       {
         "idx": 21,
         "folio": 23,
         "kind": "sentence",
-        "text": "Not one blade of wild grass grew near the slick gray lip of that new straight ditch.",
-        "t0": 150.2,
-        "t1": 155.438
+        "text": "All through dry breezy March, Kang walked proudly beside his ruler-straight stone ditch with hands clasped behind his robe!",
+        "t0": 142.338,
+        "t1": 149.85
       },
       {
         "idx": 22,
         "folio": 23,
-        "kind": "subhead",
-        "text": "When April Snowmelt Read the Schedule",
-        "t0": 155.438,
-        "t1": 158.35
+        "kind": "sentence",
+        "text": "Not one wild reed poked through the tight mortar seams.",
+        "t0": 149.85,
+        "t1": 153.737
       },
       {
         "idx": 23,
         "folio": 23,
         "kind": "sentence",
-        "text": "Ten days later, three warm April suns melted forty centimeters of hill snow straight into the upper forks of Willow Brook.",
-        "t0": 158.35,
-        "t1": 166.062
+        "text": "Visiting town clerks admired how briskly shallow clear water zipped south without one crooked mud bank, frog pond, or leaning willow branch in sight.",
+        "t0": 153.738,
+        "t1": 163.275
       },
       {
         "idx": 24,
         "folio": 23,
         "kind": "sentence",
-        "text": "Down along the untouched bends south of town, high brown water spread gently across wide floodplain grass and thick alder roots.",
-        "t0": 166.062,
-        "t1": 174.425
+        "text": "Kang even built a painted wood viewing stand right at the bottom bend!",
+        "t0": 163.275,
+        "t1": 167.838
       },
       {
         "idx": 25,
         "folio": 23,
         "kind": "sentence",
-        "text": "Soft sandy gravel beds drank half the surge before noon while quiet side pools held the rest without harming one fence post.",
-        "t0": 174.425,
-        "t1": 182.375
+        "text": "In mid-April, however, three warm rainy nights melted deep mountain snowfields all at once above the pass!",
+        "t0": 167.838,
+        "t1": 175.0
       },
       {
         "idx": 26,
         "folio": 23,
         "kind": "sentence",
-        "text": "Up inside Conrad's slick concrete chute, however, fast water raced like a sled, jammed the narrow culvert, and flooded his board's lot.",
-        "t0": 182.375,
-        "t1": 191.588
+        "text": "Dark clouds poured sheets of rain across the steep upper ridges.",
+        "t0": 175.0,
+        "t1": 179.363
       },
       {
         "idx": 27,
         "folio": 23,
         "kind": "sentence",
-        "text": "Cold mud water rose six inches up the white board door of the town hall shed by ten.",
-        "t0": 191.588,
-        "t1": 197.275
+        "text": "Robbed of the wide winding marshes that had always spread and cushioned spring crests, brown storm water roared straight down Kang's tight stone chute like a loose wagon on a hill.",
+        "t0": 179.363,
+        "t1": 189.812
       },
       {
         "idx": 28,
         "folio": 23,
-        "kind": "subhead",
-        "text": "An Amendment to the Ruler",
-        "t0": 197.275,
-        "t1": 199.537
+        "kind": "sentence",
+        "text": "White foam leaped high over the top granite stones!",
+        "t0": 189.812,
+        "t1": 193.575
       },
       {
         "idx": 29,
         "folio": 23,
         "kind": "sentence",
-        "text": "Conrad stood quiet under his black umbrella for three long minutes while board cars sat hubcap-deep beside his floating wooden sign.",
-        "t0": 199.537,
-        "t1": 207.612
+        "text": "Shooting out the lower mouth at triple its old speed, the flood smashed through the market earthen dike and swept Kang's own painted viewing stand clean off its posts.",
+        "t0": 193.575,
+        "t1": 203.287
       },
       {
         "idx": 30,
         "folio": 23,
         "kind": "sentence",
-        "text": "Downstream past the old stone arch, untouched marsh meadows had already drained clear and green beneath bright midday sun.",
-        "t0": 207.613,
-        "t1": 215.35
+        "text": "Worse still, when sunny May returned, uphill farm wells sat strangely low because zero water had paused long enough to soak down into deep gravel beds.",
+        "t0": 203.287,
+        "t1": 213.062
       },
       {
         "idx": 31,
         "folio": 23,
         "kind": "sentence",
-        "text": "Valerie waded up in tall rubber boots carrying hot tea and unrolled her worn green map across a dry stone wall.",
-        "t0": 215.35,
-        "t1": 222.75
+        "text": "Standing ankle-deep in wet river mud outside his gate the next morning, a deeply chastened Magistrate Kang looked long at his broken viewing posts.",
+        "t0": 213.062,
+        "t1": 222.05
       },
       {
         "idx": 32,
         "folio": 23,
         "kind": "sentence",
-        "text": "\"To its credit, sir,\" she said gently, \"this year's snowmelt reached town thirty-four minutes ahead of last spring's schedule.\"",
-        "t0": 222.75,
-        "t1": 230.525
+        "text": "Pride melted clean away in the cool dawn air!",
+        "t0": 222.05,
+        "t1": 225.425
       },
       {
         "idx": 33,
         "folio": 23,
         "kind": "sentence",
-        "text": "Honest enough to learn from wet shoes, Conrad took out his red pen Thursday and moved to study roots before issuing subpoenas to gravity.",
-        "t0": 230.525,
-        "t1": 239.188
+        "text": "Picking up all three ivory rulers, he walked in person down the lane to Grandmother Suh's wood porch.",
+        "t0": 225.425,
+        "t1": 231.7
       },
       {
         "idx": 34,
         "folio": 23,
         "kind": "sentence",
-        "text": "Seven green bends had kept town streets dry for a hundred wet springs free of charge.",
-        "t0": 239.188,
-        "t1": 244.975
+        "text": "Bowing with genuine humility, he asked the wise elder to guide his repair crews!",
+        "t0": 231.7,
+        "t1": 237.25
+      },
+      {
+        "idx": 35,
+        "folio": 23,
+        "kind": "sentence",
+        "text": "Working side by side all summer, neighbors reopened the river's natural S-shaped bends and planted fresh willow cuttings along the soft floodplain.",
+        "t0": 237.25,
+        "t1": 246.363
+      },
+      {
+        "idx": 36,
+        "folio": 23,
+        "kind": "sentence",
+        "text": "Clear wells rose bright and full once more by autumn.",
+        "t0": 246.363,
+        "t1": 250.275
+      },
+      {
+        "idx": 37,
+        "folio": 23,
+        "kind": "sentence",
+        "text": "Ever since, Reedhaven's tale has reminded eager leaders to listen and understand how a living system works before redrawing it.",
+        "t0": 250.275,
+        "t1": 258.538
       }
     ]
   },
@@ -4291,108 +4531,116 @@
     ],
     "folio": 26,
     "strand": "informational",
-    "title": "Why Meandering Floodplains Outperform Concrete Channels",
+    "title": "Wangari Maathai and Kenya's Green Belt Movement",
     "voice": "en-US-AndrewNeural",
     "rate": "+0%",
-    "duration": 84.84,
-    "sig": "81d336a39f4b1fab",
+    "duration": 90.408,
+    "sig": "1fec0896255b83bc",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 26,
         "kind": "sentence",
-        "text": "For decades, city flood boards lined winding valley creeks with straight concrete walls meant to flush storm runoff out of town fast.",
+        "text": "Returning home to central Kenya's green hills after earning her advanced degree in biology, Professor Wangari Maathai sat down to listen closely to country mothers.",
         "t0": 0.1,
-        "t1": 7.55
+        "t1": 9.35
       },
       {
         "idx": 1,
         "folio": 26,
         "kind": "sentence",
-        "text": "Stream gauges across dozens of basins now show why smooth chutes made downstream floods worse during heavy spring thaws and rains.",
-        "t0": 7.55,
-        "t1": 14.938
+        "text": "Women described walking miles farther every dry season to find clean cooking wood.",
+        "t0": 9.35,
+        "t1": 14.062
       },
       {
         "idx": 2,
         "folio": 26,
         "kind": "sentence",
-        "text": "Scraping out bends, stones, and bank roots strips away hydraulic roughness, packing hours of slow flow into one wall of peak discharge.",
-        "t0": 14.938,
-        "t1": 23.363
+        "text": "Worse yet, once-clear brooks now ran red with mud!",
+        "t0": 14.062,
+        "t1": 17.225
       },
       {
         "idx": 3,
         "folio": 26,
         "kind": "sentence",
-        "text": "Fast water slams against narrow downstream bridge arches instead of spreading harmlessly across low wet grass where no houses stand.",
-        "t0": 23.363,
-        "t1": 30.637
+        "text": "Widespread deforestation had stripped deep native fig and acacia roots from steep slopes.",
+        "t0": 17.225,
+        "t1": 22.762
       },
       {
         "idx": 4,
         "folio": 26,
         "kind": "sentence",
-        "text": "Modern river teams rebuild watershed safety from steep hill ridges down to valley flats by linking tree planting with stream bends.",
-        "t0": 30.637,
-        "t1": 37.875
+        "text": "Heavy rains washed rich topsoil into clogged streams instead of refilling springs!",
+        "t0": 22.762,
+        "t1": 27.337
       },
       {
         "idx": 5,
         "folio": 26,
         "kind": "sentence",
-        "text": "High on bare slopes, crews plant contour rows of native fig and acacia saplings whose deep roots hold loose soil firm.",
-        "t0": 37.875,
-        "t1": 44.837
+        "text": "Rather than waiting years for distant city offices, Maathai started the grassroots Green Belt Movement on Earth Day 1977 by planting seven indigenous trees with neighbors.",
+        "t0": 27.337,
+        "t1": 37.575
       },
       {
         "idx": 6,
         "folio": 26,
         "kind": "sentence",
-        "text": "Porous root paths guide heavy rain deep into hillside aquifers long before mud sheets can race down into valley creeks.",
-        "t0": 44.837,
-        "t1": 51.862
+        "text": "Month after month, Maathai showed village women's groups how to collect seeds from wild forest trees and sprout thousands of sturdy saplings inside shaded backyard beds.",
+        "t0": 37.575,
+        "t1": 47.075
       },
       {
         "idx": 7,
         "folio": 26,
         "kind": "sentence",
-        "text": "Cooler shaded soil on planted hills also keeps young tree belts thriving without costly summer tank trucks or pipe lines.",
-        "t0": 51.862,
-        "t1": 58.938
+        "text": "Mothers dug neat rows with simple hand hoes and watered green shoots from tin cans at dawn!",
+        "t0": 47.075,
+        "t1": 52.237
       },
       {
         "idx": 8,
         "folio": 26,
         "kind": "sentence",
-        "text": "Down on the flat valley floor, wide oxbows and green riparian banks work like living sponges during sudden spring cloudbursts.",
-        "t0": 58.938,
-        "t1": 66.125
+        "text": "Young kids helped mulch tender roots with dry grass so noon sun could not bake the soil.",
+        "t0": 52.237,
+        "t1": 57.2
       },
       {
         "idx": 9,
         "folio": 26,
         "kind": "sentence",
-        "text": "Curving channels spread floodwater thin, trap rich farm silt, and feed cool steady groundwater back into dry August streams.",
-        "t0": 66.125,
-        "t1": 73.75
+        "text": "Even better, families earned a fair small payment for every young tree that took root and survived along bare creek banks!",
+        "t0": 57.2,
+        "t1": 64.287
       },
       {
         "idx": 10,
         "folio": 26,
         "kind": "sentence",
-        "text": "Cool shade from tall green bank trees keeps stream pools clear for young trout all through dry June weeks.",
-        "t0": 73.75,
-        "t1": 79.412
+        "text": "Whenever doubters claimed the land loss looked too huge for plain farmers to mend, Maathai shared her favorite African hummingbird parable.",
+        "t0": 64.287,
+        "t1": 72.062
       },
       {
         "idx": 11,
         "folio": 26,
         "kind": "sentence",
-        "text": "Wild bends and deep tree roots guard low farm fields far better than slick gray stone walls.",
-        "t0": 79.412,
-        "t1": 84.837
+        "text": "While giant beasts stood frozen watching a bush fire roar, one tiny bird carried drop after drop of creek water in its beak, saying simply, \"I am doing the best I can.\"",
+        "t0": 72.062,
+        "t1": 81.725
+      },
+      {
+        "idx": 12,
+        "folio": 26,
+        "kind": "sentence",
+        "text": "Over fifty-one million trees later, Nobel Peace Prize winner Wangari Maathai proved community care heals both a damaged watershed and human pride.",
+        "t0": 81.725,
+        "t1": 90.387
       }
     ]
   },
@@ -4516,284 +4764,284 @@
     ],
     "folio": 38,
     "strand": "literature",
-    "title": "The Highland Watershed Reserve Hearing",
+    "title": "Rangers of the Virunga Mist: Guarding Mountain Gorillas",
     "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 228.936,
-    "sig": "51cad81b541bda12",
+    "duration": 243.408,
+    "sig": "b071c1bcdb2c1582",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 38,
         "kind": "sentence",
-        "text": "SCENE: Three water judges sit inside an oak hall studying large green watershed maps of the Highland Bamboo Forest Reserve.",
+        "text": "Before dawn on the green volcanic slopes of East Africa's Virunga Mountains, senior ranger Jean-Paul laced his muddy boots tight and climbed into cool bamboo mist with two young vet helpers.",
         "t0": 0.1,
-        "t1": 7.7
+        "t1": 10.938
       },
       {
         "idx": 1,
         "folio": 38,
         "kind": "sentence",
-        "text": "High on those misty slopes, wild mountain gorillas feed above clear springs that supply four farming towns down on the plain.",
-        "t0": 7.7,
-        "t1": 15.162
+        "text": "Thin white cloud drifted through mossy branches high overhead.",
+        "t0": 10.938,
+        "t1": 14.838
       },
       {
         "idx": 2,
         "folio": 38,
         "kind": "sentence",
-        "text": "Bottling lawyer Mr. Vance stands beside bright charts facing youth water advocates Benedict and Genevieve across the long witness table.",
-        "t0": 15.162,
-        "t1": 23.075
+        "text": "Dew drops shone on broad wild leaves beside the steep trail.",
+        "t0": 14.838,
+        "t1": 18.75
       },
       {
         "idx": 3,
         "folio": 38,
         "kind": "sentence",
-        "text": "Town farmers and park rangers fill six wooden benches at the back, waiting to hear how the tribunal will guard August water.",
-        "t0": 23.075,
-        "t1": 30.5
+        "text": "Forty winters ago, rare mountain gorillas had dropped below three hundred animals across these high ridges, hemmed in by shrinking woods and wire traps along lower paths!",
+        "t0": 18.75,
+        "t1": 29.1
       },
       {
         "idx": 4,
         "folio": 38,
         "kind": "sentence",
-        "text": "Cool rain beat soft against tall glass panes while clerks laid thick green well books out in neat rows.",
-        "t0": 30.5,
-        "t1": 36.8
+        "text": "Many outside writers feared the great apes might vanish before the century ended.",
+        "t0": 29.1,
+        "t1": 33.987
       },
       {
         "idx": 5,
         "folio": 38,
         "kind": "sentence",
-        "text": "Every farm family down on the dry plain knew that cold hill mist fed their summer corn.",
-        "t0": 36.8,
-        "t1": 42.025
+        "text": "Today Jean-Paul knelt quietly by bent wild celery stems, reading fresh knuckle prints in soft black soil to check the health of Silverback Kaboko's family group.",
+        "t0": 33.987,
+        "t1": 43.637
       },
       {
         "idx": 6,
         "folio": 38,
         "kind": "sentence",
-        "text": "CHIEF MAGISTRATE: Counsel Vance, your firm asks leave to drill three deep commercial wells inside the upper bamboo buffer zone.",
-        "t0": 42.025,
-        "t1": 49.7
+        "text": "Stopping seven meters downwind behind wet ferns so nobody startled the troop, Jean-Paul gave a low, soft rumbling throat hum.",
+        "t0": 43.638,
+        "t1": 51.625
       },
       {
         "idx": 7,
         "folio": 38,
         "kind": "sentence",
-        "text": "Because state reserve law shields headwater springs, your side bears the first burden of proof to show zero dry-season harm.",
-        "t0": 49.7,
-        "t1": 57.062
+        "text": "Both young interns crouched still beside his boots and lowered their eyes politely.",
+        "t0": 51.625,
+        "t1": 56.65
       },
       {
         "idx": 8,
         "folio": 38,
         "kind": "sentence",
-        "text": "Tell this bench what physical field tests prove that pumping two million liters a day will leave valley streams whole.",
-        "t0": 57.062,
-        "t1": 63.825
+        "text": "That gentle greeting told habituated gorillas that trusted, peaceful friends stood nearby!",
+        "t0": 56.65,
+        "t1": 62.125
       },
       {
         "idx": 9,
         "folio": 38,
         "kind": "sentence",
-        "text": "Plain facts on signed sheets weigh far more in this room than loud talk or quick fear.",
-        "t0": 63.825,
-        "t1": 69.15
+        "text": "Out from the green leaves stepped four-hundred-pound Kaboko, leaning calmly on strong arms while two mothers peeled tender bamboo shoots.",
+        "t0": 62.125,
+        "t1": 69.938
       },
       {
         "idx": 10,
         "folio": 38,
         "kind": "sentence",
-        "text": "MR. VANCE: Madam Chair, look first at who fights our permit today: two young students who have never met a factory payroll.",
-        "t0": 69.15,
-        "t1": 76.85
+        "text": "Warm breath steamed from his wide nostrils in the morning chill.",
+        "t0": 69.938,
+        "t1": 73.912
       },
       {
         "idx": 11,
         "folio": 38,
         "kind": "sentence",
-        "text": "Calling a plain pipe a logical fallacy will not pay grocers when thirsty summer travelers buy bottled water from rival states.",
-        "t0": 76.85,
-        "t1": 84.512
+        "text": "Right behind him, a round fuzzy baby tumbled happily across Kaboko's wide silver back!",
+        "t0": 73.912,
+        "t1": 79.725
       },
       {
         "idx": 12,
         "folio": 38,
         "kind": "sentence",
-        "text": "Frankly, our county faces one stark choice: approve all three upper wells today, or watch every young worker flee a broke valley.",
-        "t0": 84.513,
-        "t1": 92.625
+        "text": "Watching that big father steady his little infant with one huge gentle palm, young vet intern Amina whispered in wonder at how false old monster tales looked beside real gorilla family care.",
+        "t0": 79.725,
+        "t1": 90.85
       },
       {
         "idx": 13,
         "folio": 38,
         "kind": "sentence",
-        "text": "He tapped three red marks on his glossy chart and looked back toward the quiet farm seats.",
-        "t0": 92.625,
-        "t1": 98.225
+        "text": "Fifty steps farther down the ridge path, however, Jean-Paul stopped short and pointed beneath tall stinging nettles.",
+        "t0": 90.85,
+        "t1": 98.262
       },
       {
         "idx": 14,
-        "folio": 39,
-        "kind": "subhead",
-        "text": "Separating Rhetoric from Record",
-        "t0": 98.225,
-        "t1": 100.787
+        "folio": 38,
+        "kind": "sentence",
+        "text": "His sharp eyes had spotted a bent green sapling tied tight under strain.",
+        "t0": 98.263,
+        "t1": 102.95
       },
       {
         "idx": 15,
-        "folio": 39,
+        "folio": 38,
         "kind": "sentence",
-        "text": "BENEDICT: With respect, Counsel Vance has opened with two textbook errors of logic rather than sharing a single well log.",
-        "t0": 100.787,
-        "t1": 108.575
+        "text": "Half hidden in brown leaves glinted a stiff loop of twisted metal wire!",
+        "t0": 102.95,
+        "t1": 107.425
       },
       {
         "idx": 16,
-        "folio": 39,
+        "folio": 38,
         "kind": "sentence",
-        "text": "Brushing aside our brief because we are students is an ad hominem dodge; state geologists logged our piezometer wells for twelve years.",
-        "t0": 108.575,
-        "t1": 116.838
+        "text": "Although set to catch wild bush antelope, that sharp snare could easily crush a curious young gorilla's wrist.",
+        "t0": 107.425,
+        "t1": 114.188
       },
       {
         "idx": 17,
-        "folio": 39,
+        "folio": 38,
         "kind": "sentence",
-        "text": "Second, warning that our county must drill inside delicate gorilla bamboo or go broke sets up a hollow false dilemma.",
-        "t0": 116.838,
-        "t1": 124.213
+        "text": "Pulling on thick leather gloves, Jean-Paul snapped the wooden spring stick and coiled the wire safely inside his canvas pack.",
+        "t0": 114.188,
+        "t1": 121.713
       },
       {
         "idx": 18,
-        "folio": 39,
+        "folio": 38,
         "kind": "sentence",
-        "text": "Our brief actually backs a practical third path: sinking two capped wells six miles downstream on cleared gravel beside the rail yard.",
-        "t0": 124.213,
-        "t1": 132.488
+        "text": "Expecting harsh anger in his voice, Amina looked up surprised when the veteran ranger spoke gently about the farming towns down in the valley.",
+        "t0": 121.713,
+        "t1": 129.838
       },
       {
         "idx": 19,
         "folio": 39,
         "kind": "sentence",
-        "text": "Gravel beds down there hold ample clean water without draining the steep misty ridge where mountain springs begin.",
-        "t0": 132.488,
-        "t1": 138.975
+        "text": "\"Twenty winters back, before anyone built fair work down along the foothills,\" Jean-Paul told both interns quietly, \"my own older cousin slipped into these woods to set traps so his kids could afford salt and school notebooks.\"",
+        "t0": 129.838,
+        "t1": 143.012
       },
       {
         "idx": 20,
         "folio": 39,
         "kind": "sentence",
-        "text": "Clean steel pipes set down by the rail tracks can pump cold drink water all year without risk.",
-        "t0": 138.975,
-        "t1": 144.938
+        "text": "Nobody in his small clay house had wished the forest apes harm!",
+        "t0": 143.012,
+        "t1": 147.112
       },
       {
         "idx": 21,
         "folio": 39,
-        "kind": "subhead",
-        "text": "Testing the Straw Man and Slippery Slope",
-        "t0": 144.938,
-        "t1": 147.912
+        "kind": "sentence",
+        "text": "That honest memory opened Amina's eyes on the spot.",
+        "t0": 147.113,
+        "t1": 150.688
       },
       {
         "idx": 22,
         "folio": 39,
         "kind": "sentence",
-        "text": "MR. VANCE: Hear where that tame-sounding deal leads next, Judges, once outside clubs start redrawing town work maps for apes!",
-        "t0": 147.912,
-        "t1": 156.137
+        "text": "Putting up park signs and walking fence lines alone could never stop wildlife poaching while hungry families next door saw zero benefit from the forest.",
+        "t0": 150.688,
+        "t1": 159.55
       },
       {
         "idx": 23,
         "folio": 39,
         "kind": "sentence",
-        "text": "Today these young speakers ask our plant to shift two pumps six miles downhill to please bamboo-eating gorillas in the mist.",
-        "t0": 156.137,
-        "t1": 163.387
+        "text": "Real healing took hold only when park leaders paired daily snare sweeps and mobile animal doctors with warm community reconciliation across neighboring villages.",
+        "t0": 159.55,
+        "t1": 169.012
       },
       {
         "idx": 24,
         "folio": 39,
         "kind": "sentence",
-        "text": "Next month they will demand closing every farm ditch, and within three years families will need permits to draw one bucket of water!",
-        "t0": 163.387,
-        "t1": 171.25
+        "text": "Riding down into the sunny valley market town that afternoon, Jean-Paul walked the interns through a busy cooperative yard!",
+        "t0": 169.012,
+        "t1": 176.0
       },
       {
         "idx": 25,
         "folio": 39,
         "kind": "sentence",
-        "text": "Give their group six miles of ridge today, and soon they will lock working people out of this whole green valley.",
-        "t0": 171.25,
-        "t1": 177.412
+        "text": "Bright honey jars stood stacked on clean pine tables by the road.",
+        "t0": 176.0,
+        "t1": 180.262
       },
       {
         "idx": 26,
         "folio": 39,
         "kind": "sentence",
-        "text": "Two farm elders raised their brows at that wild leap yet kept quiet hands folded on oak knees.",
-        "t0": 177.412,
-        "t1": 183.262
+        "text": "Former bush hunters now earned steady pay as trained mountain eco-guides, forest-edge honey beekeepers, and small water-wheel electricians lighting rural clinics and classrooms.",
+        "t0": 180.262,
+        "t1": 190.737
       },
       {
         "idx": 27,
         "folio": 39,
-        "kind": "subhead",
-        "text": "Precedent and Physical Proof",
-        "t0": 183.262,
-        "t1": 185.725
+        "kind": "sentence",
+        "text": "Mothers sewed warm school uniforms on foot-pedal machines next door!",
+        "t0": 190.738,
+        "t1": 195.213
       },
       {
         "idx": 28,
         "folio": 39,
         "kind": "sentence",
-        "text": "GENEVIEVE: Nobody in our filing asked to shut farm ditches; Counsel built a straw man and paired it with a wild slippery slope.",
-        "t0": 185.725,
-        "t1": 193.55
+        "text": "Even better, a clear revenue-sharing compact sent a fair slice of every visitor park permit straight into village clean-water tanks and youth scholarships, making living gorillas every neighbor's proud treasure.",
+        "t0": 195.213,
+        "t1": 207.275
       },
       {
         "idx": 29,
         "folio": 39,
         "kind": "sentence",
-        "text": "Under this court's 2018 Creek precedent, high cloud woods win strict care because bamboo roots trap mist feeding seventy percent of August ditches.",
-        "t0": 193.55,
-        "t1": 202.787
+        "text": "By uniting brave daily ranger care with honest valley livelihood partnerships, East African towns and trackers lifted mountain gorilla numbers past one thousand!",
+        "t0": 207.275,
+        "t1": 216.938
       },
       {
         "idx": 30,
         "folio": 39,
         "kind": "sentence",
-        "text": "Dropping ridge groundwater two meters would parch spring bamboo shoots for gorillas in May and shrink farm canal flow in late summer.",
-        "t0": 202.787,
-        "t1": 210.425
+        "text": "Today they stand as the only wild great ape population growing larger anywhere on Earth.",
+        "t0": 216.938,
+        "t1": 222.412
       },
       {
         "idx": 31,
         "folio": 39,
         "kind": "sentence",
-        "text": "Guarding the upper sponge guards farm harvests too.",
-        "t0": 210.425,
-        "t1": 213.938
+        "text": "Healthy twins were even spotted high on the bamboo ridge last spring!",
+        "t0": 222.412,
+        "t1": 226.85
       },
       {
         "idx": 32,
         "folio": 39,
         "kind": "sentence",
-        "text": "CHIEF MAGISTRATE: Slogans never meet a statutory burden of proof; upper permit denied, and Friday we review specs for the downstream gravel site.",
-        "t0": 213.938,
-        "t1": 223.25
+        "text": "Writing down Kaboko's healthy new baby inside her camp logbook by lamp light that night, Amina saw the deeper truth clearly.",
+        "t0": 226.85,
+        "t1": 234.438
       },
       {
         "idx": 33,
         "folio": 39,
         "kind": "sentence",
-        "text": "Clear well logs and calm law gave both wild hill apes and dry plain farms a fair path.",
-        "t0": 223.25,
-        "t1": 228.875
+        "text": "Lasting nature care never pits wild woods against struggling neighbors, because wise partnerships help forests and families thrive side by side.",
+        "t0": 234.438,
+        "t1": 243.338
       }
     ]
   },
@@ -4916,18 +5164,18 @@
     ],
     "folio": 50,
     "strand": "stop_think",
-    "title": "Forest Corridors and Fallacies in Highway Testimony",
+    "title": "Two Merchants and the Carved Oil Lamp",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 84.888,
-    "sig": "f07288d67e7c3335",
+    "duration": 84.12,
+    "sig": "5909628b06ca2be9",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 50,
         "kind": "sentence",
-        "text": "Shaded woodland corridors linking dry-forest tiger reserves across South Asia stop deadly road crashes and severe habitat fragmentation.",
+        "text": "Inside a stone caravanserai along the Silk Road oasis of Kashgar, young spice seller Tariq woke before sunrise to pack his mule bags.",
         "t0": 0.1,
         "t1": 8.113
       },
@@ -4935,89 +5183,97 @@
         "idx": 1,
         "folio": 50,
         "kind": "sentence",
-        "text": "When road crews planned to widen a busy two-lane freight route cutting right between two state parks, wildlife rangers raised clear maps.",
+        "text": "Reaching under his wool saddle blanket, he gasped to find his father's carved bronze oil lamp gone!",
         "t0": 8.113,
-        "t1": 15.637
+        "t1": 13.863
       },
       {
         "idx": 2,
         "folio": 50,
         "kind": "sentence",
-        "text": "Engineers proposed lifting three half-mile stretches of highway onto tall concrete piers to open wide green wildlife underpasses beneath the deck.",
-        "t0": 15.637,
-        "t1": 23.9
+        "text": "Seconds later he spotted that very lamp shining beside rich merchant Batur's tea pot across the yard.",
+        "t0": 13.863,
+        "t1": 19.775
       },
       {
         "idx": 3,
         "folio": 50,
         "kind": "sentence",
-        "text": "Early town hearings still sparked loud either-or speeches from speakers who had never read the bridge plans.",
-        "t0": 23.9,
-        "t1": 29.812
+        "text": "Standing before the respected oasis elder, smooth-talking Batur pointed to his twenty silk camels.",
+        "t0": 19.775,
+        "t1": 25.887
       },
       {
         "idx": 4,
         "folio": 50,
         "kind": "sentence",
-        "text": "One trucking agent warned that building three tiger bridges this spring would soon lead lawmakers to ban all freight trucks between states.",
-        "t0": 29.812,
-        "t1": 37.087
+        "text": "With a proud sneer, he called poor Tariq's claim a baseless assertion without one eyewitness.",
+        "t0": 25.887,
+        "t1": 31.375
       },
       {
         "idx": 5,
         "folio": 50,
         "kind": "sentence",
-        "text": "That leap mixed a textbook slippery slope with a false dilemma pitting timely food trucks against wild forest cats.",
-        "t0": 37.087,
-        "t1": 43.538
+        "text": "Unmoved by Batur's fine fur coat or loud speeches, the wise elder chose to let the object testify by checking hidden wicks and residue inside the metal bowl.",
+        "t0": 31.375,
+        "t1": 40.013
       },
       {
         "idx": 6,
         "folio": 50,
         "kind": "sentence",
-        "text": "Park biologists replied calmly with five years of trail-camera counts and steel bridge budgets from two neighboring mountain states.",
-        "t0": 43.538,
-        "t1": 50.825
+        "text": "Loud boasts cost nothing in a busy market yard.",
+        "t0": 40.013,
+        "t1": 43.638
       },
       {
         "idx": 7,
         "folio": 50,
         "kind": "sentence",
-        "text": "Their charts proved that raised spans kept heavy trucks rolling at full highway speed above while preventing genetic isolation between small tiger groups below.",
-        "t0": 50.825,
-        "t1": 59.388
+        "text": "Quiet wear marks inside old tools tell the plain truth!",
+        "t0": 43.638,
+        "t1": 47.337
       },
       {
         "idx": 8,
         "folio": 50,
         "kind": "sentence",
-        "text": "Convinced by three straight years of crash-drop data from sister highways, the state board approved all three raised underpass spans unanimously.",
-        "t0": 59.388,
-        "t1": 67.45
+        "text": "Calling each man forward out of earshot of the other, she asked how he tended the lamp on cold desert marches.",
+        "t0": 47.337,
+        "t1": 53.575
       },
       {
         "idx": 9,
         "folio": 50,
         "kind": "sentence",
-        "text": "Tested bridge engineering solved a conflict that loud fallacies had tried to paint as a hopeless war.",
-        "t0": 67.45,
-        "t1": 73.45
+        "text": "Batur smiled wide and boasted that he burned only sweet almond oil and fitted crisp white linen wicks every Monday.",
+        "t0": 53.575,
+        "t1": 60.05
       },
       {
         "idx": 10,
         "folio": 50,
         "kind": "sentence",
-        "text": "Wide dark shade under tall bridge piers lets shy striped cats walk safe on damp grass far below wheels.",
-        "t0": 73.45,
-        "t1": 79.35
+        "text": "Not once, he bragged, had his fine lamp ever leaked a drop!",
+        "t0": 60.05,
+        "t1": 64.125
       },
       {
         "idx": 11,
         "folio": 50,
         "kind": "sentence",
-        "text": "Good road plans keep heavy food trucks fast on top while old wild trails stay whole beneath.",
-        "t0": 79.35,
-        "t1": 84.837
+        "text": "Speaking softly next, Tariq explained that three winters back he had plugged a tiny pin leak inside the bottom rim with yellow beeswax and burned plain sesame oil around blue camel-wool yarn.",
+        "t0": 64.125,
+        "t1": 74.25
+      },
+      {
+        "idx": 12,
+        "folio": 50,
+        "kind": "sentence",
+        "text": "Tipping two warm drops onto a dish, the elder held up clear blue wool fibers and a beeswax dot inside the base, handing the heirloom back to Tariq through decisive physical proof.",
+        "t0": 74.25,
+        "t1": 84.062
       }
     ]
   },
@@ -5308,109 +5564,125 @@
       58
     ],
     "folio": 58,
-    "strand": "informational",
-    "title": "Tidal Resonances, Strait Currents, and Acoustic Buoys",
-    "voice": "en-US-AndrewNeural",
+    "strand": "literature",
+    "title": "Phaethon and the Chariot of the Sun",
+    "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 85.656,
-    "sig": "1dbdfa53a6bb4718",
+    "duration": 89.928,
+    "sig": "5f1b66aa312cd2b5",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 58,
         "kind": "sentence",
-        "text": "Ocean scientists studying narrow channels like Sicily's Messina Strait or Norway's Saltstraumen explain famed whirlpools through seabed bathymetry and tidal resonance.",
+        "text": "Stung by boasting classmates who doubted his high birth, proud youth Phaethon climbed east before dawn to the golden hall of his father Helios, driver of the Sun.",
         "t0": 0.1,
-        "t1": 9.475
+        "t1": 9.325
       },
       {
         "idx": 1,
         "folio": 58,
         "kind": "sentence",
-        "text": "Where a steep rock sill pinches two sea basins whose high-tide clocks run six hours apart, water surges across at five meters per second.",
-        "t0": 9.475,
-        "t1": 17.875
+        "text": "Glad to welcome his boy across the shining floor, Helios swore a rash oath by the dark River Styx to grant whatever gift Phaethon named!",
+        "t0": 9.325,
+        "t1": 16.962
       },
       {
         "idx": 2,
         "folio": 58,
         "kind": "sentence",
-        "text": "Along the sharp shear boundary between heavy cold bottom brine and lighter top flow, strong friction twists water into spinning funnels.",
-        "t0": 17.875,
-        "t1": 25.462
+        "text": "Seconds later the Sun god turned pale with dread when the boy demanded to drive the blazing sun chariot across heaven for one full day.",
+        "t0": 16.962,
+        "t1": 24.812
       },
       {
         "idx": 3,
         "folio": 58,
         "kind": "sentence",
-        "text": "Small wood boats caught near those outer rings feel sideways pull long before they see a dip at the center.",
-        "t0": 25.462,
-        "t1": 30.85
+        "text": "Stepping close with urgent love, Helios begged his son to take back that deadly wish and pick any safer prize on Earth.",
+        "t0": 24.812,
+        "t1": 32.075
       },
       {
         "idx": 4,
         "folio": 58,
         "kind": "sentence",
-        "text": "To watch fierce strait currents day and night, ship crews lower bright yellow telemetry buoys onto heavy concrete anchored moorings.",
-        "t0": 30.85,
-        "t1": 38.062
+        "text": "Tears stood bright in the Sun god's eyes as dawn drew near.",
+        "t0": 32.075,
+        "t1": 35.862
       },
       {
         "idx": 5,
         "folio": 58,
         "kind": "sentence",
-        "text": "Beneath each steel float, submerged acoustic transponders bounce crisp sound pings off drifting sea specks at forty separate water depths.",
-        "t0": 38.062,
-        "t1": 45.75
+        "text": "That heavy gold pole burned too hot for young mortal palms!",
+        "t0": 35.862,
+        "t1": 39.887
       },
       {
         "idx": 6,
         "folio": 58,
         "kind": "sentence",
-        "text": "Solar radios top-side beam live speed and direction charts straight to port screens every sixty seconds through storm fog or dark.",
-        "t0": 45.75,
-        "t1": 53.625
+        "text": "Steep sky climbs dizzy even old riders above the morning clouds.",
+        "t0": 39.888,
+        "t1": 44.362
       },
       {
         "idx": 7,
         "folio": 58,
         "kind": "sentence",
-        "text": "Pilots steering wide cargo ships check those live depth plots hours before entering narrow island passes.",
-        "t0": 53.625,
-        "t1": 59.788
+        "text": "Not even mighty Zeus on Olympus, Helios warned, possessed the practiced wrists required to hold four fire-breathing steeds steady along the steep middle road of heaven!",
+        "t0": 44.362,
+        "t1": 54.0
       },
       {
         "idx": 8,
         "folio": 58,
         "kind": "sentence",
-        "text": "Modern buoy curves confirm the core truth preserved inside three-thousand-year-old Mediterranean sailing chants across every lunar month.",
-        "t0": 59.788,
-        "t1": 67.513
+        "text": "Still the proud boy shook his head and reached out for the reins.",
+        "t0": 54.0,
+        "t1": 57.987
       },
       {
         "idx": 9,
         "folio": 58,
         "kind": "sentence",
-        "text": "Vortex force peaks twice each day at mid-tide and calms briefly at slack water when basin levels balance across the sill.",
-        "t0": 67.513,
-        "t1": 74.688
+        "text": "Shutting his ears to every plea for wise temperance, eager Phaethon leaped onto the gold axle as dawn gates swung wide.",
+        "t0": 57.987,
+        "t1": 65.2
       },
       {
         "idx": 10,
         "folio": 58,
         "kind": "sentence",
-        "text": "Bright float lamps blink clear through thick gray mist so night tugs stay wide of fast rock sills.",
-        "t0": 74.688,
-        "t1": 80.088
+        "text": "Right away the winged horses felt light, untrained hands on the leather reins and bolted wild off their old sky track!",
+        "t0": 65.2,
+        "t1": 72.125
       },
       {
         "idx": 11,
         "folio": 58,
         "kind": "sentence",
-        "text": "Sound beams deep under green waves now read the same sharp tide turns old crews watched from cliffs.",
-        "t0": 80.088,
-        "t1": 85.638
+        "text": "Flaming wheels careened high toward cold stars and then plunged low above dry fields.",
+        "t0": 72.125,
+        "t1": 77.7
+      },
+      {
+        "idx": 12,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "Mountain snow hissed to steam and wide rivers smoked inside dry banks!",
+        "t0": 77.7,
+        "t1": 82.15
+      },
+      {
+        "idx": 13,
+        "folio": 58,
+        "kind": "sentence",
+        "text": "At last Zeus struck the runaway axle down to save Earth, contrasting proud haste against disciplined leaders like Odysseus.",
+        "t0": 82.15,
+        "t1": 89.875
       }
     ]
   },
@@ -5421,108 +5693,116 @@
     ],
     "folio": 66,
     "strand": "stop_think",
-    "title": "Coastal Updrafts Above the Sea Parapet",
+    "title": "Daedalus and Icarus Above the Aegean Sea",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 78.744,
-    "sig": "96b13c246a955bae",
+    "duration": 81.12,
+    "sig": "d0145dcd3cf7f8aa",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 66,
         "kind": "sentence",
-        "text": "High on a white stone parapet above the blue sea off Crete, carved marble wings recall the old tale of Daedalus and young Icarus.",
+        "text": "Locked high atop Crete's stone sea parapet after building King Minos's maze, master builder Daedalus showed bold human ingenuity.",
         "t0": 0.1,
-        "t1": 7.35
+        "t1": 7.65
       },
       {
         "idx": 1,
         "folio": 66,
         "kind": "sentence",
-        "text": "Bronze Age poets warned flyers never to climb too near fierce noon sun or skim too low through damp ocean spray.",
-        "t0": 7.35,
-        "t1": 13.675
+        "text": "Gathering fallen gull quills week by week, he stitched neat rows with strong flax thread and sealed their bases onto light wood ribs with soft beeswax!",
+        "t0": 7.65,
+        "t1": 15.85
       },
       {
         "idx": 2,
         "folio": 66,
         "kind": "sentence",
-        "text": "Modern glider pilots soaring above those exact island bluffs find two real sky zones hidden inside that ancient Greek warning.",
-        "t0": 13.675,
-        "t1": 20.762
+        "text": "Before stepping off the windy ledge, he taught young Icarus the classic Greek rule of the golden mean.",
+        "t0": 15.85,
+        "t1": 21.637
       },
       {
         "idx": 3,
         "folio": 66,
         "kind": "sentence",
-        "text": "What sounded like pure magic to harbor listeners actually traced how sun and sea wind move across steep coastal rock.",
-        "t0": 20.762,
-        "t1": 27.475
+        "text": "A wise flyer holds a calm middle line, neither dipping low where wet sea spray weighs wings down nor climbing high where hot sun melts wax.",
+        "t0": 21.637,
+        "t1": 29.112
       },
       {
         "idx": 4,
         "folio": 66,
         "kind": "sentence",
-        "text": "When steady sea wind strikes a tall cliff face, air bends skyward in smooth updrafts that build strong reliable ridge lift.",
-        "t0": 27.475,
-        "t1": 34.375
+        "text": "Across the first five miles of bright blue waves, father and son glided forward in smooth, steady balance.",
+        "t0": 29.113,
+        "t1": 35.575
       },
       {
         "idx": 5,
         "folio": 66,
         "kind": "sentence",
-        "text": "At the same time, sun-baked stone ledges send up warm rising thermals that carry hawks and engineless gliders high without fuel.",
-        "t0": 34.375,
-        "t1": 41.55
+        "text": "Cool salt wind sang gently past their wide white wing tips!",
+        "t0": 35.575,
+        "t1": 39.562
       },
       {
         "idx": 6,
         "folio": 66,
         "kind": "sentence",
-        "text": "Gentle curved wing camber keeps air gliding smoothly across upper feathers as long as a pilot holds a clean forward nose tilt.",
-        "t0": 41.55,
-        "t1": 48.737
+        "text": "Fishermen standing in wood skiffs dropped their wet oars to point skyward.",
+        "t0": 39.562,
+        "t1": 44.1
       },
       {
         "idx": 7,
         "folio": 66,
         "kind": "sentence",
-        "text": "Pulling nose-up into sharp wind shear past a wing's critical stall angle breaks smooth lift and drops a craft fast.",
-        "t0": 48.737,
-        "t1": 55.262
+        "text": "Shepherds down on green hillsides looked up in awe at two mortals riding coastal air!",
+        "t0": 44.1,
+        "t1": 49.225
       },
       {
         "idx": 8,
         "folio": 66,
         "kind": "sentence",
-        "text": "Down near foaming surf, rough eddies curl inside the cliff's low wind shadow: a dead-air trap where low flyers sink fast.",
-        "t0": 55.263,
-        "t1": 62.1
+        "text": "So long as Icarus stayed right behind his father's shoulder, every wing stroke held firm and safe.",
+        "t0": 49.225,
+        "t1": 55.0
       },
       {
         "idx": 9,
         "folio": 66,
         "kind": "sentence",
-        "text": "Broad white gull wings ride smooth blue air high past warm cliff face ledges all through bright noon hours.",
-        "t0": 62.1,
-        "t1": 68.075
+        "text": "Minutes later, however, young Icarus grew intoxicated by easy height and tossed safe moderation aside.",
+        "t0": 55.0,
+        "t1": 61.45
       },
       {
         "idx": 10,
         "folio": 66,
         "kind": "sentence",
-        "text": "Watching where sea hawks bank and climb still shows young pilots how clean wind lifts curved wings safe and high.",
-        "t0": 68.075,
-        "t1": 74.15
+        "text": "Pride whispered that no bird on Earth could match his climb!",
+        "t0": 61.45,
+        "t1": 65.138
       },
       {
         "idx": 11,
         "folio": 66,
         "kind": "sentence",
-        "text": "Old stone art on that bright sea wall joins Greek verse to real sky wind.",
-        "t0": 74.15,
-        "t1": 78.688
+        "text": "Beating higher toward the noon blaze, he felt warm wax soften too late as loose quills scattered on the wind.",
+        "t0": 65.138,
+        "t1": 71.35
+      },
+      {
+        "idx": 12,
+        "folio": 66,
+        "kind": "sentence",
+        "text": "Read beside Phaethon's wild ride, Icarus reminds our modern world of fast jets and global tools why technology without restraint invites ruin unless paired with humble wisdom.",
+        "t0": 71.35,
+        "t1": 81.062
       }
     ]
   },
@@ -5822,108 +6102,124 @@
     ],
     "folio": 74,
     "strand": "informational",
-    "title": "Aqueduct Cisterns and Stone Drainage Along Roman Streets",
+    "title": "Alpine Villages and Shared Glacial Meltwater Channels",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 83.736,
-    "sig": "96cdae1eaf66aa3c",
+    "duration": 88.2,
+    "sig": "362e880f97b66848",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 74,
         "kind": "sentence",
-        "text": "Long before glass lenses showed tiny water microbes, Roman town builders curbed stomach sickness by keeping clean springs apart from street wash.",
+        "text": "High in Switzerland's Valais Alps, snow-capped peaks four thousand meters tall block wet ocean clouds from rolling east.",
         "t0": 0.1,
-        "t1": 8.363
+        "t1": 6.713
       },
       {
         "idx": 1,
         "folio": 74,
         "kind": "sentence",
-        "text": "At Pompeii's high north gate, a roofed brick water house caught cold hill spring flow brought miles through covered stone aqueducts.",
-        "t0": 8.363,
-        "t1": 15.4
+        "text": "As a result, sunny valley orchards and hay fields down below sit surprisingly dry inside a mountain rain-shadow!",
+        "t0": 6.713,
+        "t1": 13.512
       },
       {
         "idx": 2,
         "folio": 74,
         "kind": "sentence",
-        "text": "Inside cool dark storage cisterns, fast mountain water slowed across three gravel settling chambers so fine sand sank clean away.",
-        "t0": 15.4,
-        "t1": 23.05
+        "text": "Centuries ago, instead of fighting neighbors over tiny brook trickles, mountain towns treated summer ice melt as a shared civic commons.",
+        "t0": 13.512,
+        "t1": 21.175
       },
       {
         "idx": 3,
         "folio": 74,
         "kind": "sentence",
-        "text": "Sealed stone and clay conduits then carried clear drinking water down under sidewalks to forty public corner basins across town.",
-        "t0": 23.05,
-        "t1": 30.438
+        "text": "Working together on steep cliffs, villagers carved long wood and stone conduits known across Europe as the bisses of Valais.",
+        "t0": 21.175,
+        "t1": 28.262
       },
       {
         "idx": 4,
         "folio": 74,
         "kind": "sentence",
-        "text": "Out on paved basalt roadways, steady fountain overflow rinsed market scraps down sloped curbs toward covered river outfalls far below wells.",
-        "t0": 30.438,
-        "t1": 38.525
+        "text": "Resting on stout larch beams pinned into sheer rock walls, these gentle channels carried milky glacier snowmelt miles downstream to water green meadows, fruit slopes, and town stone troughs.",
+        "t0": 28.262,
+        "t1": 38.375
       },
       {
         "idx": 5,
         "folio": 74,
         "kind": "sentence",
-        "text": "Tall oval stepping blocks set at exact cart-wheel gaps let walkers cross wet washed lanes without soaking leather shoes in mud.",
-        "t0": 38.525,
-        "t1": 45.5
+        "text": "Narrow foot planks ran right beside the cold rushing stream!",
+        "t0": 38.375,
+        "t1": 42.275
       },
       {
         "idx": 6,
         "folio": 74,
         "kind": "sentence",
-        "text": "Fresh drinking water above and dirty storm wash below never mixed at a single pipe joint.",
-        "t0": 45.5,
-        "t1": 50.862
+        "text": "Brave guards walked those high cliff boards each week with wood mallets and pine pitch.",
+        "t0": 42.275,
+        "t1": 47.062
       },
       {
         "idx": 7,
         "folio": 74,
         "kind": "sentence",
-        "text": "Smooth cart tracks cut deep grooves between those tall gray stones without cracking the tight pipe roof underneath.",
-        "t0": 50.862,
-        "t1": 57.05
+        "text": "Whenever winter frost cracked a joint, crews mended the seam before dry July heat arrived.",
+        "t0": 47.062,
+        "t1": 52.5
       },
       {
         "idx": 8,
         "folio": 74,
         "kind": "sentence",
-        "text": "Clear hill water ran sweet and cold inside stone troughs all summer while street mud washed far out of sight.",
-        "t0": 57.05,
-        "t1": 63.175
+        "text": "Clear snow water reached every dry field down the sunny slope!",
+        "t0": 52.5,
+        "t1": 56.487
       },
       {
         "idx": 9,
         "folio": 74,
         "kind": "sentence",
-        "text": "Health historians contrast such upstream pipe design with late port closures ordered after fever has already entered crowded town wards.",
-        "t0": 63.175,
-        "t1": 70.7
+        "text": "To keep water sharing completely equitable without bitter arguments, chosen valley wardens opened wood gates on rotating hourly turns.",
+        "t0": 56.487,
+        "t1": 64.425
       },
       {
         "idx": 10,
         "folio": 74,
         "kind": "sentence",
-        "text": "Whereas hasty gates chase illness late, sealed spring conduits and separated street drains stop germs before the first morning cup.",
-        "t0": 70.7,
-        "t1": 78.037
+        "text": "Every family's time slot stood marked on carved wood tally sticks so small gardens drank fairly beside big farms!",
+        "t0": 64.425,
+        "t1": 70.938
       },
       {
         "idx": 11,
         "folio": 74,
         "kind": "sentence",
-        "text": "Strong stone roofs over clean spring pipes kept old town wells safe through long dry July weeks.",
-        "t0": 78.037,
-        "t1": 83.688
+        "text": "Up near the icy intake, builders set a small wheel lifting a wooden water-hammer.",
+        "t0": 70.938,
+        "t1": 76.213
+      },
+      {
+        "idx": 12,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Its steady clack echoed down through the pines to prove no rockslide had blocked the flow!",
+        "t0": 76.213,
+        "t1": 81.213
+      },
+      {
+        "idx": 13,
+        "folio": 74,
+        "kind": "sentence",
+        "text": "Like London's clean-water reforms, Valais's channels show whole towns prosper when neighbors govern water fairly together.",
+        "t0": 81.213,
+        "t1": 88.15
       }
     ]
   },
@@ -5934,108 +6230,116 @@
     ],
     "folio": 82,
     "strand": "stop_think",
-    "title": "Boiled Herbal Infusions and Hospital Wards in Samarkand",
+    "title": "The Traveler Under the Ancient Forest Oaks",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 85.128,
-    "sig": "c9442f50d6312d2d",
+    "duration": 79.128,
+    "sig": "d54336dd6dc2ea22",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 82,
         "kind": "sentence",
-        "text": "Centuries before modern labs grew single microbes in glass dishes, teaching hospitals in Samarkand and Damascus built care around strict ward cleanliness.",
+        "text": "Resting beside a cold mossy spring under three-hundred-year-old woodland oaks, a hurried young lumber dealer watched an old forester kneel along the quiet trail.",
         "t0": 0.1,
-        "t1": 8.787
+        "t1": 8.762
       },
       {
         "idx": 1,
         "folio": 82,
         "kind": "sentence",
-        "text": "Instead of packing every sick guest into one dim room, head doctors split tiled yards into bright separate pavilions by illness.",
-        "t0": 8.787,
-        "t1": 16.113
+        "text": "Using a smooth wood stick, the white-haired steward pressed sprouted acorns one by one into dark leaf soil!",
+        "t0": 8.762,
+        "t1": 15.025
       },
       {
         "idx": 2,
         "folio": 82,
         "kind": "sentence",
-        "text": "Eye rooms, bone clinics, and hot fever wards each kept their own clean cotton sheets, wash bowls, and trained night nurses.",
-        "t0": 16.113,
-        "t1": 23.175
+        "text": "Laughing with short-sighted amusement, the young traveler asked why an old man bent his knees planting slow oaks that need eighty summers to grow tall.",
+        "t0": 15.025,
+        "t1": 22.663
       },
       {
         "idx": 3,
         "folio": 82,
         "kind": "sentence",
-        "text": "Fresh fountain air moved through high stone arches while soiled cloths went straight to boiling courtyard vats each dawn.",
-        "t0": 23.175,
-        "t1": 29.512
+        "text": "Brushing damp earth from his palms, the forester pointed overhead where gold noon rays filtered through wide green boughs planted back in the 1720s by villagers neither man had ever known!",
+        "t0": 22.663,
+        "t1": 32.75
       },
       {
         "idx": 4,
         "folio": 82,
         "kind": "sentence",
-        "text": "Inside the tiled herb hall, young clerks steeped mint, willow bark, and citrus peel inside clean copper boiled vessels over hot coals.",
-        "t0": 29.512,
-        "t1": 37.413
+        "text": "Cool breeze rustled ten thousand broad leaves high above their heads.",
+        "t0": 32.75,
+        "t1": 37.0
       },
       {
         "idx": 5,
         "folio": 82,
         "kind": "sentence",
-        "text": "Nurses poured warm herbal infusions and strong root decoctions only after clear mountain water had rolled at a full brisk boil.",
-        "t0": 37.413,
-        "t1": 44.612
+        "text": "Sweet spring water stayed cold all July thanks to those deep old roots!",
+        "t0": 37.0,
+        "t1": 41.525
       },
       {
         "idx": 6,
         "folio": 82,
         "kind": "sentence",
-        "text": "Across the hall, wound doctors rinsed linen wraps in distilled rose-and-vinegar washes whose mild antiseptic bite kept cuts clean and calm.",
-        "t0": 44.612,
-        "t1": 52.438
+        "text": "Songbirds nested safe among the high mossy forks year after year.",
+        "t0": 41.525,
+        "t1": 46.0
       },
       {
         "idx": 7,
         "folio": 82,
         "kind": "sentence",
-        "text": "Simple heat and clean cloth stopped ward germs long before anyone knew their Latin names.",
-        "t0": 52.438,
-        "t1": 57.775
+        "text": "Every cool sip at the spring and every shady rest on the trail came thanks to those forgotten hands.",
+        "t0": 46.0,
+        "t1": 51.65
       },
       {
         "idx": 8,
         "folio": 82,
         "kind": "sentence",
-        "text": "Though medieval doctors lacked glass microscopes, clerks logged daily pulse, food, and fever counts inside bound hospital books with care; consequently, tested habits endured.",
-        "t0": 57.775,
-        "t1": 67.963
+        "text": "Modern woodland science confirms what that patient elder knew by heart.",
+        "t0": 51.65,
+        "t1": 56.112
       },
       {
         "idx": 9,
         "folio": 82,
         "kind": "sentence",
-        "text": "Clean stone floors, bright air courts, and hot herb cups gave tired guests calm rest far from dust roads.",
-        "t0": 67.963,
-        "t1": 74.188
+        "text": "Deep below the soft green moss, a cooperative forest web links old mother trees to shaded seedlings!",
+        "t0": 56.112,
+        "t1": 62.25
       },
       {
         "idx": 10,
         "folio": 82,
         "kind": "sentence",
-        "text": "Young ward clerks copied each good cure by hand so hill towns miles west could boil clean cups too.",
-        "t0": 74.188,
-        "t1": 80.05
+        "text": "Fine mycorrhizal fungal threads share water and carbon food underground until young crowns reach sun.",
+        "t0": 62.25,
+        "t1": 68.175
       },
       {
         "idx": 11,
         "folio": 82,
         "kind": "sentence",
-        "text": "Careful notes in bound ink books turned kind bedside care into firm health science.",
-        "t0": 80.05,
-        "t1": 85.062
+        "text": "Smiling kindly, the elder quoted the old proverb to plant trees whose shade you may never sit under.",
+        "t0": 68.175,
+        "t1": 74.1
+      },
+      {
+        "idx": 12,
+        "folio": 82,
+        "kind": "sentence",
+        "text": "Wise towns thrive when each age acts as a generous benefactor for tomorrow!",
+        "t0": 74.1,
+        "t1": 79.075
       }
     ]
   },
@@ -6327,108 +6631,172 @@
     ],
     "folio": 90,
     "strand": "informational",
-    "title": "From Rotary Signal Drums to Cryogenic Radio Correlators",
+    "title": "Letters Across Centuries: From Alexandria's Star Roof to Today",
     "voice": "en-US-AndrewNeural",
     "rate": "+0%",
-    "duration": 82.608,
-    "sig": "4958d57f7096b34f",
+    "duration": 84.432,
+    "sig": "db4a3c035de54ce6",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 90,
-        "kind": "sentence",
-        "text": "Every leap in sky science has grown from trimming clock error and wire static so faint star signals stand clear and sharp.",
+        "kind": "letter_date",
+        "text": "Autumn Equinox, 130 BCE · Alexandria",
         "t0": 0.1,
-        "t1": 7.237
+        "t1": 2.25
       },
       {
         "idx": 1,
         "folio": 90,
-        "kind": "sentence",
-        "text": "Late nineteenth-century domes replaced spoken clock counts with spinning drum timers where fine steel contact brushes swept a metal wheel.",
-        "t0": 7.237,
-        "t1": 14.537
+        "kind": "letter_greeting",
+        "text": "To Scholar Hipparchus at Rhodes,",
+        "t0": 2.25,
+        "t1": 4.252
       },
       {
         "idx": 2,
         "folio": 90,
         "kind": "sentence",
-        "text": "Each time an observer tapped a key at star transit, electric sparks marked paper tape beside clock ticks within one-hundredth of a second.",
-        "t0": 14.537,
-        "t1": 22.175
+        "text": "Last midnight from our stone harbor roof, I sighted bright white Spica through our carved copper ring astrolabe while sea waves murmured below.",
+        "t0": 4.252,
+        "t1": 13.025
       },
       {
         "idx": 3,
         "folio": 90,
         "kind": "sentence",
-        "text": "Removing slow ear-and-hand lag let meridian teams chart ten times more stars each clear winter month.",
-        "t0": 22.175,
-        "t1": 28.062
+        "text": "Clear dry wind off the dark water kept the night sky sharp!",
+        "t0": 13.025,
+        "t1": 16.325
       },
       {
         "idx": 4,
         "folio": 90,
         "kind": "sentence",
-        "text": "Modern radio arrays on high dry plains face a far steeper hurdle because space radio waves carry less power than one falling snow grain.",
-        "t0": 28.062,
-        "t1": 35.938
+        "text": "Two young scribes held a shielded oil lamp low by my slate.",
+        "t0": 16.325,
+        "t1": 19.762
       },
       {
         "idx": 5,
         "folio": 90,
         "kind": "sentence",
-        "text": "Unless crews chill dish receivers inside cryogenic helium cans near fifteen kelvins, random thermal noise in warm wires drowns faint sky hydrogen wavelengths.",
-        "t0": 35.938,
-        "t1": 45.55
+        "text": "Opening the dry pine scroll case beside my bench, I checked tonight's angle against Timocharis's old star catalogue written down one hundred sixty winters ago!",
+        "t0": 19.762,
+        "t1": 28.512
       },
       {
         "idx": 6,
         "folio": 90,
         "kind": "sentence",
-        "text": "Supercooled metal horns quiet down atomic wire jitters so distant gas clouds register clean voltage curves.",
-        "t0": 45.55,
-        "t1": 52.15
+        "text": "To my deep surprise, Spica's autumn mark has crept west by two full degrees since his watch.",
+        "t0": 28.512,
+        "t1": 33.987
       },
       {
         "idx": 7,
         "folio": 90,
         "kind": "sentence",
-        "text": "Timed by atomic clocks, fast digital correlators match wave crests from twenty-seven dishes within trillionths of a second across desert rails.",
-        "t0": 52.15,
-        "t1": 59.987
+        "text": "No single watcher in one short life could spot so slow a drift!",
+        "t0": 33.987,
+        "t1": 37.9
       },
       {
         "idx": 8,
         "folio": 90,
         "kind": "sentence",
-        "text": "Linked dishes resolve spinning millisecond pulsars and dark galaxy cores far sharper than any lone hilltop lens on Earth.",
-        "t0": 59.987,
-        "t1": 66.862
+        "text": "Only honest epistolary notes passed faithfully from hand to hand let brief mortal eyes spot the slow tilt wobble of Earth's pole.",
+        "t0": 37.9,
+        "t1": 45.05
       },
       {
         "idx": 9,
         "folio": 90,
-        "kind": "sentence",
-        "text": "Cold quiet chips and wide white bowls let earth crews map gas rings far past dark dust walls.",
-        "t0": 66.862,
-        "t1": 72.737
+        "kind": "letter_closing",
+        "text": "In shared inquiry,",
+        "t0": 45.05,
+        "t1": 46.151
       },
       {
         "idx": 10,
         "folio": 90,
-        "kind": "sentence",
-        "text": "Each crisp tick locked to clean clock time links old steel star drums to deep space dishes now.",
-        "t0": 72.737,
-        "t1": 77.888
+        "kind": "letter_signature",
+        "text": "Menelaus of the Library",
+        "t0": 46.151,
+        "t1": 47.619
       },
       {
         "idx": 11,
         "folio": 90,
+        "kind": "letter_date",
+        "text": "October 18, 2026 · Atacama Ridge",
+        "t0": 47.619,
+        "t1": 49.455
+      },
+      {
+        "idx": 12,
+        "folio": 90,
+        "kind": "letter_greeting",
+        "text": "Dear Dr. Lin at Seoul Observatory,",
+        "t0": 49.455,
+        "t1": 51.437
+      },
+      {
+        "idx": 13,
+        "folio": 90,
         "kind": "sentence",
-        "text": "Sharp wave maps prove that good clocks and cold wires open brand-new skies.",
-        "t0": 77.888,
-        "t1": 82.588
+        "text": "While testing our glass fiber spectrograph under crystal-clear mountain skies tonight, our young graduate crew checked long-term star drift against Hipparchus's ancient tables!",
+        "t0": 51.437,
+        "t1": 62.375
+      },
+      {
+        "idx": 14,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Frost shone white on the dome rail at two in the morning.",
+        "t0": 62.375,
+        "t1": 65.213
+      },
+      {
+        "idx": 15,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Every screen in our warm control room matched his old Greek sky marks!",
+        "t0": 65.213,
+        "t1": 69.1
+      },
+      {
+        "idx": 16,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "Seeing handheld sightings reach across twenty-two centuries to steady modern planet searches moved every heart in our dome.",
+        "t0": 69.1,
+        "t1": 75.712
+      },
+      {
+        "idx": 17,
+        "folio": 90,
+        "kind": "sentence",
+        "text": "True science shines through unbroken human continuity when watchers share clear truth across ages.",
+        "t0": 75.713,
+        "t1": 81.15
+      },
+      {
+        "idx": 18,
+        "folio": 90,
+        "kind": "letter_closing",
+        "text": "Warmest collegial regards,",
+        "t0": 81.15,
+        "t1": 83.178
+      },
+      {
+        "idx": 19,
+        "folio": 90,
+        "kind": "letter_signature",
+        "text": "Prof. Mateo Silva",
+        "t0": 83.178,
+        "t1": 84.413
       }
     ]
   },

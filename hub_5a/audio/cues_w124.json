@@ -11,244 +11,268 @@
       ],
       "folio": 6,
       "strand": "literature",
-      "title": "Decoding the Harbor Bell Logbook",
+      "title": "Keeper Han and the Storm at North Harbor Light",
       "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 174.24,
-      "sig": "f137d3babe9de90a",
+      "duration": 170.184,
+      "sig": "2a5e554cf56f1987",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 6,
           "kind": "sentence",
-          "text": "Rain drummed on the tall glass panes of the Harbor History Room while Siwoo and Chaewon stood by Dr. Kwon's oak desk.",
+          "text": "Every Friday before sunrise, twelve-year-old twins Siwoo and Chaewon climbed the stone stairs of North Harbor Light.",
           "t0": 0.1,
-          "t1": 6.938
+          "t1": 7.162
         },
         {
           "idx": 1,
           "folio": 6,
           "kind": "sentence",
-          "text": "Earlier that week, workers fixing a wood rail in the old signal tower had found a flat tin mail pouch.",
-          "t0": 6.938,
-          "t1": 13.387
+          "text": "Cool salt air drifted through the narrow tower vents as they walked up with warm oil rags.",
+          "t0": 7.162,
+          "t1": 12.5
         },
         {
           "idx": 2,
           "folio": 6,
           "kind": "sentence",
-          "text": "Inside lay a cream envelope, a crisp floral stamp sheet, and a stitched pocket logbook from November 1908.",
-          "t0": 13.387,
-          "t1": 20.788
+          "text": "Up in the high glass room, they helped their grandfather, Keeper Han, polish the curved glass lenses.",
+          "t0": 12.5,
+          "t1": 18.95
         },
         {
           "idx": 3,
           "folio": 6,
           "kind": "sentence",
-          "text": "Dr. Kwon was planning a Saturday exhibit on coastal fog bells, so she asked both students to inspect the find carefully.",
-          "t0": 20.788,
-          "t1": 28.462
+          "text": "Those bright beams guided fishing boats and the island mail launch safely past jagged North Reef.",
+          "t0": 18.95,
+          "t1": 25.125
         },
         {
           "idx": 4,
           "folio": 6,
           "kind": "sentence",
-          "text": "Chaewon held a wide hand lens above the paper without touching its dry edge.",
-          "t0": 28.462,
-          "t1": 33.275
+          "text": "At four o'clock this cold November morning, Keeper Han frowned out at the dark water.",
+          "t0": 25.125,
+          "t1": 30.375
         },
         {
           "idx": 5,
           "folio": 6,
           "kind": "sentence",
-          "text": "A round blue postmark showed November 14, 1908, yet the envelope had no street address and was never sealed.",
-          "t0": 33.275,
-          "t1": 41.062
+          "text": "Heavy black clouds raced toward shore to predict a sudden winter squall.",
+          "t0": 30.375,
+          "t1": 34.938
         },
         {
           "idx": 6,
           "folio": 6,
           "kind": "sentence",
-          "text": "Right beside it, the last page of the keeper's logbook held three short lines in dark iron-gall ink.",
-          "t0": 41.062,
-          "t1": 47.425
+          "text": "White caps soon churned across the mouth of the harbor channel.",
+          "t0": 34.938,
+          "t1": 38.612
         },
         {
           "idx": 7,
           "folio": 6,
           "kind": "sentence",
-          "text": "They read: '04:10, thick sea fog hid North Reef.",
-          "t0": 47.425,
-          "t1": 51.587
+          "text": "Within five minutes, thick sea fog rolled over the bay like a wet wool blanket.",
+          "t0": 38.612,
+          "t1": 43.65
         },
         {
           "idx": 8,
           "folio": 6,
           "kind": "sentence",
-          "text": "Struck bell twice each minute; boat whistle barely audible past outer buoy.",
-          "t0": 51.587,
-          "t1": 56.487
+          "text": "Chaewon pressed close to the window, yet not even the stone pier lamp below stayed visible in the gray mist!",
+          "t0": 43.65,
+          "t1": 50.15
         },
         {
           "idx": 9,
           "folio": 6,
           "kind": "sentence",
-          "text": "05:25, mail launch safe at stone pier.'",
-          "t0": 56.487,
-          "t1": 60.175
+          "text": "\"Captain Seo's morning launch is bringing winter medicine from the mainland right now,\" Keeper Han said calmly.",
+          "t0": 50.15,
+          "t1": 56.688
         },
         {
           "idx": 10,
           "folio": 6,
           "kind": "sentence",
-          "text": "Siwoo stared at the open page in surprise and tapped his notepad.",
-          "t0": 60.175,
-          "t1": 64.513
+          "text": "\"When thick fog blocks our high lamp, his crew counts on our bronze fog bell to steer clear of North Reef.\"",
+          "t0": 56.688,
+          "t1": 63.138
         },
         {
           "idx": 11,
           "folio": 6,
           "kind": "sentence",
-          "text": "Why had Keeper Han stamped a blank, unsealed envelope on a cold, foggy morning?",
-          "t0": 64.513,
-          "t1": 69.713
+          "text": "Stepping out onto the windy stone deck, Keeper Han gripped the cold chain with both hands.",
+          "t0": 63.138,
+          "t1": 68.662
         },
         {
           "idx": 12,
           "folio": 6,
           "kind": "sentence",
-          "text": "Even stranger, the old wall plaque in the museum hall claimed that the North Reef bell had cracked in October and stayed silent all winter.",
-          "t0": 69.713,
-          "t1": 77.912
+          "text": "On the third swing, an icy gust slammed the frame, and the worn iron clapper bolt snapped in two!",
+          "t0": 68.662,
+          "t1": 74.962
         },
         {
           "idx": 13,
           "folio": 7,
           "kind": "subhead",
-          "text": "Step 1. Checking the Earlier Pages.",
-          "t0": 77.912,
-          "t1": 82.0
+          "text": "Part 1. Finding the Spare Steel Clapper.",
+          "t0": 74.963,
+          "t1": 79.125
         },
         {
           "idx": 14,
           "folio": 7,
           "kind": "sentence",
-          "text": "Dr. Kwon slipped a clean white glove onto her right hand and turned back two pages in the stitched book.",
-          "t0": 82.0,
-          "t1": 88.4
+          "text": "Without its heavy inner striker, the big bronze bell hung silent above the crashing waves.",
+          "t0": 79.125,
+          "t1": 84.85
         },
         {
           "idx": 15,
           "folio": 7,
           "kind": "sentence",
-          "text": "On November 9, Keeper Han had recorded a crate from the freight boat: one cast-steel clapper and three thick bolts from East Point.",
-          "t0": 88.4,
-          "t1": 96.775
+          "text": "Cold rain drummed hard against the iron rail.",
+          "t0": 84.85,
+          "t1": 88.025
         },
         {
           "idx": 16,
           "folio": 7,
           "kind": "sentence",
-          "text": "'Look closely at the verb tenses in his note,' Dr. Kwon remarked softly.",
-          "t0": 96.775,
-          "t1": 101.638
+          "text": "Siwoo took a steady breath and remembered the spare repair box under the lower work table.",
+          "t0": 88.025,
+          "t1": 93.438
         },
         {
           "idx": 17,
           "folio": 7,
           "kind": "sentence",
-          "text": "'By November 12, he wrote that he had mounted the spare clapper and had tested its deep ring across the cove.'",
-          "t0": 101.638,
-          "t1": 108.213
+          "text": "Both twins ran down the winding steps and lifted the heavy wood lid.",
+          "t0": 93.438,
+          "t1": 97.812
         },
         {
           "idx": 18,
           "folio": 7,
-          "kind": "subhead",
-          "text": "Step 2. Linking the Stamp and the Launch.",
-          "t0": 108.213,
-          "t1": 112.463
+          "kind": "sentence",
+          "text": "Holding an oil lamp close, they checked a forged cast-steel clapper and two thick locking pins.",
+          "t0": 97.812,
+          "t1": 104.013
         },
         {
           "idx": 19,
           "folio": 7,
-          "kind": "sentence",
-          "text": "Chaewon moved her glass lens back to the floral stamp sheet and the open cream envelope on the felt mat.",
-          "t0": 112.463,
-          "t1": 118.713
+          "kind": "subhead",
+          "text": "Part 2. Sounding the Two-Stroke Signal.",
+          "t0": 104.013,
+          "t1": 108.025
         },
         {
           "idx": 20,
           "folio": 7,
           "kind": "sentence",
-          "text": "Penciled lightly near the bottom left corner were four small words: 'Receipt for postal clerk.'",
-          "t0": 118.713,
-          "t1": 124.55
+          "text": "Together the twins carried the heavy steel bar back up to the windy balcony.",
+          "t0": 108.025,
+          "t1": 112.775
         },
         {
           "idx": 21,
           "folio": 7,
           "kind": "sentence",
-          "text": "At once, all the pieces clicked together in Siwoo's mind.",
-          "t0": 124.55,
-          "t1": 128.613
+          "text": "Chaewon wiped cold rain off the top bracket with her dry sleeve.",
+          "t0": 112.775,
+          "t1": 116.963
         },
         {
           "idx": 22,
           "folio": 7,
           "kind": "sentence",
-          "text": "The small morning launch carried letters and medicine from the mainland across hidden rocks and swift tides.",
-          "t0": 128.613,
-          "t1": 134.963
+          "text": "Siwoo braced the cold metal ring while Keeper Han and Chaewon turned long iron wrenches on both bolts.",
+          "t0": 116.963,
+          "t1": 123.2
         },
         {
           "idx": 23,
           "folio": 7,
           "kind": "sentence",
-          "text": "Without a clear bell signal from North Reef, the captain would have waited offshore until noon.",
-          "t0": 134.963,
-          "t1": 140.425
+          "text": "Every thread locked tight against the gale!",
+          "t0": 123.2,
+          "t1": 126.175
         },
         {
           "idx": 24,
           "folio": 7,
-          "kind": "subhead",
-          "text": "Step 3. Revising the Wall Plaque.",
-          "t0": 140.425,
-          "t1": 144.375
+          "kind": "sentence",
+          "text": "At 04:35, Keeper Han pulled the braided rope again.",
+          "t0": 126.175,
+          "t1": 130.387
         },
         {
           "idx": 25,
           "folio": 7,
           "kind": "sentence",
-          "text": "When the launch reached the stone pier at 05:25, the postal clerk had pressed the November 14 postmark onto Keeper Han's blank envelope to certify the safe arrival.",
-          "t0": 144.375,
-          "t1": 154.775
+          "text": "Two deep chimes rang out every sixty seconds, sending clear sound waves far past the dark reef.",
+          "t0": 130.387,
+          "t1": 136.962
         },
         {
           "idx": 26,
           "folio": 7,
-          "kind": "sentence",
-          "text": "From those two artifacts, Siwoo and Chaewon inferred that the old wall plaque contained a historical error.",
-          "t0": 154.775,
-          "t1": 161.412
+          "kind": "subhead",
+          "text": "Part 3. Safe Arrival at the Stone Pier.",
+          "t0": 136.963,
+          "t1": 141.2
         },
         {
           "idx": 27,
           "folio": 7,
           "kind": "sentence",
-          "text": "The reef bell had not stayed silent all winter; resourceful repairs had restored its voice within weeks.",
-          "t0": 161.412,
-          "t1": 167.975
+          "text": "Ten quiet minutes passed while cold salt spray wet their warm wool coats.",
+          "t0": 141.2,
+          "t1": 145.887
         },
         {
           "idx": 28,
           "folio": 7,
           "kind": "sentence",
-          "text": "Smiling, Dr. Kwon opened her binder so they could draft an accurate new label before Saturday.",
-          "t0": 167.975,
-          "t1": 174.175
+          "text": "Nobody spoke a word on the high stone deck as they strained their ears toward the bay.",
+          "t0": 145.887,
+          "t1": 150.587
+        },
+        {
+          "idx": 29,
+          "folio": 7,
+          "kind": "sentence",
+          "text": "All at once, three short boat whistles grew faintly audible out past the bay buoy!",
+          "t0": 150.588,
+          "t1": 155.8
+        },
+        {
+          "idx": 30,
+          "folio": 7,
+          "kind": "sentence",
+          "text": "Moments later, Captain Seo's white launch glided safely up beside the stone pier and tied fast to the rings.",
+          "t0": 155.8,
+          "t1": 162.988
+        },
+        {
+          "idx": 31,
+          "folio": 7,
+          "kind": "sentence",
+          "text": "Smiling with pride, Keeper Han opened the station logbook so the twins could write how quick teamwork guided the boat home.",
+          "t0": 162.988,
+          "t1": 170.125
         }
       ]
     },
@@ -844,124 +868,124 @@
       ],
       "folio": 34,
       "strand": "stop_think",
-      "title": "The Pocket Compass That Sparked Questions",
+      "title": "Young Albert and the Gift of the Pocket Compass",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 73.992,
-      "sig": "582a55e2bd220868",
+      "duration": 72.888,
+      "sig": "7cd63811c0a37981",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 34,
           "kind": "sentence",
-          "text": "When young Albert Einstein was five years old, a winter illness kept him resting indoors.",
+          "text": "When five-year-old Albert Einstein lay quiet and bedridden with a fever in Munich, his father brought home a small surprise after work.",
           "t0": 0.1,
-          "t1": 5.312
+          "t1": 7.575
         },
         {
           "idx": 1,
           "folio": 34,
           "kind": "sentence",
-          "text": "He stayed quiet in bed for several days.",
-          "t0": 5.312,
-          "t1": 8.387
+          "text": "Sitting on the edge of the quilt, he placed a round pocket compass with a clear glass top into Albert's warm palm.",
+          "t0": 7.575,
+          "t1": 13.988
         },
         {
           "idx": 2,
           "folio": 34,
           "kind": "sentence",
-          "text": "Hoping to cheer the quiet boy, his dad laid a round pocket compass in Albert's small palm.",
-          "t0": 8.387,
-          "t1": 13.925
+          "text": "Under the glass sat a thin red-tipped needle pivoted on a tiny center pin.",
+          "t0": 13.988,
+          "t1": 18.788
         },
         {
           "idx": 3,
           "folio": 34,
           "kind": "sentence",
-          "text": "Centuries earlier, maritime crews had used dark lodestone rock to navigate wooden vessels across wide bays.",
-          "t0": 13.925,
-          "t1": 20.538
+          "text": "Albert turned the smooth metal case left, right, and all the way round.",
+          "t0": 18.788,
+          "t1": 23.4
         },
         {
           "idx": 4,
           "folio": 34,
           "kind": "sentence",
-          "text": "This smooth metal pocket case held a thin dark pointer beneath clear top glass.",
-          "t0": 20.538,
-          "t1": 25.475
+          "text": "Each time, that quiet pointer swung right back toward north!",
+          "t0": 23.4,
+          "t1": 27.337
         },
         {
           "idx": 5,
           "folio": 34,
           "kind": "sentence",
-          "text": "Set on a fine pin in the center, that slim tip pivoted with ease.",
-          "t0": 25.475,
-          "t1": 29.9
+          "text": "Most kids might have tapped the glass twice and set the gift down on a shelf.",
+          "t0": 27.337,
+          "t1": 31.862
         },
         {
           "idx": 6,
           "folio": 34,
           "kind": "sentence",
-          "text": "No matter how fast Albert turned the case left or right, the dark tip swung back to north.",
-          "t0": 29.9,
-          "t1": 35.225
+          "text": "Young Albert stared in silent wonder all afternoon instead while rain tapped the pane.",
+          "t0": 31.863,
+          "t1": 36.85
         },
         {
           "idx": 7,
           "folio": 34,
           "kind": "sentence",
-          "text": "That silent turn filled the boy's wide eyes with deep wonder all day long.",
-          "t0": 35.225,
-          "t1": 39.675
+          "text": "He tilted the round case slowly and watched the pointer steady itself again without a sound.",
+          "t0": 36.85,
+          "t1": 42.087
         },
         {
           "idx": 8,
           "folio": 34,
           "kind": "sentence",
-          "text": "Around his quiet room, red balls and wood carts moved only when a hand pushed them or wind blew hard past the sill.",
-          "t0": 39.675,
-          "t1": 46.188
+          "text": "Nothing touched the metal tip through the closed glass cover!",
+          "t0": 42.087,
+          "t1": 45.812
         },
         {
           "idx": 9,
           "folio": 34,
           "kind": "sentence",
-          "text": "Yet neither clear glass nor dry wood touched the pointer, and zero breeze slipped inside the shut rim.",
-          "t0": 46.188,
-          "t1": 51.862
+          "text": "Even so, a hidden pull inside so-called empty space guided it every single time.",
+          "t0": 45.812,
+          "t1": 51.2
         },
         {
           "idx": 10,
           "folio": 34,
           "kind": "sentence",
-          "text": "Albert knew right then that an unseen pull must reach across empty air to tug the needle straight into line.",
-          "t0": 51.862,
-          "t1": 57.812
+          "text": "That evening, his father explained that Earth acts like one giant magnet from pole to pole.",
+          "t0": 51.2,
+          "t1": 56.612
         },
         {
           "idx": 11,
           "folio": 34,
           "kind": "sentence",
-          "text": "Long years later, Einstein wrote in a life note that his small bed gift woke up a strong curiosity about nature's hidden order.",
-          "t0": 57.812,
-          "t1": 64.938
+          "text": "That quiet talk planted deep curiosity inside young Albert's mind for good.",
+          "t0": 56.612,
+          "t1": 61.512
         },
         {
           "idx": 12,
           "folio": 34,
           "kind": "sentence",
-          "text": "Today earth scientists show how that pull works.",
-          "t0": 64.938,
-          "t1": 68.388
+          "text": "Years later, Einstein wrote warmly about that small childhood compass in his bed.",
+          "t0": 61.513,
+          "t1": 66.537
         },
         {
           "idx": 13,
           "folio": 34,
           "kind": "sentence",
-          "text": "Hot liquid iron deep in Earth's core builds a wide field that steers needles from pole to pole.",
-          "t0": 68.388,
-          "t1": 73.925
+          "text": "Feeling honest wonder at a hidden rule of nature sparked his lifelong quest to ask brave questions about our world.",
+          "t0": 66.537,
+          "t1": 72.825
         }
       ]
     },
@@ -1461,205 +1485,261 @@
         55
       ],
       "folio": 54,
-      "strand": "informational",
-      "title": "Why the Tacoma Narrows Span Twisted",
-      "voice": "en-US-GuyNeural",
+      "strand": "literature",
+      "title": "Daedalus, Icarus, and the Wings of Wax",
+      "voice": "en-US-AriaNeural",
       "rate": "+0%",
-      "duration": 153.576,
-      "sig": "8362b0317e30785a",
+      "duration": 176.424,
+      "sig": "1f61775f4f9591af",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 54,
           "kind": "sentence",
-          "text": "When the first Tacoma Narrows suspension bridge opened across Puget Sound in July 1940, town papers praised its slim, clean shape.",
+          "text": "On the sunny island of Crete, master craftsman Daedalus and his young son Icarus sat locked inside a high stone tower.",
           "t0": 0.1,
-          "t1": 8.325
+          "t1": 7.763
         },
         {
           "idx": 1,
           "folio": 54,
           "kind": "sentence",
-          "text": "Stretching 853 meters between two tall gray steel towers, the two-lane road looked like a silver ribbon hung high above green sea water.",
-          "t0": 8.325,
-          "t1": 16.663
+          "text": "Proud King Minos guarded every harbor ship and rocky road around his winding stone labyrinth.",
+          "t0": 7.763,
+          "t1": 13.762
         },
         {
           "idx": 2,
           "folio": 54,
           "kind": "sentence",
-          "text": "To save steel weight and building cash, its planners had bolted flat eight-foot steel plate girders along both curbs.",
-          "t0": 16.663,
-          "t1": 23.35
+          "text": "No boat could leave the beach without royal guards spotting its white sail.",
+          "t0": 13.762,
+          "t1": 18.375
         },
         {
           "idx": 3,
           "folio": 54,
           "kind": "sentence",
-          "text": "They left out the deep open steel frames used on wide train spans.",
-          "t0": 23.35,
-          "t1": 27.65
+          "text": "Watching sea gulls glide on warm coastal winds past the window, Daedalus foresaw one brave path to freedom.",
+          "t0": 18.375,
+          "t1": 25.575
         },
         {
           "idx": 4,
           "folio": 54,
           "kind": "sentence",
-          "text": "Right from week one, car drivers felt an odd bounce beneath their wheels on breezy days.",
-          "t0": 27.65,
-          "t1": 32.837
+          "text": "King Minos ruled the land and sea, yet he could not lock the wide blue sky!",
+          "t0": 25.575,
+          "t1": 30.675
         },
         {
           "idx": 5,
           "folio": 54,
           "kind": "sentence",
-          "text": "Even in light gusts of fifteen miles per hour, the long road deck rose and dipped in slow waves from tower to tower.",
-          "t0": 32.837,
-          "t1": 39.462
+          "text": "Day after day, father and son gathered fallen gull plumage from the breezy stone ledges.",
+          "t0": 30.675,
+          "t1": 36.638
         },
         {
           "idx": 6,
           "folio": 54,
           "kind": "sentence",
-          "text": "Town folks soon gave the span the funny name 'Galloping Gertie.'",
-          "t0": 39.462,
-          "t1": 43.45
+          "text": "They sorted soft short feathers into one pile and long stiff wing quills into another.",
+          "t0": 36.638,
+          "t1": 42.175
         },
         {
           "idx": 7,
           "folio": 54,
           "kind": "sentence",
-          "text": "Work crews tied down thick wire ropes and set heavy blocks on the shore piers, yet no one foresaw a worse aerodynamic trap waiting in that narrow sea gap.",
-          "t0": 43.45,
-          "t1": 51.913
+          "text": "Daedalus laid each neat row from shortest to longest like the pipes of a reed flute.",
+          "t0": 42.175,
+          "t1": 47.462
         },
         {
           "idx": 8,
           "folio": 54,
           "kind": "sentence",
-          "text": "Because the flat side girders blocked crosswinds like two tall steel walls, moving air could not slip cleanly through the road floor.",
-          "t0": 51.913,
-          "t1": 59.163
+          "text": "Then he tied the middle shafts tight with strong linen thread.",
+          "t0": 47.462,
+          "t1": 51.55
         },
         {
           "idx": 9,
           "folio": 54,
           "kind": "sentence",
-          "text": "Instead, sea gusts struck the flat plates hard and broke off in spinning pockets of air above and below the concrete lanes.",
-          "t0": 59.163,
-          "t1": 66.125
+          "text": "Over a small clay lamp, he warmed golden beeswax and pressed the base of each feather onto light willow frames.",
+          "t0": 51.55,
+          "t1": 58.737
         },
         {
           "idx": 10,
           "folio": 54,
           "kind": "sentence",
-          "text": "With each strong puff from the bay, those trapped swirls pushed harder on the thin road slab.",
-          "t0": 66.125,
-          "t1": 71.412
+          "text": "At dawn, both wide pairs of wings lay ready on the work table.",
+          "t0": 58.737,
+          "t1": 63.212
         },
         {
           "idx": 11,
-          "folio": 55,
-          "kind": "subhead",
-          "text": "Part 1. November 7, 1940: From Waves to Wild Twist.",
-          "t0": 71.412,
-          "t1": 77.5
+          "folio": 54,
+          "kind": "sentence",
+          "text": "Before tying the smaller pair onto his son's shoulders, Daedalus knelt down and held Icarus gently by both hands.",
+          "t0": 63.212,
+          "t1": 70.588
         },
         {
           "idx": 12,
-          "folio": 55,
+          "folio": 54,
           "kind": "sentence",
-          "text": "On the gray morning of November 7, 1940, a brisk wind blew steadily down the cold strait at forty-two miles per hour.",
-          "t0": 77.5,
-          "t1": 85.1
+          "text": "\"Listen closely, my son, and keep to the safe middle air between wave and cloud,\" Daedalus warned.",
+          "t0": 70.588,
+          "t1": 77.213
         },
         {
           "idx": 13,
-          "folio": 55,
+          "folio": 54,
           "kind": "sentence",
-          "text": "That breeze was nowhere near storm force, and the two thick top cables were plenty strong enough to hold lines of heavy trucks.",
-          "t0": 85.1,
-          "t1": 92.012
+          "text": "\"If you skim too low, salt spray will soak your wings, and if you climb too high, fierce sun heat will melt our wax!\"",
+          "t0": 77.213,
+          "t1": 84.9
         },
         {
           "idx": 14,
           "folio": 55,
-          "kind": "sentence",
-          "text": "Near ten o'clock, though, a steel band slipped loose at mid-span.",
-          "t0": 92.013,
-          "t1": 96.4
+          "kind": "subhead",
+          "text": "Part 1. Lifting Off From the Sea Cliff.",
+          "t0": 84.9,
+          "t1": 88.9
         },
         {
           "idx": 15,
           "folio": 55,
           "kind": "sentence",
-          "text": "Within beats, the straight up-and-down wave shifted into fierce twisting torsion.",
-          "t0": 96.4,
-          "t1": 101.3
+          "text": "With beating hearts, father and son stepped up onto the low stone wall above the surf.",
+          "t0": 88.9,
+          "t1": 94.537
         },
         {
           "idx": 16,
           "folio": 55,
-          "kind": "subhead",
-          "text": "Part 2. Wind Feeding Its Own Swing.",
-          "t0": 101.3,
-          "t1": 105.412
+          "kind": "sentence",
+          "text": "Together they leaped out into the fresh morning breeze and beat their wide feathered frames!",
+          "t0": 94.537,
+          "t1": 99.9
         },
         {
           "idx": 17,
           "folio": 55,
           "kind": "sentence",
-          "text": "As the left walk rose high toward the clouds, the right walk dipped low toward white sea foam, tipping the flat road like a plane wing in a gale.",
-          "t0": 105.412,
-          "t1": 113.1
+          "text": "Cool sea air caught smoothly under the curved white rows.",
+          "t0": 99.9,
+          "t1": 103.925
         },
         {
           "idx": 18,
           "folio": 55,
           "kind": "sentence",
-          "text": "Each steep tilt caught fresh wind and fed hard push into the next swing back the other way.",
-          "t0": 113.1,
-          "t1": 118.275
+          "text": "Step by step, they rose high above surprised shepherds, white goats, and green olive hills.",
+          "t0": 103.925,
+          "t1": 110.337
         },
         {
           "idx": 19,
           "folio": 55,
           "kind": "sentence",
-          "text": "State guards shut both toll gates in time, and all folks got off safely before steep twists snapped thin hang ropes and dropped the center road into deep water.",
-          "t0": 118.275,
-          "t1": 126.638
+          "text": "Down on the beach, fishermen dropped their nets and pointed up in wonder.",
+          "t0": 110.338,
+          "t1": 114.938
         },
         {
           "idx": 20,
           "folio": 55,
           "kind": "subhead",
-          "text": "Part 3. A New Rule for Bridge Crews.",
-          "t0": 126.638,
-          "t1": 130.875
+          "text": "Part 2. Forgetting the Middle Path.",
+          "t0": 114.938,
+          "t1": 118.925
         },
         {
           "idx": 21,
           "folio": 55,
           "kind": "sentence",
-          "text": "Before 1940, bridge charts checked static dead weight and steady side push, yet missed aerodynamic flutter in moving wind.",
-          "t0": 130.875,
-          "t1": 138.3
+          "text": "Glancing back often to check his boy, Daedalus flew a steady course toward safe islands ahead.",
+          "t0": 118.925,
+          "t1": 124.987
         },
         {
           "idx": 22,
           "folio": 55,
           "kind": "sentence",
-          "text": "When postwar crews raised the new Tacoma span in 1950, they swapped flat wall plates for deep open trusses and slotted steel grates.",
-          "t0": 138.3,
-          "t1": 146.137
+          "text": "His strong arms beat slowly in calm, even strokes above the waves.",
+          "t0": 124.987,
+          "t1": 129.8
         },
         {
           "idx": 23,
           "folio": 55,
           "kind": "sentence",
-          "text": "Sea gusts blew harmlessly right through the floor without lifting the deck, teaching crews worldwide how to keep long spans calm and safe.",
-          "t0": 146.137,
-          "t1": 153.512
+          "text": "Up in the bright sky, however, sudden joy and young hubris swept caution right out of Icarus's mind!",
+          "t0": 129.8,
+          "t1": 136.55
+        },
+        {
+          "idx": 24,
+          "folio": 55,
+          "kind": "sentence",
+          "text": "He wanted to soar higher than any eagle on Earth.",
+          "t0": 136.55,
+          "t1": 139.975
+        },
+        {
+          "idx": 25,
+          "folio": 55,
+          "kind": "sentence",
+          "text": "Leaving his father's calm wake, the boy beat upward toward the blazing noon sun.",
+          "t0": 139.975,
+          "t1": 145.262
+        },
+        {
+          "idx": 26,
+          "folio": 55,
+          "kind": "subhead",
+          "text": "Part 3. Melting Wax and a Lasting Lesson.",
+          "t0": 145.262,
+          "t1": 149.825
+        },
+        {
+          "idx": 27,
+          "folio": 55,
+          "kind": "sentence",
+          "text": "High in that fierce golden glare, warm beeswax grew soft along Icarus's shoulders.",
+          "t0": 149.825,
+          "t1": 155.812
+        },
+        {
+          "idx": 28,
+          "folio": 55,
+          "kind": "sentence",
+          "text": "Before he sensed the danger, white flight feathers slipped loose on the wind one by one!",
+          "t0": 155.812,
+          "t1": 161.463
+        },
+        {
+          "idx": 29,
+          "folio": 55,
+          "kind": "sentence",
+          "text": "Soon bare wood frames could no longer counteract his fall toward the deep blue Aegean waves below.",
+          "t0": 161.463,
+          "t1": 167.575
+        },
+        {
+          "idx": 30,
+          "folio": 55,
+          "kind": "sentence",
+          "text": "Sad Daedalus named those waters the Icarian Sea, leaving the world a lasting myth about pairing bold skill with respect for natural limits.",
+          "t0": 167.575,
+          "t1": 176.375
         }
       ]
     },
@@ -1798,116 +1878,116 @@
       ],
       "folio": 66,
       "strand": "stop_think",
-      "title": "How Iron Frames Strengthened Early Pianos",
+      "title": "Beethoven's Wooden Rod and the Silent Piano",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 74.472,
-      "sig": "cab50960974b0a95",
+      "duration": 75.384,
+      "sig": "787bb9a687b22fd1",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 66,
           "kind": "sentence",
-          "text": "Two centuries ago, European builders crafted early pianos.",
+          "text": "Imagine loving music more than anything on Earth, only to hear the hall grow quieter each year!",
           "t0": 0.1,
-          "t1": 4.65
+          "t1": 5.713
         },
         {
           "idx": 1,
           "folio": 66,
           "kind": "sentence",
-          "text": "They constructed every frame almost entirely from seasoned oak and mountain spruce.",
-          "t0": 4.65,
-          "t1": 9.825
+          "text": "Before turning thirty, German composer Ludwig van Beethoven noticed a constant ring in his ears and fading hearing.",
+          "t0": 5.713,
+          "t1": 12.438
         },
         {
           "idx": 2,
           "folio": 66,
           "kind": "sentence",
-          "text": "Those light wood cases worked fine inside small home rooms, where thin wire strings pulled on the wood pins with mild tension.",
-          "t0": 9.825,
-          "t1": 16.675
+          "text": "High flute notes and soft violin lines soon vanished during rehearsals.",
+          "t0": 12.438,
+          "t1": 17.025
         },
         {
           "idx": 3,
           "folio": 66,
           "kind": "sentence",
-          "text": "After 1800, though, public concert halls grew much wider in big towns across the map.",
-          "t0": 16.675,
-          "t1": 22.675
+          "text": "Friends spoke near his desk, yet their words sounded blurred and far away.",
+          "t0": 17.025,
+          "t1": 21.675
         },
         {
           "idx": 4,
           "folio": 66,
           "kind": "sentence",
-          "text": "Players soon asked for deeper bass notes and far louder ring so folks in the back seats could hear each chord.",
-          "t0": 22.675,
-          "t1": 28.65
+          "text": "Frightened and sad at first, he nearly quit city life, yet quiet resilience led him to a smart answer inside his Vienna room.",
+          "t0": 21.675,
+          "t1": 28.875
         },
         {
           "idx": 5,
           "folio": 66,
           "kind": "sentence",
-          "text": "To fill wide halls with bold sound, shop crews put on thicker steel wires and pulled them much tighter from end to end.",
-          "t0": 28.65,
-          "t1": 35.275
+          "text": "Beethoven cut a slim wooden rod and rested one tip flat against his piano's spruce soundboard.",
+          "t0": 28.875,
+          "t1": 34.625
         },
         {
           "idx": 6,
           "folio": 66,
           "kind": "sentence",
-          "text": "Sadly, no maker foresaw how hard twenty tons of steady wire pull would squeeze an all-wood box day and night.",
-          "t0": 35.275,
-          "t1": 41.55
+          "text": "Holding the other end gently between his teeth, he sat straight and struck a deep chord on the white keys!",
+          "t0": 34.625,
+          "t1": 40.45
         },
         {
           "idx": 7,
           "folio": 66,
           "kind": "sentence",
-          "text": "Within a few damp spring months, thick oak posts warped out of line and thin spruce tops split down the grain.",
-          "t0": 41.55,
-          "t1": 47.837
+          "text": "Rich string vibrations traveled straight through solid wood into his jaw by bone conduction.",
+          "t0": 40.45,
+          "t1": 45.763
         },
         {
           "idx": 8,
           "folio": 66,
           "kind": "sentence",
-          "text": "Grand pianos often went flat right in the middle of an evening show.",
-          "t0": 47.837,
-          "t1": 52.25
+          "text": "Even when outer air carried zero sound to his ears, solid timber let him feel clear musical patterns.",
+          "t0": 45.763,
+          "t1": 52.038
         },
         {
           "idx": 9,
           "folio": 66,
           "kind": "sentence",
-          "text": "In 1825, Boston maker Alpheus Babcock fixed that bad bend by bolting a one-piece cast-iron plate inside the wood case.",
-          "t0": 52.25,
-          "t1": 60.05
+          "text": "Around that same time, Boston builder Alpheus Babcock made pianos much stronger for wide rooms too.",
+          "t0": 52.038,
+          "t1": 58.4
         },
         {
           "idx": 10,
           "folio": 66,
           "kind": "sentence",
-          "text": "That stiff dark frame could withstand huge wire pull without dulling the spruce board's warm song.",
-          "t0": 60.05,
-          "t1": 65.638
+          "text": "He cast a single-piece iron plate that held tight steel wires without bending wood rims!",
+          "t0": 58.4,
+          "t1": 63.65
         },
         {
           "idx": 11,
           "folio": 66,
           "kind": "sentence",
-          "text": "Today every grand piano joins cast-iron strength with sweet singing wood.",
-          "t0": 65.638,
-          "t1": 70.325
+          "text": "Clear low bass notes now rang out with rich power across every row.",
+          "t0": 63.65,
+          "t1": 67.925
         },
         {
           "idx": 12,
           "folio": 66,
           "kind": "sentence",
-          "text": "Strong metal holds the pull while carved spruce fills the hall.",
-          "t0": 70.325,
-          "t1": 74.413
+          "text": "Pairing inner courage, physical vibrations, and stronger pianos, Beethoven wrote grand works he heard clearly in his heart.",
+          "t0": 67.925,
+          "t1": 75.312
         }
       ]
     },
@@ -2263,116 +2343,116 @@
       ],
       "folio": 82,
       "strand": "stop_think",
-      "title": "Mapping the Mountain Ridge Footpath",
+      "title": "Weaving the Great Grass Bridge of the Andes",
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "duration": 70.512,
-      "sig": "51111ca286fad82a",
+      "duration": 73.08,
+      "sig": "340b5d43effbc97c",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 82,
           "kind": "sentence",
-          "text": "Cool morning mist lingered among the oaks.",
+          "text": "High in the Andes Mountains above the rushing Apurimac gorge hangs a famous span named Q'eswachaka.",
           "t0": 0.1,
-          "t1": 3.062
+          "t1": 6.037
         },
         {
           "idx": 1,
           "folio": 82,
           "kind": "sentence",
-          "text": "Evelyn walked behind Ranger Cho, an experienced trail planner, along the eastern ridge.",
-          "t0": 3.062,
-          "t1": 8.75
+          "text": "White river foam roars far below its swaying woven walkway.",
+          "t0": 6.037,
+          "t1": 10.125
         },
         {
           "idx": 2,
           "folio": 82,
           "kind": "sentence",
-          "text": "Ten years back, fast hikers had cut a straight shortcut right up the steep dirt bank toward Hawk Overlook.",
-          "t0": 8.75,
-          "t1": 14.775
+          "text": "It is the last hand-woven Inca grass bridge still used on Earth!",
+          "t0": 10.125,
+          "t1": 14.35
         },
         {
           "idx": 3,
           "folio": 82,
           "kind": "sentence",
-          "text": "Each summer storm sent rain racing straight down that bare rut like a brook.",
-          "t0": 14.775,
-          "t1": 19.363
+          "text": "Every June for more than five hundred years, four mountain towns meet on the steep rock rim.",
+          "t0": 14.35,
+          "t1": 19.575
         },
         {
           "idx": 4,
           "folio": 82,
           "kind": "sentence",
-          "text": "Fast water dug a rocky gully washout in the path and caused bad soil erosion round old oak roots.",
-          "t0": 19.363,
-          "t1": 25.288
+          "text": "Families share a glad communal festival to cut free last year's worn ropes and weave a fresh span in just three days.",
+          "t0": 19.575,
+          "t1": 26.05
         },
         {
           "idx": 5,
           "folio": 82,
           "kind": "sentence",
-          "text": "'Folks figure the shortest line up a mountain saves boot leather,' Ranger Cho laughed, tapping a pine stake with her heel.",
-          "t0": 25.288,
-          "t1": 32.062
+          "text": "Days before the gathering, women and kids cut bundles of golden ichu grass on high sunny slopes.",
+          "t0": 26.05,
+          "t1": 31.95
         },
         {
           "idx": 6,
           "folio": 82,
           "kind": "sentence",
-          "text": "'Then one hard July rain turns their track into a slick mud slide!'",
-          "t0": 32.062,
-          "t1": 36.413
+          "text": "They pound the dry stems with smooth river stones and soak them in water until every blade turns pliable.",
+          "t0": 31.95,
+          "t1": 37.938
         },
         {
           "idx": 7,
           "folio": 82,
           "kind": "sentence",
-          "text": "Shifting to the neat formal counts in her dry field pad, she pointed west across the green slope.",
-          "t0": 36.413,
-          "t1": 42.087
+          "text": "Next, each home twists thin cords by hand while talking on stone porches.",
+          "t0": 37.938,
+          "t1": 42.788
         },
         {
           "idx": 8,
           "folio": 82,
           "kind": "sentence",
-          "text": "She showed Evelyn how wide switchbacks, broad zigzag turns hugging the hillside contour, keep the footpath under an eight-percent gentle grade.",
-          "t0": 42.087,
-          "t1": 50.162
+          "text": "At the canyon edge, seventy men braid those thin cords together into six huge cables as thick as oak trunks!",
+          "t0": 42.788,
+          "t1": 49.375
         },
         {
           "idx": 9,
           "folio": 82,
           "kind": "sentence",
-          "text": "Before noon, Evelyn and Victor drove stout pegs to hold three slanted oak logs across the new bend.",
-          "t0": 50.163,
-          "t1": 56.1
+          "text": "Pulling together in steady time, teams tie the main cables tight around cut stone piers across the gorge.",
+          "t0": 49.375,
+          "t1": 55.6
         },
         {
           "idx": 10,
           "folio": 82,
           "kind": "sentence",
-          "text": "Those low bars guide storm rain safely off the dirt and into deep green fern beds.",
-          "t0": 56.1,
-          "t1": 61.138
+          "text": "Master weavers step out bravely from both cliffs to lash strong side rails and a firm walking mat from bank to bank.",
+          "t0": 55.6,
+          "t1": 62.25
         },
         {
           "idx": 11,
           "folio": 82,
           "kind": "sentence",
-          "text": "Meticulous trail work kept both tired hikers and dark forest soil safe for years to come.",
-          "t0": 61.138,
-          "t1": 66.713
+          "text": "When the last knot holds fast, elders walk across first to cheers and flute songs!",
+          "t0": 62.25,
+          "t1": 67.2
         },
         {
           "idx": 12,
           "folio": 82,
           "kind": "sentence",
-          "text": "Smart slope turns beat a steep shortcut every time.",
-          "t0": 66.713,
-          "t1": 70.463
+          "text": "Sharing warm stew afterward, ancestral teamwork keeps neighbors linked across the deep canyon.",
+          "t0": 67.2,
+          "t1": 73.025
         }
       ]
     },
@@ -2840,108 +2920,108 @@
       ],
       "folio": 102,
       "strand": "checkpoint",
-      "title": "Two Keyboards Before the Modern Piano",
+      "title": "Young Mozart at the Vienna Harpsichord",
       "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 72.72,
-      "sig": "7cfa8ba563e0c050",
+      "duration": 69.72,
+      "sig": "9f27851be02d6b36",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 102,
           "kind": "sentence",
-          "text": "Centuries before soft felt hammers struck piano strings, European composers wrote music.",
+          "text": "In 1762, six-year-old musical prodigy Wolfgang Amadeus Mozart visited a bright palace hall in Vienna.",
           "t0": 0.1,
-          "t1": 6.162
+          "t1": 7.763
         },
         {
           "idx": 1,
           "folio": 102,
           "kind": "sentence",
-          "text": "They created lively keyboard dances for the wooden harpsichord.",
-          "t0": 6.162,
-          "t1": 10.262
+          "text": "Walking across the waxed wood floor, his smooth shoes slipped right out from under him!",
+          "t0": 7.763,
+          "t1": 13.137
         },
         {
           "idx": 2,
           "folio": 102,
           "kind": "sentence",
-          "text": "When a player pushes one slim key down, a thin wood strip rises inside the red painted case.",
-          "t0": 10.262,
-          "t1": 16.362
+          "text": "Before guests could laugh, a kind young princess stepped forward and offered a steady hand.",
+          "t0": 13.137,
+          "t1": 18.663
         },
         {
           "idx": 3,
           "folio": 102,
           "kind": "sentence",
-          "text": "That rising jack lifts a tiny quill plectrum past a taut metal string.",
-          "t0": 16.363,
-          "t1": 21.137
+          "text": "Smiling with warm humility, little Wolfgang thanked her politely.",
+          "t0": 18.663,
+          "t1": 23.062
         },
         {
           "idx": 4,
           "folio": 102,
           "kind": "sentence",
-          "text": "Each quick pluck starts a clean wave with a crisp, silvery snap that rings clearly across stone halls.",
-          "t0": 21.137,
-          "t1": 27.762
+          "text": "Then he climbed up onto the velvet bench in front of a carved harpsichord.",
+          "t0": 23.062,
+          "t1": 27.375
         },
         {
           "idx": 5,
           "folio": 102,
           "kind": "sentence",
-          "text": "That neat plucking trick, though, brought one clear sound limit for songs.",
-          "t0": 27.762,
-          "t1": 32.688
+          "text": "Inside that old harpsichord, pressing one key lifted a thin wood strip.",
+          "t0": 27.375,
+          "t1": 32.062
         },
         {
           "idx": 6,
           "folio": 102,
           "kind": "sentence",
-          "text": "Whether a player tapped a key as softly as a feather or pushed it down hard, the stiff quill plucked the wire with almost the exact same loud ring.",
-          "t0": 32.688,
-          "t1": 41.513
+          "text": "A tiny quill plectrum plucked a tight metal wire to make a bright, clear ring!",
+          "t0": 32.062,
+          "t1": 37.25
         },
         {
           "idx": 7,
           "folio": 102,
           "kind": "sentence",
-          "text": "Since hands could not shift dynamics by finger touch sensitivity alone, shop masters built cases with two stacked rows of keys called manuals.",
-          "t0": 41.513,
-          "t1": 50.337
+          "text": "Whether a player tapped a key softly or firmly, the quill plucked at almost the very same loudness.",
+          "t0": 37.25,
+          "t1": 43.425
         },
         {
           "idx": 8,
           "folio": 102,
           "kind": "sentence",
-          "text": "The top row plucked one soft set of wires.",
-          "t0": 50.337,
-          "t1": 53.762
+          "text": "To give music some contrast, builders stacked two separate manuals so hands could switch between quiet single wires and louder paired wires.",
+          "t0": 43.425,
+          "t1": 52.162
         },
         {
           "idx": 9,
           "folio": 102,
           "kind": "sentence",
-          "text": "Meanwhile, the low row linked three wire sets at once for a bold chorus.",
-          "t0": 53.763,
-          "t1": 58.65
+          "text": "As Wolfgang grew older, he fell in love with a newer keyboard built by Bartolomeo Cristofori.",
+          "t0": 52.163,
+          "t1": 58.263
         },
         {
           "idx": 10,
           "folio": 102,
           "kind": "sentence",
-          "text": "Near 1700 in Florence, maker Bartolomeo Cristofori had already begun testing small leather hammers that bounced clean off tight strings.",
-          "t0": 58.65,
-          "t1": 67.812
+          "text": "Inside that early piano, leather-wrapped rebounding hammers struck the strings instead of plucking them!",
+          "t0": 58.263,
+          "t1": 64.3
         },
         {
           "idx": 11,
           "folio": 102,
           "kind": "sentence",
-          "text": "His smart fix gave birth to a new keyboard able to play both soft and loud.",
-          "t0": 67.812,
-          "t1": 72.65
+          "text": "A light finger touch sang softly, while a firm press rang boldly across the room.",
+          "t0": 64.3,
+          "t1": 69.65
         }
       ]
     },
@@ -3056,108 +3136,124 @@
       ],
       "folio": 110,
       "strand": "grand_review",
-      "title": "Crystal Rain Inside Giant Planets",
+      "title": "Two Friends on the Mountain Forest Trail",
       "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "duration": 72.048,
-      "sig": "68c39cedccab44ed",
+      "duration": 74.064,
+      "sig": "227cf5662291fb0a",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 110,
           "kind": "sentence",
-          "text": "Through a yard sky scope, far Uranus and Neptune shine pale blue in the dark.",
+          "text": "Two young travelers, Martin and Felix, walked side by side along a quiet mountain trail under tall oaks.",
           "t0": 0.1,
-          "t1": 5.312
+          "t1": 7.3
         },
         {
           "idx": 1,
           "folio": 110,
           "kind": "sentence",
-          "text": "Methane gas high in their gaseous clouds soaks up red sun rays and throws blue light back to space.",
-          "t0": 5.312,
-          "t1": 11.713
+          "text": "Cool morning breeze rustled the green leaves overhead.",
+          "t0": 7.3,
+          "t1": 10.787
         },
         {
           "idx": 2,
           "folio": 110,
           "kind": "sentence",
-          "text": "For forty years, planetary researchers predicted extraordinary weather.",
-          "t0": 11.713,
-          "t1": 16.637
+          "text": "All morning long, Felix boasted loudly about his brave heart!",
+          "t0": 10.787,
+          "t1": 15.2
         },
         {
           "idx": 3,
           "folio": 110,
           "kind": "sentence",
-          "text": "They modeled intense storms deep inside both cold ice giants.",
-          "t0": 16.637,
-          "t1": 20.887
+          "text": "He promised that no danger on the ridge could ever shake his loyalty to his companion.",
+          "t0": 15.2,
+          "t1": 20.462
         },
         {
           "idx": 4,
           "folio": 110,
           "kind": "sentence",
-          "text": "Under fierce heat and millionfold pressure, methane bits should snap apart.",
-          "t0": 20.887,
-          "t1": 25.762
+          "text": "Near a mossy turn at noon, heavy brush snapped ahead, and a big brown bear stepped onto the path!",
+          "t0": 20.462,
+          "t1": 26.8
         },
         {
           "idx": 5,
           "folio": 110,
           "kind": "sentence",
-          "text": "Loose carbon bits would then squeeze into real hard diamond stones that drop through dark clouds like winter hail.",
-          "t0": 25.762,
-          "t1": 32.138
+          "text": "In one blink, Felix forgot every big promise he had made.",
+          "t0": 26.8,
+          "t1": 31.062
         },
         {
           "idx": 6,
           "folio": 110,
           "kind": "sentence",
-          "text": "No metallic spacecraft can survive five minutes diving deep into Neptune's crushing blue mantle.",
-          "t0": 32.138,
-          "t1": 38.312
+          "text": "Fast as a squirrel, he scrambled up the nearest oak trunk alone and hid among high boughs!",
+          "t0": 31.062,
+          "t1": 36.712
         },
         {
           "idx": 7,
           "folio": 110,
           "kind": "sentence",
-          "text": "Consequently, that bold hypothesis stayed untested for years.",
-          "t0": 38.312,
-          "t1": 42.85
+          "text": "Slower Martin stood alone on the dirt trail with nowhere to run.",
+          "t0": 36.712,
+          "t1": 40.762
         },
         {
           "idx": 8,
           "folio": 110,
           "kind": "sentence",
-          "text": "At last, a lab crew set up a small trial right here on solid ground.",
-          "t0": 42.85,
-          "t1": 47.812
+          "text": "Remembering old woods advice that bears pass by still shapes, Martin dropped flat onto dry leaves.",
+          "t0": 40.763,
+          "t1": 47.1
         },
         {
           "idx": 9,
           "folio": 110,
           "kind": "sentence",
-          "text": "By shooting twin bright laser flashes into a thin carbon sheet, they copied deep planet heat and squeeze for one tiny blink of time.",
-          "t0": 47.812,
-          "t1": 56.275
+          "text": "He closed his eyes and held his breath completely motionless.",
+          "t0": 47.1,
+          "t1": 51.237
         },
         {
           "idx": 10,
           "folio": 110,
           "kind": "sentence",
-          "text": "Fast X-ray cams caught the exact blink when loose carbon bits locked into a stiff diamond lattice before blowing apart.",
-          "t0": 56.275,
-          "t1": 63.612
+          "text": "The heavy bear walked closer and sniffed around Martin's coat collar and ear.",
+          "t0": 51.237,
+          "t1": 56.087
         },
         {
           "idx": 11,
           "folio": 110,
           "kind": "sentence",
-          "text": "Just as wind tubes test bridge models safely indoors, strong light beams let earth crews watch deep planet storms right on a lab bench.",
-          "t0": 63.612,
-          "t1": 72.0
+          "text": "Finding no threat at all, it soon ambled peacefully away into deep green ferns.",
+          "t0": 56.087,
+          "t1": 61.3
+        },
+        {
+          "idx": 12,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Climbing down with a sheepish grin, Felix asked what secret the bear had whispered down there.",
+          "t0": 61.3,
+          "t1": 66.975
+        },
+        {
+          "idx": 13,
+          "folio": 110,
+          "kind": "sentence",
+          "text": "Martin brushed off dry leaves and answered that wise hikers never count on a fair-weather friend when real trouble arrives.",
+          "t0": 66.975,
+          "t1": 74.012
         }
       ]
     }
@@ -3250,244 +3346,268 @@
     ],
     "folio": 6,
     "strand": "literature",
-    "title": "Decoding the Harbor Bell Logbook",
+    "title": "Keeper Han and the Storm at North Harbor Light",
     "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 174.24,
-    "sig": "f137d3babe9de90a",
+    "duration": 170.184,
+    "sig": "2a5e554cf56f1987",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 6,
         "kind": "sentence",
-        "text": "Rain drummed on the tall glass panes of the Harbor History Room while Siwoo and Chaewon stood by Dr. Kwon's oak desk.",
+        "text": "Every Friday before sunrise, twelve-year-old twins Siwoo and Chaewon climbed the stone stairs of North Harbor Light.",
         "t0": 0.1,
-        "t1": 6.938
+        "t1": 7.162
       },
       {
         "idx": 1,
         "folio": 6,
         "kind": "sentence",
-        "text": "Earlier that week, workers fixing a wood rail in the old signal tower had found a flat tin mail pouch.",
-        "t0": 6.938,
-        "t1": 13.387
+        "text": "Cool salt air drifted through the narrow tower vents as they walked up with warm oil rags.",
+        "t0": 7.162,
+        "t1": 12.5
       },
       {
         "idx": 2,
         "folio": 6,
         "kind": "sentence",
-        "text": "Inside lay a cream envelope, a crisp floral stamp sheet, and a stitched pocket logbook from November 1908.",
-        "t0": 13.387,
-        "t1": 20.788
+        "text": "Up in the high glass room, they helped their grandfather, Keeper Han, polish the curved glass lenses.",
+        "t0": 12.5,
+        "t1": 18.95
       },
       {
         "idx": 3,
         "folio": 6,
         "kind": "sentence",
-        "text": "Dr. Kwon was planning a Saturday exhibit on coastal fog bells, so she asked both students to inspect the find carefully.",
-        "t0": 20.788,
-        "t1": 28.462
+        "text": "Those bright beams guided fishing boats and the island mail launch safely past jagged North Reef.",
+        "t0": 18.95,
+        "t1": 25.125
       },
       {
         "idx": 4,
         "folio": 6,
         "kind": "sentence",
-        "text": "Chaewon held a wide hand lens above the paper without touching its dry edge.",
-        "t0": 28.462,
-        "t1": 33.275
+        "text": "At four o'clock this cold November morning, Keeper Han frowned out at the dark water.",
+        "t0": 25.125,
+        "t1": 30.375
       },
       {
         "idx": 5,
         "folio": 6,
         "kind": "sentence",
-        "text": "A round blue postmark showed November 14, 1908, yet the envelope had no street address and was never sealed.",
-        "t0": 33.275,
-        "t1": 41.062
+        "text": "Heavy black clouds raced toward shore to predict a sudden winter squall.",
+        "t0": 30.375,
+        "t1": 34.938
       },
       {
         "idx": 6,
         "folio": 6,
         "kind": "sentence",
-        "text": "Right beside it, the last page of the keeper's logbook held three short lines in dark iron-gall ink.",
-        "t0": 41.062,
-        "t1": 47.425
+        "text": "White caps soon churned across the mouth of the harbor channel.",
+        "t0": 34.938,
+        "t1": 38.612
       },
       {
         "idx": 7,
         "folio": 6,
         "kind": "sentence",
-        "text": "They read: '04:10, thick sea fog hid North Reef.",
-        "t0": 47.425,
-        "t1": 51.587
+        "text": "Within five minutes, thick sea fog rolled over the bay like a wet wool blanket.",
+        "t0": 38.612,
+        "t1": 43.65
       },
       {
         "idx": 8,
         "folio": 6,
         "kind": "sentence",
-        "text": "Struck bell twice each minute; boat whistle barely audible past outer buoy.",
-        "t0": 51.587,
-        "t1": 56.487
+        "text": "Chaewon pressed close to the window, yet not even the stone pier lamp below stayed visible in the gray mist!",
+        "t0": 43.65,
+        "t1": 50.15
       },
       {
         "idx": 9,
         "folio": 6,
         "kind": "sentence",
-        "text": "05:25, mail launch safe at stone pier.'",
-        "t0": 56.487,
-        "t1": 60.175
+        "text": "\"Captain Seo's morning launch is bringing winter medicine from the mainland right now,\" Keeper Han said calmly.",
+        "t0": 50.15,
+        "t1": 56.688
       },
       {
         "idx": 10,
         "folio": 6,
         "kind": "sentence",
-        "text": "Siwoo stared at the open page in surprise and tapped his notepad.",
-        "t0": 60.175,
-        "t1": 64.513
+        "text": "\"When thick fog blocks our high lamp, his crew counts on our bronze fog bell to steer clear of North Reef.\"",
+        "t0": 56.688,
+        "t1": 63.138
       },
       {
         "idx": 11,
         "folio": 6,
         "kind": "sentence",
-        "text": "Why had Keeper Han stamped a blank, unsealed envelope on a cold, foggy morning?",
-        "t0": 64.513,
-        "t1": 69.713
+        "text": "Stepping out onto the windy stone deck, Keeper Han gripped the cold chain with both hands.",
+        "t0": 63.138,
+        "t1": 68.662
       },
       {
         "idx": 12,
         "folio": 6,
         "kind": "sentence",
-        "text": "Even stranger, the old wall plaque in the museum hall claimed that the North Reef bell had cracked in October and stayed silent all winter.",
-        "t0": 69.713,
-        "t1": 77.912
+        "text": "On the third swing, an icy gust slammed the frame, and the worn iron clapper bolt snapped in two!",
+        "t0": 68.662,
+        "t1": 74.962
       },
       {
         "idx": 13,
         "folio": 7,
         "kind": "subhead",
-        "text": "Step 1. Checking the Earlier Pages.",
-        "t0": 77.912,
-        "t1": 82.0
+        "text": "Part 1. Finding the Spare Steel Clapper.",
+        "t0": 74.963,
+        "t1": 79.125
       },
       {
         "idx": 14,
         "folio": 7,
         "kind": "sentence",
-        "text": "Dr. Kwon slipped a clean white glove onto her right hand and turned back two pages in the stitched book.",
-        "t0": 82.0,
-        "t1": 88.4
+        "text": "Without its heavy inner striker, the big bronze bell hung silent above the crashing waves.",
+        "t0": 79.125,
+        "t1": 84.85
       },
       {
         "idx": 15,
         "folio": 7,
         "kind": "sentence",
-        "text": "On November 9, Keeper Han had recorded a crate from the freight boat: one cast-steel clapper and three thick bolts from East Point.",
-        "t0": 88.4,
-        "t1": 96.775
+        "text": "Cold rain drummed hard against the iron rail.",
+        "t0": 84.85,
+        "t1": 88.025
       },
       {
         "idx": 16,
         "folio": 7,
         "kind": "sentence",
-        "text": "'Look closely at the verb tenses in his note,' Dr. Kwon remarked softly.",
-        "t0": 96.775,
-        "t1": 101.638
+        "text": "Siwoo took a steady breath and remembered the spare repair box under the lower work table.",
+        "t0": 88.025,
+        "t1": 93.438
       },
       {
         "idx": 17,
         "folio": 7,
         "kind": "sentence",
-        "text": "'By November 12, he wrote that he had mounted the spare clapper and had tested its deep ring across the cove.'",
-        "t0": 101.638,
-        "t1": 108.213
+        "text": "Both twins ran down the winding steps and lifted the heavy wood lid.",
+        "t0": 93.438,
+        "t1": 97.812
       },
       {
         "idx": 18,
         "folio": 7,
-        "kind": "subhead",
-        "text": "Step 2. Linking the Stamp and the Launch.",
-        "t0": 108.213,
-        "t1": 112.463
+        "kind": "sentence",
+        "text": "Holding an oil lamp close, they checked a forged cast-steel clapper and two thick locking pins.",
+        "t0": 97.812,
+        "t1": 104.013
       },
       {
         "idx": 19,
         "folio": 7,
-        "kind": "sentence",
-        "text": "Chaewon moved her glass lens back to the floral stamp sheet and the open cream envelope on the felt mat.",
-        "t0": 112.463,
-        "t1": 118.713
+        "kind": "subhead",
+        "text": "Part 2. Sounding the Two-Stroke Signal.",
+        "t0": 104.013,
+        "t1": 108.025
       },
       {
         "idx": 20,
         "folio": 7,
         "kind": "sentence",
-        "text": "Penciled lightly near the bottom left corner were four small words: 'Receipt for postal clerk.'",
-        "t0": 118.713,
-        "t1": 124.55
+        "text": "Together the twins carried the heavy steel bar back up to the windy balcony.",
+        "t0": 108.025,
+        "t1": 112.775
       },
       {
         "idx": 21,
         "folio": 7,
         "kind": "sentence",
-        "text": "At once, all the pieces clicked together in Siwoo's mind.",
-        "t0": 124.55,
-        "t1": 128.613
+        "text": "Chaewon wiped cold rain off the top bracket with her dry sleeve.",
+        "t0": 112.775,
+        "t1": 116.963
       },
       {
         "idx": 22,
         "folio": 7,
         "kind": "sentence",
-        "text": "The small morning launch carried letters and medicine from the mainland across hidden rocks and swift tides.",
-        "t0": 128.613,
-        "t1": 134.963
+        "text": "Siwoo braced the cold metal ring while Keeper Han and Chaewon turned long iron wrenches on both bolts.",
+        "t0": 116.963,
+        "t1": 123.2
       },
       {
         "idx": 23,
         "folio": 7,
         "kind": "sentence",
-        "text": "Without a clear bell signal from North Reef, the captain would have waited offshore until noon.",
-        "t0": 134.963,
-        "t1": 140.425
+        "text": "Every thread locked tight against the gale!",
+        "t0": 123.2,
+        "t1": 126.175
       },
       {
         "idx": 24,
         "folio": 7,
-        "kind": "subhead",
-        "text": "Step 3. Revising the Wall Plaque.",
-        "t0": 140.425,
-        "t1": 144.375
+        "kind": "sentence",
+        "text": "At 04:35, Keeper Han pulled the braided rope again.",
+        "t0": 126.175,
+        "t1": 130.387
       },
       {
         "idx": 25,
         "folio": 7,
         "kind": "sentence",
-        "text": "When the launch reached the stone pier at 05:25, the postal clerk had pressed the November 14 postmark onto Keeper Han's blank envelope to certify the safe arrival.",
-        "t0": 144.375,
-        "t1": 154.775
+        "text": "Two deep chimes rang out every sixty seconds, sending clear sound waves far past the dark reef.",
+        "t0": 130.387,
+        "t1": 136.962
       },
       {
         "idx": 26,
         "folio": 7,
-        "kind": "sentence",
-        "text": "From those two artifacts, Siwoo and Chaewon inferred that the old wall plaque contained a historical error.",
-        "t0": 154.775,
-        "t1": 161.412
+        "kind": "subhead",
+        "text": "Part 3. Safe Arrival at the Stone Pier.",
+        "t0": 136.963,
+        "t1": 141.2
       },
       {
         "idx": 27,
         "folio": 7,
         "kind": "sentence",
-        "text": "The reef bell had not stayed silent all winter; resourceful repairs had restored its voice within weeks.",
-        "t0": 161.412,
-        "t1": 167.975
+        "text": "Ten quiet minutes passed while cold salt spray wet their warm wool coats.",
+        "t0": 141.2,
+        "t1": 145.887
       },
       {
         "idx": 28,
         "folio": 7,
         "kind": "sentence",
-        "text": "Smiling, Dr. Kwon opened her binder so they could draft an accurate new label before Saturday.",
-        "t0": 167.975,
-        "t1": 174.175
+        "text": "Nobody spoke a word on the high stone deck as they strained their ears toward the bay.",
+        "t0": 145.887,
+        "t1": 150.587
+      },
+      {
+        "idx": 29,
+        "folio": 7,
+        "kind": "sentence",
+        "text": "All at once, three short boat whistles grew faintly audible out past the bay buoy!",
+        "t0": 150.588,
+        "t1": 155.8
+      },
+      {
+        "idx": 30,
+        "folio": 7,
+        "kind": "sentence",
+        "text": "Moments later, Captain Seo's white launch glided safely up beside the stone pier and tied fast to the rings.",
+        "t0": 155.8,
+        "t1": 162.988
+      },
+      {
+        "idx": 31,
+        "folio": 7,
+        "kind": "sentence",
+        "text": "Smiling with pride, Keeper Han opened the station logbook so the twins could write how quick teamwork guided the boat home.",
+        "t0": 162.988,
+        "t1": 170.125
       }
     ]
   },
@@ -4083,124 +4203,124 @@
     ],
     "folio": 34,
     "strand": "stop_think",
-    "title": "The Pocket Compass That Sparked Questions",
+    "title": "Young Albert and the Gift of the Pocket Compass",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 73.992,
-    "sig": "582a55e2bd220868",
+    "duration": 72.888,
+    "sig": "7cd63811c0a37981",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 34,
         "kind": "sentence",
-        "text": "When young Albert Einstein was five years old, a winter illness kept him resting indoors.",
+        "text": "When five-year-old Albert Einstein lay quiet and bedridden with a fever in Munich, his father brought home a small surprise after work.",
         "t0": 0.1,
-        "t1": 5.312
+        "t1": 7.575
       },
       {
         "idx": 1,
         "folio": 34,
         "kind": "sentence",
-        "text": "He stayed quiet in bed for several days.",
-        "t0": 5.312,
-        "t1": 8.387
+        "text": "Sitting on the edge of the quilt, he placed a round pocket compass with a clear glass top into Albert's warm palm.",
+        "t0": 7.575,
+        "t1": 13.988
       },
       {
         "idx": 2,
         "folio": 34,
         "kind": "sentence",
-        "text": "Hoping to cheer the quiet boy, his dad laid a round pocket compass in Albert's small palm.",
-        "t0": 8.387,
-        "t1": 13.925
+        "text": "Under the glass sat a thin red-tipped needle pivoted on a tiny center pin.",
+        "t0": 13.988,
+        "t1": 18.788
       },
       {
         "idx": 3,
         "folio": 34,
         "kind": "sentence",
-        "text": "Centuries earlier, maritime crews had used dark lodestone rock to navigate wooden vessels across wide bays.",
-        "t0": 13.925,
-        "t1": 20.538
+        "text": "Albert turned the smooth metal case left, right, and all the way round.",
+        "t0": 18.788,
+        "t1": 23.4
       },
       {
         "idx": 4,
         "folio": 34,
         "kind": "sentence",
-        "text": "This smooth metal pocket case held a thin dark pointer beneath clear top glass.",
-        "t0": 20.538,
-        "t1": 25.475
+        "text": "Each time, that quiet pointer swung right back toward north!",
+        "t0": 23.4,
+        "t1": 27.337
       },
       {
         "idx": 5,
         "folio": 34,
         "kind": "sentence",
-        "text": "Set on a fine pin in the center, that slim tip pivoted with ease.",
-        "t0": 25.475,
-        "t1": 29.9
+        "text": "Most kids might have tapped the glass twice and set the gift down on a shelf.",
+        "t0": 27.337,
+        "t1": 31.862
       },
       {
         "idx": 6,
         "folio": 34,
         "kind": "sentence",
-        "text": "No matter how fast Albert turned the case left or right, the dark tip swung back to north.",
-        "t0": 29.9,
-        "t1": 35.225
+        "text": "Young Albert stared in silent wonder all afternoon instead while rain tapped the pane.",
+        "t0": 31.863,
+        "t1": 36.85
       },
       {
         "idx": 7,
         "folio": 34,
         "kind": "sentence",
-        "text": "That silent turn filled the boy's wide eyes with deep wonder all day long.",
-        "t0": 35.225,
-        "t1": 39.675
+        "text": "He tilted the round case slowly and watched the pointer steady itself again without a sound.",
+        "t0": 36.85,
+        "t1": 42.087
       },
       {
         "idx": 8,
         "folio": 34,
         "kind": "sentence",
-        "text": "Around his quiet room, red balls and wood carts moved only when a hand pushed them or wind blew hard past the sill.",
-        "t0": 39.675,
-        "t1": 46.188
+        "text": "Nothing touched the metal tip through the closed glass cover!",
+        "t0": 42.087,
+        "t1": 45.812
       },
       {
         "idx": 9,
         "folio": 34,
         "kind": "sentence",
-        "text": "Yet neither clear glass nor dry wood touched the pointer, and zero breeze slipped inside the shut rim.",
-        "t0": 46.188,
-        "t1": 51.862
+        "text": "Even so, a hidden pull inside so-called empty space guided it every single time.",
+        "t0": 45.812,
+        "t1": 51.2
       },
       {
         "idx": 10,
         "folio": 34,
         "kind": "sentence",
-        "text": "Albert knew right then that an unseen pull must reach across empty air to tug the needle straight into line.",
-        "t0": 51.862,
-        "t1": 57.812
+        "text": "That evening, his father explained that Earth acts like one giant magnet from pole to pole.",
+        "t0": 51.2,
+        "t1": 56.612
       },
       {
         "idx": 11,
         "folio": 34,
         "kind": "sentence",
-        "text": "Long years later, Einstein wrote in a life note that his small bed gift woke up a strong curiosity about nature's hidden order.",
-        "t0": 57.812,
-        "t1": 64.938
+        "text": "That quiet talk planted deep curiosity inside young Albert's mind for good.",
+        "t0": 56.612,
+        "t1": 61.512
       },
       {
         "idx": 12,
         "folio": 34,
         "kind": "sentence",
-        "text": "Today earth scientists show how that pull works.",
-        "t0": 64.938,
-        "t1": 68.388
+        "text": "Years later, Einstein wrote warmly about that small childhood compass in his bed.",
+        "t0": 61.513,
+        "t1": 66.537
       },
       {
         "idx": 13,
         "folio": 34,
         "kind": "sentence",
-        "text": "Hot liquid iron deep in Earth's core builds a wide field that steers needles from pole to pole.",
-        "t0": 68.388,
-        "t1": 73.925
+        "text": "Feeling honest wonder at a hidden rule of nature sparked his lifelong quest to ask brave questions about our world.",
+        "t0": 66.537,
+        "t1": 72.825
       }
     ]
   },
@@ -4700,205 +4820,261 @@
       55
     ],
     "folio": 54,
-    "strand": "informational",
-    "title": "Why the Tacoma Narrows Span Twisted",
-    "voice": "en-US-GuyNeural",
+    "strand": "literature",
+    "title": "Daedalus, Icarus, and the Wings of Wax",
+    "voice": "en-US-AriaNeural",
     "rate": "+0%",
-    "duration": 153.576,
-    "sig": "8362b0317e30785a",
+    "duration": 176.424,
+    "sig": "1f61775f4f9591af",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 54,
         "kind": "sentence",
-        "text": "When the first Tacoma Narrows suspension bridge opened across Puget Sound in July 1940, town papers praised its slim, clean shape.",
+        "text": "On the sunny island of Crete, master craftsman Daedalus and his young son Icarus sat locked inside a high stone tower.",
         "t0": 0.1,
-        "t1": 8.325
+        "t1": 7.763
       },
       {
         "idx": 1,
         "folio": 54,
         "kind": "sentence",
-        "text": "Stretching 853 meters between two tall gray steel towers, the two-lane road looked like a silver ribbon hung high above green sea water.",
-        "t0": 8.325,
-        "t1": 16.663
+        "text": "Proud King Minos guarded every harbor ship and rocky road around his winding stone labyrinth.",
+        "t0": 7.763,
+        "t1": 13.762
       },
       {
         "idx": 2,
         "folio": 54,
         "kind": "sentence",
-        "text": "To save steel weight and building cash, its planners had bolted flat eight-foot steel plate girders along both curbs.",
-        "t0": 16.663,
-        "t1": 23.35
+        "text": "No boat could leave the beach without royal guards spotting its white sail.",
+        "t0": 13.762,
+        "t1": 18.375
       },
       {
         "idx": 3,
         "folio": 54,
         "kind": "sentence",
-        "text": "They left out the deep open steel frames used on wide train spans.",
-        "t0": 23.35,
-        "t1": 27.65
+        "text": "Watching sea gulls glide on warm coastal winds past the window, Daedalus foresaw one brave path to freedom.",
+        "t0": 18.375,
+        "t1": 25.575
       },
       {
         "idx": 4,
         "folio": 54,
         "kind": "sentence",
-        "text": "Right from week one, car drivers felt an odd bounce beneath their wheels on breezy days.",
-        "t0": 27.65,
-        "t1": 32.837
+        "text": "King Minos ruled the land and sea, yet he could not lock the wide blue sky!",
+        "t0": 25.575,
+        "t1": 30.675
       },
       {
         "idx": 5,
         "folio": 54,
         "kind": "sentence",
-        "text": "Even in light gusts of fifteen miles per hour, the long road deck rose and dipped in slow waves from tower to tower.",
-        "t0": 32.837,
-        "t1": 39.462
+        "text": "Day after day, father and son gathered fallen gull plumage from the breezy stone ledges.",
+        "t0": 30.675,
+        "t1": 36.638
       },
       {
         "idx": 6,
         "folio": 54,
         "kind": "sentence",
-        "text": "Town folks soon gave the span the funny name 'Galloping Gertie.'",
-        "t0": 39.462,
-        "t1": 43.45
+        "text": "They sorted soft short feathers into one pile and long stiff wing quills into another.",
+        "t0": 36.638,
+        "t1": 42.175
       },
       {
         "idx": 7,
         "folio": 54,
         "kind": "sentence",
-        "text": "Work crews tied down thick wire ropes and set heavy blocks on the shore piers, yet no one foresaw a worse aerodynamic trap waiting in that narrow sea gap.",
-        "t0": 43.45,
-        "t1": 51.913
+        "text": "Daedalus laid each neat row from shortest to longest like the pipes of a reed flute.",
+        "t0": 42.175,
+        "t1": 47.462
       },
       {
         "idx": 8,
         "folio": 54,
         "kind": "sentence",
-        "text": "Because the flat side girders blocked crosswinds like two tall steel walls, moving air could not slip cleanly through the road floor.",
-        "t0": 51.913,
-        "t1": 59.163
+        "text": "Then he tied the middle shafts tight with strong linen thread.",
+        "t0": 47.462,
+        "t1": 51.55
       },
       {
         "idx": 9,
         "folio": 54,
         "kind": "sentence",
-        "text": "Instead, sea gusts struck the flat plates hard and broke off in spinning pockets of air above and below the concrete lanes.",
-        "t0": 59.163,
-        "t1": 66.125
+        "text": "Over a small clay lamp, he warmed golden beeswax and pressed the base of each feather onto light willow frames.",
+        "t0": 51.55,
+        "t1": 58.737
       },
       {
         "idx": 10,
         "folio": 54,
         "kind": "sentence",
-        "text": "With each strong puff from the bay, those trapped swirls pushed harder on the thin road slab.",
-        "t0": 66.125,
-        "t1": 71.412
+        "text": "At dawn, both wide pairs of wings lay ready on the work table.",
+        "t0": 58.737,
+        "t1": 63.212
       },
       {
         "idx": 11,
-        "folio": 55,
-        "kind": "subhead",
-        "text": "Part 1. November 7, 1940: From Waves to Wild Twist.",
-        "t0": 71.412,
-        "t1": 77.5
+        "folio": 54,
+        "kind": "sentence",
+        "text": "Before tying the smaller pair onto his son's shoulders, Daedalus knelt down and held Icarus gently by both hands.",
+        "t0": 63.212,
+        "t1": 70.588
       },
       {
         "idx": 12,
-        "folio": 55,
+        "folio": 54,
         "kind": "sentence",
-        "text": "On the gray morning of November 7, 1940, a brisk wind blew steadily down the cold strait at forty-two miles per hour.",
-        "t0": 77.5,
-        "t1": 85.1
+        "text": "\"Listen closely, my son, and keep to the safe middle air between wave and cloud,\" Daedalus warned.",
+        "t0": 70.588,
+        "t1": 77.213
       },
       {
         "idx": 13,
-        "folio": 55,
+        "folio": 54,
         "kind": "sentence",
-        "text": "That breeze was nowhere near storm force, and the two thick top cables were plenty strong enough to hold lines of heavy trucks.",
-        "t0": 85.1,
-        "t1": 92.012
+        "text": "\"If you skim too low, salt spray will soak your wings, and if you climb too high, fierce sun heat will melt our wax!\"",
+        "t0": 77.213,
+        "t1": 84.9
       },
       {
         "idx": 14,
         "folio": 55,
-        "kind": "sentence",
-        "text": "Near ten o'clock, though, a steel band slipped loose at mid-span.",
-        "t0": 92.013,
-        "t1": 96.4
+        "kind": "subhead",
+        "text": "Part 1. Lifting Off From the Sea Cliff.",
+        "t0": 84.9,
+        "t1": 88.9
       },
       {
         "idx": 15,
         "folio": 55,
         "kind": "sentence",
-        "text": "Within beats, the straight up-and-down wave shifted into fierce twisting torsion.",
-        "t0": 96.4,
-        "t1": 101.3
+        "text": "With beating hearts, father and son stepped up onto the low stone wall above the surf.",
+        "t0": 88.9,
+        "t1": 94.537
       },
       {
         "idx": 16,
         "folio": 55,
-        "kind": "subhead",
-        "text": "Part 2. Wind Feeding Its Own Swing.",
-        "t0": 101.3,
-        "t1": 105.412
+        "kind": "sentence",
+        "text": "Together they leaped out into the fresh morning breeze and beat their wide feathered frames!",
+        "t0": 94.537,
+        "t1": 99.9
       },
       {
         "idx": 17,
         "folio": 55,
         "kind": "sentence",
-        "text": "As the left walk rose high toward the clouds, the right walk dipped low toward white sea foam, tipping the flat road like a plane wing in a gale.",
-        "t0": 105.412,
-        "t1": 113.1
+        "text": "Cool sea air caught smoothly under the curved white rows.",
+        "t0": 99.9,
+        "t1": 103.925
       },
       {
         "idx": 18,
         "folio": 55,
         "kind": "sentence",
-        "text": "Each steep tilt caught fresh wind and fed hard push into the next swing back the other way.",
-        "t0": 113.1,
-        "t1": 118.275
+        "text": "Step by step, they rose high above surprised shepherds, white goats, and green olive hills.",
+        "t0": 103.925,
+        "t1": 110.337
       },
       {
         "idx": 19,
         "folio": 55,
         "kind": "sentence",
-        "text": "State guards shut both toll gates in time, and all folks got off safely before steep twists snapped thin hang ropes and dropped the center road into deep water.",
-        "t0": 118.275,
-        "t1": 126.638
+        "text": "Down on the beach, fishermen dropped their nets and pointed up in wonder.",
+        "t0": 110.338,
+        "t1": 114.938
       },
       {
         "idx": 20,
         "folio": 55,
         "kind": "subhead",
-        "text": "Part 3. A New Rule for Bridge Crews.",
-        "t0": 126.638,
-        "t1": 130.875
+        "text": "Part 2. Forgetting the Middle Path.",
+        "t0": 114.938,
+        "t1": 118.925
       },
       {
         "idx": 21,
         "folio": 55,
         "kind": "sentence",
-        "text": "Before 1940, bridge charts checked static dead weight and steady side push, yet missed aerodynamic flutter in moving wind.",
-        "t0": 130.875,
-        "t1": 138.3
+        "text": "Glancing back often to check his boy, Daedalus flew a steady course toward safe islands ahead.",
+        "t0": 118.925,
+        "t1": 124.987
       },
       {
         "idx": 22,
         "folio": 55,
         "kind": "sentence",
-        "text": "When postwar crews raised the new Tacoma span in 1950, they swapped flat wall plates for deep open trusses and slotted steel grates.",
-        "t0": 138.3,
-        "t1": 146.137
+        "text": "His strong arms beat slowly in calm, even strokes above the waves.",
+        "t0": 124.987,
+        "t1": 129.8
       },
       {
         "idx": 23,
         "folio": 55,
         "kind": "sentence",
-        "text": "Sea gusts blew harmlessly right through the floor without lifting the deck, teaching crews worldwide how to keep long spans calm and safe.",
-        "t0": 146.137,
-        "t1": 153.512
+        "text": "Up in the bright sky, however, sudden joy and young hubris swept caution right out of Icarus's mind!",
+        "t0": 129.8,
+        "t1": 136.55
+      },
+      {
+        "idx": 24,
+        "folio": 55,
+        "kind": "sentence",
+        "text": "He wanted to soar higher than any eagle on Earth.",
+        "t0": 136.55,
+        "t1": 139.975
+      },
+      {
+        "idx": 25,
+        "folio": 55,
+        "kind": "sentence",
+        "text": "Leaving his father's calm wake, the boy beat upward toward the blazing noon sun.",
+        "t0": 139.975,
+        "t1": 145.262
+      },
+      {
+        "idx": 26,
+        "folio": 55,
+        "kind": "subhead",
+        "text": "Part 3. Melting Wax and a Lasting Lesson.",
+        "t0": 145.262,
+        "t1": 149.825
+      },
+      {
+        "idx": 27,
+        "folio": 55,
+        "kind": "sentence",
+        "text": "High in that fierce golden glare, warm beeswax grew soft along Icarus's shoulders.",
+        "t0": 149.825,
+        "t1": 155.812
+      },
+      {
+        "idx": 28,
+        "folio": 55,
+        "kind": "sentence",
+        "text": "Before he sensed the danger, white flight feathers slipped loose on the wind one by one!",
+        "t0": 155.812,
+        "t1": 161.463
+      },
+      {
+        "idx": 29,
+        "folio": 55,
+        "kind": "sentence",
+        "text": "Soon bare wood frames could no longer counteract his fall toward the deep blue Aegean waves below.",
+        "t0": 161.463,
+        "t1": 167.575
+      },
+      {
+        "idx": 30,
+        "folio": 55,
+        "kind": "sentence",
+        "text": "Sad Daedalus named those waters the Icarian Sea, leaving the world a lasting myth about pairing bold skill with respect for natural limits.",
+        "t0": 167.575,
+        "t1": 176.375
       }
     ]
   },
@@ -5037,116 +5213,116 @@
     ],
     "folio": 66,
     "strand": "stop_think",
-    "title": "How Iron Frames Strengthened Early Pianos",
+    "title": "Beethoven's Wooden Rod and the Silent Piano",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 74.472,
-    "sig": "cab50960974b0a95",
+    "duration": 75.384,
+    "sig": "787bb9a687b22fd1",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 66,
         "kind": "sentence",
-        "text": "Two centuries ago, European builders crafted early pianos.",
+        "text": "Imagine loving music more than anything on Earth, only to hear the hall grow quieter each year!",
         "t0": 0.1,
-        "t1": 4.65
+        "t1": 5.713
       },
       {
         "idx": 1,
         "folio": 66,
         "kind": "sentence",
-        "text": "They constructed every frame almost entirely from seasoned oak and mountain spruce.",
-        "t0": 4.65,
-        "t1": 9.825
+        "text": "Before turning thirty, German composer Ludwig van Beethoven noticed a constant ring in his ears and fading hearing.",
+        "t0": 5.713,
+        "t1": 12.438
       },
       {
         "idx": 2,
         "folio": 66,
         "kind": "sentence",
-        "text": "Those light wood cases worked fine inside small home rooms, where thin wire strings pulled on the wood pins with mild tension.",
-        "t0": 9.825,
-        "t1": 16.675
+        "text": "High flute notes and soft violin lines soon vanished during rehearsals.",
+        "t0": 12.438,
+        "t1": 17.025
       },
       {
         "idx": 3,
         "folio": 66,
         "kind": "sentence",
-        "text": "After 1800, though, public concert halls grew much wider in big towns across the map.",
-        "t0": 16.675,
-        "t1": 22.675
+        "text": "Friends spoke near his desk, yet their words sounded blurred and far away.",
+        "t0": 17.025,
+        "t1": 21.675
       },
       {
         "idx": 4,
         "folio": 66,
         "kind": "sentence",
-        "text": "Players soon asked for deeper bass notes and far louder ring so folks in the back seats could hear each chord.",
-        "t0": 22.675,
-        "t1": 28.65
+        "text": "Frightened and sad at first, he nearly quit city life, yet quiet resilience led him to a smart answer inside his Vienna room.",
+        "t0": 21.675,
+        "t1": 28.875
       },
       {
         "idx": 5,
         "folio": 66,
         "kind": "sentence",
-        "text": "To fill wide halls with bold sound, shop crews put on thicker steel wires and pulled them much tighter from end to end.",
-        "t0": 28.65,
-        "t1": 35.275
+        "text": "Beethoven cut a slim wooden rod and rested one tip flat against his piano's spruce soundboard.",
+        "t0": 28.875,
+        "t1": 34.625
       },
       {
         "idx": 6,
         "folio": 66,
         "kind": "sentence",
-        "text": "Sadly, no maker foresaw how hard twenty tons of steady wire pull would squeeze an all-wood box day and night.",
-        "t0": 35.275,
-        "t1": 41.55
+        "text": "Holding the other end gently between his teeth, he sat straight and struck a deep chord on the white keys!",
+        "t0": 34.625,
+        "t1": 40.45
       },
       {
         "idx": 7,
         "folio": 66,
         "kind": "sentence",
-        "text": "Within a few damp spring months, thick oak posts warped out of line and thin spruce tops split down the grain.",
-        "t0": 41.55,
-        "t1": 47.837
+        "text": "Rich string vibrations traveled straight through solid wood into his jaw by bone conduction.",
+        "t0": 40.45,
+        "t1": 45.763
       },
       {
         "idx": 8,
         "folio": 66,
         "kind": "sentence",
-        "text": "Grand pianos often went flat right in the middle of an evening show.",
-        "t0": 47.837,
-        "t1": 52.25
+        "text": "Even when outer air carried zero sound to his ears, solid timber let him feel clear musical patterns.",
+        "t0": 45.763,
+        "t1": 52.038
       },
       {
         "idx": 9,
         "folio": 66,
         "kind": "sentence",
-        "text": "In 1825, Boston maker Alpheus Babcock fixed that bad bend by bolting a one-piece cast-iron plate inside the wood case.",
-        "t0": 52.25,
-        "t1": 60.05
+        "text": "Around that same time, Boston builder Alpheus Babcock made pianos much stronger for wide rooms too.",
+        "t0": 52.038,
+        "t1": 58.4
       },
       {
         "idx": 10,
         "folio": 66,
         "kind": "sentence",
-        "text": "That stiff dark frame could withstand huge wire pull without dulling the spruce board's warm song.",
-        "t0": 60.05,
-        "t1": 65.638
+        "text": "He cast a single-piece iron plate that held tight steel wires without bending wood rims!",
+        "t0": 58.4,
+        "t1": 63.65
       },
       {
         "idx": 11,
         "folio": 66,
         "kind": "sentence",
-        "text": "Today every grand piano joins cast-iron strength with sweet singing wood.",
-        "t0": 65.638,
-        "t1": 70.325
+        "text": "Clear low bass notes now rang out with rich power across every row.",
+        "t0": 63.65,
+        "t1": 67.925
       },
       {
         "idx": 12,
         "folio": 66,
         "kind": "sentence",
-        "text": "Strong metal holds the pull while carved spruce fills the hall.",
-        "t0": 70.325,
-        "t1": 74.413
+        "text": "Pairing inner courage, physical vibrations, and stronger pianos, Beethoven wrote grand works he heard clearly in his heart.",
+        "t0": 67.925,
+        "t1": 75.312
       }
     ]
   },
@@ -5502,116 +5678,116 @@
     ],
     "folio": 82,
     "strand": "stop_think",
-    "title": "Mapping the Mountain Ridge Footpath",
+    "title": "Weaving the Great Grass Bridge of the Andes",
     "voice": "en-US-GuyNeural",
     "rate": "+0%",
-    "duration": 70.512,
-    "sig": "51111ca286fad82a",
+    "duration": 73.08,
+    "sig": "340b5d43effbc97c",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 82,
         "kind": "sentence",
-        "text": "Cool morning mist lingered among the oaks.",
+        "text": "High in the Andes Mountains above the rushing Apurimac gorge hangs a famous span named Q'eswachaka.",
         "t0": 0.1,
-        "t1": 3.062
+        "t1": 6.037
       },
       {
         "idx": 1,
         "folio": 82,
         "kind": "sentence",
-        "text": "Evelyn walked behind Ranger Cho, an experienced trail planner, along the eastern ridge.",
-        "t0": 3.062,
-        "t1": 8.75
+        "text": "White river foam roars far below its swaying woven walkway.",
+        "t0": 6.037,
+        "t1": 10.125
       },
       {
         "idx": 2,
         "folio": 82,
         "kind": "sentence",
-        "text": "Ten years back, fast hikers had cut a straight shortcut right up the steep dirt bank toward Hawk Overlook.",
-        "t0": 8.75,
-        "t1": 14.775
+        "text": "It is the last hand-woven Inca grass bridge still used on Earth!",
+        "t0": 10.125,
+        "t1": 14.35
       },
       {
         "idx": 3,
         "folio": 82,
         "kind": "sentence",
-        "text": "Each summer storm sent rain racing straight down that bare rut like a brook.",
-        "t0": 14.775,
-        "t1": 19.363
+        "text": "Every June for more than five hundred years, four mountain towns meet on the steep rock rim.",
+        "t0": 14.35,
+        "t1": 19.575
       },
       {
         "idx": 4,
         "folio": 82,
         "kind": "sentence",
-        "text": "Fast water dug a rocky gully washout in the path and caused bad soil erosion round old oak roots.",
-        "t0": 19.363,
-        "t1": 25.288
+        "text": "Families share a glad communal festival to cut free last year's worn ropes and weave a fresh span in just three days.",
+        "t0": 19.575,
+        "t1": 26.05
       },
       {
         "idx": 5,
         "folio": 82,
         "kind": "sentence",
-        "text": "'Folks figure the shortest line up a mountain saves boot leather,' Ranger Cho laughed, tapping a pine stake with her heel.",
-        "t0": 25.288,
-        "t1": 32.062
+        "text": "Days before the gathering, women and kids cut bundles of golden ichu grass on high sunny slopes.",
+        "t0": 26.05,
+        "t1": 31.95
       },
       {
         "idx": 6,
         "folio": 82,
         "kind": "sentence",
-        "text": "'Then one hard July rain turns their track into a slick mud slide!'",
-        "t0": 32.062,
-        "t1": 36.413
+        "text": "They pound the dry stems with smooth river stones and soak them in water until every blade turns pliable.",
+        "t0": 31.95,
+        "t1": 37.938
       },
       {
         "idx": 7,
         "folio": 82,
         "kind": "sentence",
-        "text": "Shifting to the neat formal counts in her dry field pad, she pointed west across the green slope.",
-        "t0": 36.413,
-        "t1": 42.087
+        "text": "Next, each home twists thin cords by hand while talking on stone porches.",
+        "t0": 37.938,
+        "t1": 42.788
       },
       {
         "idx": 8,
         "folio": 82,
         "kind": "sentence",
-        "text": "She showed Evelyn how wide switchbacks, broad zigzag turns hugging the hillside contour, keep the footpath under an eight-percent gentle grade.",
-        "t0": 42.087,
-        "t1": 50.162
+        "text": "At the canyon edge, seventy men braid those thin cords together into six huge cables as thick as oak trunks!",
+        "t0": 42.788,
+        "t1": 49.375
       },
       {
         "idx": 9,
         "folio": 82,
         "kind": "sentence",
-        "text": "Before noon, Evelyn and Victor drove stout pegs to hold three slanted oak logs across the new bend.",
-        "t0": 50.163,
-        "t1": 56.1
+        "text": "Pulling together in steady time, teams tie the main cables tight around cut stone piers across the gorge.",
+        "t0": 49.375,
+        "t1": 55.6
       },
       {
         "idx": 10,
         "folio": 82,
         "kind": "sentence",
-        "text": "Those low bars guide storm rain safely off the dirt and into deep green fern beds.",
-        "t0": 56.1,
-        "t1": 61.138
+        "text": "Master weavers step out bravely from both cliffs to lash strong side rails and a firm walking mat from bank to bank.",
+        "t0": 55.6,
+        "t1": 62.25
       },
       {
         "idx": 11,
         "folio": 82,
         "kind": "sentence",
-        "text": "Meticulous trail work kept both tired hikers and dark forest soil safe for years to come.",
-        "t0": 61.138,
-        "t1": 66.713
+        "text": "When the last knot holds fast, elders walk across first to cheers and flute songs!",
+        "t0": 62.25,
+        "t1": 67.2
       },
       {
         "idx": 12,
         "folio": 82,
         "kind": "sentence",
-        "text": "Smart slope turns beat a steep shortcut every time.",
-        "t0": 66.713,
-        "t1": 70.463
+        "text": "Sharing warm stew afterward, ancestral teamwork keeps neighbors linked across the deep canyon.",
+        "t0": 67.2,
+        "t1": 73.025
       }
     ]
   },
@@ -6079,108 +6255,108 @@
     ],
     "folio": 102,
     "strand": "checkpoint",
-    "title": "Two Keyboards Before the Modern Piano",
+    "title": "Young Mozart at the Vienna Harpsichord",
     "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 72.72,
-    "sig": "7cfa8ba563e0c050",
+    "duration": 69.72,
+    "sig": "9f27851be02d6b36",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 102,
         "kind": "sentence",
-        "text": "Centuries before soft felt hammers struck piano strings, European composers wrote music.",
+        "text": "In 1762, six-year-old musical prodigy Wolfgang Amadeus Mozart visited a bright palace hall in Vienna.",
         "t0": 0.1,
-        "t1": 6.162
+        "t1": 7.763
       },
       {
         "idx": 1,
         "folio": 102,
         "kind": "sentence",
-        "text": "They created lively keyboard dances for the wooden harpsichord.",
-        "t0": 6.162,
-        "t1": 10.262
+        "text": "Walking across the waxed wood floor, his smooth shoes slipped right out from under him!",
+        "t0": 7.763,
+        "t1": 13.137
       },
       {
         "idx": 2,
         "folio": 102,
         "kind": "sentence",
-        "text": "When a player pushes one slim key down, a thin wood strip rises inside the red painted case.",
-        "t0": 10.262,
-        "t1": 16.362
+        "text": "Before guests could laugh, a kind young princess stepped forward and offered a steady hand.",
+        "t0": 13.137,
+        "t1": 18.663
       },
       {
         "idx": 3,
         "folio": 102,
         "kind": "sentence",
-        "text": "That rising jack lifts a tiny quill plectrum past a taut metal string.",
-        "t0": 16.363,
-        "t1": 21.137
+        "text": "Smiling with warm humility, little Wolfgang thanked her politely.",
+        "t0": 18.663,
+        "t1": 23.062
       },
       {
         "idx": 4,
         "folio": 102,
         "kind": "sentence",
-        "text": "Each quick pluck starts a clean wave with a crisp, silvery snap that rings clearly across stone halls.",
-        "t0": 21.137,
-        "t1": 27.762
+        "text": "Then he climbed up onto the velvet bench in front of a carved harpsichord.",
+        "t0": 23.062,
+        "t1": 27.375
       },
       {
         "idx": 5,
         "folio": 102,
         "kind": "sentence",
-        "text": "That neat plucking trick, though, brought one clear sound limit for songs.",
-        "t0": 27.762,
-        "t1": 32.688
+        "text": "Inside that old harpsichord, pressing one key lifted a thin wood strip.",
+        "t0": 27.375,
+        "t1": 32.062
       },
       {
         "idx": 6,
         "folio": 102,
         "kind": "sentence",
-        "text": "Whether a player tapped a key as softly as a feather or pushed it down hard, the stiff quill plucked the wire with almost the exact same loud ring.",
-        "t0": 32.688,
-        "t1": 41.513
+        "text": "A tiny quill plectrum plucked a tight metal wire to make a bright, clear ring!",
+        "t0": 32.062,
+        "t1": 37.25
       },
       {
         "idx": 7,
         "folio": 102,
         "kind": "sentence",
-        "text": "Since hands could not shift dynamics by finger touch sensitivity alone, shop masters built cases with two stacked rows of keys called manuals.",
-        "t0": 41.513,
-        "t1": 50.337
+        "text": "Whether a player tapped a key softly or firmly, the quill plucked at almost the very same loudness.",
+        "t0": 37.25,
+        "t1": 43.425
       },
       {
         "idx": 8,
         "folio": 102,
         "kind": "sentence",
-        "text": "The top row plucked one soft set of wires.",
-        "t0": 50.337,
-        "t1": 53.762
+        "text": "To give music some contrast, builders stacked two separate manuals so hands could switch between quiet single wires and louder paired wires.",
+        "t0": 43.425,
+        "t1": 52.162
       },
       {
         "idx": 9,
         "folio": 102,
         "kind": "sentence",
-        "text": "Meanwhile, the low row linked three wire sets at once for a bold chorus.",
-        "t0": 53.763,
-        "t1": 58.65
+        "text": "As Wolfgang grew older, he fell in love with a newer keyboard built by Bartolomeo Cristofori.",
+        "t0": 52.163,
+        "t1": 58.263
       },
       {
         "idx": 10,
         "folio": 102,
         "kind": "sentence",
-        "text": "Near 1700 in Florence, maker Bartolomeo Cristofori had already begun testing small leather hammers that bounced clean off tight strings.",
-        "t0": 58.65,
-        "t1": 67.812
+        "text": "Inside that early piano, leather-wrapped rebounding hammers struck the strings instead of plucking them!",
+        "t0": 58.263,
+        "t1": 64.3
       },
       {
         "idx": 11,
         "folio": 102,
         "kind": "sentence",
-        "text": "His smart fix gave birth to a new keyboard able to play both soft and loud.",
-        "t0": 67.812,
-        "t1": 72.65
+        "text": "A light finger touch sang softly, while a firm press rang boldly across the room.",
+        "t0": 64.3,
+        "t1": 69.65
       }
     ]
   },
@@ -6295,108 +6471,124 @@
     ],
     "folio": 110,
     "strand": "grand_review",
-    "title": "Crystal Rain Inside Giant Planets",
+    "title": "Two Friends on the Mountain Forest Trail",
     "voice": "en-US-JennyNeural",
     "rate": "+0%",
-    "duration": 72.048,
-    "sig": "68c39cedccab44ed",
+    "duration": 74.064,
+    "sig": "227cf5662291fb0a",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 110,
         "kind": "sentence",
-        "text": "Through a yard sky scope, far Uranus and Neptune shine pale blue in the dark.",
+        "text": "Two young travelers, Martin and Felix, walked side by side along a quiet mountain trail under tall oaks.",
         "t0": 0.1,
-        "t1": 5.312
+        "t1": 7.3
       },
       {
         "idx": 1,
         "folio": 110,
         "kind": "sentence",
-        "text": "Methane gas high in their gaseous clouds soaks up red sun rays and throws blue light back to space.",
-        "t0": 5.312,
-        "t1": 11.713
+        "text": "Cool morning breeze rustled the green leaves overhead.",
+        "t0": 7.3,
+        "t1": 10.787
       },
       {
         "idx": 2,
         "folio": 110,
         "kind": "sentence",
-        "text": "For forty years, planetary researchers predicted extraordinary weather.",
-        "t0": 11.713,
-        "t1": 16.637
+        "text": "All morning long, Felix boasted loudly about his brave heart!",
+        "t0": 10.787,
+        "t1": 15.2
       },
       {
         "idx": 3,
         "folio": 110,
         "kind": "sentence",
-        "text": "They modeled intense storms deep inside both cold ice giants.",
-        "t0": 16.637,
-        "t1": 20.887
+        "text": "He promised that no danger on the ridge could ever shake his loyalty to his companion.",
+        "t0": 15.2,
+        "t1": 20.462
       },
       {
         "idx": 4,
         "folio": 110,
         "kind": "sentence",
-        "text": "Under fierce heat and millionfold pressure, methane bits should snap apart.",
-        "t0": 20.887,
-        "t1": 25.762
+        "text": "Near a mossy turn at noon, heavy brush snapped ahead, and a big brown bear stepped onto the path!",
+        "t0": 20.462,
+        "t1": 26.8
       },
       {
         "idx": 5,
         "folio": 110,
         "kind": "sentence",
-        "text": "Loose carbon bits would then squeeze into real hard diamond stones that drop through dark clouds like winter hail.",
-        "t0": 25.762,
-        "t1": 32.138
+        "text": "In one blink, Felix forgot every big promise he had made.",
+        "t0": 26.8,
+        "t1": 31.062
       },
       {
         "idx": 6,
         "folio": 110,
         "kind": "sentence",
-        "text": "No metallic spacecraft can survive five minutes diving deep into Neptune's crushing blue mantle.",
-        "t0": 32.138,
-        "t1": 38.312
+        "text": "Fast as a squirrel, he scrambled up the nearest oak trunk alone and hid among high boughs!",
+        "t0": 31.062,
+        "t1": 36.712
       },
       {
         "idx": 7,
         "folio": 110,
         "kind": "sentence",
-        "text": "Consequently, that bold hypothesis stayed untested for years.",
-        "t0": 38.312,
-        "t1": 42.85
+        "text": "Slower Martin stood alone on the dirt trail with nowhere to run.",
+        "t0": 36.712,
+        "t1": 40.762
       },
       {
         "idx": 8,
         "folio": 110,
         "kind": "sentence",
-        "text": "At last, a lab crew set up a small trial right here on solid ground.",
-        "t0": 42.85,
-        "t1": 47.812
+        "text": "Remembering old woods advice that bears pass by still shapes, Martin dropped flat onto dry leaves.",
+        "t0": 40.763,
+        "t1": 47.1
       },
       {
         "idx": 9,
         "folio": 110,
         "kind": "sentence",
-        "text": "By shooting twin bright laser flashes into a thin carbon sheet, they copied deep planet heat and squeeze for one tiny blink of time.",
-        "t0": 47.812,
-        "t1": 56.275
+        "text": "He closed his eyes and held his breath completely motionless.",
+        "t0": 47.1,
+        "t1": 51.237
       },
       {
         "idx": 10,
         "folio": 110,
         "kind": "sentence",
-        "text": "Fast X-ray cams caught the exact blink when loose carbon bits locked into a stiff diamond lattice before blowing apart.",
-        "t0": 56.275,
-        "t1": 63.612
+        "text": "The heavy bear walked closer and sniffed around Martin's coat collar and ear.",
+        "t0": 51.237,
+        "t1": 56.087
       },
       {
         "idx": 11,
         "folio": 110,
         "kind": "sentence",
-        "text": "Just as wind tubes test bridge models safely indoors, strong light beams let earth crews watch deep planet storms right on a lab bench.",
-        "t0": 63.612,
-        "t1": 72.0
+        "text": "Finding no threat at all, it soon ambled peacefully away into deep green ferns.",
+        "t0": 56.087,
+        "t1": 61.3
+      },
+      {
+        "idx": 12,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Climbing down with a sheepish grin, Felix asked what secret the bear had whispered down there.",
+        "t0": 61.3,
+        "t1": 66.975
+      },
+      {
+        "idx": 13,
+        "folio": 110,
+        "kind": "sentence",
+        "text": "Martin brushed off dry leaves and answered that wise hikers never count on a fair-weather friend when real trouble arrives.",
+        "t0": 66.975,
+        "t1": 74.012
       }
     ]
   }

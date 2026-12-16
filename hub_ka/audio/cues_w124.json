@@ -730,52 +730,52 @@
       ],
       "folio": 72,
       "strand": "literature",
-      "title": "Red Hen in the Warm Coop",
+      "title": "The Little Red Hen Bakes Bread",
       "voice": "en-US-JennyNeural",
       "rate": "-12%",
-      "duration": 16.224,
-      "sig": "a80d7b11370fb637",
+      "duration": 17.16,
+      "sig": "414a4e30e60c37f4",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 72,
           "kind": "sentence",
-          "text": "Red Hen builds a snug bed inside the wood coop.",
+          "text": "Red Hen spots ripe wheat by the wood coop.",
           "t0": 0.1,
-          "t1": 3.977
+          "t1": 3.622
         },
         {
           "idx": 1,
           "folio": 72,
           "kind": "sentence",
-          "text": "Brown Duck helps her pal.",
-          "t0": 3.977,
-          "t1": 6.662
+          "text": "Lazy Cat naps on a mat.",
+          "t0": 3.622,
+          "t1": 6.477
         },
         {
           "idx": 2,
           "folio": 72,
           "kind": "sentence",
-          "text": "He brings clean golden straw.",
-          "t0": 6.662,
-          "t1": 9.446
+          "text": "Kind Brown Duck helps his pal mix soft dough!",
+          "t0": 6.477,
+          "t1": 10.227
         },
         {
           "idx": 3,
           "folio": 72,
           "kind": "sentence",
-          "text": "Red Hen tucks straw round one smooth egg.",
-          "t0": 9.446,
-          "t1": 13.068
+          "text": "Soon Red Hen bakes one warm loaf.",
+          "t0": 10.227,
+          "t1": 13.693
         },
         {
           "idx": 4,
           "folio": 72,
           "kind": "sentence",
-          "text": "She clucks to thank her kind pal!",
-          "t0": 13.068,
-          "t1": 16.151
+          "text": "She shares sweet bread with her kind pal!",
+          "t0": 13.693,
+          "t1": 17.102
         }
       ]
     },
@@ -2083,52 +2083,52 @@
     ],
     "folio": 72,
     "strand": "literature",
-    "title": "Red Hen in the Warm Coop",
+    "title": "The Little Red Hen Bakes Bread",
     "voice": "en-US-JennyNeural",
     "rate": "-12%",
-    "duration": 16.224,
-    "sig": "a80d7b11370fb637",
+    "duration": 17.16,
+    "sig": "414a4e30e60c37f4",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 72,
         "kind": "sentence",
-        "text": "Red Hen builds a snug bed inside the wood coop.",
+        "text": "Red Hen spots ripe wheat by the wood coop.",
         "t0": 0.1,
-        "t1": 3.977
+        "t1": 3.622
       },
       {
         "idx": 1,
         "folio": 72,
         "kind": "sentence",
-        "text": "Brown Duck helps her pal.",
-        "t0": 3.977,
-        "t1": 6.662
+        "text": "Lazy Cat naps on a mat.",
+        "t0": 3.622,
+        "t1": 6.477
       },
       {
         "idx": 2,
         "folio": 72,
         "kind": "sentence",
-        "text": "He brings clean golden straw.",
-        "t0": 6.662,
-        "t1": 9.446
+        "text": "Kind Brown Duck helps his pal mix soft dough!",
+        "t0": 6.477,
+        "t1": 10.227
       },
       {
         "idx": 3,
         "folio": 72,
         "kind": "sentence",
-        "text": "Red Hen tucks straw round one smooth egg.",
-        "t0": 9.446,
-        "t1": 13.068
+        "text": "Soon Red Hen bakes one warm loaf.",
+        "t0": 10.227,
+        "t1": 13.693
       },
       {
         "idx": 4,
         "folio": 72,
         "kind": "sentence",
-        "text": "She clucks to thank her kind pal!",
-        "t0": 13.068,
-        "t1": 16.151
+        "text": "She shares sweet bread with her kind pal!",
+        "t0": 13.693,
+        "t1": 17.102
       }
     ]
   },
