@@ -253,57 +253,57 @@
       "title": "Silver Fish in the Creek",
       "voice": "en-US-GuyNeural",
       "rate": "-12%",
-      "duration": 18.336,
-      "sig": "f8f5fc49af8af5ea",
+      "duration": 18.384,
+      "sig": "492e123bf4e141aa",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
           "idx": 0,
           "folio": 26,
           "kind": "sentence",
-          "text": "A green mesh net rests in a clear sunny creek.",
+          "text": "Kim holds a green mesh net beside a sunny creek.",
           "t0": 0.1,
-          "t1": 3.935
+          "t1": 3.963
         },
         {
           "idx": 1,
           "folio": 26,
           "kind": "sentence",
           "text": "Three silver fish swim in the creek.",
-          "t0": 3.935,
-          "t1": 7.287
+          "t0": 3.963,
+          "t1": 7.315
         },
         {
           "idx": 2,
           "folio": 26,
           "kind": "sentence",
           "text": "They glide past smooth gray stones.",
-          "t0": 7.287,
-          "t1": 10.469
+          "t0": 7.315,
+          "t1": 10.497
         },
         {
           "idx": 3,
           "folio": 26,
           "kind": "sentence",
           "text": "Kim dips the green net in.",
-          "t0": 10.469,
-          "t1": 13.295
+          "t0": 10.497,
+          "t1": 13.324
         },
         {
           "idx": 4,
           "folio": 26,
           "kind": "sentence",
           "text": "She looks at one fish.",
-          "t0": 13.295,
-          "t1": 15.895
+          "t0": 13.324,
+          "t1": 15.923
         },
         {
           "idx": 5,
           "folio": 26,
           "kind": "sentence",
           "text": "Then she lets it go!",
-          "t0": 15.895,
-          "t1": 18.281
+          "t0": 15.923,
+          "t1": 18.31
         }
       ]
     },
@@ -437,8 +437,8 @@
       "title": "Pea Soup in a Copper Pot",
       "voice": "en-US-AndrewNeural",
       "rate": "-12%",
-      "duration": 14.76,
-      "sig": "de9452edcb3989c8",
+      "duration": 14.616,
+      "sig": "85164038822fd2d9",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
@@ -469,25 +469,25 @@
           "idx": 3,
           "folio": 42,
           "kind": "sentence",
-          "text": "Mom fills each soup cup on the table.",
+          "text": "Mom fills a warm soup cup for me.",
           "t0": 8.757,
-          "t1": 11.328
+          "t1": 11.186
         },
         {
           "idx": 4,
           "folio": 42,
           "kind": "sentence",
           "text": "It cools down fast.",
-          "t0": 11.328,
-          "t1": 13.189
+          "t0": 11.186,
+          "t1": 13.047
         },
         {
           "idx": 5,
           "folio": 42,
           "kind": "sentence",
           "text": "Now I take a sip!",
-          "t0": 13.189,
-          "t1": 14.738
+          "t0": 13.047,
+          "t1": 14.595
         }
       ]
     },
@@ -733,8 +733,8 @@
       "title": "The Little Red Hen Bakes Bread",
       "voice": "en-US-JennyNeural",
       "rate": "-12%",
-      "duration": 17.16,
-      "sig": "414a4e30e60c37f4",
+      "duration": 17.256,
+      "sig": "5caa28891fad5653",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
@@ -757,25 +757,25 @@
           "idx": 2,
           "folio": 72,
           "kind": "sentence",
-          "text": "Kind Brown Duck helps his pal mix soft dough!",
+          "text": "Kind Brown Duck helps Red Hen mix soft dough!",
           "t0": 6.477,
-          "t1": 10.227
+          "t1": 10.327
         },
         {
           "idx": 3,
           "folio": 72,
           "kind": "sentence",
           "text": "Soon Red Hen bakes one warm loaf.",
-          "t0": 10.227,
-          "t1": 13.693
+          "t0": 10.327,
+          "t1": 13.793
         },
         {
           "idx": 4,
           "folio": 72,
           "kind": "sentence",
           "text": "She shares sweet bread with her kind pal!",
-          "t0": 13.693,
-          "t1": 17.102
+          "t0": 13.793,
+          "t1": 17.202
         }
       ]
     },
@@ -1606,57 +1606,57 @@
     "title": "Silver Fish in the Creek",
     "voice": "en-US-GuyNeural",
     "rate": "-12%",
-    "duration": 18.336,
-    "sig": "f8f5fc49af8af5ea",
+    "duration": 18.384,
+    "sig": "492e123bf4e141aa",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
         "idx": 0,
         "folio": 26,
         "kind": "sentence",
-        "text": "A green mesh net rests in a clear sunny creek.",
+        "text": "Kim holds a green mesh net beside a sunny creek.",
         "t0": 0.1,
-        "t1": 3.935
+        "t1": 3.963
       },
       {
         "idx": 1,
         "folio": 26,
         "kind": "sentence",
         "text": "Three silver fish swim in the creek.",
-        "t0": 3.935,
-        "t1": 7.287
+        "t0": 3.963,
+        "t1": 7.315
       },
       {
         "idx": 2,
         "folio": 26,
         "kind": "sentence",
         "text": "They glide past smooth gray stones.",
-        "t0": 7.287,
-        "t1": 10.469
+        "t0": 7.315,
+        "t1": 10.497
       },
       {
         "idx": 3,
         "folio": 26,
         "kind": "sentence",
         "text": "Kim dips the green net in.",
-        "t0": 10.469,
-        "t1": 13.295
+        "t0": 10.497,
+        "t1": 13.324
       },
       {
         "idx": 4,
         "folio": 26,
         "kind": "sentence",
         "text": "She looks at one fish.",
-        "t0": 13.295,
-        "t1": 15.895
+        "t0": 13.324,
+        "t1": 15.923
       },
       {
         "idx": 5,
         "folio": 26,
         "kind": "sentence",
         "text": "Then she lets it go!",
-        "t0": 15.895,
-        "t1": 18.281
+        "t0": 15.923,
+        "t1": 18.31
       }
     ]
   },
@@ -1790,8 +1790,8 @@
     "title": "Pea Soup in a Copper Pot",
     "voice": "en-US-AndrewNeural",
     "rate": "-12%",
-    "duration": 14.76,
-    "sig": "de9452edcb3989c8",
+    "duration": 14.616,
+    "sig": "85164038822fd2d9",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
@@ -1822,25 +1822,25 @@
         "idx": 3,
         "folio": 42,
         "kind": "sentence",
-        "text": "Mom fills each soup cup on the table.",
+        "text": "Mom fills a warm soup cup for me.",
         "t0": 8.757,
-        "t1": 11.328
+        "t1": 11.186
       },
       {
         "idx": 4,
         "folio": 42,
         "kind": "sentence",
         "text": "It cools down fast.",
-        "t0": 11.328,
-        "t1": 13.189
+        "t0": 11.186,
+        "t1": 13.047
       },
       {
         "idx": 5,
         "folio": 42,
         "kind": "sentence",
         "text": "Now I take a sip!",
-        "t0": 13.189,
-        "t1": 14.738
+        "t0": 13.047,
+        "t1": 14.595
       }
     ]
   },
@@ -2086,8 +2086,8 @@
     "title": "The Little Red Hen Bakes Bread",
     "voice": "en-US-JennyNeural",
     "rate": "-12%",
-    "duration": 17.16,
-    "sig": "414a4e30e60c37f4",
+    "duration": 17.256,
+    "sig": "5caa28891fad5653",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
@@ -2110,25 +2110,25 @@
         "idx": 2,
         "folio": 72,
         "kind": "sentence",
-        "text": "Kind Brown Duck helps his pal mix soft dough!",
+        "text": "Kind Brown Duck helps Red Hen mix soft dough!",
         "t0": 6.477,
-        "t1": 10.227
+        "t1": 10.327
       },
       {
         "idx": 3,
         "folio": 72,
         "kind": "sentence",
         "text": "Soon Red Hen bakes one warm loaf.",
-        "t0": 10.227,
-        "t1": 13.693
+        "t0": 10.327,
+        "t1": 13.793
       },
       {
         "idx": 4,
         "folio": 72,
         "kind": "sentence",
         "text": "She shares sweet bread with her kind pal!",
-        "t0": 13.693,
-        "t1": 17.102
+        "t0": 13.793,
+        "t1": 17.202
       }
     ]
   },

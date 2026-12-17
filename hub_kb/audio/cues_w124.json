@@ -85,8 +85,8 @@
       "title": "Along the Chick Garden Walk",
       "voice": "en-US-AndrewNeural",
       "rate": "-12%",
-      "duration": 17.184,
-      "sig": "0f96f192139ccb75",
+      "duration": 17.544,
+      "sig": "977e1f75500aac06",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
@@ -125,17 +125,17 @@
           "idx": 4,
           "folio": 10,
           "kind": "sentence",
-          "text": "One yellow chick hops out there.",
+          "text": "One yellow chick hops onto a stone.",
           "t0": 12.309,
-          "t1": 14.468
+          "t1": 14.837
         },
         {
           "idx": 5,
           "folio": 10,
           "kind": "sentence",
           "text": "It pecks brown seeds with its tiny beak!",
-          "t0": 14.468,
-          "t1": 17.166
+          "t0": 14.837,
+          "t1": 17.536
         }
       ]
     },
@@ -149,8 +149,8 @@
       "title": "At the Harbor Market",
       "voice": "en-US-AriaNeural",
       "rate": "-12%",
-      "duration": 26.568,
-      "sig": "7a8f34954700dbf2",
+      "duration": 24.96,
+      "sig": "71138b9c6aac11fa",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
@@ -181,33 +181,17 @@
           "idx": 3,
           "folio": 18,
           "kind": "sentence",
-          "text": "A woven basket sits near the counter table.",
+          "text": "A woven basket sits near the counter table, and an oak barrel stands right beside it.",
           "t0": 13.239,
-          "t1": 17.116
+          "t1": 19.886
         },
         {
           "idx": 4,
           "folio": 18,
           "kind": "sentence",
-          "text": "An oak barrel stands right beside it.",
-          "t0": 17.116,
-          "t1": 20.625
-        },
-        {
-          "idx": 5,
-          "folio": 18,
-          "kind": "sentence",
-          "text": "Clean scales shine in warm light.",
-          "t0": 20.625,
-          "t1": 23.835
-        },
-        {
-          "idx": 6,
-          "folio": 18,
-          "kind": "sentence",
-          "text": "Folks stop by to shop!",
-          "t0": 23.835,
-          "t1": 26.506
+          "text": "Clean fish scales shine in warm light as folks stop by to shop!",
+          "t0": 19.886,
+          "t1": 24.901
         }
       ]
     },
@@ -437,8 +421,8 @@
       "title": "The Blue Clubhouse Flag",
       "voice": "en-US-JennyNeural",
       "rate": "-12%",
-      "duration": 24.24,
-      "sig": "00695a7238301785",
+      "duration": 22.944,
+      "sig": "f976af6b806e2f77",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
@@ -477,25 +461,17 @@
           "idx": 4,
           "folio": 40,
           "kind": "sentence",
-          "text": "Min claps her hands and grins.",
+          "text": "Min claps her hands and grins below the snowy cliff.",
           "t0": 15.426,
-          "t1": 18.366
+          "t1": 19.645
         },
         {
           "idx": 5,
           "folio": 40,
           "kind": "sentence",
-          "text": "Look down below the cliff.",
-          "t0": 18.366,
-          "t1": 20.952
-        },
-        {
-          "idx": 6,
-          "folio": 40,
-          "kind": "sentence",
           "text": "Wooden sleds glide down a white slope!",
-          "t0": 20.952,
-          "t1": 24.176
+          "t0": 19.645,
+          "t1": 22.869
         }
       ]
     },
@@ -1349,8 +1325,8 @@
       "title": "Twilight Camp Under the Stars",
       "voice": "en-US-AriaNeural",
       "rate": "-12%",
-      "duration": 23.568,
-      "sig": "67dcefa8b5e2f4af",
+      "duration": 24.192,
+      "sig": "a90b5d5130abaf04",
       "source_mode": "edge_tts_sentence_boundary",
       "sentences": [
         {
@@ -1389,17 +1365,17 @@
           "idx": 4,
           "folio": 106,
           "kind": "sentence",
-          "text": "Look up at the sky!",
+          "text": "Beth looks up at the night sky.",
           "t0": 17.116,
-          "t1": 19.489
+          "t1": 20.156
         },
         {
           "idx": 5,
           "folio": 106,
           "kind": "sentence",
-          "text": "Beth can count five bright stars before sleep.",
-          "t0": 19.489,
-          "t1": 23.494
+          "text": "She can count five bright stars before sleep!",
+          "t0": 20.156,
+          "t1": 24.119
         }
       ]
     },
@@ -1638,8 +1614,8 @@
     "title": "Along the Chick Garden Walk",
     "voice": "en-US-AndrewNeural",
     "rate": "-12%",
-    "duration": 17.184,
-    "sig": "0f96f192139ccb75",
+    "duration": 17.544,
+    "sig": "977e1f75500aac06",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
@@ -1678,17 +1654,17 @@
         "idx": 4,
         "folio": 10,
         "kind": "sentence",
-        "text": "One yellow chick hops out there.",
+        "text": "One yellow chick hops onto a stone.",
         "t0": 12.309,
-        "t1": 14.468
+        "t1": 14.837
       },
       {
         "idx": 5,
         "folio": 10,
         "kind": "sentence",
         "text": "It pecks brown seeds with its tiny beak!",
-        "t0": 14.468,
-        "t1": 17.166
+        "t0": 14.837,
+        "t1": 17.536
       }
     ]
   },
@@ -1702,8 +1678,8 @@
     "title": "At the Harbor Market",
     "voice": "en-US-AriaNeural",
     "rate": "-12%",
-    "duration": 26.568,
-    "sig": "7a8f34954700dbf2",
+    "duration": 24.96,
+    "sig": "71138b9c6aac11fa",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
@@ -1734,33 +1710,17 @@
         "idx": 3,
         "folio": 18,
         "kind": "sentence",
-        "text": "A woven basket sits near the counter table.",
+        "text": "A woven basket sits near the counter table, and an oak barrel stands right beside it.",
         "t0": 13.239,
-        "t1": 17.116
+        "t1": 19.886
       },
       {
         "idx": 4,
         "folio": 18,
         "kind": "sentence",
-        "text": "An oak barrel stands right beside it.",
-        "t0": 17.116,
-        "t1": 20.625
-      },
-      {
-        "idx": 5,
-        "folio": 18,
-        "kind": "sentence",
-        "text": "Clean scales shine in warm light.",
-        "t0": 20.625,
-        "t1": 23.835
-      },
-      {
-        "idx": 6,
-        "folio": 18,
-        "kind": "sentence",
-        "text": "Folks stop by to shop!",
-        "t0": 23.835,
-        "t1": 26.506
+        "text": "Clean fish scales shine in warm light as folks stop by to shop!",
+        "t0": 19.886,
+        "t1": 24.901
       }
     ]
   },
@@ -1990,8 +1950,8 @@
     "title": "The Blue Clubhouse Flag",
     "voice": "en-US-JennyNeural",
     "rate": "-12%",
-    "duration": 24.24,
-    "sig": "00695a7238301785",
+    "duration": 22.944,
+    "sig": "f976af6b806e2f77",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
@@ -2030,25 +1990,17 @@
         "idx": 4,
         "folio": 40,
         "kind": "sentence",
-        "text": "Min claps her hands and grins.",
+        "text": "Min claps her hands and grins below the snowy cliff.",
         "t0": 15.426,
-        "t1": 18.366
+        "t1": 19.645
       },
       {
         "idx": 5,
         "folio": 40,
         "kind": "sentence",
-        "text": "Look down below the cliff.",
-        "t0": 18.366,
-        "t1": 20.952
-      },
-      {
-        "idx": 6,
-        "folio": 40,
-        "kind": "sentence",
         "text": "Wooden sleds glide down a white slope!",
-        "t0": 20.952,
-        "t1": 24.176
+        "t0": 19.645,
+        "t1": 22.869
       }
     ]
   },
@@ -2902,8 +2854,8 @@
     "title": "Twilight Camp Under the Stars",
     "voice": "en-US-AriaNeural",
     "rate": "-12%",
-    "duration": 23.568,
-    "sig": "67dcefa8b5e2f4af",
+    "duration": 24.192,
+    "sig": "a90b5d5130abaf04",
     "source_mode": "edge_tts_sentence_boundary",
     "sentences": [
       {
@@ -2942,17 +2894,17 @@
         "idx": 4,
         "folio": 106,
         "kind": "sentence",
-        "text": "Look up at the sky!",
+        "text": "Beth looks up at the night sky.",
         "t0": 17.116,
-        "t1": 19.489
+        "t1": 20.156
       },
       {
         "idx": 5,
         "folio": 106,
         "kind": "sentence",
-        "text": "Beth can count five bright stars before sleep.",
-        "t0": 19.489,
-        "t1": 23.494
+        "text": "She can count five bright stars before sleep!",
+        "t0": 20.156,
+        "t1": 24.119
       }
     ]
   },
