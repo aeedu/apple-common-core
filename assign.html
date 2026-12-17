@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>APPLE English Common Core — Digital Workbook Assignment</title>
+  <title>AE EDU Common Core — Digital Workbook Assignment</title>
   <style>
     
     @font-face { font-family: 'Andika'; src: url('./assets/fonts/Andika-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
@@ -114,9 +114,9 @@
   <!-- Student Class Access Code Gate -->
   <div id="studentGate" class="gate-overlay no-print">
     <div class="modal-box" style="text-align:center;max-width:430px;">
-      <img src="./apple_logo_ringless_trimmed.png" draggable="false" alt="APPLE" style="height:42px;margin:0 auto 10px;display:block;"/>
+      <img src="./apple_logo_ringless_trimmed.png" draggable="false" alt="AE EDU" style="height:42px;margin:0 auto 10px;display:block;"/>
       <h2 style="margin:0 0 6px;font-family:'SourceSerif4',Georgia,serif;font-size:23px;">APPLE Student Class Access</h2>
-      <p style="color:#475569;font-size:14.5px;margin:0 0 15px;line-height:1.45;">Enter your APPLE English Academy Class Code once to open your Google Classroom digital workbook.</p>
+      <p style="color:#475569;font-size:14.5px;margin:0 0 15px;line-height:1.45;">Enter your AE EDU Class Code once to open your Google Classroom digital workbook.</p>
       <input type="text" id="stuCodeInp" class="stu-input" style="width:100%;text-align:center;font-size:17px;letter-spacing:0.06em;" placeholder="Enter Class Code..." onkeydown="if(event.key==='Enter')unlockStudent()"/>
       <div id="stuGateErr" style="color:#DC2626;font-size:13.5px;font-weight:700;margin-top:8px;min-height:18px;"></div>
       <div style="display:flex;justify-content:center;gap:10px;margin-top:10px;">
@@ -156,7 +156,7 @@
   <!-- Sticky Student Topbar -->
   <div class="assign-bar no-print">
     <a class="brand-mini" id="backBookLink" href="./index.html">
-      <img src="./apple_logo_ringless_trimmed.png" draggable="false" alt="APPLE"/>
+      <img src="./apple_logo_ringless_trimmed.png" draggable="false" alt="AE EDU"/>
       <div class="brand-mini-txt">APPLE <span>Common Core</span></div>
     </a>
     <input type="text" id="studentNameInp" class="stu-input" placeholder="Student Full Name *" oninput="saveMetaAndRefresh()"/>
@@ -177,9 +177,9 @@
     <div class="print-grading-sheet" id="printGradingHeader">
       <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px solid #CBD5E1;padding-bottom:8px;margin-bottom:8px;">
         <div style="display:flex;align-items:center;gap:10px;">
-          <img src="./apple_logo_ringless_trimmed.png" alt="APPLE" style="height:30px;width:auto;"/>
+          <img src="./apple_logo_ringless_trimmed.png" alt="AE EDU" style="height:30px;width:auto;"/>
           <div>
-            <div style="font-family:'SourceSerif4',Georgia,serif;font-size:16pt;font-weight:700;">APPLE English Common Core &middot; Google Classroom Submission</div>
+            <div style="font-family:'SourceSerif4',Georgia,serif;font-size:16pt;font-weight:700;">AE EDU Common Core &middot; Google Classroom Submission</div>
             <div id="printSubTitle" style="font-size:10pt;font-weight:700;color:#475569;"></div>
           </div>
         </div>
@@ -744,7 +744,7 @@ function sha256Hex(ascii) {
     function renderAssignedPages(range) {
       ITEM_IDS = [];
       const pages = (BOOK_DATA.pages || []).filter(p => p.folio >= range.start && p.folio <= range.end);
-      const titleTxt = range.customTitle || `APPLE English Common Core · Book ${BOOK_DATA.code} (pp. ${range.start}–${range.end})`;
+      const titleTxt = range.customTitle || `AE EDU Common Core · ${BOOK_DATA.code} (pp. ${range.start}–${range.end})`;
       const noteHtml = range.customNote ? `<div style="margin-top:6px;background:var(--tint);border:1px solid var(--col);padding:8px 12px;border-radius:8px;font-weight:600;font-size:14.5px;"><strong>Teacher Note:</strong> ${escH(range.customNote)}</div>` : '';
 
       document.getElementById('assignBanner').innerHTML = `
