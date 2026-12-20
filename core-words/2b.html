@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"/>
+  <title>APPLE Core Words 2B — English Audio &amp; Self-Test Hub</title>
+  <style>
+    :root {
+      --navy: #142947;
+      --gold: #F5B400;
+      --gold-soft: #FFF8DF;
+      --gold-border: #E6C14A;
+      --bg: #F7F8FA;
+      --card: #FFFFFF;
+      --muted: #5C6B80;
+      --line: #E2E7EE;
+      --accent: #0F6CBD;
+      --green: #15803D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.45;
+      padding-bottom: 48px;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 16px 16px 14px;
+      border-bottom: 4px solid var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: 0 2px 10px rgba(20,41,71,0.14);
+    }
+    .hdr-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FFE082;
+      font-weight: 700;
+    }
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 2px 0 0;
+    }
+    .unit-picker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    select.unit-select {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      background: #fff;
+      border: 2px solid var(--gold);
+      border-radius: 8px;
+      padding: 7px 10px;
+      cursor: pointer;
+    }
+    .nav-btn {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,0.24); }
+    main {
+      max-width: 780px;
+      margin: 16px auto 0;
+      padding: 0 14px;
+    }
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mode-tab {
+      padding: 12px 10px;
+      border-radius: 10px;
+      border: 2px solid var(--line);
+      background: #fff;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 14.5px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+    .mode-tab span.sub {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .mode-tab.active {
+      border-color: var(--navy);
+      background: var(--gold-soft);
+      box-shadow: 0 2px 6px rgba(20,41,71,0.08);
+    }
+    .controls-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 4px rgba(15,23,42,0.04);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .primary-btn {
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 16px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .primary-btn.playing { background: #B91C1C; }
+    .sec-btn {
+      background: #F1F5F9;
+      color: var(--navy);
+      border: 1px solid #CBD5E1;
+      border-radius: 9px;
+      padding: 9px 13px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .opt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      align-items: center;
+    }
+    .opt-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .opt-row select {
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid #CBD5E1;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .status-banner {
+      margin-top: 10px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .en-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      background: #DCFCE7;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .word-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .word-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 13px;
+      display: grid;
+      grid-template-columns: 30px 1fr auto;
+      gap: 10px;
+      align-items: center;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .word-card.active {
+      border: 2px solid var(--navy);
+      background: var(--gold-soft);
+    }
+    .num-pill {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #EEF2F6;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 12.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .word-card.active .num-pill {
+      background: var(--navy);
+      color: #fff;
+    }
+    .hw {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .base-hint {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+    .ex-en {
+      font-size: 14px;
+      color: #1E293B;
+      margin-top: 2px;
+    }
+    .ko-gloss {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .masked-box {
+      font-size: 15px;
+      font-weight: 700;
+      color: #64748B;
+      letter-spacing: 0.08em;
+      background: #F1F5F9;
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+    .play-actions {
+      display: flex;
+      gap: 6px;
+    }
+    .mini-btn {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      color: var(--navy);
+      border-radius: 7px;
+      padding: 6px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mini-btn:hover { background: #E2E8F0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hdr-inner">
+      <div>
+        <div class="brand-eyebrow">APPLE English Vocabulary Series · English-Only Audio</div>
+        <div class="brand-title">APPLE Core Words 2B</div>
+      </div>
+      <div class="unit-picker">
+        <button class="nav-btn" id="prevUnitBtn" title="Previous Unit">&larr;</button>
+        <select class="unit-select" id="unitSelect" aria-label="Select Unit"></select>
+        <button class="nav-btn" id="nextUnitBtn" title="Next Unit">&rarr;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="mode-tabs">
+      <button class="mode-tab active" id="tabStudy" type="button">
+        1. Listen: Word &amp; Sentence
+        <span class="sub">단어 · 영어 예문 듣기 (English Only)</span>
+      </button>
+      <button class="mode-tab" id="tabTest" type="button">
+        2. Self-Test Dictation
+        <span class="sub">스스로 받아쓰기 시험 (철자 가림)</span>
+      </button>
+    </div>
+
+    <div class="controls-card">
+      <div class="btn-row">
+        <button class="primary-btn" id="playAllBtn" type="button">&#9654; Play All (1–20)</button>
+        <button class="sec-btn" id="stopBtn" type="button">&#9632; Stop</button>
+        <button class="sec-btn" id="revealBtn" type="button" style="display:none;">정답 보기 (Show Answers)</button>
+      </div>
+
+      <div class="opt-row" id="studyOpts">
+        <label>Speed
+          <select id="speedSelect">
+            <option value="0.82">0.82x (Clear &amp; Steady)</option>
+            <option value="0.95" selected>0.95x (Natural)</option>
+            <option value="1.05">1.05x (Fluent)</option>
+          </select>
+        </label>
+        <label>Pattern
+          <select id="studyPattern">
+            <option value="w1s1" selected>Word &rarr; Sentence</option>
+            <option value="w2s1">Word &times;2 &rarr; Sentence</option>
+            <option value="w1">Word Only</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="opt-row" id="testOpts" style="display:none;">
+        <label>Order
+          <select id="testOrder">
+            <option value="ordered" selected>1 &rarr; 20 (책 순서대로)</option>
+            <option value="shuffled">Shuffle (무작위 순서)</option>
+          </select>
+        </label>
+        <label>Dictation Audio
+          <select id="testPattern">
+            <option value="w2" selected>Word &times;2 (단어만 2번)</option>
+            <option value="wsw">Word &rarr; Sentence &rarr; Word</option>
+          </select>
+        </label>
+        <label>Writing Pause
+          <select id="pauseSec">
+            <option value="3500">3.5 sec</option>
+            <option value="5000" selected>5.0 sec</option>
+            <option value="7000">7.0 sec</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="status-banner">
+        <span id="statusText">Ready — Tap Play All or any word below.</span>
+        <span class="en-badge">English Audio Only</span>
+      </div>
+    </div>
+
+    <div class="word-list" id="wordList"></div>
+  </main>
+
+  <script>
+    const BOOK_DATA = {"1":[{"w":"calculator","en":"I check the total with a calculator.","m":"계산기"},{"w":"stretchy","en":"These socks are stretchy.","m":"신축성 있는"},{"w":"battery","en":"This toy needs a new battery.","m":"건전지"},{"w":"company","en":"This company makes bicycles.","m":"회사"},{"w":"forever","en":"I will remember this day forever.","m":"영원히"},{"w":"run out","en":"Our paper may run out before Friday.","m":"다 떨어지다"},{"w":"charge","en":"I charge my tablet before class.","m":"(배터리 등을) 충전하다"},{"w":"muscle","en":"This muscle helps my arm move.","m":"근육"},{"w":"armor","en":"The knight wears shiny armor.","m":"갑옷"},{"w":"knife","en":"An adult slices the bread with a knife.","m":"칼"},{"w":"nurse","en":"The nurse brings a clean blanket.","m":"간호사"},{"w":"organ","en":"The heart is an organ.","m":"(인체 내의) 장기, 기관"},{"w":"other","en":"I try the other glove on my hand.","m":"pro. 다른 사람, 다른 것"},{"w":"right","en":"This is the right key for the door.","m":"적절한"},{"w":"solar","en":"Solar panels cover the roof.","m":"태양의"},{"w":"spiky","en":"This plant has spiky leaves.","m":"뾰족한"},{"w":"sweat","en":"I sweat when I run in hot weather.","m":"땀"},{"w":"free","en":"I feel free on Saturday afternoon.","m":"무료의"},{"w":"germ","en":"A germ is too small to see easily.","m":"세균"},{"w":"mood","en":"The song changed my mood.","m":"기분"}],"2":[{"w":"food chain","en":"This food chain starts with grass.","m":"먹이 사슬"},{"w":"smartphone","en":"My dad uses a smartphone to read the map.","m":"스마트폰"},{"w":"confident","en":"I feel confident after practicing.","m":"자신감 있는"},{"w":"exercise","en":"Morning exercise keeps our bodies strong.","m":"운동"},{"w":"bedtime","en":"My bedtime is eight o'clock.","m":"취침 시간"},{"w":"oatmeal","en":"I eat oatmeal with sliced bananas.","m":"오트밀"},{"w":"stretch","en":"We stretch our arms before the game.","m":"늘이다, 펴다, 뻗다"},{"w":"active","en":"Active kids enjoy outdoor tag games.","m":"활동적인"},{"w":"choice","en":"Fresh fruit is a healthy snack choice.","m":"선택"},{"w":"dinner","en":"We have fish for dinner.","m":"저녁 식사"},{"w":"sugary","en":"Sugary soda can hurt our teeth.","m":"설탕이 든, 설탕 맛이 나는"},{"w":"winter","en":"The pond freezes in winter.","m":"겨울"},{"w":"focus","en":"I can focus in a quiet room.","m":"집중하다"},{"w":"quiet","en":"The library is quiet today.","m":"조용한"},{"w":"salty","en":"Sea water tastes very salty.","m":"짠, 짭짤한"},{"w":"sauna","en":"The sauna is very warm.","m":"사우나"},{"w":"stiff","en":"My shoulders feel stiff.","m":"뻣뻣한, 뻐근한"},{"w":"study","en":"We study new English words together.","m":"공부"},{"w":"hike","en":"We hike in the hills on weekends.","m":"하이킹(도보 여행)을 가다"},{"w":"nap","en":"The baby takes a nap after lunch.","m":"낮잠"}],"3":[{"w":"break down","en":"The machine can break down large pieces of rock.","m":"부수다"},{"w":"break open","en":"The chicks break open their eggshells.","m":"깨고 나오다"},{"w":"jelly bean","en":"This jelly bean tastes like a lemon.","m":"젤리빈"},{"w":"break off","en":"I break off a small piece of bread.","m":"부러뜨리다, 끊다"},{"w":"sea otter","en":"A sea otter floats on its back.","m":"해달"},{"w":"garbage","en":"We put garbage in the covered bin.","m":"쓰레기"},{"w":"pretend","en":"The kids pretend to be brave pirates.","m":"~인 척하다"},{"w":"spring","en":"Flowers grow in spring.","m":"봄"},{"w":"awful","en":"The old milk smells awful.","m":"끔찍한"},{"w":"larva","en":"The larva eats tiny insects.","m":"애벌레, 유충"},{"w":"paper","en":"We fold the paper in half.","m":"종이"},{"w":"shark","en":"We see a shark at the aquarium.","m":"상어"},{"w":"spike","en":"This spike is very sharp.","m":"가시, 뾰족한 것"},{"w":"spray","en":"We spray water on the dusty path.","m":"뿌리다"},{"w":"kelp","en":"Kelp grows in the ocean.","m":"다시마"},{"w":"life","en":"A butterfly's life begins as an egg.","m":"삶, 생명"},{"w":"pupa","en":"The pupa hangs under a leaf.","m":"번데기"},{"w":"tiny","en":"A tiny ant carries a bread crumb.","m":"아주 작은"},{"w":"trap","en":"Old nets can trap sea turtles.","m":"가두다"},{"w":"twig","en":"The bird carries a twig in its beak.","m":"(나무의) 잔가지"}],"4":[{"w":"construction","en":"Construction workers wear hard hats.","m":"건설"},{"w":"firefighter","en":"A brave firefighter climbs the tall ladder.","m":"소방관"},{"w":"fireproof","en":"The safe has a fireproof cover.","m":"방화의, 내화성의"},{"w":"stay away","en":"We stay away from the broken glass.","m":"떨어져 있다, 거리를 두다"},{"w":"chemical","en":"The scientist studies this chemical.","m":"화학 물질"},{"w":"clothes","en":"I hang my clothes out to dry.","m":"옷"},{"w":"goggles","en":"I wear goggles in the pool.","m":"고글"},{"w":"wetsuit","en":"This wetsuit keeps the diver warm.","m":"잠수복"},{"w":"fabric","en":"This fabric feels soft.","m":"직물, 천"},{"w":"apron","en":"My apron has two pockets.","m":"앞치마"},{"w":"diver","en":"The diver takes photos underwater.","m":"잠수부"},{"w":"Japan","en":"Fast bullet trains run across Japan.","m":"일본"},{"w":"layer","en":"A thin layer of snow covers the roof.","m":"막, 겹"},{"w":"smart","en":"Our smart dog learns quickly.","m":"똑똑한"},{"w":"sting","en":"Honeybees sting only when in danger.","m":"쏘다, 찌르다"},{"w":"venom","en":"Some snakes use venom to catch prey.","m":"독"},{"w":"acid","en":"Lemons contain citric acid.","m":"(화학) 산"},{"w":"dust","en":"I wipe gray dust off the shelf.","m":"먼지"},{"w":"sole","en":"The sole of my shoe is muddy.","m":"(신발) 밑창, 바닥"},{"w":"vest","en":"The worker wears a bright yellow vest.","m":"조끼"}],"5":[{"w":"comfortable","en":"This soft chair feels very comfortable.","m":"편안한"},{"w":"percussion","en":"Our percussion section has three drums.","m":"타악기"},{"w":"musician","en":"The musician plays a wooden flute.","m":"음악가, 연주자"},{"w":"northern","en":"The northern coast has many cliffs.","m":"북쪽의"},{"w":"reindeer","en":"A reindeer walks across the snow.","m":"순록"},{"w":"stand up","en":"We stand up when the music starts.","m":"일어서다"},{"w":"hollow","en":"This tube is hollow.","m":"(속이) 빈"},{"w":"normal","en":"My temperature is normal today.","m":"정상인"},{"w":"oxygen","en":"We need oxygen to live.","m":"산소"},{"w":"ankle","en":"My ankle hurts today.","m":"발목"},{"w":"frown","en":"The boy frowns at the sour lemon.","m":"얼굴을 찡그리다"},{"w":"gourd","en":"The dried gourd has a hard shell.","m":"(식물) 박"},{"w":"heart","en":"My heart beats fast when I run.","m":"심장"},{"w":"mouth","en":"The fish opens its mouth.","m":"입"},{"w":"smile","en":"The children smile at the camera.","m":"미소 짓다"},{"w":"Spain","en":"Sunny olive farms cover hills in Spain.","m":"스페인"},{"w":"lift","en":"We lift the box together.","m":"들어 올리다"},{"w":"lung","en":"Each lung is inside your chest.","m":"폐, 허파"},{"w":"size","en":"This blue hat is the right size.","m":"(사물의) 크기"},{"w":"rib","en":"A rib is a curved bone in your chest.","m":"갈비뼈"}],"6":[{"w":"sheet music","en":"The sheet music is on the stand.","m":"악보"},{"w":"sore throat","en":"Warm honey tea helps a sore throat.","m":"인후통"},{"w":"stomachache","en":"Cold food sometimes causes a stomachache.","m":"복통"},{"w":"take a walk","en":"We take a walk after dinner.","m":"산책하다"},{"w":"conductor","en":"The conductor raises her hands.","m":"지휘자"},{"w":"headache","en":"Loud noise gives me a slight headache.","m":"두통"},{"w":"medicine","en":"This cold medicine tastes a little bitter.","m":"약, 약물"},{"w":"anxious","en":"I feel anxious before the show.","m":"불안해하는, 염려하는"},{"w":"contest","en":"We join a drawing contest.","m":"대회, 시합"},{"w":"someone","en":"Someone left a hat on this chair.","m":"pro. 어떤 사람, 누구"},{"w":"vaccine","en":"The nurse prepared the vaccine.","m":"(예방) 백신"},{"w":"manage","en":"A list helps me manage my time.","m":"관리하다"},{"w":"spread","en":"I spread strawberry jam on warm toast.","m":"퍼지다"},{"w":"baton","en":"The conductor holds a white baton.","m":"지휘봉"},{"w":"chill","en":"I felt a chill during the night.","m":"오한"},{"w":"cough","en":"Warm honey water helps a dry cough.","m":"기침하다"},{"w":"ready","en":"I am ready to plant the seeds.","m":"준비가 된"},{"w":"relax","en":"We relax in the garden after lunch.","m":"긴장을 풀다, 휴식을 취하다"},{"w":"exam","en":"Our exam starts at nine.","m":"시험"},{"w":"reed","en":"Tall reeds wave beside the river.","m":"(악기의) 리드"}],"7":[{"w":"transportation","en":"Buses are a form of public transportation.","m":"교통수단"},{"w":"information","en":"This map gives us useful information.","m":"정보"},{"w":"airplane","en":"The airplane rises above the city.","m":"비행기"},{"w":"anywhere","en":"You can sit anywhere in this room.","m":"어디든지"},{"w":"electric","en":"The electric bus stops near our school.","m":"전기의"},{"w":"sickness","en":"The doctor treats many kinds of sickness.","m":"질병, 아픔"},{"w":"another","en":"We need another bowl for the kitten.","m":"다른"},{"w":"engine","en":"The engine makes a loud noise.","m":"엔진"},{"w":"narrow","en":"This path is too narrow for a car.","m":"좁은"},{"w":"sensor","en":"The sensor detects movement.","m":"센서, 감지기"},{"w":"avoid","en":"We wash our hands to avoid spreading germs.","m":"막다, 방지하다"},{"w":"human","en":"A human has two hands.","m":"인간"},{"w":"pedal","en":"My shoe rests on the pedal.","m":"(자전거의) 페달"},{"w":"times","en":"This box is three times as heavy as that one.","m":"곱, ~ 배"},{"w":"best","en":"The last song is the best part.","m":"최고의, 가장 좋은"},{"w":"hunt","en":"Wild owls hunt quietly at night.","m":"사냥하다"},{"w":"vote","en":"We vote for our class leader.","m":"투표하다"},{"w":"weak","en":"The weak branch bends easily.","m":"기운이 없는"},{"w":"flu","en":"My brother has the flu.","m":"독감"},{"w":"oar","en":"The rower holds an oar in each hand.","m":"(배의) 노"}],"8":[{"w":"underground","en":"The underground tunnel is dark.","m":"지하의"},{"w":"the Arctic","en":"Polar bears live in the Arctic.","m":"북극"},{"w":"because","en":"We stayed indoors because it rained.","m":"pre. ~때문에"},{"w":"fortune","en":"This clover brings good fortune to us.","m":"행운; 큰돈, 재산"},{"w":"shallow","en":"The water is shallow near the shore.","m":"얇은"},{"w":"take in","en":"Roots take in water from the soil.","m":"흡수하다"},{"w":"absorb","en":"Sponges absorb water.","m":"흡수하다"},{"w":"cactus","en":"This cactus has sharp spines.","m":"선인장"},{"w":"coward","en":"The story calls the king a coward.","m":"겁쟁이"},{"w":"frozen","en":"The frozen lake looks white.","m":"얼어붙은"},{"w":"sneaky","en":"A sneaky fox crept near the hen house.","m":"몰래 하는, 교활한"},{"w":"inner","en":"The inner pocket holds my keys.","m":"안쪽의"},{"w":"outer","en":"The outer layer keeps water out.","m":"바깥쪽의"},{"w":"stare","en":"I stare at the huge dinosaur model.","m":"빤히 쳐다보다, 응시하다"},{"w":"area","en":"This area has many trees.","m":"지역"},{"w":"bold","en":"The bold firefighter climbed the tall ladder.","m":"용감한, 대담한"},{"w":"flee","en":"Small rabbits flee into the thick bushes.","m":"달아나다, 도망치다"},{"w":"gasp","en":"The runners gasp for air.","m":"숨을 헉 들이쉬다"},{"w":"grin","en":"The winners grin with big happy smiles.","m":"활짝 웃다; 활짝 웃음"},{"w":"wind","en":"The wind moves the leaves.","m":"바람"}],"9":[{"w":"complain","en":"Tired kids complain about the long walk.","m":"불평하다, 투덜거리다"},{"w":"surround","en":"Tall pines surround our wooden cabin.","m":"둘러싸다, 에워싸다"},{"w":"serious","en":"The doctor wore a calm, serious look.","m":"진지한; 장난이 아닌"},{"w":"fierce","en":"A fierce storm shook the coastal village.","m":"사나운, 거센"},{"w":"gather","en":"The children gather near the gate.","m":"모으다; 모이다"},{"w":"market","en":"The market opens early on Saturdays.","m":"시장"},{"w":"seller","en":"The fruit seller weighed six ripe peaches.","m":"판매자, 상인"},{"w":"rapid","en":"The rapid river flows through the valley.","m":"빠른, 신속한"},{"w":"scold","en":"Parents scold kids for breaking rules.","m":"꾸짖다, 야단치다"},{"w":"upset","en":"The girl felt upset about the loss.","m":"속상한, 화난"},{"w":"weary","en":"The weary hikers rested under an oak.","m":"지친, 몹시 피곤한"},{"w":"dart","en":"Small fish dart under the flat rock.","m":"쏜살같이 움직이다"},{"w":"gulp","en":"Thirsty runners gulp cold water after races.","m":"꿀꺽 삼키다"},{"w":"host","en":"The host welcomes the guests.","m":"안내자; 맞이하는 사람"},{"w":"howl","en":"Wild wolves howl at the night sky.","m":"울부짖다"},{"w":"ripe","en":"Ripe red tomatoes fill the basket.","m":"잘 익은, 먹기 좋은"},{"w":"rude","en":"Loud shouting sounds rude in a library.","m":"무례한, 예의 없는"},{"w":"yank","en":"Strong winds yank leaves off the branches.","m":"확 잡아당기다"},{"w":"fog","en":"Thick fog covered the quiet harbor.","m":"안개"},{"w":"sly","en":"The sly raccoon opened the latch easily.","m":"교활한, 꾀가 많은"}],"10":[{"w":"chatter","en":"Happy students chatter before the bell.","m":"재잘거리다; 수다 떨다"},{"w":"examine","en":"Vets examine sick pets very carefully.","m":"자세히 살피다, 조사하다"},{"w":"frantic","en":"The frantic squirrel searched for its acorn.","m":"몹시 다급한"},{"w":"perform","en":"The children perform a short play.","m":"공연하다; 수행하다"},{"w":"startle","en":"Loud claps startle the sleeping cat.","m":"깜짝 놀라게 하다"},{"w":"stumble","en":"The hiker stumbles on a loose stone.","m":"비틀거리다; 발을 헛디디다"},{"w":"drench","en":"Summer showers drench the soccer field.","m":"흠뻑 적시다"},{"w":"fasten","en":"I fasten my seat belt.","m":"매다, 고정하다"},{"w":"squirm","en":"Earthworms squirm in the wet garden soil.","m":"꿈틀거리다, 몸을 비틀다"},{"w":"tangle","en":"Long strings tangle easily.","m":"엉킴; 얽히게 하다"},{"w":"blush","en":"Shy singers blush on the bright stage.","m":"얼굴이 붉어지다"},{"w":"burst","en":"The balloon may burst.","m":"터지다; 갑자기 나오다"},{"w":"judge","en":"Good friends do not judge by looks.","m":"판단하다"},{"w":"shock","en":"Loud thunder gave us a sudden shock.","m":"충격; 깜짝 놀라게 하다"},{"w":"swift","en":"The river has a swift current.","m":"빠른, 재빠른"},{"w":"timid","en":"The timid deer hid behind a birch tree.","m":"소심한, 겁 많은"},{"w":"doze","en":"Two kittens doze in a sunny basket.","m":"졸다, 깜빡 잠들다"},{"w":"dusk","en":"Streetlights glow softly at dusk.","m":"해질녘, 땅거미"},{"w":"peer","en":"Curious kids peer into the tide pool.","m":"자세히 들여다보다"},{"w":"sway","en":"The branches sway in the wind.","m":"흔들리다"}],"11":[{"w":"delighted","en":"The guest is delighted to see you.","m":"매우 기쁜"},{"w":"applause","en":"Warm applause filled the school theater.","m":"박수갈채, 박수"},{"w":"grateful","en":"We felt grateful for the warm meal.","m":"감사하는"},{"w":"mischief","en":"Two puppies made mischief in the yard.","m":"장난, 말썽"},{"w":"splendid","en":"The palace had a splendid rose garden.","m":"멋진, 훌륭한"},{"w":"sprinkle","en":"We sprinkle cheese on the warm pasta.","m":"뿌리다, 흩뿌리다"},{"w":"jealous","en":"The pupil felt jealous of his friend.","m":"질투하는, 부러워하는"},{"w":"selfish","en":"A selfish child kept every single crayon.","m":"이기적인"},{"w":"create","en":"We create new games together.","m":"만들다, 창조하다"},{"w":"dainty","en":"Grandma poured tea into dainty cups.","m":"작고 예쁜, 섬세한"},{"w":"lively","en":"The band played a lively marching tune.","m":"활기찬, 생기 넘치는"},{"w":"shriek","en":"Riders shriek on the tall water slide.","m":"비명을 지르다; 비명"},{"w":"groan","en":"Tired movers groan under heavy boxes.","m":"신음하다; 끙 소리"},{"w":"misty","en":"Boats sailed across the misty morning bay.","m":"안개 낀, 안개가 자욱한"},{"w":"whirl","en":"Dry autumn leaves whirl in the breeze.","m":"빙빙 돌다"},{"w":"edge","en":"A line marks the edge.","m":"가장자리, 끝"},{"w":"roam","en":"Wild bison roam across the wide plain.","m":"돌아다니다, 배회하다"},{"w":"role","en":"My sister got the lead role today.","m":"역할"},{"w":"romp","en":"Young colts romp across the green pasture.","m":"뛰어놀다"},{"w":"stun","en":"Magic tricks stun the young audience.","m":"깜짝 놀라게 하다"}],"12":[{"w":"celebrate","en":"We celebrate Grandma's birthday today.","m":"축하하다, 기념하다"},{"w":"footprint","en":"We spot animal footprints in the snow.","m":"발자국"},{"w":"exchange","en":"We exchange cards after class.","m":"교환하다; 주고받기"},{"w":"monument","en":"Tourists visited the tall stone monument.","m":"기념비, 기념물"},{"w":"comfort","en":"The parent comforts her sad friend.","m":"위로하다; 위안"},{"w":"destroy","en":"Strong winds destroy weak roofs.","m":"파괴하다, 망가뜨리다"},{"w":"whimper","en":"Lonely puppies whimper on their first night.","m":"훌쩍이다, 낑낑거리다"},{"w":"attach","en":"I will attach a photo to my letter.","m":"붙이다, 첨부하다"},{"w":"damage","en":"Hailstones can damage young garden plants.","m":"손상; 손상시키다"},{"w":"drowsy","en":"Warm milk makes my little brother drowsy.","m":"졸리는, 나른한"},{"w":"injury","en":"Helmets prevent bad head injury on bikes.","m":"부상, 상처"},{"w":"polite","en":"Your reply was very polite.","m":"예의 바른, 공손한"},{"w":"silent","en":"The hall stayed silent during the test.","m":"조용한, 말이 없는"},{"w":"argue","en":"The twins rarely argue over their toys.","m":"말다툼하다, 논쟁하다"},{"w":"creak","en":"Old wooden stairs creak late at night.","m":"삐걱거리다; 삐걱 소리"},{"w":"plead","en":"The children plead for one more story.","m":"간청하다, 애원하다"},{"w":"trust","en":"Good friends trust each other every day.","m":"믿다, 신뢰하다"},{"w":"limp","en":"Sore runners limp off the dusty track.","m":"절뚝거리다; 축 늘어진"},{"w":"seek","en":"Desert animals seek shade at noon.","m":"찾다, 구하다"},{"w":"tidy","en":"We keep our classroom desks neat and tidy.","m":"깔끔한, 정돈된; 정리하다"}],"13":[{"w":"exhausted","en":"The swimmers felt exhausted after practice.","m":"기진맥진한, 몹시 지친"},{"w":"peaceful","en":"The garden feels peaceful.","m":"평화로운, 조용한"},{"w":"traveler","en":"The traveler carries a small backpack.","m":"여행자"},{"w":"furious","en":"The broken window made him furious.","m":"몹시 화난, 격노한"},{"w":"journey","en":"Our journey begins today.","m":"여행, 여정"},{"w":"clutch","en":"Toddlers clutch their soft teddy bears.","m":"꽉 잡다, 움켜쥐다"},{"w":"cradle","en":"The baby sleeps in a cradle.","m":"요람; 살포시 안다"},{"w":"fluffy","en":"The kitten has fluffy fur.","m":"폭신폭신한, 보송보송한"},{"w":"gently","en":"My brother petted the baby rabbit gently.","m":"부드럽게, 조심스럽게"},{"w":"glance","en":"My cousins glance at the clock.","m":"힐끗 보다; 힐끗 봄"},{"w":"loosen","en":"Hikers loosen their tight boot laces.","m":"느슨하게 하다, 풀다"},{"w":"remove","en":"I remove the old sticker.","m":"빼내다, 치우다, 제거하다"},{"w":"wiggle","en":"I can wiggle my toes.","m":"꼼지락거리다, 흔들다"},{"w":"creep","en":"The cats creep toward the door.","m":"기어가다, 살금살금 움직이다"},{"w":"muddy","en":"My soccer shoes are wet and muddy.","m":"진흙투성이의, 진흙이 묻은"},{"w":"signs","en":"Road signs guide drivers through the town.","m":"표시, 징후; 표지판"},{"w":"split","en":"My cousins split the apple in half.","m":"쪼개다, 나누다"},{"w":"leak","en":"Old pipes may leak.","m":"새다; 새는 곳"},{"w":"slip","en":"You might slip on the wet tiles.","m":"미끄러지다"},{"w":"dew","en":"Dew covers the grass.","m":"이슬"}],"14":[{"w":"instruments","en":"Students play brass instruments in band.","m":"악기들; 도구들"},{"w":"invitation","en":"Your invitation arrived this morning.","m":"초대, 초대장"},{"w":"surprise","en":"We plan a nice surprise for Mom.","m":"놀라운 일; 놀라게 하다"},{"w":"whisper","en":"We whisper quietly while the baby sleeps.","m":"속삭이다; 속삭임"},{"w":"chilly","en":"The morning air feels chilly.","m":"쌀쌀한"},{"w":"dangle","en":"The keys dangle from a hook.","m":"매달리다, 달랑거리다"},{"w":"giggle","en":"We giggle at the funny picture.","m":"킥킥 웃다; 킥킥 웃음"},{"w":"glossy","en":"The leaves are glossy.","m":"반짝이는, 윤이 나는"},{"w":"office","en":"My aunt works in this office.","m":"사무실"},{"w":"plenty","en":"The visitors have plenty of time.","m":"충분함, 많이"},{"w":"rotten","en":"One rotten peach smells bad.","m":"썩은, 상한"},{"w":"blame","en":"The coach does not blame you.","m":"탓하다, 비난하다; 탓"},{"w":"crowd","en":"A crowd waits outside the theater.","m":"군중, 많은 사람"},{"w":"proud","en":"I am proud of my little sister.","m":"자랑스러운, 뿌듯한"},{"w":"tools","en":"Carpenters carry sharp tools in a belt.","m":"도구들"},{"w":"able","en":"The swimmer is able to swim.","m":"할 수 있는, 능력 있는"},{"w":"lump","en":"A lump of clay sits on the desk.","m":"덩어리, 혹"},{"w":"poke","en":"I poke a hole in the soft clay.","m":"쿡 찌르다"},{"w":"rope","en":"A thick rope hangs from the tree.","m":"밧줄"},{"w":"fit","en":"These winter boots fit my feet well.","m":"딱 맞다; 건강한, 튼튼한"}],"15":[{"w":"direction","en":"The arrow points in this direction.","m":"방향; 지시"},{"w":"miserable","en":"The lonely king felt miserable.","m":"괴로운, 비참한"},{"w":"blossoms","en":"White blossoms cover the apple trees.","m":"꽃; 꽃이 피다"},{"w":"balance","en":"The dancer keeps her balance.","m":"균형을 잡다; 균형"},{"w":"cushion","en":"This cushion feels soft.","m":"쿠션, 방석"},{"w":"flutter","en":"Yellow butterflies flutter above the lilies.","m":"팔랑거리다"},{"w":"include","en":"The price includes lunch.","m":"포함하다"},{"w":"prepare","en":"We prepare lunch together.","m":"준비하다"},{"w":"sparkle","en":"Water drops sparkle in the sun.","m":"반짝이다; 반짝임"},{"w":"bounce","en":"I bounce the orange basketball twice.","m":"통통 튀다; 튐"},{"w":"gentle","en":"Her gentle voice calms the baby.","m":"부드러운, 온화한"},{"w":"ruined","en":"Muddy water left my canvas shoes ruined.","m":"망가진, 엉망이 된"},{"w":"stroke","en":"The pet owner strokes the cat gently.","m":"쓰다듬다; 쓰다듬기"},{"w":"tracks","en":"Deer tracks crossed the fresh white snow.","m":"발자국, 흔적"},{"w":"drain","en":"The children drain the water.","m":"물을 빼다; 배수구"},{"w":"shady","en":"The hikers found a shady spot.","m":"그늘진"},{"w":"silky","en":"The scarf feels silky.","m":"비단 같은, 부드러운"},{"w":"hoof","en":"The pony lifted its front left hoof.","m":"굽"},{"w":"pair","en":"I need a pair of gloves.","m":"한 쌍, 두 개"},{"w":"den","en":"The fox rests in its den.","m":"굴, 은신처"}],"16":[{"w":"grocery store","en":"The grocery store sells fresh pears.","m":"식료 잡화점"},{"w":"neighborhood","en":"Our neighborhood has a small park.","m":"이웃, 동네"},{"w":"demonstrate","en":"Coaches demonstrate each swim stroke first.","m":"보여주다, 시범 보이다"},{"w":"hibernate","en":"Some animals hibernate during winter.","m":"동면하다 [겨울잠을 자다]"},{"w":"capture","en":"Cameras capture special moments.","m":"잡다, 포획하다"},{"w":"library","en":"I borrow a book from the library.","m":"도서관"},{"w":"release","en":"Rangers release healed birds into the wild.","m":"놓아주다, 풀어주다"},{"w":"tangled","en":"My sister brushed her tangled morning hair.","m":"얽힌, 헝클어진"},{"w":"borrow","en":"I will borrow a ruler from Mina.","m":"빌리다"},{"w":"letter","en":"I write a letter to my cousin.","m":"편지"},{"w":"snatch","en":"The bird can snatch a fish from the water.","m":"낚아채다"},{"w":"broad","en":"An old bridge crosses the broad river.","m":"넓은"},{"w":"claws","en":"Red crabs pinch shells with strong claws.","m":"발톱, 집게발"},{"w":"goods","en":"This truck carries goods to the store.","m":"상품, 물건"},{"w":"leave","en":"I leave my shoes by the door.","m":"떠나다"},{"w":"bare","en":"My bare feet feel cold.","m":"벌거벗은, 맨"},{"w":"cold","en":"The cold juice feels refreshing.","m":"차가운"},{"w":"dawn","en":"Roosters crow loudly at early dawn.","m":"새벽, 동틀 무렵"},{"w":"tube","en":"Water flows through this tube.","m":"관, 튜브"},{"w":"cub","en":"A bear cub follows its mother.","m":"(곰, 여우"}],"17":[{"w":"restaurant","en":"This restaurant serves noodles.","m":"식당"},{"w":"chocolate","en":"The chocolate melts in my hand.","m":"초콜릿"},{"w":"broccoli","en":"Green broccoli grows in our garden.","m":"브로콜리"},{"w":"protein","en":"Beans contain protein.","m":"단백질"},{"w":"raccoon","en":"A clever raccoon washes food in the creek.","m":"너구리"},{"w":"support","en":"These thick legs support the table.","m":"떠받치다"},{"w":"middle","en":"A big drum stands in the middle.","m":"한가운데, 중앙"},{"w":"search","en":"Helpers search the park for our dog.","m":"찾다, 수색하다"},{"w":"sponge","en":"I squeeze water out of the sponge.","m":"스펀지"},{"w":"bread","en":"Fresh bread smells wonderful.","m":"빵"},{"w":"flesh","en":"The peach has soft yellow flesh.","m":"살, 과육"},{"w":"juicy","en":"This juicy peach tastes very sweet.","m":"즙[수분]이 많은"},{"w":"moose","en":"A moose stands beside the lake.","m":"무스"},{"w":"munch","en":"Hungry kids munch crunchy apples.","m":"아작아작 먹다"},{"w":"reach","en":"I can reach the top shelf.","m":"이르다, 닿다"},{"w":"boil","en":"Dad will boil water for the noodles.","m":"끓다, 끓이다"},{"w":"core","en":"The apple core contains seeds.","m":"(과일의) 심, 중심부"},{"w":"fill","en":"We fill the bucket with sand.","m":"채우다"},{"w":"bud","en":"One pink bud opens in the morning.","m":"봉오리, 싹"},{"w":"sap","en":"Sticky sap drips from the tree.","m":"수액"}],"18":[{"w":"understand","en":"I understand your question.","m":"이해하다, 알아듣다"},{"w":"equipment","en":"The coach checks our sports equipment.","m":"장비, 용구"},{"w":"snowboard","en":"My cousin can snowboard very well.","m":"스노보드를 타다"},{"w":"washboard","en":"The old washboard has metal ridges.","m":"빨래판"},{"w":"against","en":"Our team plays against a new team.","m":"~에 반하여, ~을 상대하여"},{"w":"flipper","en":"The seal lifts one flipper.","m":"지느러미발"},{"w":"hold on","en":"I hold on to the rope tightly.","m":"~을 꽉 잡다"},{"w":"popular","en":"This card game is popular at school.","m":"인기 있는"},{"w":"thimble","en":"A thimble protects your finger while sewing.","m":"골무"},{"w":"batter","en":"The batter watches the ball closely.","m":"반죽"},{"w":"scrape","en":"We scrape the mud off our boots.","m":"긁다"},{"w":"strike","en":"The sticks strike the drum.","m":"치다, 두드리다"},{"w":"field","en":"The players run around the green field.","m":"들판, 경기장"},{"w":"small","en":"A small bird sits on my fence.","m":"작은"},{"w":"start","en":"We start our game now.","m":"시작하다"},{"w":"sugar","en":"We add a spoonful of sugar.","m":"설탕"},{"w":"swing","en":"The empty swing moves in the wind.","m":"(고정된 무엇을 잡고) 휙 움직이다"},{"w":"gear","en":"Our camping gear fits in this bag.","m":"장비"},{"w":"pour","en":"We pour milk into the bowl.","m":"붓다 [따르다]"},{"w":"fin","en":"The fish has a bright yellow fin.","m":"지느러미"}],"19":[{"w":"folk music","en":"The band plays folk music.","m":"민속 음악"},{"w":"carpenter","en":"The carpenter builds a wooden desk.","m":"목수"},{"w":"scientist","en":"The careful scientist tests clean water.","m":"과학자"},{"w":"bendable","en":"This bendable straw is useful.","m":"구부릴 수 있는"},{"w":"cool off","en":"We cool off in the shade.","m":"식히다"},{"w":"control","en":"This button can control the fan.","m":"제어하다, 관리하다"},{"w":"costume","en":"My costume has a long tail.","m":"의상"},{"w":"amount","en":"We need a small amount of glue.","m":"양"},{"w":"beaker","en":"The beaker holds blue water.","m":"비커"},{"w":"please","en":"This gift will please Grandma.","m":"~을 기쁘게 하다, 만족시키다"},{"w":"ribbon","en":"I tie a yellow ribbon on the box.","m":"리본, 띠"},{"w":"arrow","en":"The arrow rests beside the wooden bow.","m":"화살"},{"w":"climb","en":"Squirrels climb up the tall oak.","m":"오르다, 기어오르다"},{"w":"gauge","en":"This gauge measures the air pressure.","m":"계측기, 측정기"},{"w":"speed","en":"The train's speed increases slowly.","m":"속도"},{"w":"spoon","en":"I stir the soup with a spoon.","m":"숟가락"},{"w":"storm","en":"The storm broke a tree branch.","m":"폭풍"},{"w":"beat","en":"We beat the eggs in a bowl.","m":"비트, 박자"},{"w":"born","en":"Our kitten was born last week.","m":"태어난"},{"w":"flap","en":"The birds flap their wings.","m":"펄럭이다"}],"20":[{"w":"asparagus","en":"Dad cooks asparagus for dinner.","m":"아스파라거스"},{"w":"fingertip","en":"A butterfly rests on my fingertip.","m":"손가락 끝"},{"w":"elevator","en":"We take the elevator upstairs.","m":"엘리베이터"},{"w":"landmark","en":"This tower is a famous landmark.","m":"주요 지형지물, 랜드마크"},{"w":"Braille","en":"She reads Braille with her fingers.","m":"점자"},{"w":"spinach","en":"We add spinach to the soup.","m":"시금치"},{"w":"number","en":"I write the page number at the top.","m":"숫자"},{"w":"pointy","en":"The paper crown has five pointy tips.","m":"끝이 뾰족한"},{"w":"radish","en":"This radish has green leaves.","m":"무"},{"w":"raised","en":"This map has raised lines.","m":"(주변보다) 높은, 돋아진"},{"w":"raisin","en":"A raisin is a dried grape.","m":"건포도"},{"w":"statue","en":"The statue stands in the town square.","m":"동상, 조각상"},{"w":"apart","en":"The two chairs are far apart.","m":"떨어져"},{"w":"bagel","en":"My sister spreads cream on her bagel.","m":"베이글"},{"w":"bloom","en":"These flowers bloom in April.","m":"꽃이 피다"},{"w":"plain","en":"I prefer plain yogurt.","m":"맛이 담백한"},{"w":"scone","en":"My scone has raisins inside.","m":"스콘"},{"w":"shell","en":"A hermit crab carries a spiral shell.","m":"껍데기 [껍질]"},{"w":"bulb","en":"A green shoot grows from the bulb.","m":"구근"},{"w":"taco","en":"I fill my crunchy taco with beans.","m":"타코"}],"21":[{"w":"experiment","en":"Our experiment needs two clean cups.","m":"실험"},{"w":"evaporate","en":"Water can evaporate from a puddle.","m":"증발하다"},{"w":"submarine","en":"The submarine travels under the sea.","m":"잠수함"},{"w":"dissolve","en":"Salt can dissolve in warm water.","m":"(고체가) 녹다, 용해되다"},{"w":"dizzying","en":"The ride was a dizzying experience.","m":"어지러운"},{"w":"entrance","en":"We meet at the main entrance.","m":"(출)입구"},{"w":"possible","en":"A picnic is possible tomorrow.","m":"가능한"},{"w":"reflect","en":"Mirrors reflect light.","m":"반사하다"},{"w":"crater","en":"The moon has a huge crater.","m":"분화구, 큰 구멍"},{"w":"dry up","en":"Small puddles dry up in the sun.","m":"바싹 마르다"},{"w":"crown","en":"The statue wears a crown of leaves.","m":"왕관"},{"w":"force","en":"The wind's force moves the boat.","m":"힘"},{"w":"rocky","en":"The rocky path is hard to walk on.","m":"바위가 많은"},{"w":"torch","en":"The guide carries a bright torch.","m":"횃불"},{"w":"burn","en":"Dry pine branches burn brightly.","m":"타다, 타오르다"},{"w":"land","en":"Sea turtles crawl onto sandy land.","m":"땅, 토지"},{"w":"rail","en":"The train's wheels roll along the rail.","m":"(철도의) 레일"},{"w":"view","en":"This window offers a lovely view.","m":"경관, 전망"},{"w":"west","en":"The sun sets in the west.","m":"서쪽"},{"w":"cut","en":"I cut the paper along the dotted line.","m":"자르다"}],"22":[{"w":"fire alarm","en":"The fire alarm makes a loud sound.","m":"화재 경보기"},{"w":"landscape","en":"The artist paints a snowy landscape.","m":"풍경화"},{"w":"painting","en":"Your painting reminds me of the sea.","m":"그림"},{"w":"portrait","en":"This portrait shows my grandfather.","m":"초상화, 인물화"},{"w":"tentacle","en":"The octopus moves one tentacle.","m":"촉수"},{"w":"attract","en":"Bright flowers attract butterflies.","m":"끌다, 유혹하다"},{"w":"beetle","en":"A shiny beetle climbs up the tree.","m":"딱정벌레"},{"w":"ladder","en":"The ladder leans against the wall.","m":"사다리"},{"w":"put on","en":"I put on sunscreen before going out.","m":"~을 입다"},{"w":"single","en":"A single cloud floats above us.","m":"하나의, 단일의"},{"w":"spiral","en":"She draws a blue spiral on paper.","m":"나선형의"},{"w":"valley","en":"Cool mist covers the green valley.","m":"골짜기"},{"w":"grind","en":"This machine can grind coffee beans.","m":"잘게 갈다, 으깨다"},{"w":"piece","en":"I share a piece of melon with Dad.","m":"조각"},{"w":"stair","en":"A small toy lies on the bottom stair.","m":"계단"},{"w":"under","en":"A small beetle hides under the rock.","m":"~아래에"},{"w":"glow","en":"The tiny lights glow in the garden.","m":"빛을 내다, 빛나다"},{"w":"hero","en":"The young hero saves the royal town.","m":"영웅"},{"w":"rush","en":"We do not need to rush.","m":"급히 움직이다, 서두르다"},{"w":"warn","en":"These signs warn drivers about ice.","m":"경고하다, 주의를 주다"}],"23":[{"w":"thermometer","en":"The thermometer shows a high temperature.","m":"온도계"},{"w":"Antarctica","en":"Penguins live in Antarctica.","m":"남극"},{"w":"block out","en":"Thick curtains block out the sunlight.","m":"(빛, 소리를) 차단하다"},{"w":"handmade","en":"This handmade card is for you.","m":"손으로 만든"},{"w":"digital","en":"My digital clock shows the date.","m":"디지털의"},{"w":"opossum","en":"An opossum climbs the fence.","m":"주머니쥐"},{"w":"pass by","en":"Buses pass by our house.","m":"옆을 지나가다"},{"w":"legend","en":"Grandma tells us an old legend.","m":"전설"},{"w":"person","en":"Each person carries one small bag.","m":"사람"},{"w":"pillow","en":"This soft pillow feels very cozy.","m":"베개"},{"w":"squirt","en":"These toys squirt water.","m":"찍 내뿜다"},{"w":"skate","en":"We skate slowly around the ice rink.","m":"스케이트"},{"w":"skill","en":"Cooking is a useful skill.","m":"기술, 실력"},{"w":"think","en":"I think we should ask for directions.","m":"생각하다, 예상하다"},{"w":"bind","en":"We bind the sticks with string.","m":"묶다"},{"w":"bump","en":"The boats may bump into each other.","m":"~에 부딪치다"},{"w":"chip","en":"One chocolate chip fell onto the table.","m":"칩"},{"w":"moss","en":"Green moss covers the rock.","m":"이끼"},{"w":"prey","en":"The owl watches its prey.","m":"먹이"},{"w":"shin","en":"A shin guard protects my shin.","m":"정강이"}],"24":[{"w":"get stuck","en":"The wheels can get stuck in mud.","m":"걸리다, 꼼짝 못하다"},{"w":"jump rope","en":"I practice jump rope every morning.","m":"줄넘기를 하다"},{"w":"separate","en":"We separate paper and plastic.","m":"분리하다"},{"w":"shoulder","en":"A parrot sits on his shoulder.","m":"어깨"},{"w":"coconut","en":"The coconut has a hard shell.","m":"코코넛"},{"w":"knitted","en":"My knitted scarf feels soft.","m":"뜬, 짠"},{"w":"outside","en":"The recycling bins are outside the building.","m":"밖으로"},{"w":"preheat","en":"Dad will preheat the oven.","m":"예열하다, 미리 가열하다"},{"w":"almond","en":"An almond fell onto my plate.","m":"아몬드"},{"w":"cavity","en":"The dentist found a small cavity.","m":"충치"},{"w":"enamel","en":"Enamel protects your teeth.","m":"(치아의) 에나멜질, 법랑질"},{"w":"safety","en":"Our coach checks the equipment for safety.","m":"안전"},{"w":"sleeve","en":"One sleeve has a small hole.","m":"소매"},{"w":"sliced","en":"We put sliced apples on the plate.","m":"얇게 썰린"},{"w":"floss","en":"I floss my teeth every evening.","m":"치실질을 하다"},{"w":"leafy","en":"A leafy tree gives us shade.","m":"잎이 무성한"},{"w":"shelf","en":"Clean cups sit on a high shelf.","m":"선반"},{"w":"torso","en":"This jacket keeps my torso warm.","m":"몸통"},{"w":"gums","en":"Healthy gums hold your teeth firmly.","m":"잇몸"},{"w":"oat","en":"This oat plant has many seeds.","m":"귀리"}],"25":[{"w":"solar system","en":"Our solar system has eight planets.","m":"태양계"},{"w":"astronaut","en":"The astronaut floats inside the space cabin.","m":"우주 비행사"},{"w":"enormous","en":"An enormous whale swims near the ship.","m":"거대한, 엄청나게 큰"},{"w":"durable","en":"This backpack is very durable.","m":"튼튼한, 오래 가는"},{"w":"evening","en":"The children read in the evening.","m":"저녁, 해 질 무렵"},{"w":"arrive","en":"The school bus arrives right on time.","m":"도착하다"},{"w":"basket","en":"We carry lunch in a basket.","m":"바구니"},{"w":"greedy","en":"The greedy king wanted more gold.","m":"욕심 많은"},{"w":"signal","en":"A whistle gives the starting signal.","m":"신호; 신호를 보내다"},{"w":"wonder","en":"We wonder about deep ocean life.","m":"궁금해하다; 놀라움"},{"w":"clear","en":"The water is clear.","m":"맑은, 분명한, 투명한"},{"w":"jeans","en":"These jeans are too long.","m":"청바지"},{"w":"short","en":"The puppy has a short tail.","m":"짧은"},{"w":"stack","en":"The readers stack the books.","m":"더미; 쌓다"},{"w":"trail","en":"The trail leads to a waterfall.","m":"오솔길; 자취, 흔적"},{"w":"waist","en":"This belt fits my waist.","m":"허리"},{"w":"brim","en":"My hat has a wide brim.","m":"챙"},{"w":"dash","en":"Players dash toward the soccer goal.","m":"급히 달려가다; 조금, 약간"},{"w":"idea","en":"Your idea could help us solve this puzzle.","m":"생각, 아이디어"},{"w":"wise","en":"The leader's decision was a wise choice.","m":"현명한, 지혜로운"}],"26":[{"w":"snowstorm","en":"The snowstorm closed the road.","m":"눈보라, 폭설"},{"w":"frighten","en":"Dark shadows frighten the little puppy.","m":"겁주다, 놀라게 하다"},{"w":"midnight","en":"The neighbors heard bells at midnight.","m":"자정, 한밤중"},{"w":"exactly","en":"The hosts need exactly six cups.","m":"정확히, 꼭, 바로"},{"w":"scatter","en":"Farmers scatter corn for the chickens.","m":"흩뿌리다, 흩어지게 하다"},{"w":"weekend","en":"The children visit Grandma on the weekend.","m":"주말"},{"w":"leader","en":"Our leader listens to everyone.","m":"지도자, 리더"},{"w":"nibble","en":"Field mice nibble seeds in the barn.","m":"조금씩 갉아먹다"},{"w":"notice","en":"My cousins notice a small change.","m":"알아차리다; 공지, 안내문"},{"w":"steady","en":"The rain is steady.","m":"안정된, 꾸준한"},{"w":"agree","en":"I agree with your idea.","m":"동의하다, 찬성하다"},{"w":"alarm","en":"The fire alarm rang across the building.","m":"경보, 알람"},{"w":"feast","en":"Our family shared a warm holiday feast.","m":"잔치, 큰 식사"},{"w":"prove","en":"Clear facts prove her science idea.","m":"증명하다"},{"w":"damp","en":"Morning grass feels damp on bare feet.","m":"축축한, 습한"},{"w":"dive","en":"The swimmers dive into the pool.","m":"물속으로 뛰어들다"},{"w":"herd","en":"A herd of cows rests here.","m":"동물의 떼, 무리"},{"w":"pale","en":"His face looks pale.","m":"창백한; 옅은"},{"w":"soar","en":"Golden eagles soar above the high cliffs.","m":"높이 날아오르다"},{"w":"inn","en":"Travelers slept at a quiet country inn.","m":"여관, 작은 숙소"}],"27":[{"w":"curious","en":"The curious child asks questions.","m":"호기심 많은, 궁금한"},{"w":"screech","en":"Subway wheels screech on the curved rail.","m":"날카로운 소리"},{"w":"tremble","en":"Small leaves tremble before the rainstorm.","m":"떨다, 몸을 떨다"},{"w":"village","en":"The village has a small school.","m":"마을"},{"w":"entire","en":"Our team cleaned the entire school gym.","m":"전체의, 완전한"},{"w":"proper","en":"Every tool has a proper storage shelf.","m":"알맞은, 올바른"},{"w":"shiver","en":"Wet campers shiver in the cold wind.","m":"추위나 두려움으로 떨다"},{"w":"tender","en":"Slow cooking makes the beef very tender.","m":"부드러운, 연한; 다정한"},{"w":"board","en":"Our teacher writes new words on the board.","m":"판자; 탑승하다"},{"w":"carve","en":"Artists carve wood.","m":"조각하다, 새기다"},{"w":"cheer","en":"Happy fans cheer for the singers.","m":"응원하다, 환호하다; 환호"},{"w":"doubt","en":"Nobody can doubt his honest answer.","m":"의심하다; 의심"},{"w":"eager","en":"The children were eager for camp.","m":"간절히 원하는, 열심인"},{"w":"steer","en":"Captains steer ships past the rocky reef.","m":"조종하다, 몰다; 수송아지"},{"w":"beam","en":"Proud parents beam at the school concert.","m":"들보, 빛줄기; 활짝 웃다"},{"w":"calm","en":"The calm nurse speaks in a soft voice.","m":"차분한, 평온한; 진정시키다"},{"w":"harm","en":"Plastic trash can harm young sea turtles.","m":"해치다; 해, 피해"},{"w":"lean","en":"You can lean against this wall.","m":"기대다, 몸을 기울이다; 마른"},{"w":"leap","en":"The frogs leap into the pond.","m":"뛰어오르다, 도약하다"},{"w":"odd","en":"That sound is odd.","m":"이상한, 특이한; 홀수의"}],"28":[{"w":"passenger","en":"Each passenger needs a ticket.","m":"승객"},{"w":"address","en":"I wrote our home address on the card.","m":"주소; 말하다, 연설하다"},{"w":"section","en":"Kids sit in the front library section.","m":"부분, 구역"},{"w":"slender","en":"A green frog sat on a slender reed.","m":"가느다란, 날씬한"},{"w":"accept","en":"The winners accept their gold medals proudly.","m":"받아들이다, 수락하다"},{"w":"admire","en":"Visitors admire the bright glass windows.","m":"감탄하다, 존경하다"},{"w":"escape","en":"The bird can escape through the window.","m":"탈출하다, 도망치다"},{"w":"excuse","en":"The boy gave a weak excuse.","m":"변명; 용서하다, 봐주다"},{"w":"expert","en":"A bird expert visited our science class.","m":"전문가, 숙련자"},{"w":"handle","en":"This metal handle opens the heavy door.","m":"손잡이; 다루다, 처리하다"},{"w":"honest","en":"The student is an honest person.","m":"정직한"},{"w":"modern","en":"The museum is a modern building.","m":"현대의, 최신의"},{"w":"select","en":"Readers select two books each Friday.","m":"선택하다, 고르다"},{"w":"stable","en":"Four horses rest inside the warm stable.","m":"마구간; 안정된, 튼튼한"},{"w":"major","en":"Buses stop on every major city street.","m":"주요한, 중요한"},{"w":"pitch","en":"Left-handed players pitch fast curveballs.","m":"던지다"},{"w":"stamp","en":"The envelope needs a stamp.","m":"우표, 도장을 찍다"},{"w":"steep","en":"This steep hill looks difficult to climb.","m":"가파른"},{"w":"tense","en":"Both players looked tense before the serve.","m":"긴장한, 불안한"},{"w":"task","en":"The pupils finished the task.","m":"일, 과제, 임무"}],"29":[{"w":"cast a line","en":"We can cast a line from this boat.","m":"낚싯줄을 던지다"},{"w":"flea market","en":"We sell old toys at the flea market.","m":"벼룩시장"},{"w":"in advance","en":"We buy our tickets in advance.","m":"미리"},{"w":"green tea","en":"Grandpa drinks green tea after lunch.","m":"녹차"},{"w":"backpack","en":"My green backpack holds three books.","m":"배낭"},{"w":"homemade","en":"Our homemade bread smells delicious.","m":"집에서 만든"},{"w":"scoop up","en":"We scoop up sand with a shovel.","m":"퍼 올리다"},{"w":"blanket","en":"I share my blanket with my doll.","m":"담요"},{"w":"blender","en":"The blender mixes the fruit and milk.","m":"믹서기, 분쇄기"},{"w":"jacket","en":"I zip up my blue wind jacket.","m":"재킷, 상의"},{"w":"medium","en":"I need a medium shirt.","m":"중간의"},{"w":"powder","en":"This white powder is flour.","m":"가루"},{"w":"zipper","en":"My bag's zipper opens easily.","m":"지퍼"},{"w":"bored","en":"I feel bored on the long bus ride.","m":"지루한"},{"w":"stuck","en":"My zipper is stuck.","m":"움직일 수 없는, 꼼짝 못하는"},{"w":"stuff","en":"I keep my art stuff in this box.","m":"물건"},{"w":"tight","en":"These gloves are too tight.","m":"꽉 조이는"},{"w":"flip","en":"Dad will flip the pancake.","m":"뒤집다"},{"w":"item","en":"Each item has a price tag.","m":"물품"},{"w":"mold","en":"I mold a small bowl from clay.","m":"틀"}],"30":[{"w":"sign language","en":"We learn sign language together.","m":"수화"},{"w":"fishing rod","en":"Grandpa holds his bamboo fishing rod.","m":"낚싯대"},{"w":"household","en":"Each household receives a recycling bin.","m":"가정"},{"w":"in common","en":"We have many hobbies in common.","m":"공통으로"},{"w":"hedgehog","en":"The hedgehog curls into a ball.","m":"고슴도치"},{"w":"mealworm","en":"The lizard eats a mealworm.","m":"애벌레"},{"w":"compost","en":"We add compost to the soil.","m":"퇴비"},{"w":"sawdust","en":"Sawdust covers the workshop floor.","m":"톱밥"},{"w":"shining","en":"The shining stars look beautiful.","m":"빛나는"},{"w":"snorkel","en":"I pack my mask and snorkel.","m":"스노클링하다"},{"w":"bucket","en":"We fill the bucket with sand.","m":"양동이"},{"w":"garage","en":"Our garage holds two bikes and tools.","m":"차고"},{"w":"unique","en":"Every snowflake has a unique shape.","m":"독특한"},{"w":"unlike","en":"Bats fly at night unlike most birds.","m":"~와 달리"},{"w":"adopt","en":"We will adopt a small dog.","m":"입양하다"},{"w":"spine","en":"A hedgehog has many sharp spines.","m":"가시"},{"w":"deaf","en":"My deaf friend uses sign language.","m":"청각 장애가 있는"},{"w":"dump","en":"We dump the old water into the sink.","m":"버리다"},{"w":"poop","en":"The dog poop is on the path.","m":"똥"},{"w":"shy","en":"The new student feels a little shy.","m":"부끄러운"}],"31":[{"w":"cleanliness","en":"Cleanliness is important in a kitchen.","m":"청결"},{"w":"plastic bag","en":"This plastic bag has a small hole.","m":"비닐 봉지"},{"w":"fire truck","en":"A fire truck passes our school.","m":"소방차"},{"w":"in public","en":"My brother sings in public.","m":"공공장소에서"},{"w":"growling","en":"My growling stomach needs some food.","m":"꼬르륵 소리가 나는"},{"w":"solution","en":"Our team found a simple solution.","m":"해결책"},{"w":"eat out","en":"We eat out on Fridays.","m":"외식하다"},{"w":"hiccup","en":"A sudden hiccup interrupted my song.","m":"딸꾹질"},{"w":"sneeze","en":"A loud sneeze woke the cat.","m":"재채기"},{"w":"bride","en":"The bride carries yellow flowers.","m":"신부"},{"w":"tasty","en":"Mom's vegetable soup is very tasty.","m":"맛있는"},{"w":"burp","en":"I say sorry when I burp.","m":"트림하다"},{"w":"fake","en":"The actor can fake a sneeze.","m":"~하는 척하다"},{"w":"fart","en":"People fart sometimes.","m":"방귀를 뀌다"},{"w":"gown","en":"The dancer wears a long gown.","m":"가운"},{"w":"lawn","en":"We have a picnic on the lawn.","m":"잔디(밭)"},{"w":"rake","en":"We rake the leaves into a pile.","m":"갈퀴질을 하다, 갈퀴로 모으다"},{"w":"real","en":"This tiny fossil is real.","m":"진짜의, 실제의"},{"w":"suck","en":"The baby sucks warm milk slowly.","m":"빨아 먹다"},{"w":"weed","en":"A weed grows between the stones.","m":"잡초"}],"32":[{"w":"traffic light","en":"The traffic light turns green.","m":"신호등"},{"w":"title role","en":"My sister plays the title role.","m":"주인공 역, 주연"},{"w":"car crash","en":"The car crash stopped the traffic.","m":"자동차 충돌"},{"w":"superhero","en":"The superhero saves the city.","m":"영웅, 슈퍼히어로"},{"w":"athletic","en":"My cousin is very athletic.","m":"운동을 잘 하는"},{"w":"childish","en":"That joke sounds childish.","m":"유치한"},{"w":"stuntman","en":"The stuntman wears safety equipment.","m":"스턴트맨"},{"w":"calorie","en":"A calorie is a unit of energy.","m":"열량, 칼로리"},{"w":"next to","en":"The kitten hides next to the flowerpot.","m":"~옆에"},{"w":"relaxed","en":"I feel relaxed after a warm bath.","m":"편안한"},{"w":"warning","en":"The red flag is a warning.","m":"주의, 경고"},{"w":"comedy","en":"We watch a funny comedy.","m":"코미디"},{"w":"health","en":"Good sleep helps your health.","m":"건강"},{"w":"horror","en":"My uncle enjoys horror stories.","m":"공포"},{"w":"weapon","en":"The museum displays an ancient weapon.","m":"무기"},{"w":"actor","en":"The actor wears a funny hat.","m":"남자 배우"},{"w":"alone","en":"I read alone in my room.","m":"혼자서"},{"w":"punch","en":"The boxer can punch the bag hard.","m":"주먹으로 치다"},{"w":"pure","en":"This bottle contains pure water.","m":"순수한, 깨끗한"},{"w":"yell","en":"Visitors never yell near the sleeping bears.","m":"소리치다"}],"33":[{"w":"amusement park","en":"The amusement park has a tall blue tower.","m":"놀이공원"},{"w":"rental shop","en":"The rental shop offers small bicycles.","m":"대여점"},{"w":"wheel board","en":"The wheel board rolls across the floor.","m":"휠 보드"},{"w":"especially","en":"The gardener especially likes purple flowers.","m":"특히"},{"w":"realistic","en":"Your drawing looks realistic.","m":"사실적인"},{"w":"seat belt","en":"My seat belt is too loose.","m":"안전벨트"},{"w":"backward","en":"The crab moves backward.","m":"뒤로, 뒤의"},{"w":"climb up","en":"We climb up the hill.","m":"오르다"},{"w":"gorgeous","en":"The sunset looks gorgeous.","m":"멋진"},{"w":"throw up","en":"The sick child might throw up.","m":"토하다"},{"w":"scooter","en":"My new scooter rolls very smoothly.","m":"스쿠터"},{"w":"trip on","en":"You might trip on that loose rope.","m":"발이 걸려 넘어지다"},{"w":"appear","en":"Tiny fairy lights appear in the woods.","m":"나타나다"},{"w":"detail","en":"This painting shows every tiny detail.","m":"세부사항"},{"w":"mobile","en":"The mobile library visits our town.","m":"이동하는, 움직이는"},{"w":"screen","en":"The screen shows a map.","m":"화면"},{"w":"blink","en":"I blink in the bright light.","m":"깜박임"},{"w":"broom","en":"This broom has a long handle.","m":"빗자루"},{"w":"flame","en":"A small flame dances above the candle.","m":"불꽃, 불길"},{"w":"twist","en":"I twist the lid to open the jar.","m":"비틀다"}],"34":[{"w":"all-year-round","en":"This pool offers all-year-round swimming.","m":"일년 내내"},{"w":"Lost and Found","en":"I check the school lost and found.","m":"분실물보관소"},{"w":"keep in mind","en":"We should keep in mind the main rule.","m":"명심하다"},{"w":"locker room","en":"We leave our bags in the locker room.","m":"탈의실"},{"w":"wear a cast","en":"I must wear a cast for two weeks.","m":"깁스를 하다"},{"w":"earthquake","en":"The earthquake shook the windows.","m":"지진"},{"w":"sound wave","en":"A sound wave travels through the air.","m":"음파"},{"w":"fall down","en":"New skaters sometimes fall down on the ice.","m":"넘어지다"},{"w":"strangely","en":"The machine behaves strangely.","m":"이상하게"},{"w":"accident","en":"The accident blocked the road.","m":"사고"},{"w":"describe","en":"I can describe my missing bag.","m":"묘사하다"},{"w":"get well","en":"I hope you get well soon.","m":"(병이) 낫다"},{"w":"handrail","en":"I hold the handrail on the stairs.","m":"난간"},{"w":"careful","en":"The hikers are careful on wet rocks.","m":"조심스러운"},{"w":"predict","en":"We cannot predict every storm.","m":"예측하다"},{"w":"sprain","en":"You can sprain your ankle on uneven ground.","m":"삐다"},{"w":"toasty","en":"My feet feel toasty in these socks.","m":"훈훈한"},{"w":"crash","en":"The toy cars crash into each other.","m":"충돌하다"},{"w":"frame","en":"This frame holds my family photo.","m":"틀"},{"w":"moist","en":"Garden moss stays moist in the shade.","m":"촉촉한"}],"35":[{"w":"swimming suit","en":"My swimming suit has yellow stripes.","m":"수영복"},{"w":"a little bit","en":"My ankle hurts a little bit.","m":"약간"},{"w":"be late for","en":"We will not be late for class.","m":"~에 늦다"},{"w":"rectangular","en":"Our classroom has rectangular windows.","m":"직사각형의"},{"w":"right away","en":"I will answer your question right away.","m":"즉시"},{"w":"attention","en":"The loud bell gets our attention.","m":"주목, 주의"},{"w":"activity","en":"Outdoor painting is a fun activity.","m":"활동"},{"w":"get back","en":"I will get back my book tomorrow.","m":"돌려받다"},{"w":"get lost","en":"We might get lost in this forest.","m":"길을 잃다"},{"w":"scramble","en":"Dad will scramble the eggs.","m":"뒤섞다"},{"w":"dessert","en":"Our dessert is a fruit salad.","m":"후식, 디저트"},{"w":"lightly","en":"I tap the door lightly.","m":"가볍게"},{"w":"message","en":"Your message made me smile.","m":"메시지, 글귀"},{"w":"receive","en":"We receive fresh milk every morning.","m":"받다"},{"w":"parrot","en":"The parrot has a curved beak.","m":"앵무새"},{"w":"repeat","en":"We repeat the new word together.","m":"되풀이하다"},{"w":"picky","en":"Our cat is a picky eater.","m":"까다로운"},{"w":"plate","en":"The empty plate is on the table.","m":"접시"},{"w":"still","en":"The cocoa is still too hot to drink.","m":"여전히"},{"w":"rice","en":"My aunt scoops warm white rice.","m":"쌀"}],"36":[{"w":"have a cold","en":"I have a cold today.","m":"감기에 걸리다"},{"w":"take a look","en":"We will take a look at the map.","m":"살펴보다"},{"w":"get better","en":"Your ankle will get better soon.","m":"나아지다"},{"w":"leap year","en":"A leap year has 366 days.","m":"윤년"},{"w":"calendar","en":"I mark my birthday on the calendar.","m":"달력"},{"w":"porridge","en":"The warm porridge smells good.","m":"죽"},{"w":"cartoon","en":"This cartoon is about a clever mouse.","m":"만화"},{"w":"missing","en":"The missing cat sleeps on our porch.","m":"잃어버린"},{"w":"promise","en":"I promise to keep your secret.","m":"약속하다"},{"w":"diary","en":"I write my thoughts in a diary.","m":"일기"},{"w":"early","en":"Our bus arrived early.","m":"일찍"},{"w":"mimic","en":"Parrots can mimic human voices.","m":"흉내 내다"},{"w":"month","en":"Next month will be June.","m":"달"},{"w":"shake","en":"I shake the bottle gently.","m":"흔들다, 떨다"},{"w":"silly","en":"We make silly faces.","m":"어리석은"},{"w":"voice","en":"Her voice echoes in the empty hall.","m":"목소리"},{"w":"date","en":"Students write today's date at the top.","m":"날짜"},{"w":"next","en":"We put soil in the pot next.","m":"다음의"},{"w":"once","en":"I rang the bell once.","m":"한 번"},{"w":"vet","en":"The gentle vet checks our sick puppy.","m":"수의사"}],"37":[{"w":"have nothing to do with","en":"These keys have nothing to do with that door.","m":"관련이 없다"},{"w":"dental floss","en":"I use dental floss after brushing.","m":"치실"},{"w":"make fun of","en":"Good friends do not make fun of each other.","m":"놀리다"},{"w":"break wind","en":"People sometimes break wind.","m":"방귀를 뀌다"},{"w":"instead of","en":"I chose water instead of soda.","m":"~대신에"},{"w":"make sense","en":"Your explanation makes sense now.","m":"말이 되다"},{"w":"newspaper","en":"Dad reads the newspaper at breakfast.","m":"신문"},{"w":"nightmare","en":"A nightmare woke me last night.","m":"악몽"},{"w":"leap day","en":"Leap day falls on February 29.","m":"윤일"},{"w":"article","en":"I read an article about birds.","m":"기사"},{"w":"explain","en":"The teacher will explain the rules.","m":"설명하다"},{"w":"line up","en":"The students line up outside the classroom.","m":"줄을 서다"},{"w":"luckily","en":"My house key was luckily in my bag.","m":"다행히도"},{"w":"stuffed","en":"My nose feels stuffed.","m":"꽉 막힌"},{"w":"affect","en":"Strong winds affect our flight.","m":"영향을 미치다"},{"w":"braces","en":"My brother wears braces.","m":"치아교정기"},{"w":"height","en":"We measure the plant's height each week.","m":"키, 높이"},{"w":"couch","en":"Our cat sleeps under the couch.","m":"소파"},{"w":"worst","en":"This storm is the worst of the year.","m":"가장 나쁜"},{"w":"last","en":"We read the last page of the book.","m":"지난"}],"38":[{"w":"take a shower","en":"I take a shower after soccer class.","m":"샤워하다"},{"w":"be afraid of","en":"You do not need to be afraid of this puppy.","m":"두려워하다"},{"w":"fishing hook","en":"The fishing hook is sharp.","m":"낚싯바늘"},{"w":"all night","en":"The rain fell all night.","m":"밤새도록"},{"w":"silliness","en":"His silliness makes us laugh.","m":"어리석은 짓"},{"w":"platform","en":"These shoes have a thick platform.","m":"밑창, 깔창"},{"w":"terrific","en":"Your idea sounds terrific.","m":"멋진"},{"w":"at last","en":"The brave hero finds the key at last.","m":"마침내"},{"w":"wriggle","en":"The worms wriggle in the soil.","m":"꿈틀거리다"},{"w":"pajama","en":"My pajama top has striped sleeves.","m":"잠옷"},{"w":"reason","en":"I know the reason for the delay.","m":"이유"},{"w":"speech","en":"Her speech lasted five minutes.","m":"연설"},{"w":"maybe","en":"Our gift is maybe inside that box.","m":"아마"},{"w":"reply","en":"I will reply to your letter soon.","m":"응답하다"},{"w":"scene","en":"This scene shows a snowy village.","m":"장면"},{"w":"slimy","en":"This seaweed feels slimy.","m":"미끌거리는"},{"w":"yummy","en":"That yummy soup has corn in it.","m":"맛있는"},{"w":"grub","en":"A grub lives under this log.","m":"굼벵이"},{"w":"hope","en":"We hope for sunny weather.","m":"바라다"},{"w":"mole","en":"A mole digs under the ground.","m":"두더지"}],"39":[{"w":"unfortunately","en":"The zoo was unfortunately closed on Monday.","m":"불행하게도"},{"w":"comic book","en":"My friend lends me a funny comic book.","m":"만화책"},{"w":"importance","en":"This story shows the importance of kindness.","m":"중요성"},{"w":"adventure","en":"Our forest adventure begins at the bridge.","m":"모험"},{"w":"give back","en":"We will give back the toys after lunch.","m":"돌려주다"},{"w":"sprinkler","en":"The sprinkler waters the lawn.","m":"스프링클러"},{"w":"shopping","en":"Our shopping trip takes one hour.","m":"쇼핑"},{"w":"terrible","en":"A terrible smell fills the room.","m":"끔찍한"},{"w":"climber","en":"The climber checks his rope.","m":"오르는 사람"},{"w":"on sale","en":"These notebooks are on sale.","m":"할인판매중인"},{"w":"package","en":"This brown package holds two books.","m":"포장"},{"w":"closer","en":"Our new school is closer to home.","m":"더 가까운"},{"w":"return","en":"I will return these broken shoes.","m":"반품하다"},{"w":"toilet","en":"I clean the bathroom sink and toilet.","m":"변기"},{"w":"flush","en":"We flush the toilet after use.","m":"씻어내리다"},{"w":"cage","en":"The cage has an open door.","m":"우리"},{"w":"type","en":"This type of bird eats seeds.","m":"유형, 종류"},{"w":"yawn","en":"I yawn when I feel sleepy.","m":"하품하다"},{"w":"beg","en":"The children beg for one more story.","m":"사정하다"},{"w":"pay","en":"We pay for our tickets at the counter.","m":"지불하다"}],"40":[{"w":"nose-picker","en":"A nose-picker should wash their hands.","m":"코 파는 사람"},{"w":"toilet bowl","en":"The toilet bowl is clean.","m":"변기"},{"w":"afterwards","en":"We washed the dishes afterwards.","m":"그 다음에"},{"w":"excitement","en":"The game brings us lots of excitement.","m":"재밋거리"},{"w":"fingernail","en":"I trim each fingernail neatly.","m":"손톱"},{"w":"come true","en":"Your dream may come true.","m":"이루어지다"},{"w":"zookeeper","en":"The kind zookeeper feeds the monkeys.","m":"사육사"},{"w":"beginner","en":"This class welcomes every beginner.","m":"초보자"},{"w":"graceful","en":"The swan's movements are graceful.","m":"우아한"},{"w":"smoothly","en":"The new wheels turn smoothly.","m":"부드럽게"},{"w":"peacock","en":"The proud peacock opens its green tail.","m":"공작새"},{"w":"soldier","en":"The soldier helps people after the flood.","m":"군인"},{"w":"someday","en":"I will visit that island someday.","m":"언젠가"},{"w":"chance","en":"We have a chance to win.","m":"가능성"},{"w":"smelly","en":"These shoes are smelly.","m":"냄새 나는"},{"w":"jewel","en":"The jewel shines under the light.","m":"보석"},{"w":"racer","en":"Each racer wears a helmet.","m":"경주 참가자"},{"w":"snail","en":"A snail crawls along the wall.","m":"달팽이"},{"w":"soapy","en":"The soapy water has many bubbles.","m":"비눗기가 있는"},{"w":"trip","en":"Our trip lasted three days.","m":"여행"}],"41":[{"w":"build (built)","en":"We built a small birdhouse.","m":"짓다"},{"w":"catch a cold","en":"Anyone can catch a cold.","m":"감기에 걸리다"},{"w":"rhinoceros","en":"The rhinoceros has thick skin.","m":"코뿔소"},{"w":"add up to","en":"These numbers add up to ten.","m":"더해서 ~이 되다"},{"w":"cut into","en":"We cut into the cake.","m":"자르다"},{"w":"dinosaur","en":"I draw a dinosaur with a long neck.","m":"공룡"},{"w":"fraction","en":"One half is a fraction.","m":"분수"},{"w":"stick up","en":"The rabbit's ears stick up.","m":"솟아 있다"},{"w":"artwork","en":"We display our artwork on the wall.","m":"미술품"},{"w":"channel","en":"A boat crosses the narrow channel.","m":"해협"},{"w":"during","en":"Owls sleep during the bright day.","m":"~ 하는 동안"},{"w":"fossil","en":"This rock fossil shows an old leaf.","m":"화석"},{"w":"horned","en":"The horned animal walks across the grass.","m":"뿔이 난"},{"w":"cheek","en":"A raindrop lands on my cheek.","m":"뺨, 볼"},{"w":"frill","en":"The dress has a pink frill.","m":"주름 장식"},{"w":"huge","en":"A huge ship enters the harbor.","m":"거대한, 엄청난"},{"w":"kill","en":"We do not kill the spider.","m":"죽이다"},{"w":"plan","en":"Our plan includes a visit to the zoo.","m":"계획"},{"w":"site","en":"This site is perfect for a picnic.","m":"장소, 곳"},{"w":"tour","en":"Our tour starts at the museum.","m":"여행"}],"42":[{"w":"airline agent","en":"The airline agent checks my ticket.","m":"항공사 직원"},{"w":"self-portrait","en":"I painted a self-portrait yesterday.","m":"자화상"},{"w":"be on a diet","en":"The dog may be on a diet.","m":"다이어트 중이다"},{"w":"fortunately","en":"Our train was fortunately right on time.","m":"다행히"},{"w":"lose (lost)","en":"I lost my blue pencil.","m":"잃어버리다"},{"w":"upside-down","en":"The upside-down picture looks strange.","m":"뒤집힌"},{"w":"raspberry","en":"The raspberry tastes sweet.","m":"산딸기"},{"w":"actually","en":"This toy is actually a camera.","m":"사실, 실제로"},{"w":"nutrient","en":"Calcium is an important nutrient.","m":"영양소"},{"w":"airport","en":"Our bus stops at the airport.","m":"공항"},{"w":"bandage","en":"The bandage covers my finger.","m":"반창고, 붕대"},{"w":"marble","en":"A blue marble rolls under the sofa.","m":"구슬"},{"w":"review","en":"We review our notes before class.","m":"복습하다"},{"w":"clown","en":"The clown has a round red nose.","m":"어릿광대"},{"w":"quick","en":"We take a quick break.","m":"빠른"},{"w":"bell","en":"The bell rings at eight.","m":"종, 경적"},{"w":"pipe","en":"The artist blows air through a pipe.","m":"파이프"},{"w":"plum","en":"A ripe plum falls from the tree.","m":"자두"},{"w":"shot","en":"The nurse gave me a shot.","m":"주사"},{"w":"pit","en":"The peach has one large pit.","m":"가운데, 핵, 씨"}],"43":[{"w":"immigration officer","en":"The immigration officer checks our passports.","m":"출입국 사무소 직원"},{"w":"flight attendant","en":"The flight attendant brings us water.","m":"비행기 승무원"},{"w":"security guard","en":"The security guard watches the entrance.","m":"안전 요원"},{"w":"emergency","en":"This phone is for an emergency.","m":"비상사태"},{"w":"be ready","en":"We will be ready at nine.","m":"준비되다"},{"w":"go Dutch","en":"We can go Dutch at lunch.","m":"각자 계산하다"},{"w":"normally","en":"My cousins normally eat at six.","m":"보통은"},{"w":"passport","en":"My passport is in this pocket.","m":"여권"},{"w":"textbook","en":"Our textbook has a map inside.","m":"교과서"},{"w":"luggage","en":"Our luggage is on the cart.","m":"짐, 수화물"},{"w":"mistake","en":"I found one mistake in my work.","m":"실수"},{"w":"service","en":"This hotel offers friendly service.","m":"서비스"},{"w":"manner","en":"He speaks in a polite manner.","m":"예의"},{"w":"pardon","en":"The listener says, \"Pardon?\"","m":"다시 말씀해 주시겠어요"},{"w":"worker","en":"The worker fixes the broken fence.","m":"일 하는 사람"},{"w":"combo","en":"This combo includes a burger and juice.","m":"콤보"},{"w":"pilot","en":"The pilot checks the airplane.","m":"조종사, 비행사"},{"w":"swamp","en":"Alligators swim through the muddy swamp.","m":"늪, 습지"},{"w":"trunk","en":"The trunk supports the branches.","m":"큰 여행 가방, 나무줄기"},{"w":"term","en":"This science term has a special meaning.","m":"용어"}],"44":[{"w":"prehistoric","en":"Museums display huge prehistoric bones.","m":"선사 시대의"},{"w":"batteries","en":"Flashlights need two fresh batteries inside.","m":"배터리, 건전지"},{"w":"property","en":"Stone walls mark the old farm property.","m":"재산, 소유지, 땅"},{"w":"utensils","en":"Chefs wash metal utensils in hot water.","m":"조리 도구, 주방 도구"},{"w":"arrange","en":"Librarians arrange picture books by size.","m":"정리하다, 배열하다"},{"w":"capital","en":"Seoul is the busy capital of Korea.","m":"수도; 대문자"},{"w":"compass","en":"The compass points north.","m":"나침반"},{"w":"injured","en":"The vet helped an injured little owl.","m":"다친, 부상당한"},{"w":"reverse","en":"Delivery trucks reverse slowly into alleys.","m":"뒤로 가다; 반대의"},{"w":"cranky","en":"Missed naps make sleepy toddlers cranky.","m":"짜증이 난, 괴팍한"},{"w":"nation","en":"Each nation has its own flag.","m":"나라, 국가"},{"w":"uneven","en":"Old brick paths feel bumpy and uneven.","m":"고르지 않은, 울퉁불퉁한"},{"w":"coast","en":"The children walk along the coast.","m":"해안"},{"w":"decay","en":"Fallen logs decay slowly on forest floors.","m":"썩다, 부패하다; 부패"},{"w":"flaky","en":"The bakery sells warm, flaky pie crusts.","m":"얇게 벗겨지는"},{"w":"globe","en":"This globe shows Earth.","m":"지구본"},{"w":"rusty","en":"An old bike had a rusty metal chain.","m":"녹슨"},{"w":"stump","en":"A chipmunk sat on the mossy stump.","m":"그루터기"},{"w":"load","en":"Workers load fresh apples onto the truck.","m":"짐, 화물; 싣다"},{"w":"peak","en":"Snow covers the peak.","m":"산꼭대기, 정상"}],"45":[{"w":"headlight","en":"One bright headlight lit the dark road.","m":"전조등"},{"w":"gleaming","en":"The fire truck had gleaming silver bells.","m":"반짝이는, 빛나는"},{"w":"tropical","en":"Tropical birds live here.","m":"열대의"},{"w":"bashful","en":"The bashful boy smiled behind his mom.","m":"수줍어하는"},{"w":"caution","en":"Drivers use extra caution on icy roads.","m":"주의, 조심; 경고하다"},{"w":"exhibit","en":"Our class saw a space exhibit today.","m":"전시물; 전시하다"},{"w":"vehicle","en":"This vehicle uses electricity.","m":"차량, 탈것"},{"w":"action","en":"Our camera captures the dancer's action.","m":"행동, 동작"},{"w":"brakes","en":"Bike brakes stop the wheels safely.","m":"브레이크"},{"w":"filthy","en":"Muddy puddles made our boots filthy.","m":"매우 더러운, 불결한"},{"w":"funnel","en":"We poured juice through a clean funnel.","m":"깔때기; 깔때기로 붓다"},{"w":"motion","en":"Gentle wave motion rocked the small boat.","m":"움직임, 동작"},{"w":"remain","en":"Two cookies remain.","m":"남다, 남아 있다"},{"w":"switch","en":"Dad flipped the hall light switch.","m":"스위치, 전환; 바꾸다"},{"w":"fancy","en":"My aunt wore a fancy velvet hat.","m":"화려한, 멋진; 좋아하다"},{"w":"stake","en":"Gardeners tied tomato vines to a stake.","m":"말뚝; 말뚝을 박다"},{"w":"wagon","en":"The wagon carries hay.","m":"마차, 수레"},{"w":"weave","en":"Skilled makers weave baskets from dry reeds.","m":"짜다, 엮다"},{"w":"tame","en":"The tame parrot perched on her shoulder.","m":"길든, 길들여진; 길들이다"},{"w":"tank","en":"Colorful fish swim in the glass tank.","m":"탱크, 큰 물통"}],"46":[{"w":"atmosphere","en":"Earth has an atmosphere.","m":"대기; 분위기"},{"w":"photograph","en":"Grandma framed an old family photograph.","m":"사진; 사진을 찍다"},{"w":"construct","en":"Beavers construct strong dams from branches.","m":"건설하다, 만들다"},{"w":"artistic","en":"My cousin drew a very artistic poster.","m":"예술적인"},{"w":"awkward","en":"New skaters take slow, awkward steps.","m":"어색한, 서투른"},{"w":"damaged","en":"Workers fixed the damaged wooden roof.","m":"손상된, 망가진"},{"w":"imitate","en":"Parrots can imitate simple human words.","m":"모방하다, 흉내 내다"},{"w":"tearful","en":"The lost child gave a tearful wave.","m":"눈물 어린, 눈물이 글썽한"},{"w":"adjust","en":"Riders adjust their bike seats before trips.","m":"조정하다, 맞추다"},{"w":"button","en":"My coat lost one round wooden button.","m":"버튼, 단추; 단추를 채우다"},{"w":"clever","en":"The clever crow dropped pebbles in a jar.","m":"영리한, 똑똑한"},{"w":"mature","en":"Tadpoles grow into mature green frogs.","m":"성숙한; 성숙하다"},{"w":"meadow","en":"Wildflowers bloom across the sunny meadow.","m":"초원, 풀밭"},{"w":"memory","en":"That day is a happy memory.","m":"기억, 추억"},{"w":"chart","en":"Our wall chart tracks daily rain totals.","m":"도표, 차트, 지도"},{"w":"mural","en":"Students painted a bright ocean mural.","m":"벽화"},{"w":"tide","en":"The tide is rising.","m":"조수, 밀물과 썰물"},{"w":"tilt","en":"Sunflowers tilt their heads toward sunlight.","m":"기울이다, 기울다; 기울어짐"},{"w":"dim","en":"A dim lantern hung near the tent.","m":"희미한, 어두운; 어둡게 하다"},{"w":"sob","en":"The sad movie made my sister sob.","m":"흐느끼다; 흐느낌"}],"47":[{"w":"thought","en":"I thought about the math quiz.","m":"생각했다 (think의 과거)","base":"think"},{"w":"drank","en":"The runner drank cold water.","m":"마셨다 (drink의 과거)","base":"drink"},{"w":"found","en":"The boy found his lost key.","m":"찾았다 (find의 과거)","base":"find"},{"w":"heard","en":"We heard sweet bird songs outside.","m":"들었다 (hear의 과거)","base":"hear"},{"w":"slept","en":"The kitten slept in the basket.","m":"잤다 (sleep의 과거)","base":"sleep"},{"w":"wrote","en":"He wrote a thank-you card.","m":"썼다 (write의 과거)","base":"write"},{"w":"came","en":"My cousin came to our house.","m":"왔다 (come의 과거)","base":"come"},{"w":"gave","en":"The teacher gave us new pencils.","m":"주었다 (give의 과거)","base":"give"},{"w":"knew","en":"She knew the right answer.","m":"알았다 (know의 과거)","base":"know"},{"w":"made","en":"My dad made sweet pancakes.","m":"만들었다 (make의 과거)","base":"make"},{"w":"said","en":"Everyone said hello to the guest.","m":"말했다 (say의 과거)","base":"say"},{"w":"told","en":"Grandpa told us a funny story.","m":"들려주었다 (tell의 과거)","base":"tell"},{"w":"took","en":"Mom took a nice family photo.","m":"찍었다 (take의 과거)","base":"take"},{"w":"went","en":"Our class went to the museum.","m":"갔다 (go의 과거)","base":"go"},{"w":"woke","en":"I woke at seven this morning.","m":"잠에서 깼다 (wake의 과거)","base":"wake"},{"w":"ate","en":"The children ate warm soup.","m":"먹었다 (eat의 과거)","base":"eat"},{"w":"did","en":"My sister did her homework early.","m":"했다 (do의 과거)","base":"do"},{"w":"had","en":"We had a great time today.","m":"가졌다 (have의 과거)","base":"have"},{"w":"ran","en":"Our puppy ran across the grass.","m":"달렸다 (run의 과거)","base":"run"},{"w":"sat","en":"Two friends sat on the bench.","m":"앉았다 (sit의 과거)","base":"sit"}],"48":[{"w":"brought","en":"Each child brought a lunchbox.","m":"가져왔다 (bring의 과거)","base":"bring"},{"w":"bought","en":"Mom bought fresh red berries.","m":"샀다 (buy의 과거)","base":"buy"},{"w":"caught","en":"The player caught the fast ball.","m":"잡았다 (catch의 과거)","base":"catch"},{"w":"taught","en":"Our teacher taught us a new song.","m":"가르쳤다 (teach의 과거)","base":"teach"},{"w":"broke","en":"Strong wind broke the dry branch.","m":"부러뜨렸다 (break의 과거)","base":"break"},{"w":"built","en":"Two beavers built a strong dam.","m":"지었다 (build의 과거)","base":"build"},{"w":"chose","en":"She chose an adventure book.","m":"골랐다 (choose의 과거)","base":"choose"},{"w":"drove","en":"My uncle drove to the mountains.","m":"운전했다 (drive의 과거)","base":"drive"},{"w":"spoke","en":"The speaker spoke in a clear voice.","m":"말했다 (speak의 과거)","base":"speak"},{"w":"threw","en":"The pitcher threw the baseball.","m":"던졌다 (throw의 과거)","base":"throw"},{"w":"drew","en":"The artist drew a bright rainbow.","m":"그렸다 (draw의 과거)","base":"draw"},{"w":"flew","en":"White birds flew above the sea.","m":"날았다 (fly의 과거)","base":"fly"},{"w":"grew","en":"Tall flowers grew by the fence.","m":"자랐다 (grow의 과거)","base":"grow"},{"w":"left","en":"The train left right on time.","m":"떠났다 (leave의 과거)","base":"leave"},{"w":"lost","en":"The hiker lost his paper map.","m":"잃어버렸다 (lose의 과거)","base":"lose"},{"w":"rode","en":"We rode bikes along the river.","m":"탔다 (ride의 과거)","base":"ride"},{"w":"sang","en":"The choir sang on the stage.","m":"노래했다 (sing의 과거)","base":"sing"},{"w":"swam","en":"Bright fish swam near the rocks.","m":"수영했다 (swim의 과거)","base":"swim"},{"w":"wore","en":"He wore a warm winter coat.","m":"입었다 (wear의 과거)","base":"wear"},{"w":"won","en":"Our soccer team won the final game.","m":"이겼다 (win의 과거)","base":"win"}]};
+    let currentUnit = 1;
+    let mode = "study"; // "study" | "test"
+    let testList = [];
+    let revealAnswers = false;
+    let isPlaying = false;
+    let playSession = 0;
+    let activeIdx = -1;
+    let preferredVoice = null;
+
+    // Hard safety guard: strip any Hangul so Korean is NEVER spoken aloud
+    function englishOnlyText(str) {
+      return String(str || "").replace(/[가-힣ㄱ-ㅎㅏ-ㅣ]+/g, "").replace(/\(\s*\)/g, "").replace(/\s+/g, " ").trim();
+    }
+
+    function pickEnglishVoice() {
+      if (!("speechSynthesis" in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const enVoices = voices.filter(v => /^en(-|_)(US|GB|CA|AU)/i.test(v.lang) || /^en/i.test(v.lang));
+      const ranked = enVoices.sort((a, b) => {
+        const score = v => (
+          (/en(-|_)US/i.test(v.lang) ? 40 : 0) +
+          (/(Natural|Neural|Online|Siri|Samantha|Ava|Allison|Jenny|Aria|Google US English)/i.test(v.name) ? 30 : 0) +
+          (v.localService ? 5 : 10)
+        );
+        return score(b) - score(a);
+      });
+      preferredVoice = ranked[0] || null;
+      return preferredVoice;
+    }
+
+    if ("speechSynthesis" in window) {
+      pickEnglishVoice();
+      window.speechSynthesis.onvoiceschanged = pickEnglishVoice;
+    }
+
+    function speakUtterance(text, rate, session) {
+      return new Promise(resolve => {
+        const clean = englishOnlyText(text);
+        if (!clean || !("speechSynthesis" in window) || session !== playSession) {
+          resolve();
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(clean);
+        u.lang = "en-US";
+        if (!preferredVoice) pickEnglishVoice();
+        if (preferredVoice) u.voice = preferredVoice;
+        u.rate = rate;
+        u.onend = () => resolve();
+        u.onerror = () => resolve();
+        window.speechSynthesis.speak(u);
+      });
+    }
+
+    function waitMs(ms, session) {
+      return new Promise(resolve => {
+        const id = setTimeout(() => resolve(), ms);
+        const check = setInterval(() => {
+          if (session !== playSession) {
+            clearTimeout(id);
+            clearInterval(check);
+            resolve();
+          }
+        }, 120);
+        setTimeout(() => clearInterval(check), ms + 50);
+      });
+    }
+
+    function stopPlayback(msg) {
+      playSession += 1;
+      isPlaying = false;
+      activeIdx = -1;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      const btn = document.getElementById("playAllBtn");
+      btn.classList.remove("playing");
+      btn.innerHTML = mode === "study" ? "&#9654; Play All (1–20)" : "&#9654; Start Dictation Test (1–20)";
+      document.getElementById("statusText").textContent = msg || "Ready.";
+      renderList();
+    }
+
+    function getUnitEntries(uNum) {
+      const key = String(uNum);
+      return BOOK_DATA[key] || BOOK_DATA["1"] || [];
+    }
+
+    function prepareTestList() {
+      const base = getUnitEntries(currentUnit).map((item, i) => ({ ...item, origNum: i + 1 }));
+      if (document.getElementById("testOrder").value === "shuffled") {
+        for (let i = base.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [base[i], base[j]] = [base[j], base[i]];
+        }
+      }
+      testList = base;
+    }
+
+    function renderList() {
+      const container = document.getElementById("wordList");
+      container.innerHTML = "";
+      const items = mode === "study"
+        ? getUnitEntries(currentUnit).map((it, idx) => ({ ...it, dispNum: idx + 1 }))
+        : testList.map((it, idx) => ({ ...it, dispNum: idx + 1 }));
+
+      items.forEach((it, idx) => {
+        const card = document.createElement("div");
+        card.className = "word-card" + (idx === activeIdx ? " active" : "");
+
+        const num = document.createElement("div");
+        num.className = "num-pill";
+        num.textContent = it.dispNum;
+
+        const body = document.createElement("div");
+        if (mode === "study" || revealAnswers) {
+          const hwLine = document.createElement("div");
+          hwLine.className = "hw";
+          hwLine.textContent = it.w;
+          if (it.base) {
+            const bh = document.createElement("span");
+            bh.className = "base-hint";
+            bh.textContent = `(past of ${it.base})`;
+            hwLine.appendChild(bh);
+          }
+          const exLine = document.createElement("div");
+          exLine.className = "ex-en";
+          exLine.textContent = it.en;
+          const koLine = document.createElement("div");
+          koLine.className = "ko-gloss";
+          koLine.textContent = it.m;
+          body.appendChild(hwLine);
+          body.appendChild(exLine);
+          body.appendChild(koLine);
+        } else {
+          const mask = document.createElement("div");
+          mask.className = "masked-box";
+          mask.textContent = "••••••  (Listen & Write in SELF-TEST)";
+          body.appendChild(mask);
+        }
+
+        const actions = document.createElement("div");
+        actions.className = "play-actions";
+
+        const bWord = document.createElement("button");
+        bWord.className = "mini-btn";
+        bWord.type = "button";
+        bWord.textContent = "🔊 Word";
+        bWord.onclick = () => playSingle(idx, "word");
+
+        const bSent = document.createElement("button");
+        bSent.className = "mini-btn";
+        bSent.type = "button";
+        bSent.textContent = "🔊 Sentence";
+        bSent.onclick = () => playSingle(idx, "sentence");
+
+        actions.appendChild(bWord);
+        actions.appendChild(bSent);
+
+        card.appendChild(num);
+        card.appendChild(body);
+        card.appendChild(actions);
+        container.appendChild(card);
+      });
+    }
+
+    async function playSingle(idx, kind) {
+      stopPlayback();
+      const session = ++playSession;
+      isPlaying = true;
+      activeIdx = idx;
+      renderList();
+      const items = mode === "study" ? getUnitEntries(currentUnit) : testList;
+      const it = items[idx];
+      const rate = parseFloat(document.getElementById("speedSelect").value || "0.95");
+      document.getElementById("statusText").textContent =
+        kind === "word" ? `Playing #${idx + 1} Word (English Only)...` : `Playing #${idx + 1} Sentence (English Only)...`;
+      await speakUtterance(kind === "word" ? it.w : it.en, rate, session);
+      if (session === playSession) {
+        activeIdx = -1;
+        isPlaying = false;
+        document.getElementById("statusText").textContent = "Ready.";
+        renderList();
+      }
+    }
+
+    async function playAllSequence() {
+      if (isPlaying) {
+        stopPlayback("Paused.");
+        return;
+      }
+      const session = ++playSession;
+      isPlaying = true;
+      const btn = document.getElementById("playAllBtn");
+      btn.classList.add("playing");
+      btn.textContent = "⏸ Pause";
+
+      const rate = parseFloat(document.getElementById("speedSelect").value || "0.95");
+      const items = mode === "study" ? getUnitEntries(currentUnit) : testList;
+
+      for (let i = 0; i < items.length; i++) {
+        if (session !== playSession) return;
+        activeIdx = i;
+        renderList();
+        const cards = document.querySelectorAll(".word-card");
+        if (cards[i]) cards[i].scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        const it = items[i];
+        if (mode === "study") {
+          const pat = document.getElementById("studyPattern").value;
+          document.getElementById("statusText").textContent = `Unit ${String(currentUnit).padStart(2, "0")} · #${i + 1}/20: ${it.w}`;
+          await speakUtterance(it.w, rate, session);
+          if (pat === "w2s1") {
+            await waitMs(480, session);
+            await speakUtterance(it.w, rate, session);
+          }
+          if (pat !== "w1") {
+            await waitMs(520, session);
+            await speakUtterance(it.en, rate, session);
+          }
+          await waitMs(800, session);
+        } else {
+          const pat = document.getElementById("testPattern").value;
+          const pauseMs = parseInt(document.getElementById("pauseSec").value || "5000", 10);
+          document.getElementById("statusText").textContent = `Dictation #${i + 1} of 20 — Listen & Write!`;
+          await speakUtterance(`Number ${i + 1}.`, 1.0, session);
+          await waitMs(350, session);
+          await speakUtterance(it.w, rate, session);
+          await waitMs(650, session);
+          if (pat === "wsw") {
+            await speakUtterance(it.en, rate, session);
+            await waitMs(650, session);
+          }
+          await speakUtterance(it.w, rate, session);
+          document.getElementById("statusText").textContent = `Dictation #${i + 1}/20 — Write the English word now...`;
+          await waitMs(pauseMs, session);
+        }
+      }
+
+      if (session === playSession) {
+        stopPlayback(mode === "study" ? "Finished Unit Audio (1–20)!" : "Dictation Complete! Tap '정답 보기' to check your spelling.");
+      }
+    }
+
+    function setUnit(uNum, pushUrl = true) {
+      const n = Math.max(1, Math.min(48, parseInt(uNum, 10) || 1));
+      currentUnit = n;
+      document.getElementById("unitSelect").value = String(n);
+      if (pushUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("u", String(n).padStart(2, "0"));
+        window.history.replaceState({}, "", url.toString());
+      }
+      revealAnswers = false;
+      document.getElementById("revealBtn").textContent = "정답 보기 (Show Answers)";
+      prepareTestList();
+      stopPlayback(`Loaded Unit ${String(n).padStart(2, "0")} (20 words).`);
+    }
+
+    function init() {
+      const sel = document.getElementById("unitSelect");
+      for (let u = 1; u <= 48; u++) {
+        const opt = document.createElement("option");
+        opt.value = String(u);
+        const entries = getUnitEntries(u);
+        const tag = (entries[0] && entries[0].base) ? `Unit ${String(u).padStart(2, "0")} (Irregular Past)` : `Unit ${String(u).padStart(2, "0")}`;
+        opt.textContent = tag;
+        sel.appendChild(opt);
+      }
+      sel.onchange = () => setUnit(sel.value);
+      document.getElementById("prevUnitBtn").onclick = () => setUnit(currentUnit > 1 ? currentUnit - 1 : 48);
+      document.getElementById("nextUnitBtn").onclick = () => setUnit(currentUnit < 48 ? currentUnit + 1 : 1);
+
+      document.getElementById("tabStudy").onclick = () => {
+        mode = "study";
+        document.getElementById("tabStudy").classList.add("active");
+        document.getElementById("tabTest").classList.remove("active");
+        document.getElementById("studyOpts").style.display = "flex";
+        document.getElementById("testOpts").style.display = "none";
+        document.getElementById("revealBtn").style.display = "none";
+        stopPlayback("Listen Mode — Plays English words & example sentences.");
+      };
+
+      document.getElementById("tabTest").onclick = () => {
+        mode = "test";
+        revealAnswers = false;
+        document.getElementById("tabTest").classList.add("active");
+        document.getElementById("tabStudy").classList.remove("active");
+        document.getElementById("studyOpts").style.display = "none";
+        document.getElementById("testOpts").style.display = "flex";
+        document.getElementById("revealBtn").style.display = "inline-block";
+        document.getElementById("revealBtn").textContent = "정답 보기 (Show Answers)";
+        prepareTestList();
+        stopPlayback("Self-Test Dictation Mode — English spelling hidden. Listen & write!");
+      };
+
+      document.getElementById("testOrder").onchange = () => {
+        prepareTestList();
+        stopPlayback("Updated dictation order.");
+      };
+
+      document.getElementById("revealBtn").onclick = () => {
+        revealAnswers = !revealAnswers;
+        document.getElementById("revealBtn").textContent = revealAnswers ? "철자 가리기 (Hide Answers)" : "정답 보기 (Show Answers)";
+        renderList();
+      };
+
+      document.getElementById("playAllBtn").onclick = playAllSequence;
+      document.getElementById("stopBtn").onclick = () => stopPlayback("Stopped.");
+
+      const params = new URLSearchParams(window.location.search);
+      const uParam = parseInt(params.get("u") || "1", 10);
+      setUnit(isNaN(uParam) ? 1 : uParam, false);
+    }
+
+    init();
+  </script>
+</body>
+</html>
