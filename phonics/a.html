@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AE EDU &middot; APPLE Phonics A — Audio &amp; Practice Hub</title>
+<style>
+  :root { --col: #D48806; --rule: #D9480F; --ink: #0F172A; --paper: #FAF8F4; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.45; }
+  .topbar {
+    background: #FFFFFF;
+    border-bottom: 3px solid var(--col);
+    padding: 11px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .brand img { height: 30px; width: auto; display: block; }
+  .brand-title { font-size: 17.5px; font-weight: 800; }
+  .brand-title span { color: var(--col); }
+  .top-actions { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+  .pill-btn {
+    border: 1.5px solid var(--col);
+    background: #FFFFFF;
+    color: var(--ink);
+    padding: 6px 13px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .pill-btn.active, .pill-btn:hover { background: var(--col); color: #FFFFFF; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 18px 16px 52px; }
+  .hero-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E5DEC9;
+    border-left: 7px solid var(--col);
+    border-radius: 14px;
+    padding: 16px 20px;
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 18px;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  .hero-cover { width: 96px; border-radius: 6px; border: 1px solid #E2E8F0; display: block; }
+  .hero-eye { font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; color: var(--col); text-transform: uppercase; }
+  .hero-h1 { font-size: 23px; font-weight: 800; margin: 3px 0 5px; }
+  .hero-p { font-size: 14px; color: #475569; }
+  .day-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .day-tab {
+    border: 1px solid #CBD5E1;
+    background: #FFFFFF;
+    color: #334155;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12.8px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .day-tab.active {
+    background: var(--col);
+    border-color: var(--col);
+    color: #FFFFFF;
+  }
+  .mode-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1.5px solid #E5DEC9;
+  }
+  .mode-left { display: flex; flex-wrap: wrap; gap: 8px; }
+  .stage-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E5DEC9;
+    border-radius: 14px;
+    padding: 20px;
+  }
+  .unit-hdr {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #F1F5F9;
+  }
+  .u-eye { font-size: 12.5px; font-weight: 800; color: var(--col); text-transform: uppercase; letter-spacing: 0.05em; }
+  .u-title { font-size: 21px; font-weight: 800; margin-top: 2px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .chip {
+    background: #FFF4ED;
+    border: 1.2px solid #FDBA8C;
+    color: var(--rule);
+    font-weight: 800;
+    font-size: 14px;
+    padding: 3px 11px;
+    border-radius: 8px;
+  }
+  .words-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 12px;
+  }
+  .w-btn {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 14px 15px;
+    border-radius: 12px;
+    border: 1.5px solid #E2E8F0;
+    background: #F8FAFC;
+    cursor: pointer;
+    text-align: left;
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--ink);
+    transition: transform 0.08s ease;
+  }
+  .w-btn:active { transform: scale(0.98); }
+  .w-btn:hover, .w-btn.playing {
+    background: #FEF9EE;
+    border-color: var(--col);
+  }
+  .w-num { font-size: 12.5px; font-weight: 800; color: #64748B; width: 20px; }
+  .w-word { flex: 1; letter-spacing: 0.01em; }
+  .hl {
+    color: var(--rule);
+    text-decoration: underline;
+    text-decoration-color: #FDBA8C;
+    text-decoration-thickness: 2.5px;
+    text-underline-offset: 3px;
+  }
+  .w-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #FEF9EE;
+    border: 1px solid #F3D399;
+    color: var(--col);
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  /* Quiz Mode */
+  .quiz-wrap { text-align: center; padding: 12px 6px; max-width: 540px; margin: 0 auto; }
+  .quiz-score { font-size: 13.5px; font-weight: 800; color: #475569; margin-bottom: 12px; }
+  .hear-btn {
+    background: var(--col);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 999px;
+    padding: 13px 26px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-bottom: 18px;
+  }
+  .q-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .q-choice {
+    padding: 16px 12px;
+    border-radius: 12px;
+    border: 2px solid #E2E8F0;
+    background: #F8FAFC;
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  .q-choice:hover { border-color: var(--col); background: #FFFFFF; }
+  .q-choice.correct { background: #ECFDF5; border-color: #059669; color: #065F46; }
+  .q-choice.wrong { background: #FEF2F2; border-color: #DC2626; color: #991B1B; }
+  .q-msg { margin-top: 14px; font-weight: 800; min-height: 24px; font-size: 15px; }
+  @media (max-width: 600px) {
+    .hero-card { grid-template-columns: 74px 1fr; gap: 13px; padding: 13px 15px; }
+    .hero-cover { width: 74px; }
+    .hero-h1 { font-size: 19px; }
+    .words-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
+    .w-btn { padding: 12px 11px; font-size: 16.5px; }
+  }
+</style>
+</head>
+<body>
+<audio id="hubAudio" preload="none"></audio>
+
+<header class="topbar">
+  <a class="brand" href="./index.html">
+    <img src="./ae_edu_cap_logo.png" draggable="false" alt="AE EDU"/>
+    <div class="brand-title">AE EDU &middot; APPLE <span>Phonics A</span></div>
+  </a>
+  <div class="top-actions">
+    <button type="button" class="pill-btn" id="btnSlow" onclick="setSpeed(0.76)">Slow 0.75x</button>
+    <button type="button" class="pill-btn active" id="btnNorm" onclick="setSpeed(1.0)">Clear 1.0x</button>
+    <a class="pill-btn" href="./b.html">Phonics B &rarr;</a>
+    <a class="pill-btn" href="./index.html">All Books</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero-card">
+    <img class="hero-cover" src="./hub_a/cover.jpg" draggable="false" alt="APPLE Phonics A Cover"/>
+    <div>
+      <div class="hero-eye">AE EDU &middot; APPLE PHONICS A &middot; DAYS 1–20 &middot; 240 WORDS</div>
+      <h1 class="hero-h1">Daily Alphabet &amp; Phonics Audio Hub</h1>
+      <p class="hero-p">Tap any word below to hear clear studio pronunciation and review its highlighted phonics pattern.</p>
+    </div>
+  </div>
+
+  <div class="day-tabs" id="dayTabs"></div>
+
+  <div class="mode-bar">
+    <div class="mode-left">
+      <button type="button" class="pill-btn active" id="modeWords" onclick="setMode('words')">1. 12 Core Words &amp; Audio</button>
+      <button type="button" class="pill-btn" id="modeQuiz" onclick="setMode('quiz')">2. Listen &amp; Tap Game</button>
+    </div>
+    <div>
+      <button type="button" class="pill-btn active" id="playAllBtn" onclick="playAllDay()">&#9654; Play All 12 Words</button>
+    </div>
+  </div>
+
+  <div class="stage-card" id="stageCard"></div>
+</main>
+
+<script>
+const BOOK = {"code": "A", "book_name": "Phonics A", "subtitle": "ALPHABET FORMATION \u2022 SHORT & LONG VOWELS \u2022 BLENDS & DIGRAPHS", "day_start": 1, "day_end": 20, "days": [{"day": 1, "unit_label": "Unit 1", "strand": "Short Vowels \u00b7 CVC Words", "title": "Short Vowel a", "chips": ["a"], "words": [{"idx": 1, "plain": "dad", "html": "d<span class=\"hl\">a</span>d", "mp3": "./audio/d01_w01.mp3"}, {"idx": 2, "plain": "bad", "html": "b<span class=\"hl\">a</span>d", "mp3": "./audio/d01_w02.mp3"}, {"idx": 3, "plain": "sad", "html": "s<span class=\"hl\">a</span>d", "mp3": "./audio/d01_w03.mp3"}, {"idx": 4, "plain": "bag", "html": "b<span class=\"hl\">a</span>g", "mp3": "./audio/d01_w04.mp3"}, {"idx": 5, "plain": "tag", "html": "t<span class=\"hl\">a</span>g", "mp3": "./audio/d01_w05.mp3"}, {"idx": 6, "plain": "wag", "html": "w<span class=\"hl\">a</span>g", "mp3": "./audio/d01_w06.mp3"}, {"idx": 7, "plain": "jam", "html": "j<span class=\"hl\">a</span>m", "mp3": "./audio/d01_w07.mp3"}, {"idx": 8, "plain": "ham", "html": "h<span class=\"hl\">a</span>m", "mp3": "./audio/d01_w08.mp3"}, {"idx": 9, "plain": "fan", "html": "f<span class=\"hl\">a</span>n", "mp3": "./audio/d01_w09.mp3"}, {"idx": 10, "plain": "can", "html": "c<span class=\"hl\">a</span>n", "mp3": "./audio/d01_w10.mp3"}, {"idx": 11, "plain": "map", "html": "m<span class=\"hl\">a</span>p", "mp3": "./audio/d01_w11.mp3"}, {"idx": 12, "plain": "tap", "html": "t<span class=\"hl\">a</span>p", "mp3": "./audio/d01_w12.mp3"}]}, {"day": 2, "unit_label": "Unit 2", "strand": "Short Vowels \u00b7 CVC Words", "title": "Short Vowel e", "chips": ["e"], "words": [{"idx": 1, "plain": "red", "html": "r<span class=\"hl\">e</span>d", "mp3": "./audio/d02_w01.mp3"}, {"idx": 2, "plain": "bed", "html": "b<span class=\"hl\">e</span>d", "mp3": "./audio/d02_w02.mp3"}, {"idx": 3, "plain": "leg", "html": "l<span class=\"hl\">e</span>g", "mp3": "./audio/d02_w03.mp3"}, {"idx": 4, "plain": "peg", "html": "p<span class=\"hl\">e</span>g", "mp3": "./audio/d02_w04.mp3"}, {"idx": 5, "plain": "hen", "html": "h<span class=\"hl\">e</span>n", "mp3": "./audio/d02_w05.mp3"}, {"idx": 6, "plain": "ten", "html": "t<span class=\"hl\">e</span>n", "mp3": "./audio/d02_w06.mp3"}, {"idx": 7, "plain": "net", "html": "n<span class=\"hl\">e</span>t", "mp3": "./audio/d02_w07.mp3"}, {"idx": 8, "plain": "wet", "html": "w<span class=\"hl\">e</span>t", "mp3": "./audio/d02_w08.mp3"}, {"idx": 9, "plain": "bell", "html": "b<span class=\"hl\">e</span>ll", "mp3": "./audio/d02_w09.mp3"}, {"idx": 10, "plain": "well", "html": "w<span class=\"hl\">e</span>ll", "mp3": "./audio/d02_w10.mp3"}, {"idx": 11, "plain": "best", "html": "b<span class=\"hl\">e</span>st", "mp3": "./audio/d02_w11.mp3"}, {"idx": 12, "plain": "tent", "html": "t<span class=\"hl\">e</span>nt", "mp3": "./audio/d02_w12.mp3"}]}, {"day": 3, "unit_label": "Unit 3", "strand": "Short Vowels \u00b7 CVC Words", "title": "Short Vowel i", "chips": ["i"], "words": [{"idx": 1, "plain": "pig", "html": "p<span class=\"hl\">i</span>g", "mp3": "./audio/d03_w01.mp3"}, {"idx": 2, "plain": "big", "html": "b<span class=\"hl\">i</span>g", "mp3": "./audio/d03_w02.mp3"}, {"idx": 3, "plain": "wig", "html": "w<span class=\"hl\">i</span>g", "mp3": "./audio/d03_w03.mp3"}, {"idx": 4, "plain": "bin", "html": "b<span class=\"hl\">i</span>n", "mp3": "./audio/d03_w04.mp3"}, {"idx": 5, "plain": "fin", "html": "f<span class=\"hl\">i</span>n", "mp3": "./audio/d03_w05.mp3"}, {"idx": 6, "plain": "pin", "html": "p<span class=\"hl\">i</span>n", "mp3": "./audio/d03_w06.mp3"}, {"idx": 7, "plain": "lip", "html": "l<span class=\"hl\">i</span>p", "mp3": "./audio/d03_w07.mp3"}, {"idx": 8, "plain": "hip", "html": "h<span class=\"hl\">i</span>p", "mp3": "./audio/d03_w08.mp3"}, {"idx": 9, "plain": "rip", "html": "r<span class=\"hl\">i</span>p", "mp3": "./audio/d03_w09.mp3"}, {"idx": 10, "plain": "kid", "html": "k<span class=\"hl\">i</span>d", "mp3": "./audio/d03_w10.mp3"}, {"idx": 11, "plain": "lid", "html": "l<span class=\"hl\">i</span>d", "mp3": "./audio/d03_w11.mp3"}, {"idx": 12, "plain": "mix", "html": "m<span class=\"hl\">i</span>x", "mp3": "./audio/d03_w12.mp3"}]}, {"day": 4, "unit_label": "Unit 4", "strand": "Short Vowels \u00b7 CVC Words", "title": "Short Vowel o", "chips": ["o"], "words": [{"idx": 1, "plain": "log", "html": "l<span class=\"hl\">o</span>g", "mp3": "./audio/d04_w01.mp3"}, {"idx": 2, "plain": "dog", "html": "d<span class=\"hl\">o</span>g", "mp3": "./audio/d04_w02.mp3"}, {"idx": 3, "plain": "pop", "html": "p<span class=\"hl\">o</span>p", "mp3": "./audio/d04_w03.mp3"}, {"idx": 4, "plain": "top", "html": "t<span class=\"hl\">o</span>p", "mp3": "./audio/d04_w04.mp3"}, {"idx": 5, "plain": "hop", "html": "h<span class=\"hl\">o</span>p", "mp3": "./audio/d04_w05.mp3"}, {"idx": 6, "plain": "dot", "html": "d<span class=\"hl\">o</span>t", "mp3": "./audio/d04_w06.mp3"}, {"idx": 7, "plain": "cot", "html": "c<span class=\"hl\">o</span>t", "mp3": "./audio/d04_w07.mp3"}, {"idx": 8, "plain": "pot", "html": "p<span class=\"hl\">o</span>t", "mp3": "./audio/d04_w08.mp3"}, {"idx": 9, "plain": "hot", "html": "h<span class=\"hl\">o</span>t", "mp3": "./audio/d04_w09.mp3"}, {"idx": 10, "plain": "fox", "html": "f<span class=\"hl\">o</span>x", "mp3": "./audio/d04_w10.mp3"}, {"idx": 11, "plain": "box", "html": "b<span class=\"hl\">o</span>x", "mp3": "./audio/d04_w11.mp3"}, {"idx": 12, "plain": "mop", "html": "m<span class=\"hl\">o</span>p", "mp3": "./audio/d04_w12.mp3"}]}, {"day": 5, "unit_label": "Unit 5", "strand": "Short Vowels \u00b7 CVC Words", "title": "Short Vowel u", "chips": ["u"], "words": [{"idx": 1, "plain": "bug", "html": "b<span class=\"hl\">u</span>g", "mp3": "./audio/d05_w01.mp3"}, {"idx": 2, "plain": "hug", "html": "h<span class=\"hl\">u</span>g", "mp3": "./audio/d05_w02.mp3"}, {"idx": 3, "plain": "tug", "html": "t<span class=\"hl\">u</span>g", "mp3": "./audio/d05_w03.mp3"}, {"idx": 4, "plain": "sun", "html": "s<span class=\"hl\">u</span>n", "mp3": "./audio/d05_w04.mp3"}, {"idx": 5, "plain": "bun", "html": "b<span class=\"hl\">u</span>n", "mp3": "./audio/d05_w05.mp3"}, {"idx": 6, "plain": "run", "html": "r<span class=\"hl\">u</span>n", "mp3": "./audio/d05_w06.mp3"}, {"idx": 7, "plain": "nut", "html": "n<span class=\"hl\">u</span>t", "mp3": "./audio/d05_w07.mp3"}, {"idx": 8, "plain": "hut", "html": "h<span class=\"hl\">u</span>t", "mp3": "./audio/d05_w08.mp3"}, {"idx": 9, "plain": "cut", "html": "c<span class=\"hl\">u</span>t", "mp3": "./audio/d05_w09.mp3"}, {"idx": 10, "plain": "tub", "html": "t<span class=\"hl\">u</span>b", "mp3": "./audio/d05_w10.mp3"}, {"idx": 11, "plain": "cub", "html": "c<span class=\"hl\">u</span>b", "mp3": "./audio/d05_w11.mp3"}, {"idx": 12, "plain": "mud", "html": "m<span class=\"hl\">u</span>d", "mp3": "./audio/d05_w12.mp3"}]}, {"day": 6, "unit_label": "Unit 6", "strand": "Long Vowels \u00b7 Silent e", "title": "Long Vowel a_e", "chips": ["a_e"], "words": [{"idx": 1, "plain": "bake", "html": "b<span class=\"hl\">a</span>k<span class=\"hl\">e</span>", "mp3": "./audio/d06_w01.mp3"}, {"idx": 2, "plain": "cake", "html": "c<span class=\"hl\">a</span>k<span class=\"hl\">e</span>", "mp3": "./audio/d06_w02.mp3"}, {"idx": 3, "plain": "rake", "html": "r<span class=\"hl\">a</span>k<span class=\"hl\">e</span>", "mp3": "./audio/d06_w03.mp3"}, {"idx": 4, "plain": "case", "html": "c<span class=\"hl\">a</span>s<span class=\"hl\">e</span>", "mp3": "./audio/d06_w04.mp3"}, {"idx": 5, "plain": "vase", "html": "v<span class=\"hl\">a</span>s<span class=\"hl\">e</span>", "mp3": "./audio/d06_w05.mp3"}, {"idx": 6, "plain": "date", "html": "d<span class=\"hl\">a</span>t<span class=\"hl\">e</span>", "mp3": "./audio/d06_w06.mp3"}, {"idx": 7, "plain": "gate", "html": "g<span class=\"hl\">a</span>t<span class=\"hl\">e</span>", "mp3": "./audio/d06_w07.mp3"}, {"idx": 8, "plain": "late", "html": "l<span class=\"hl\">a</span>t<span class=\"hl\">e</span>", "mp3": "./audio/d06_w08.mp3"}, {"idx": 9, "plain": "game", "html": "g<span class=\"hl\">a</span>m<span class=\"hl\">e</span>", "mp3": "./audio/d06_w09.mp3"}, {"idx": 10, "plain": "name", "html": "n<span class=\"hl\">a</span>m<span class=\"hl\">e</span>", "mp3": "./audio/d06_w10.mp3"}, {"idx": 11, "plain": "tape", "html": "t<span class=\"hl\">a</span>p<span class=\"hl\">e</span>", "mp3": "./audio/d06_w11.mp3"}, {"idx": 12, "plain": "wave", "html": "w<span class=\"hl\">a</span>v<span class=\"hl\">e</span>", "mp3": "./audio/d06_w12.mp3"}]}, {"day": 7, "unit_label": "Unit 7", "strand": "Long Vowels \u00b7 Silent e", "title": "Long Vowel i_e", "chips": ["i_e"], "words": [{"idx": 1, "plain": "dice", "html": "d<span class=\"hl\">i</span>c<span class=\"hl\">e</span>", "mp3": "./audio/d07_w01.mp3"}, {"idx": 2, "plain": "mice", "html": "m<span class=\"hl\">i</span>c<span class=\"hl\">e</span>", "mp3": "./audio/d07_w02.mp3"}, {"idx": 3, "plain": "rice", "html": "r<span class=\"hl\">i</span>c<span class=\"hl\">e</span>", "mp3": "./audio/d07_w03.mp3"}, {"idx": 4, "plain": "bike", "html": "b<span class=\"hl\">i</span>k<span class=\"hl\">e</span>", "mp3": "./audio/d07_w04.mp3"}, {"idx": 5, "plain": "hike", "html": "h<span class=\"hl\">i</span>k<span class=\"hl\">e</span>", "mp3": "./audio/d07_w05.mp3"}, {"idx": 6, "plain": "line", "html": "l<span class=\"hl\">i</span>n<span class=\"hl\">e</span>", "mp3": "./audio/d07_w06.mp3"}, {"idx": 7, "plain": "nine", "html": "n<span class=\"hl\">i</span>n<span class=\"hl\">e</span>", "mp3": "./audio/d07_w07.mp3"}, {"idx": 8, "plain": "pine", "html": "p<span class=\"hl\">i</span>n<span class=\"hl\">e</span>", "mp3": "./audio/d07_w08.mp3"}, {"idx": 9, "plain": "hide", "html": "h<span class=\"hl\">i</span>d<span class=\"hl\">e</span>", "mp3": "./audio/d07_w09.mp3"}, {"idx": 10, "plain": "pipe", "html": "p<span class=\"hl\">i</span>p<span class=\"hl\">e</span>", "mp3": "./audio/d07_w10.mp3"}, {"idx": 11, "plain": "kite", "html": "k<span class=\"hl\">i</span>t<span class=\"hl\">e</span>", "mp3": "./audio/d07_w11.mp3"}, {"idx": 12, "plain": "five", "html": "f<span class=\"hl\">i</span>v<span class=\"hl\">e</span>", "mp3": "./audio/d07_w12.mp3"}]}, {"day": 8, "unit_label": "Unit 8", "strand": "Long Vowels \u00b7 Silent e", "title": "Long Vowel o_e", "chips": ["o_e"], "words": [{"idx": 1, "plain": "hole", "html": "h<span class=\"hl\">o</span>l<span class=\"hl\">e</span>", "mp3": "./audio/d08_w01.mp3"}, {"idx": 2, "plain": "pole", "html": "p<span class=\"hl\">o</span>l<span class=\"hl\">e</span>", "mp3": "./audio/d08_w02.mp3"}, {"idx": 3, "plain": "dome", "html": "d<span class=\"hl\">o</span>m<span class=\"hl\">e</span>", "mp3": "./audio/d08_w03.mp3"}, {"idx": 4, "plain": "home", "html": "h<span class=\"hl\">o</span>m<span class=\"hl\">e</span>", "mp3": "./audio/d08_w04.mp3"}, {"idx": 5, "plain": "bone", "html": "b<span class=\"hl\">o</span>n<span class=\"hl\">e</span>", "mp3": "./audio/d08_w05.mp3"}, {"idx": 6, "plain": "cone", "html": "c<span class=\"hl\">o</span>n<span class=\"hl\">e</span>", "mp3": "./audio/d08_w06.mp3"}, {"idx": 7, "plain": "hope", "html": "h<span class=\"hl\">o</span>p<span class=\"hl\">e</span>", "mp3": "./audio/d08_w07.mp3"}, {"idx": 8, "plain": "rope", "html": "r<span class=\"hl\">o</span>p<span class=\"hl\">e</span>", "mp3": "./audio/d08_w08.mp3"}, {"idx": 9, "plain": "rose", "html": "r<span class=\"hl\">o</span>s<span class=\"hl\">e</span>", "mp3": "./audio/d08_w09.mp3"}, {"idx": 10, "plain": "hose", "html": "h<span class=\"hl\">o</span>s<span class=\"hl\">e</span>", "mp3": "./audio/d08_w10.mp3"}, {"idx": 11, "plain": "note", "html": "n<span class=\"hl\">o</span>t<span class=\"hl\">e</span>", "mp3": "./audio/d08_w11.mp3"}, {"idx": 12, "plain": "vote", "html": "v<span class=\"hl\">o</span>t<span class=\"hl\">e</span>", "mp3": "./audio/d08_w12.mp3"}]}, {"day": 9, "unit_label": "Unit 9", "strand": "Long Vowels \u00b7 Silent e & Vowel Teams", "title": "Long Vowel u_e, ue & ui", "chips": ["u_e", "ue", "ui"], "words": [{"idx": 1, "plain": "cube", "html": "c<span class=\"hl\">u</span>b<span class=\"hl\">e</span>", "mp3": "./audio/d09_w01.mp3"}, {"idx": 2, "plain": "tube", "html": "t<span class=\"hl\">u</span>b<span class=\"hl\">e</span>", "mp3": "./audio/d09_w02.mp3"}, {"idx": 3, "plain": "dune", "html": "d<span class=\"hl\">u</span>n<span class=\"hl\">e</span>", "mp3": "./audio/d09_w03.mp3"}, {"idx": 4, "plain": "tune", "html": "t<span class=\"hl\">u</span>n<span class=\"hl\">e</span>", "mp3": "./audio/d09_w04.mp3"}, {"idx": 5, "plain": "cute", "html": "c<span class=\"hl\">u</span>t<span class=\"hl\">e</span>", "mp3": "./audio/d09_w05.mp3"}, {"idx": 6, "plain": "blue", "html": "bl<span class=\"hl\">ue</span>", "mp3": "./audio/d09_w06.mp3"}, {"idx": 7, "plain": "clue", "html": "cl<span class=\"hl\">ue</span>", "mp3": "./audio/d09_w07.mp3"}, {"idx": 8, "plain": "glue", "html": "gl<span class=\"hl\">ue</span>", "mp3": "./audio/d09_w08.mp3"}, {"idx": 9, "plain": "true", "html": "tr<span class=\"hl\">ue</span>", "mp3": "./audio/d09_w09.mp3"}, {"idx": 10, "plain": "suit", "html": "s<span class=\"hl\">ui</span>t", "mp3": "./audio/d09_w10.mp3"}, {"idx": 11, "plain": "fruit", "html": "fr<span class=\"hl\">ui</span>t", "mp3": "./audio/d09_w11.mp3"}, {"idx": 12, "plain": "juice", "html": "j<span class=\"hl\">ui</span>ce", "mp3": "./audio/d09_w12.mp3"}]}, {"day": 10, "unit_label": "Unit 10", "strand": "Long Vowel Teams", "title": "Vowel Teams ai & ay", "chips": ["ai", "ay"], "words": [{"idx": 1, "plain": "mail", "html": "m<span class=\"hl\">ai</span>l", "mp3": "./audio/d10_w01.mp3"}, {"idx": 2, "plain": "snail", "html": "sn<span class=\"hl\">ai</span>l", "mp3": "./audio/d10_w02.mp3"}, {"idx": 3, "plain": "rain", "html": "r<span class=\"hl\">ai</span>n", "mp3": "./audio/d10_w03.mp3"}, {"idx": 4, "plain": "rail", "html": "r<span class=\"hl\">ai</span>l", "mp3": "./audio/d10_w04.mp3"}, {"idx": 5, "plain": "train", "html": "tr<span class=\"hl\">ai</span>n", "mp3": "./audio/d10_w05.mp3"}, {"idx": 6, "plain": "wait", "html": "w<span class=\"hl\">ai</span>t", "mp3": "./audio/d10_w06.mp3"}, {"idx": 7, "plain": "hay", "html": "h<span class=\"hl\">ay</span>", "mp3": "./audio/d10_w07.mp3"}, {"idx": 8, "plain": "crayon", "html": "cr<span class=\"hl\">ay</span>on", "mp3": "./audio/d10_w08.mp3"}, {"idx": 9, "plain": "gray", "html": "gr<span class=\"hl\">ay</span>", "mp3": "./audio/d10_w09.mp3"}, {"idx": 10, "plain": "clay", "html": "cl<span class=\"hl\">ay</span>", "mp3": "./audio/d10_w10.mp3"}, {"idx": 11, "plain": "spray", "html": "spr<span class=\"hl\">ay</span>", "mp3": "./audio/d10_w11.mp3"}, {"idx": 12, "plain": "tray", "html": "tr<span class=\"hl\">ay</span>", "mp3": "./audio/d10_w12.mp3"}]}, {"day": 11, "unit_label": "Unit 11", "strand": "Long Vowel Teams", "title": "Vowel Teams ee & ea", "chips": ["ee", "ea"], "words": [{"idx": 1, "plain": "bee", "html": "b<span class=\"hl\">ee</span>", "mp3": "./audio/d11_w01.mp3"}, {"idx": 2, "plain": "sheep", "html": "sh<span class=\"hl\">ee</span>p", "mp3": "./audio/d11_w02.mp3"}, {"idx": 3, "plain": "seed", "html": "s<span class=\"hl\">ee</span>d", "mp3": "./audio/d11_w03.mp3"}, {"idx": 4, "plain": "tree", "html": "tr<span class=\"hl\">ee</span>", "mp3": "./audio/d11_w04.mp3"}, {"idx": 5, "plain": "jeep", "html": "j<span class=\"hl\">ee</span>p", "mp3": "./audio/d11_w05.mp3"}, {"idx": 6, "plain": "green", "html": "gr<span class=\"hl\">ee</span>n", "mp3": "./audio/d11_w06.mp3"}, {"idx": 7, "plain": "eat", "html": "<span class=\"hl\">ea</span>t", "mp3": "./audio/d11_w07.mp3"}, {"idx": 8, "plain": "beach", "html": "b<span class=\"hl\">ea</span>ch", "mp3": "./audio/d11_w08.mp3"}, {"idx": 9, "plain": "sea", "html": "s<span class=\"hl\">ea</span>", "mp3": "./audio/d11_w09.mp3"}, {"idx": 10, "plain": "tea", "html": "t<span class=\"hl\">ea</span>", "mp3": "./audio/d11_w10.mp3"}, {"idx": 11, "plain": "meat", "html": "m<span class=\"hl\">ea</span>t", "mp3": "./audio/d11_w11.mp3"}, {"idx": 12, "plain": "leaf", "html": "l<span class=\"hl\">ea</span>f", "mp3": "./audio/d11_w12.mp3"}]}, {"day": 12, "unit_label": "Unit 12", "strand": "Vowel Teams & Double o", "title": "Vowel Teams oa & oo", "chips": ["oa", "oo"], "words": [{"idx": 1, "plain": "boat", "html": "b<span class=\"hl\">oa</span>t", "mp3": "./audio/d12_w01.mp3"}, {"idx": 2, "plain": "toast", "html": "t<span class=\"hl\">oa</span>st", "mp3": "./audio/d12_w02.mp3"}, {"idx": 3, "plain": "soap", "html": "s<span class=\"hl\">oa</span>p", "mp3": "./audio/d12_w03.mp3"}, {"idx": 4, "plain": "coat", "html": "c<span class=\"hl\">oa</span>t", "mp3": "./audio/d12_w04.mp3"}, {"idx": 5, "plain": "goat", "html": "g<span class=\"hl\">oa</span>t", "mp3": "./audio/d12_w05.mp3"}, {"idx": 6, "plain": "road", "html": "r<span class=\"hl\">oa</span>d", "mp3": "./audio/d12_w06.mp3"}, {"idx": 7, "plain": "moon", "html": "m<span class=\"hl\">oo</span>n", "mp3": "./audio/d12_w07.mp3"}, {"idx": 8, "plain": "spoon", "html": "sp<span class=\"hl\">oo</span>n", "mp3": "./audio/d12_w08.mp3"}, {"idx": 9, "plain": "food", "html": "f<span class=\"hl\">oo</span>d", "mp3": "./audio/d12_w09.mp3"}, {"idx": 10, "plain": "pool", "html": "p<span class=\"hl\">oo</span>l", "mp3": "./audio/d12_w10.mp3"}, {"idx": 11, "plain": "school", "html": "sch<span class=\"hl\">oo</span>l", "mp3": "./audio/d12_w11.mp3"}, {"idx": 12, "plain": "book", "html": "b<span class=\"hl\">oo</span>k", "mp3": "./audio/d12_w12.mp3"}]}, {"day": 13, "unit_label": "Unit 13", "strand": "Diphthongs", "title": "Vowel Patterns oy & oi", "chips": ["oy", "oi"], "words": [{"idx": 1, "plain": "toy", "html": "t<span class=\"hl\">oy</span>", "mp3": "./audio/d13_w01.mp3"}, {"idx": 2, "plain": "boy", "html": "b<span class=\"hl\">oy</span>", "mp3": "./audio/d13_w02.mp3"}, {"idx": 3, "plain": "soybean", "html": "s<span class=\"hl\">oy</span>bean", "mp3": "./audio/d13_w03.mp3"}, {"idx": 4, "plain": "joy", "html": "j<span class=\"hl\">oy</span>", "mp3": "./audio/d13_w04.mp3"}, {"idx": 5, "plain": "royal", "html": "r<span class=\"hl\">oy</span>al", "mp3": "./audio/d13_w05.mp3"}, {"idx": 6, "plain": "oyster", "html": "<span class=\"hl\">oy</span>ster", "mp3": "./audio/d13_w06.mp3"}, {"idx": 7, "plain": "boil", "html": "b<span class=\"hl\">oi</span>l", "mp3": "./audio/d13_w07.mp3"}, {"idx": 8, "plain": "foil", "html": "f<span class=\"hl\">oi</span>l", "mp3": "./audio/d13_w08.mp3"}, {"idx": 9, "plain": "point", "html": "p<span class=\"hl\">oi</span>nt", "mp3": "./audio/d13_w09.mp3"}, {"idx": 10, "plain": "joint", "html": "j<span class=\"hl\">oi</span>nt", "mp3": "./audio/d13_w10.mp3"}, {"idx": 11, "plain": "spoil", "html": "sp<span class=\"hl\">oi</span>l", "mp3": "./audio/d13_w11.mp3"}, {"idx": 12, "plain": "coin", "html": "c<span class=\"hl\">oi</span>n", "mp3": "./audio/d13_w12.mp3"}]}, {"day": 14, "unit_label": "Unit 14", "strand": "Consonant Blends", "title": "L-Blends: bl, cl, fl, gl, pl, sl", "chips": ["bl", "cl", "fl", "gl", "pl", "sl"], "words": [{"idx": 1, "plain": "black", "html": "<span class=\"hl\">bl</span>ack", "mp3": "./audio/d14_w01.mp3"}, {"idx": 2, "plain": "blade", "html": "<span class=\"hl\">bl</span>ade", "mp3": "./audio/d14_w02.mp3"}, {"idx": 3, "plain": "cliff", "html": "<span class=\"hl\">cl</span>iff", "mp3": "./audio/d14_w03.mp3"}, {"idx": 4, "plain": "clap", "html": "<span class=\"hl\">cl</span>ap", "mp3": "./audio/d14_w04.mp3"}, {"idx": 5, "plain": "flag", "html": "<span class=\"hl\">fl</span>ag", "mp3": "./audio/d14_w05.mp3"}, {"idx": 6, "plain": "flame", "html": "<span class=\"hl\">fl</span>ame", "mp3": "./audio/d14_w06.mp3"}, {"idx": 7, "plain": "slide", "html": "<span class=\"hl\">sl</span>ide", "mp3": "./audio/d14_w07.mp3"}, {"idx": 8, "plain": "sled", "html": "<span class=\"hl\">sl</span>ed", "mp3": "./audio/d14_w08.mp3"}, {"idx": 9, "plain": "globe", "html": "<span class=\"hl\">gl</span>obe", "mp3": "./audio/d14_w09.mp3"}, {"idx": 10, "plain": "glass", "html": "<span class=\"hl\">gl</span>ass", "mp3": "./audio/d14_w10.mp3"}, {"idx": 11, "plain": "plane", "html": "<span class=\"hl\">pl</span>ane", "mp3": "./audio/d14_w11.mp3"}, {"idx": 12, "plain": "plant", "html": "<span class=\"hl\">pl</span>ant", "mp3": "./audio/d14_w12.mp3"}]}, {"day": 15, "unit_label": "Unit 15", "strand": "Consonant Blends", "title": "R-Blends: br, cr, dr, fr, gr, tr", "chips": ["br", "cr", "dr", "fr", "gr", "tr"], "words": [{"idx": 1, "plain": "brick", "html": "<span class=\"hl\">br</span>ick", "mp3": "./audio/d15_w01.mp3"}, {"idx": 2, "plain": "bride", "html": "<span class=\"hl\">br</span>ide", "mp3": "./audio/d15_w02.mp3"}, {"idx": 3, "plain": "crab", "html": "<span class=\"hl\">cr</span>ab", "mp3": "./audio/d15_w03.mp3"}, {"idx": 4, "plain": "cross", "html": "<span class=\"hl\">cr</span>oss", "mp3": "./audio/d15_w04.mp3"}, {"idx": 5, "plain": "dress", "html": "<span class=\"hl\">dr</span>ess", "mp3": "./audio/d15_w05.mp3"}, {"idx": 6, "plain": "drum", "html": "<span class=\"hl\">dr</span>um", "mp3": "./audio/d15_w06.mp3"}, {"idx": 7, "plain": "grape", "html": "<span class=\"hl\">gr</span>ape", "mp3": "./audio/d15_w07.mp3"}, {"idx": 8, "plain": "grass", "html": "<span class=\"hl\">gr</span>ass", "mp3": "./audio/d15_w08.mp3"}, {"idx": 9, "plain": "frog", "html": "<span class=\"hl\">fr</span>og", "mp3": "./audio/d15_w09.mp3"}, {"idx": 10, "plain": "frame", "html": "<span class=\"hl\">fr</span>ame", "mp3": "./audio/d15_w10.mp3"}, {"idx": 11, "plain": "truck", "html": "<span class=\"hl\">tr</span>uck", "mp3": "./audio/d15_w11.mp3"}, {"idx": 12, "plain": "track", "html": "<span class=\"hl\">tr</span>ack", "mp3": "./audio/d15_w12.mp3"}]}, {"day": 16, "unit_label": "Unit 16", "strand": "Consonant Blends", "title": "S-Blends: sm, sn, sp, sw, st, sk", "chips": ["sm", "sn", "sp", "sw", "st", "sk"], "words": [{"idx": 1, "plain": "smile", "html": "<span class=\"hl\">sm</span>ile", "mp3": "./audio/d16_w01.mp3"}, {"idx": 2, "plain": "smell", "html": "<span class=\"hl\">sm</span>ell", "mp3": "./audio/d16_w02.mp3"}, {"idx": 3, "plain": "snake", "html": "<span class=\"hl\">sn</span>ake", "mp3": "./audio/d16_w03.mp3"}, {"idx": 4, "plain": "snack", "html": "<span class=\"hl\">sn</span>ack", "mp3": "./audio/d16_w04.mp3"}, {"idx": 5, "plain": "spade", "html": "<span class=\"hl\">sp</span>ade", "mp3": "./audio/d16_w05.mp3"}, {"idx": 6, "plain": "spin", "html": "<span class=\"hl\">sp</span>in", "mp3": "./audio/d16_w06.mp3"}, {"idx": 7, "plain": "swim", "html": "<span class=\"hl\">sw</span>im", "mp3": "./audio/d16_w07.mp3"}, {"idx": 8, "plain": "swing", "html": "<span class=\"hl\">sw</span>ing", "mp3": "./audio/d16_w08.mp3"}, {"idx": 9, "plain": "stone", "html": "<span class=\"hl\">st</span>one", "mp3": "./audio/d16_w09.mp3"}, {"idx": 10, "plain": "stove", "html": "<span class=\"hl\">st</span>ove", "mp3": "./audio/d16_w10.mp3"}, {"idx": 11, "plain": "skate", "html": "<span class=\"hl\">sk</span>ate", "mp3": "./audio/d16_w11.mp3"}, {"idx": 12, "plain": "skip", "html": "<span class=\"hl\">sk</span>ip", "mp3": "./audio/d16_w12.mp3"}]}, {"day": 17, "unit_label": "Unit 17", "strand": "Three-Letter Blends", "title": "Three-Letter Blend str-", "chips": ["str"], "words": [{"idx": 1, "plain": "street", "html": "<span class=\"hl\">str</span>eet", "mp3": "./audio/d17_w01.mp3"}, {"idx": 2, "plain": "strong", "html": "<span class=\"hl\">str</span>ong", "mp3": "./audio/d17_w02.mp3"}, {"idx": 3, "plain": "strike", "html": "<span class=\"hl\">str</span>ike", "mp3": "./audio/d17_w03.mp3"}, {"idx": 4, "plain": "stripe", "html": "<span class=\"hl\">str</span>ipe", "mp3": "./audio/d17_w04.mp3"}, {"idx": 5, "plain": "stretch", "html": "<span class=\"hl\">str</span>etch", "mp3": "./audio/d17_w05.mp3"}, {"idx": 6, "plain": "strange", "html": "<span class=\"hl\">str</span>ange", "mp3": "./audio/d17_w06.mp3"}, {"idx": 7, "plain": "straw", "html": "<span class=\"hl\">str</span>aw", "mp3": "./audio/d17_w07.mp3"}, {"idx": 8, "plain": "strawberry", "html": "<span class=\"hl\">str</span>awberry", "mp3": "./audio/d17_w08.mp3"}, {"idx": 9, "plain": "string", "html": "<span class=\"hl\">str</span>ing", "mp3": "./audio/d17_w09.mp3"}, {"idx": 10, "plain": "stream", "html": "<span class=\"hl\">str</span>eam", "mp3": "./audio/d17_w10.mp3"}, {"idx": 11, "plain": "straight", "html": "<span class=\"hl\">str</span>aight", "mp3": "./audio/d17_w11.mp3"}, {"idx": 12, "plain": "strict", "html": "<span class=\"hl\">str</span>ict", "mp3": "./audio/d17_w12.mp3"}]}, {"day": 18, "unit_label": "Unit 18", "strand": "Three-Letter Blends", "title": "Three-Letter Blends scr- & spr-", "chips": ["scr", "spr"], "words": [{"idx": 1, "plain": "scramble", "html": "<span class=\"hl\">scr</span>amble", "mp3": "./audio/d18_w01.mp3"}, {"idx": 2, "plain": "scream", "html": "<span class=\"hl\">scr</span>eam", "mp3": "./audio/d18_w02.mp3"}, {"idx": 3, "plain": "scrape", "html": "<span class=\"hl\">scr</span>ape", "mp3": "./audio/d18_w03.mp3"}, {"idx": 4, "plain": "scrub", "html": "<span class=\"hl\">scr</span>ub", "mp3": "./audio/d18_w04.mp3"}, {"idx": 5, "plain": "screen", "html": "<span class=\"hl\">scr</span>een", "mp3": "./audio/d18_w05.mp3"}, {"idx": 6, "plain": "screw", "html": "<span class=\"hl\">scr</span>ew", "mp3": "./audio/d18_w06.mp3"}, {"idx": 7, "plain": "sprite", "html": "<span class=\"hl\">spr</span>ite", "mp3": "./audio/d18_w07.mp3"}, {"idx": 8, "plain": "spring", "html": "<span class=\"hl\">spr</span>ing", "mp3": "./audio/d18_w08.mp3"}, {"idx": 9, "plain": "sprain", "html": "<span class=\"hl\">spr</span>ain", "mp3": "./audio/d18_w09.mp3"}, {"idx": 10, "plain": "spread", "html": "<span class=\"hl\">spr</span>ead", "mp3": "./audio/d18_w10.mp3"}, {"idx": 11, "plain": "sprout", "html": "<span class=\"hl\">spr</span>out", "mp3": "./audio/d18_w11.mp3"}, {"idx": 12, "plain": "sprint", "html": "<span class=\"hl\">spr</span>int", "mp3": "./audio/d18_w12.mp3"}]}, {"day": 19, "unit_label": "Unit 19", "strand": "Consonant Digraphs", "title": "Digraphs ch & sh", "chips": ["ch", "sh"], "words": [{"idx": 1, "plain": "chin", "html": "<span class=\"hl\">ch</span>in", "mp3": "./audio/d19_w01.mp3"}, {"idx": 2, "plain": "chip", "html": "<span class=\"hl\">ch</span>ip", "mp3": "./audio/d19_w02.mp3"}, {"idx": 3, "plain": "chop", "html": "<span class=\"hl\">ch</span>op", "mp3": "./audio/d19_w03.mp3"}, {"idx": 4, "plain": "lunch", "html": "lun<span class=\"hl\">ch</span>", "mp3": "./audio/d19_w04.mp3"}, {"idx": 5, "plain": "bench", "html": "ben<span class=\"hl\">ch</span>", "mp3": "./audio/d19_w05.mp3"}, {"idx": 6, "plain": "branch", "html": "bran<span class=\"hl\">ch</span>", "mp3": "./audio/d19_w06.mp3"}, {"idx": 7, "plain": "ship", "html": "<span class=\"hl\">sh</span>ip", "mp3": "./audio/d19_w07.mp3"}, {"idx": 8, "plain": "shape", "html": "<span class=\"hl\">sh</span>ape", "mp3": "./audio/d19_w08.mp3"}, {"idx": 9, "plain": "shop", "html": "<span class=\"hl\">sh</span>op", "mp3": "./audio/d19_w09.mp3"}, {"idx": 10, "plain": "brush", "html": "bru<span class=\"hl\">sh</span>", "mp3": "./audio/d19_w10.mp3"}, {"idx": 11, "plain": "fish", "html": "fi<span class=\"hl\">sh</span>", "mp3": "./audio/d19_w11.mp3"}, {"idx": 12, "plain": "wash", "html": "wa<span class=\"hl\">sh</span>", "mp3": "./audio/d19_w12.mp3"}]}, {"day": 20, "unit_label": "Unit 20", "strand": "Consonant Digraphs", "title": "Digraphs th & wh", "chips": ["th", "wh"], "words": [{"idx": 1, "plain": "thick", "html": "<span class=\"hl\">th</span>ick", "mp3": "./audio/d20_w01.mp3"}, {"idx": 2, "plain": "thin", "html": "<span class=\"hl\">th</span>in", "mp3": "./audio/d20_w02.mp3"}, {"idx": 3, "plain": "three", "html": "<span class=\"hl\">th</span>ree", "mp3": "./audio/d20_w03.mp3"}, {"idx": 4, "plain": "bath", "html": "ba<span class=\"hl\">th</span>", "mp3": "./audio/d20_w04.mp3"}, {"idx": 5, "plain": "teeth", "html": "tee<span class=\"hl\">th</span>", "mp3": "./audio/d20_w05.mp3"}, {"idx": 6, "plain": "mouth", "html": "mou<span class=\"hl\">th</span>", "mp3": "./audio/d20_w06.mp3"}, {"idx": 7, "plain": "white", "html": "<span class=\"hl\">wh</span>ite", "mp3": "./audio/d20_w07.mp3"}, {"idx": 8, "plain": "whale", "html": "<span class=\"hl\">wh</span>ale", "mp3": "./audio/d20_w08.mp3"}, {"idx": 9, "plain": "wheel", "html": "<span class=\"hl\">wh</span>eel", "mp3": "./audio/d20_w09.mp3"}, {"idx": 10, "plain": "whip", "html": "<span class=\"hl\">wh</span>ip", "mp3": "./audio/d20_w10.mp3"}, {"idx": 11, "plain": "whisk", "html": "<span class=\"hl\">wh</span>isk", "mp3": "./audio/d20_w11.mp3"}, {"idx": 12, "plain": "whisper", "html": "<span class=\"hl\">wh</span>isper", "mp3": "./audio/d20_w12.mp3"}]}]};
+const audioEl = document.getElementById('hubAudio');
+let currentDayIdx = 0;
+let currentMode = 'words';
+let playbackSpeed = 1.0;
+let seqTimer = null;
+let quizState = { target: null, choices: [], score: 0, total: 0, locked: false };
+
+function stopAudio() {
+  if (seqTimer) { clearTimeout(seqTimer); seqTimer = null; }
+  audioEl.pause();
+  audioEl.onended = null;
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  document.querySelectorAll('.w-btn.playing').forEach(el => el.classList.remove('playing'));
+}
+
+function setSpeed(rate) {
+  playbackSpeed = rate;
+  document.getElementById('btnSlow').classList.toggle('active', rate < 0.9);
+  document.getElementById('btnNorm').classList.toggle('active', rate >= 0.9);
+}
+
+function playMp3OrFallback(wordObj, btnEl, onDone) {
+  stopAudio();
+  if (btnEl) btnEl.classList.add('playing');
+  const finish = () => {
+    if (btnEl) btnEl.classList.remove('playing');
+    if (onDone) onDone();
+  };
+  audioEl.src = wordObj.mp3;
+  audioEl.playbackRate = playbackSpeed;
+  audioEl.onended = finish;
+  audioEl.onerror = () => {
+    if (window.speechSynthesis) {
+      const u = new SpeechSynthesisUtterance(wordObj.plain);
+      u.lang = 'en-US';
+      u.rate = playbackSpeed * 0.92;
+      u.onend = finish;
+      window.speechSynthesis.speak(u);
+    } else {
+      finish();
+    }
+  };
+  const p = audioEl.play();
+  if (p && p.catch) {
+    p.catch(() => audioEl.onerror());
+  }
+}
+
+function selectDayByNumber(dayNum, updateHash) {
+  const idx = BOOK.days.findIndex(d => d.day === dayNum);
+  if (idx >= 0) {
+    currentDayIdx = idx;
+    if (updateHash) history.replaceState(null, '', '#d' + dayNum);
+    stopAudio();
+    renderTabs();
+    if (currentMode === 'quiz') initQuizRound();
+    renderStage();
+  }
+}
+
+function setMode(m) {
+  currentMode = m;
+  stopAudio();
+  document.getElementById('modeWords').classList.toggle('active', m === 'words');
+  document.getElementById('modeQuiz').classList.toggle('active', m === 'quiz');
+  document.getElementById('playAllBtn').style.display = (m === 'words') ? 'inline-flex' : 'none';
+  if (m === 'quiz') {
+    quizState.score = 0;
+    quizState.total = 0;
+    initQuizRound();
+  }
+  renderStage();
+}
+
+function renderTabs() {
+  const wrap = document.getElementById('dayTabs');
+  wrap.innerHTML = BOOK.days.map((d, i) =>
+    `<button type="button" class="day-tab ${i === currentDayIdx ? 'active' : ''}" onclick="selectDayByNumber(${d.day}, true)">Day ${d.day}</button>`
+  ).join('');
+}
+
+function renderStage() {
+  const d = BOOK.days[currentDayIdx];
+  const stage = document.getElementById('stageCard');
+  const chipsHtml = d.chips.map(c => `<span class="chip">${c}</span>`).join('');
+  const hdr = `
+    <div class="unit-hdr">
+      <div>
+        <div class="u-eye">Day ${d.day} &middot; ${d.strand}</div>
+        <div class="u-title">${d.title}</div>
+      </div>
+      <div class="chips">${chipsHtml}</div>
+    </div>
+  `;
+
+  if (currentMode === 'words') {
+    const cards = d.words.map((w, wi) => `
+      <button type="button" class="w-btn" id="wbtn_${wi}" onclick="playSingle(${wi})">
+        <span class="w-num">${w.idx}</span>
+        <span class="w-word">${w.html}</span>
+        <span class="w-icon">&#9654;</span>
+      </button>
+    `).join('');
+    stage.innerHTML = hdr + `<div class="words-grid">${cards}</div>`;
+  } else {
+    const chButtons = quizState.choices.map((w, ci) => `
+      <button type="button" class="q-choice" id="qch_${ci}" onclick="answerQuiz(${ci})">${w.html}</button>
+    `).join('');
+    stage.innerHTML = hdr + `
+      <div class="quiz-wrap">
+        <div class="quiz-score">Day ${d.day} Score: ${quizState.score} / ${quizState.total}</div>
+        <button type="button" class="hear-btn" onclick="hearQuizTarget()">&#128266; Hear Mystery Word</button>
+        <div class="q-choices">${chButtons}</div>
+        <div class="q-msg" id="quizMsg">Tap a word matching the sound!</div>
+      </div>
+    `;
+  }
+}
+
+function playSingle(wi) {
+  const d = BOOK.days[currentDayIdx];
+  const btn = document.getElementById('wbtn_' + wi);
+  playMp3OrFallback(d.words[wi], btn, null);
+}
+
+function playAllDay() {
+  const d = BOOK.days[currentDayIdx];
+  let i = 0;
+  function step() {
+    if (i >= d.words.length || currentMode !== 'words') return;
+    const btn = document.getElementById('wbtn_' + i);
+    playMp3OrFallback(d.words[i], btn, () => {
+      i++;
+      seqTimer = setTimeout(step, 340);
+    });
+  }
+  step();
+}
+
+function initQuizRound() {
+  const d = BOOK.days[currentDayIdx];
+  const pool = [...d.words];
+  const target = pool[Math.floor(Math.random() * pool.length)];
+  const others = pool.filter(x => x.plain !== target.plain).sort(() => Math.random() - 0.5).slice(0, 3);
+  const choices = [target, ...others].sort(() => Math.random() - 0.5);
+  quizState.target = target;
+  quizState.choices = choices;
+  quizState.locked = false;
+  setTimeout(() => hearQuizTarget(), 180);
+}
+
+function hearQuizTarget() {
+  if (quizState.target) playMp3OrFallback(quizState.target, null, null);
+}
+
+function answerQuiz(ci) {
+  if (quizState.locked) return;
+  const picked = quizState.choices[ci];
+  const btn = document.getElementById('qch_' + ci);
+  const msg = document.getElementById('quizMsg');
+  quizState.total++;
+  if (picked.plain === quizState.target.plain) {
+    quizState.locked = true;
+    quizState.score++;
+    btn.classList.add('correct');
+    msg.textContent = 'Great job! Next word coming up...';
+    playMp3OrFallback(picked, null, () => {
+      seqTimer = setTimeout(() => { initQuizRound(); renderStage(); }, 650);
+    });
+  } else {
+    btn.classList.add('wrong');
+    msg.textContent = 'Listen again and try another word!';
+    hearQuizTarget();
+  }
+  const scEl = document.querySelector('.quiz-score');
+  if (scEl) scEl.textContent = `Day ${BOOK.days[currentDayIdx].day} Score: ${quizState.score} / ${quizState.total}`;
+}
+
+function syncFromHash() {
+  const m = (location.hash || '').match(/^#d(\d+)$/i);
+  if (m) {
+    const dno = parseInt(m[1], 10);
+    selectDayByNumber(dno, false);
+  } else {
+    renderTabs();
+    renderStage();
+  }
+}
+
+window.addEventListener('hashchange', syncFromHash);
+window.addEventListener('DOMContentLoaded', syncFromHash);
+</script>
+</body>
+</html>

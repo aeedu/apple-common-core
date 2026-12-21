@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AE EDU &middot; APPLE Phonics Series — Audio &amp; Digital Hub</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #FAF8F4;
+    color: #0F172A;
+    min-height: 100vh;
+  }
+  .topbar {
+    background: #FFFFFF;
+    border-bottom: 3px solid #D48806;
+    padding: 13px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .topbar img { height: 32px; width: auto; }
+  .topbar .t { font-size: 18px; font-weight: 800; }
+  .topbar .t span { color: #D48806; }
+  .main { max-width: 820px; margin: 0 auto; padding: 32px 18px 56px; text-align: center; }
+  h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+  h1 span { color: #D48806; }
+  .lead { color: #475569; font-size: 15.5px; margin-bottom: 28px; }
+  .books { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .bcard {
+    background: #FFFFFF;
+    border: 1.5px solid #E5DEC9;
+    border-top: 5px solid #D48806;
+    border-radius: 16px;
+    padding: 22px 18px;
+    text-decoration: none;
+    color: #0F172A;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .bcard:hover { border-color: #D48806; background: #FEFDF9; }
+  .bcard img { width: 148px; border-radius: 8px; border: 1px solid #E2E8F0; }
+  .btitle { font-size: 21px; font-weight: 800; }
+  .btitle span { color: #D48806; }
+  .bsub { font-size: 13.5px; color: #475569; font-weight: 600; }
+  .bcta {
+    margin-top: 4px;
+    background: #D48806;
+    color: #FFFFFF;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 800;
+  }
+  @media (max-width: 600px) { .books { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <img src="./ae_edu_cap_logo.png" alt="AE EDU"/>
+  <div class="t">AE EDU &middot; APPLE <span>Phonics</span> Audio Hub</div>
+</header>
+<main class="main">
+  <h1>APPLE <span>Phonics A &amp; B</span></h1>
+  <p class="lead">40-Day Daily Alphabet Mastery &amp; 480 Color-Coded Core Words with Studio Audio</p>
+  <div class="books">
+    <a class="bcard" href="./a.html">
+      <img src="./hub_a/cover.jpg" alt="APPLE Phonics A"/>
+      <div class="btitle">APPLE <span>Phonics A</span></div>
+      <div class="bsub">Days 1–20 &middot; Short &amp; Long Vowels, Blends &amp; Digraphs (240 Words)</div>
+      <span class="bcta">Open Phonics A &rarr;</span>
+    </a>
+    <a class="bcard" href="./b.html">
+      <img src="./hub_b/cover.jpg" alt="APPLE Phonics B"/>
+      <div class="btitle">APPLE <span>Phonics B</span></div>
+      <div class="bsub">Days 21–40 &middot; R-Controlled, Silent Letters, Endings &amp; Sight Words (240 Words)</div>
+      <span class="bcta">Open Phonics B &rarr;</span>
+    </a>
+  </div>
+</main>
+</body>
+</html>

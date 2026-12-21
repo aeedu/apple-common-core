@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AE EDU &middot; APPLE Phonics B — Audio &amp; Practice Hub</title>
+<style>
+  :root { --col: #D48806; --rule: #D9480F; --ink: #0F172A; --paper: #FAF8F4; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.45; }
+  .topbar {
+    background: #FFFFFF;
+    border-bottom: 3px solid var(--col);
+    padding: 11px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .brand img { height: 30px; width: auto; display: block; }
+  .brand-title { font-size: 17.5px; font-weight: 800; }
+  .brand-title span { color: var(--col); }
+  .top-actions { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+  .pill-btn {
+    border: 1.5px solid var(--col);
+    background: #FFFFFF;
+    color: var(--ink);
+    padding: 6px 13px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .pill-btn.active, .pill-btn:hover { background: var(--col); color: #FFFFFF; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 18px 16px 52px; }
+  .hero-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E5DEC9;
+    border-left: 7px solid var(--col);
+    border-radius: 14px;
+    padding: 16px 20px;
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 18px;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  .hero-cover { width: 96px; border-radius: 6px; border: 1px solid #E2E8F0; display: block; }
+  .hero-eye { font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; color: var(--col); text-transform: uppercase; }
+  .hero-h1 { font-size: 23px; font-weight: 800; margin: 3px 0 5px; }
+  .hero-p { font-size: 14px; color: #475569; }
+  .day-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .day-tab {
+    border: 1px solid #CBD5E1;
+    background: #FFFFFF;
+    color: #334155;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12.8px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .day-tab.active {
+    background: var(--col);
+    border-color: var(--col);
+    color: #FFFFFF;
+  }
+  .mode-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1.5px solid #E5DEC9;
+  }
+  .mode-left { display: flex; flex-wrap: wrap; gap: 8px; }
+  .stage-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E5DEC9;
+    border-radius: 14px;
+    padding: 20px;
+  }
+  .unit-hdr {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #F1F5F9;
+  }
+  .u-eye { font-size: 12.5px; font-weight: 800; color: var(--col); text-transform: uppercase; letter-spacing: 0.05em; }
+  .u-title { font-size: 21px; font-weight: 800; margin-top: 2px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .chip {
+    background: #FFF4ED;
+    border: 1.2px solid #FDBA8C;
+    color: var(--rule);
+    font-weight: 800;
+    font-size: 14px;
+    padding: 3px 11px;
+    border-radius: 8px;
+  }
+  .words-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 12px;
+  }
+  .w-btn {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 14px 15px;
+    border-radius: 12px;
+    border: 1.5px solid #E2E8F0;
+    background: #F8FAFC;
+    cursor: pointer;
+    text-align: left;
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--ink);
+    transition: transform 0.08s ease;
+  }
+  .w-btn:active { transform: scale(0.98); }
+  .w-btn:hover, .w-btn.playing {
+    background: #FEF9EE;
+    border-color: var(--col);
+  }
+  .w-num { font-size: 12.5px; font-weight: 800; color: #64748B; width: 20px; }
+  .w-word { flex: 1; letter-spacing: 0.01em; }
+  .hl {
+    color: var(--rule);
+    text-decoration: underline;
+    text-decoration-color: #FDBA8C;
+    text-decoration-thickness: 2.5px;
+    text-underline-offset: 3px;
+  }
+  .w-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #FEF9EE;
+    border: 1px solid #F3D399;
+    color: var(--col);
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  /* Quiz Mode */
+  .quiz-wrap { text-align: center; padding: 12px 6px; max-width: 540px; margin: 0 auto; }
+  .quiz-score { font-size: 13.5px; font-weight: 800; color: #475569; margin-bottom: 12px; }
+  .hear-btn {
+    background: var(--col);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 999px;
+    padding: 13px 26px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-bottom: 18px;
+  }
+  .q-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .q-choice {
+    padding: 16px 12px;
+    border-radius: 12px;
+    border: 2px solid #E2E8F0;
+    background: #F8FAFC;
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  .q-choice:hover { border-color: var(--col); background: #FFFFFF; }
+  .q-choice.correct { background: #ECFDF5; border-color: #059669; color: #065F46; }
+  .q-choice.wrong { background: #FEF2F2; border-color: #DC2626; color: #991B1B; }
+  .q-msg { margin-top: 14px; font-weight: 800; min-height: 24px; font-size: 15px; }
+  @media (max-width: 600px) {
+    .hero-card { grid-template-columns: 74px 1fr; gap: 13px; padding: 13px 15px; }
+    .hero-cover { width: 74px; }
+    .hero-h1 { font-size: 19px; }
+    .words-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
+    .w-btn { padding: 12px 11px; font-size: 16.5px; }
+  }
+</style>
+</head>
+<body>
+<audio id="hubAudio" preload="none"></audio>
+
+<header class="topbar">
+  <a class="brand" href="./index.html">
+    <img src="./ae_edu_cap_logo.png" draggable="false" alt="AE EDU"/>
+    <div class="brand-title">AE EDU &middot; APPLE <span>Phonics B</span></div>
+  </a>
+  <div class="top-actions">
+    <button type="button" class="pill-btn" id="btnSlow" onclick="setSpeed(0.76)">Slow 0.75x</button>
+    <button type="button" class="pill-btn active" id="btnNorm" onclick="setSpeed(1.0)">Clear 1.0x</button>
+    <a class="pill-btn" href="./a.html">Phonics A &rarr;</a>
+    <a class="pill-btn" href="./index.html">All Books</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero-card">
+    <img class="hero-cover" src="./hub_b/cover.jpg" draggable="false" alt="APPLE Phonics B Cover"/>
+    <div>
+      <div class="hero-eye">AE EDU &middot; APPLE PHONICS B &middot; DAYS 21–40 &middot; 240 WORDS</div>
+      <h1 class="hero-h1">Daily Alphabet &amp; Phonics Audio Hub</h1>
+      <p class="hero-p">Tap any word below to hear clear studio pronunciation and review its highlighted phonics pattern.</p>
+    </div>
+  </div>
+
+  <div class="day-tabs" id="dayTabs"></div>
+
+  <div class="mode-bar">
+    <div class="mode-left">
+      <button type="button" class="pill-btn active" id="modeWords" onclick="setMode('words')">1. 12 Core Words &amp; Audio</button>
+      <button type="button" class="pill-btn" id="modeQuiz" onclick="setMode('quiz')">2. Listen &amp; Tap Game</button>
+    </div>
+    <div>
+      <button type="button" class="pill-btn active" id="playAllBtn" onclick="playAllDay()">&#9654; Play All 12 Words</button>
+    </div>
+  </div>
+
+  <div class="stage-card" id="stageCard"></div>
+</main>
+
+<script>
+const BOOK = {"code": "B", "book_name": "Phonics B", "subtitle": "R-CONTROLLED \u2022 SILENT LETTERS \u2022 WORD ENDINGS \u2022 SIGHT WORDS", "day_start": 21, "day_end": 40, "days": [{"day": 21, "unit_label": "Unit 21", "strand": "Diphthongs & Vowel Digraphs", "title": "Vowel Patterns aw & ew", "chips": ["aw", "ew"], "words": [{"idx": 1, "plain": "paw", "html": "p<span class=\"hl\">aw</span>", "mp3": "./audio/d21_w01.mp3"}, {"idx": 2, "plain": "claw", "html": "cl<span class=\"hl\">aw</span>", "mp3": "./audio/d21_w02.mp3"}, {"idx": 3, "plain": "draw", "html": "dr<span class=\"hl\">aw</span>", "mp3": "./audio/d21_w03.mp3"}, {"idx": 4, "plain": "crawl", "html": "cr<span class=\"hl\">aw</span>l", "mp3": "./audio/d21_w04.mp3"}, {"idx": 5, "plain": "saw", "html": "s<span class=\"hl\">aw</span>", "mp3": "./audio/d21_w05.mp3"}, {"idx": 6, "plain": "lawn", "html": "l<span class=\"hl\">aw</span>n", "mp3": "./audio/d21_w06.mp3"}, {"idx": 7, "plain": "new", "html": "n<span class=\"hl\">ew</span>", "mp3": "./audio/d21_w07.mp3"}, {"idx": 8, "plain": "stew", "html": "st<span class=\"hl\">ew</span>", "mp3": "./audio/d21_w08.mp3"}, {"idx": 9, "plain": "view", "html": "vi<span class=\"hl\">ew</span>", "mp3": "./audio/d21_w09.mp3"}, {"idx": 10, "plain": "crew", "html": "cr<span class=\"hl\">ew</span>", "mp3": "./audio/d21_w10.mp3"}, {"idx": 11, "plain": "chew", "html": "ch<span class=\"hl\">ew</span>", "mp3": "./audio/d21_w11.mp3"}, {"idx": 12, "plain": "flew", "html": "fl<span class=\"hl\">ew</span>", "mp3": "./audio/d21_w12.mp3"}]}, {"day": 22, "unit_label": "Unit 22", "strand": "Diphthongs & Vowel Digraphs", "title": "Vowel Pattern ow", "chips": ["ow"], "words": [{"idx": 1, "plain": "bow", "html": "b<span class=\"hl\">ow</span>", "mp3": "./audio/d22_w01.mp3"}, {"idx": 2, "plain": "blow", "html": "bl<span class=\"hl\">ow</span>", "mp3": "./audio/d22_w02.mp3"}, {"idx": 3, "plain": "grow", "html": "gr<span class=\"hl\">ow</span>", "mp3": "./audio/d22_w03.mp3"}, {"idx": 4, "plain": "snow", "html": "sn<span class=\"hl\">ow</span>", "mp3": "./audio/d22_w04.mp3"}, {"idx": 5, "plain": "slow", "html": "sl<span class=\"hl\">ow</span>", "mp3": "./audio/d22_w05.mp3"}, {"idx": 6, "plain": "show", "html": "sh<span class=\"hl\">ow</span>", "mp3": "./audio/d22_w06.mp3"}, {"idx": 7, "plain": "brown", "html": "br<span class=\"hl\">ow</span>n", "mp3": "./audio/d22_w07.mp3"}, {"idx": 8, "plain": "town", "html": "t<span class=\"hl\">ow</span>n", "mp3": "./audio/d22_w08.mp3"}, {"idx": 9, "plain": "cow", "html": "c<span class=\"hl\">ow</span>", "mp3": "./audio/d22_w09.mp3"}, {"idx": 10, "plain": "owl", "html": "<span class=\"hl\">ow</span>l", "mp3": "./audio/d22_w10.mp3"}, {"idx": 11, "plain": "crown", "html": "cr<span class=\"hl\">ow</span>n", "mp3": "./audio/d22_w11.mp3"}, {"idx": 12, "plain": "clown", "html": "cl<span class=\"hl\">ow</span>n", "mp3": "./audio/d22_w12.mp3"}]}, {"day": 23, "unit_label": "Unit 23", "strand": "Glued Ending Sounds", "title": "Ending Patterns -ing, -ink & -ong", "chips": ["-ing", "-ink", "-ong"], "words": [{"idx": 1, "plain": "sing", "html": "s<span class=\"hl\">ing</span>", "mp3": "./audio/d23_w01.mp3"}, {"idx": 2, "plain": "ring", "html": "r<span class=\"hl\">ing</span>", "mp3": "./audio/d23_w02.mp3"}, {"idx": 3, "plain": "bling", "html": "bl<span class=\"hl\">ing</span>", "mp3": "./audio/d23_w03.mp3"}, {"idx": 4, "plain": "bring", "html": "br<span class=\"hl\">ing</span>", "mp3": "./audio/d23_w04.mp3"}, {"idx": 5, "plain": "sink", "html": "s<span class=\"hl\">ink</span>", "mp3": "./audio/d23_w05.mp3"}, {"idx": 6, "plain": "pink", "html": "p<span class=\"hl\">ink</span>", "mp3": "./audio/d23_w06.mp3"}, {"idx": 7, "plain": "blink", "html": "bl<span class=\"hl\">ink</span>", "mp3": "./audio/d23_w07.mp3"}, {"idx": 8, "plain": "drink", "html": "dr<span class=\"hl\">ink</span>", "mp3": "./audio/d23_w08.mp3"}, {"idx": 9, "plain": "song", "html": "s<span class=\"hl\">ong</span>", "mp3": "./audio/d23_w09.mp3"}, {"idx": 10, "plain": "tongue", "html": "t<span class=\"hl\">ong</span>ue", "mp3": "./audio/d23_w10.mp3"}, {"idx": 11, "plain": "long", "html": "l<span class=\"hl\">ong</span>", "mp3": "./audio/d23_w11.mp3"}, {"idx": 12, "plain": "strong", "html": "str<span class=\"hl\">ong</span>", "mp3": "./audio/d23_w12.mp3"}]}, {"day": 24, "unit_label": "Unit 24", "strand": "R-Controlled Vowels", "title": "R-Controlled ar & -er", "chips": ["ar", "-er"], "words": [{"idx": 1, "plain": "star", "html": "st<span class=\"hl\">ar</span>", "mp3": "./audio/d24_w01.mp3"}, {"idx": 2, "plain": "park", "html": "p<span class=\"hl\">ar</span>k", "mp3": "./audio/d24_w02.mp3"}, {"idx": 3, "plain": "bark", "html": "b<span class=\"hl\">ar</span>k", "mp3": "./audio/d24_w03.mp3"}, {"idx": 4, "plain": "farm", "html": "f<span class=\"hl\">ar</span>m", "mp3": "./audio/d24_w04.mp3"}, {"idx": 5, "plain": "barn", "html": "b<span class=\"hl\">ar</span>n", "mp3": "./audio/d24_w05.mp3"}, {"idx": 6, "plain": "dark", "html": "d<span class=\"hl\">ar</span>k", "mp3": "./audio/d24_w06.mp3"}, {"idx": 7, "plain": "soccer", "html": "socc<span class=\"hl\">er</span>", "mp3": "./audio/d24_w07.mp3"}, {"idx": 8, "plain": "letter", "html": "lett<span class=\"hl\">er</span>", "mp3": "./audio/d24_w08.mp3"}, {"idx": 9, "plain": "teacher", "html": "teach<span class=\"hl\">er</span>", "mp3": "./audio/d24_w09.mp3"}, {"idx": 10, "plain": "brother", "html": "broth<span class=\"hl\">er</span>", "mp3": "./audio/d24_w10.mp3"}, {"idx": 11, "plain": "sister", "html": "sist<span class=\"hl\">er</span>", "mp3": "./audio/d24_w11.mp3"}, {"idx": 12, "plain": "mother", "html": "moth<span class=\"hl\">er</span>", "mp3": "./audio/d24_w12.mp3"}]}, {"day": 25, "unit_label": "Unit 25", "strand": "R-Controlled Vowels", "title": "R-Controlled ir, ur & or", "chips": ["ir", "ur", "or"], "words": [{"idx": 1, "plain": "stir", "html": "st<span class=\"hl\">ir</span>", "mp3": "./audio/d25_w01.mp3"}, {"idx": 2, "plain": "chair", "html": "cha<span class=\"hl\">ir</span>", "mp3": "./audio/d25_w02.mp3"}, {"idx": 3, "plain": "skirt", "html": "sk<span class=\"hl\">ir</span>t", "mp3": "./audio/d25_w03.mp3"}, {"idx": 4, "plain": "dirt", "html": "d<span class=\"hl\">ir</span>t", "mp3": "./audio/d25_w04.mp3"}, {"idx": 5, "plain": "purple", "html": "p<span class=\"hl\">ur</span>ple", "mp3": "./audio/d25_w05.mp3"}, {"idx": 6, "plain": "turtle", "html": "t<span class=\"hl\">ur</span>tle", "mp3": "./audio/d25_w06.mp3"}, {"idx": 7, "plain": "nurse", "html": "n<span class=\"hl\">ur</span>se", "mp3": "./audio/d25_w07.mp3"}, {"idx": 8, "plain": "purse", "html": "p<span class=\"hl\">ur</span>se", "mp3": "./audio/d25_w08.mp3"}, {"idx": 9, "plain": "horse", "html": "h<span class=\"hl\">or</span>se", "mp3": "./audio/d25_w09.mp3"}, {"idx": 10, "plain": "store", "html": "st<span class=\"hl\">or</span>e", "mp3": "./audio/d25_w10.mp3"}, {"idx": 11, "plain": "corn", "html": "c<span class=\"hl\">or</span>n", "mp3": "./audio/d25_w11.mp3"}, {"idx": 12, "plain": "fork", "html": "f<span class=\"hl\">or</span>k", "mp3": "./audio/d25_w12.mp3"}]}, {"day": 26, "unit_label": "Unit 26", "strand": "Silent Letter Patterns", "title": "Silent Letters kn & wr", "chips": ["kn", "wr"], "words": [{"idx": 1, "plain": "know", "html": "<span class=\"hl\">kn</span>ow", "mp3": "./audio/d26_w01.mp3"}, {"idx": 2, "plain": "knock", "html": "<span class=\"hl\">kn</span>ock", "mp3": "./audio/d26_w02.mp3"}, {"idx": 3, "plain": "knee", "html": "<span class=\"hl\">kn</span>ee", "mp3": "./audio/d26_w03.mp3"}, {"idx": 4, "plain": "knife", "html": "<span class=\"hl\">kn</span>ife", "mp3": "./audio/d26_w04.mp3"}, {"idx": 5, "plain": "knot", "html": "<span class=\"hl\">kn</span>ot", "mp3": "./audio/d26_w05.mp3"}, {"idx": 6, "plain": "knit", "html": "<span class=\"hl\">kn</span>it", "mp3": "./audio/d26_w06.mp3"}, {"idx": 7, "plain": "write", "html": "<span class=\"hl\">wr</span>ite", "mp3": "./audio/d26_w07.mp3"}, {"idx": 8, "plain": "wrench", "html": "<span class=\"hl\">wr</span>ench", "mp3": "./audio/d26_w08.mp3"}, {"idx": 9, "plain": "wrong", "html": "<span class=\"hl\">wr</span>ong", "mp3": "./audio/d26_w09.mp3"}, {"idx": 10, "plain": "wrap", "html": "<span class=\"hl\">wr</span>ap", "mp3": "./audio/d26_w10.mp3"}, {"idx": 11, "plain": "wrist", "html": "<span class=\"hl\">wr</span>ist", "mp3": "./audio/d26_w11.mp3"}, {"idx": 12, "plain": "wreck", "html": "<span class=\"hl\">wr</span>eck", "mp3": "./audio/d26_w12.mp3"}]}, {"day": 27, "unit_label": "Unit 27", "strand": "Silent Letter Patterns", "title": "Silent Letters igh & gn", "chips": ["igh", "gn"], "words": [{"idx": 1, "plain": "light", "html": "l<span class=\"hl\">igh</span>t", "mp3": "./audio/d27_w01.mp3"}, {"idx": 2, "plain": "sight", "html": "s<span class=\"hl\">igh</span>t", "mp3": "./audio/d27_w02.mp3"}, {"idx": 3, "plain": "fight", "html": "f<span class=\"hl\">igh</span>t", "mp3": "./audio/d27_w03.mp3"}, {"idx": 4, "plain": "bright", "html": "br<span class=\"hl\">igh</span>t", "mp3": "./audio/d27_w04.mp3"}, {"idx": 5, "plain": "knight", "html": "kn<span class=\"hl\">igh</span>t", "mp3": "./audio/d27_w05.mp3"}, {"idx": 6, "plain": "sigh", "html": "s<span class=\"hl\">igh</span>", "mp3": "./audio/d27_w06.mp3"}, {"idx": 7, "plain": "night", "html": "n<span class=\"hl\">igh</span>t", "mp3": "./audio/d27_w07.mp3"}, {"idx": 8, "plain": "right", "html": "r<span class=\"hl\">igh</span>t", "mp3": "./audio/d27_w08.mp3"}, {"idx": 9, "plain": "high", "html": "h<span class=\"hl\">igh</span>", "mp3": "./audio/d27_w09.mp3"}, {"idx": 10, "plain": "design", "html": "desi<span class=\"hl\">gn</span>", "mp3": "./audio/d27_w10.mp3"}, {"idx": 11, "plain": "resign", "html": "resi<span class=\"hl\">gn</span>", "mp3": "./audio/d27_w11.mp3"}, {"idx": 12, "plain": "sign", "html": "si<span class=\"hl\">gn</span>", "mp3": "./audio/d27_w12.mp3"}]}, {"day": 28, "unit_label": "Unit 28", "strand": "Word Endings & Suffixes", "title": "Word Ending -tion", "chips": ["-tion"], "words": [{"idx": 1, "plain": "action", "html": "ac<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w01.mp3"}, {"idx": 2, "plain": "motion", "html": "mo<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w02.mp3"}, {"idx": 3, "plain": "option", "html": "op<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w03.mp3"}, {"idx": 4, "plain": "position", "html": "posi<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w04.mp3"}, {"idx": 5, "plain": "solution", "html": "solu<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w05.mp3"}, {"idx": 6, "plain": "vacation", "html": "vaca<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w06.mp3"}, {"idx": 7, "plain": "station", "html": "sta<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w07.mp3"}, {"idx": 8, "plain": "question", "html": "ques<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w08.mp3"}, {"idx": 9, "plain": "definition", "html": "defini<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w09.mp3"}, {"idx": 10, "plain": "direction", "html": "direc<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w10.mp3"}, {"idx": 11, "plain": "location", "html": "loca<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w11.mp3"}, {"idx": 12, "plain": "education", "html": "educa<span class=\"hl\">tion</span>", "mp3": "./audio/d28_w12.mp3"}]}, {"day": 29, "unit_label": "Unit 29", "strand": "Word Endings & Suffixes", "title": "Word Ending -able", "chips": ["-able"], "words": [{"idx": 1, "plain": "adaptable", "html": "adapt<span class=\"hl\">able</span>", "mp3": "./audio/d29_w01.mp3"}, {"idx": 2, "plain": "capable", "html": "cap<span class=\"hl\">able</span>", "mp3": "./audio/d29_w02.mp3"}, {"idx": 3, "plain": "adorable", "html": "ador<span class=\"hl\">able</span>", "mp3": "./audio/d29_w03.mp3"}, {"idx": 4, "plain": "desirable", "html": "desir<span class=\"hl\">able</span>", "mp3": "./audio/d29_w04.mp3"}, {"idx": 5, "plain": "justifiable", "html": "justifi<span class=\"hl\">able</span>", "mp3": "./audio/d29_w05.mp3"}, {"idx": 6, "plain": "believable", "html": "believ<span class=\"hl\">able</span>", "mp3": "./audio/d29_w06.mp3"}, {"idx": 7, "plain": "disposable", "html": "dispos<span class=\"hl\">able</span>", "mp3": "./audio/d29_w07.mp3"}, {"idx": 8, "plain": "knowledgeable", "html": "knowledge<span class=\"hl\">able</span>", "mp3": "./audio/d29_w08.mp3"}, {"idx": 9, "plain": "noticeable", "html": "notice<span class=\"hl\">able</span>", "mp3": "./audio/d29_w09.mp3"}, {"idx": 10, "plain": "suitable", "html": "suit<span class=\"hl\">able</span>", "mp3": "./audio/d29_w10.mp3"}, {"idx": 11, "plain": "manageable", "html": "manage<span class=\"hl\">able</span>", "mp3": "./audio/d29_w11.mp3"}, {"idx": 12, "plain": "fashionable", "html": "fashion<span class=\"hl\">able</span>", "mp3": "./audio/d29_w12.mp3"}]}, {"day": 30, "unit_label": "Unit 30", "strand": "Word Endings & Suffixes", "title": "Word Ending -cious", "chips": ["-cious"], "words": [{"idx": 1, "plain": "delicious", "html": "deli<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w01.mp3"}, {"idx": 2, "plain": "conscious", "html": "cons<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w02.mp3"}, {"idx": 3, "plain": "suspicious", "html": "suspi<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w03.mp3"}, {"idx": 4, "plain": "precious", "html": "pre<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w04.mp3"}, {"idx": 5, "plain": "specious", "html": "spe<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w05.mp3"}, {"idx": 6, "plain": "malicious", "html": "mali<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w06.mp3"}, {"idx": 7, "plain": "ferocious", "html": "fero<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w07.mp3"}, {"idx": 8, "plain": "tenacious", "html": "tena<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w08.mp3"}, {"idx": 9, "plain": "voracious", "html": "vora<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w09.mp3"}, {"idx": 10, "plain": "judicious", "html": "judi<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w10.mp3"}, {"idx": 11, "plain": "pertinacious", "html": "pertina<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w11.mp3"}, {"idx": 12, "plain": "capricious", "html": "capri<span class=\"hl\">cious</span>", "mp3": "./audio/d30_w12.mp3"}]}, {"day": 31, "unit_label": "Unit 31", "strand": "Word Endings & Suffixes", "title": "Word Ending -ture", "chips": ["-ture"], "words": [{"idx": 1, "plain": "creature", "html": "crea<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w01.mp3"}, {"idx": 2, "plain": "moisture", "html": "mois<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w02.mp3"}, {"idx": 3, "plain": "fracture", "html": "frac<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w03.mp3"}, {"idx": 4, "plain": "culture", "html": "cul<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w04.mp3"}, {"idx": 5, "plain": "picture", "html": "pic<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w05.mp3"}, {"idx": 6, "plain": "immature", "html": "imma<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w06.mp3"}, {"idx": 7, "plain": "departure", "html": "depar<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w07.mp3"}, {"idx": 8, "plain": "structure", "html": "struc<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w08.mp3"}, {"idx": 9, "plain": "temperature", "html": "tempera<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w09.mp3"}, {"idx": 10, "plain": "manufacture", "html": "manufac<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w10.mp3"}, {"idx": 11, "plain": "nature", "html": "na<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w11.mp3"}, {"idx": 12, "plain": "adventure", "html": "adven<span class=\"hl\">ture</span>", "mp3": "./audio/d31_w12.mp3"}]}, {"day": 32, "unit_label": "Unit 32", "strand": "Word Endings & Suffixes", "title": "Word Ending -tain", "chips": ["-tain"], "words": [{"idx": 1, "plain": "fountain", "html": "foun<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w01.mp3"}, {"idx": 2, "plain": "mountain", "html": "moun<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w02.mp3"}, {"idx": 3, "plain": "curtain", "html": "cur<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w03.mp3"}, {"idx": 4, "plain": "captain", "html": "cap<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w04.mp3"}, {"idx": 5, "plain": "abstain", "html": "abs<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w05.mp3"}, {"idx": 6, "plain": "retain", "html": "re<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w06.mp3"}, {"idx": 7, "plain": "maintain", "html": "main<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w07.mp3"}, {"idx": 8, "plain": "entertain", "html": "enter<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w08.mp3"}, {"idx": 9, "plain": "obtain", "html": "ob<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w09.mp3"}, {"idx": 10, "plain": "sustain", "html": "sus<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w10.mp3"}, {"idx": 11, "plain": "attain", "html": "at<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w11.mp3"}, {"idx": 12, "plain": "contain", "html": "con<span class=\"hl\">tain</span>", "mp3": "./audio/d32_w12.mp3"}]}, {"day": 33, "unit_label": "Sight Words 1", "strand": "High-Frequency Sight Words", "title": "Sight Words 1: Pronouns & Be Verbs", "chips": ["Pronouns", "Be"], "words": [{"idx": 1, "plain": "I", "html": "<span class=\"hl\">I</span>", "mp3": "./audio/d33_w01.mp3"}, {"idx": 2, "plain": "a", "html": "<span class=\"hl\">a</span>", "mp3": "./audio/d33_w02.mp3"}, {"idx": 3, "plain": "the", "html": "th<span class=\"hl\">e</span>", "mp3": "./audio/d33_w03.mp3"}, {"idx": 4, "plain": "is", "html": "<span class=\"hl\">i</span>s", "mp3": "./audio/d33_w04.mp3"}, {"idx": 5, "plain": "am", "html": "<span class=\"hl\">a</span>m", "mp3": "./audio/d33_w05.mp3"}, {"idx": 6, "plain": "are", "html": "<span class=\"hl\">are</span>", "mp3": "./audio/d33_w06.mp3"}, {"idx": 7, "plain": "he", "html": "h<span class=\"hl\">e</span>", "mp3": "./audio/d33_w07.mp3"}, {"idx": 8, "plain": "she", "html": "sh<span class=\"hl\">e</span>", "mp3": "./audio/d33_w08.mp3"}, {"idx": 9, "plain": "we", "html": "w<span class=\"hl\">e</span>", "mp3": "./audio/d33_w09.mp3"}, {"idx": 10, "plain": "me", "html": "m<span class=\"hl\">e</span>", "mp3": "./audio/d33_w10.mp3"}, {"idx": 11, "plain": "you", "html": "y<span class=\"hl\">ou</span>", "mp3": "./audio/d33_w11.mp3"}, {"idx": 12, "plain": "they", "html": "th<span class=\"hl\">ey</span>", "mp3": "./audio/d33_w12.mp3"}]}, {"day": 34, "unit_label": "Sight Words 2", "strand": "High-Frequency Sight Words", "title": "Sight Words 2: Pointers & Possessives", "chips": ["This/That", "My/Your"], "words": [{"idx": 1, "plain": "it", "html": "<span class=\"hl\">i</span>t", "mp3": "./audio/d34_w01.mp3"}, {"idx": 2, "plain": "this", "html": "th<span class=\"hl\">i</span>s", "mp3": "./audio/d34_w02.mp3"}, {"idx": 3, "plain": "that", "html": "th<span class=\"hl\">a</span>t", "mp3": "./audio/d34_w03.mp3"}, {"idx": 4, "plain": "these", "html": "th<span class=\"hl\">e</span>s<span class=\"hl\">e</span>", "mp3": "./audio/d34_w04.mp3"}, {"idx": 5, "plain": "those", "html": "th<span class=\"hl\">o</span>s<span class=\"hl\">e</span>", "mp3": "./audio/d34_w05.mp3"}, {"idx": 6, "plain": "my", "html": "m<span class=\"hl\">y</span>", "mp3": "./audio/d34_w06.mp3"}, {"idx": 7, "plain": "your", "html": "y<span class=\"hl\">our</span>", "mp3": "./audio/d34_w07.mp3"}, {"idx": 8, "plain": "his", "html": "h<span class=\"hl\">i</span>s", "mp3": "./audio/d34_w08.mp3"}, {"idx": 9, "plain": "her", "html": "h<span class=\"hl\">er</span>", "mp3": "./audio/d34_w09.mp3"}, {"idx": 10, "plain": "our", "html": "<span class=\"hl\">our</span>", "mp3": "./audio/d34_w10.mp3"}, {"idx": 11, "plain": "their", "html": "th<span class=\"hl\">eir</span>", "mp3": "./audio/d34_w11.mp3"}, {"idx": 12, "plain": "there", "html": "th<span class=\"hl\">ere</span>", "mp3": "./audio/d34_w12.mp3"}]}, {"day": 35, "unit_label": "Sight Words 3", "strand": "High-Frequency Sight Words", "title": "Sight Words 3: Core Action Verbs", "chips": ["Do/Go", "Have"], "words": [{"idx": 1, "plain": "do", "html": "d<span class=\"hl\">o</span>", "mp3": "./audio/d35_w01.mp3"}, {"idx": 2, "plain": "does", "html": "d<span class=\"hl\">oe</span>s", "mp3": "./audio/d35_w02.mp3"}, {"idx": 3, "plain": "did", "html": "d<span class=\"hl\">i</span>d", "mp3": "./audio/d35_w03.mp3"}, {"idx": 4, "plain": "go", "html": "g<span class=\"hl\">o</span>", "mp3": "./audio/d35_w04.mp3"}, {"idx": 5, "plain": "goes", "html": "g<span class=\"hl\">oe</span>s", "mp3": "./audio/d35_w05.mp3"}, {"idx": 6, "plain": "went", "html": "w<span class=\"hl\">e</span>nt", "mp3": "./audio/d35_w06.mp3"}, {"idx": 7, "plain": "come", "html": "c<span class=\"hl\">o</span>m<span class=\"hl\">e</span>", "mp3": "./audio/d35_w07.mp3"}, {"idx": 8, "plain": "came", "html": "c<span class=\"hl\">a</span>m<span class=\"hl\">e</span>", "mp3": "./audio/d35_w08.mp3"}, {"idx": 9, "plain": "have", "html": "h<span class=\"hl\">a</span>v<span class=\"hl\">e</span>", "mp3": "./audio/d35_w09.mp3"}, {"idx": 10, "plain": "has", "html": "h<span class=\"hl\">a</span>s", "mp3": "./audio/d35_w10.mp3"}, {"idx": 11, "plain": "had", "html": "h<span class=\"hl\">a</span>d", "mp3": "./audio/d35_w11.mp3"}, {"idx": 12, "plain": "said", "html": "s<span class=\"hl\">ai</span>d", "mp3": "./audio/d35_w12.mp3"}]}, {"day": 36, "unit_label": "Sight Words 4", "strand": "High-Frequency Sight Words", "title": "Sight Words 4: Helping & Everyday Verbs", "chips": ["Was/Were", "Could"], "words": [{"idx": 1, "plain": "was", "html": "w<span class=\"hl\">a</span>s", "mp3": "./audio/d36_w01.mp3"}, {"idx": 2, "plain": "were", "html": "w<span class=\"hl\">ere</span>", "mp3": "./audio/d36_w02.mp3"}, {"idx": 3, "plain": "will", "html": "w<span class=\"hl\">i</span>ll", "mp3": "./audio/d36_w03.mp3"}, {"idx": 4, "plain": "would", "html": "w<span class=\"hl\">oul</span>d", "mp3": "./audio/d36_w04.mp3"}, {"idx": 5, "plain": "could", "html": "c<span class=\"hl\">oul</span>d", "mp3": "./audio/d36_w05.mp3"}, {"idx": 6, "plain": "should", "html": "sh<span class=\"hl\">oul</span>d", "mp3": "./audio/d36_w06.mp3"}, {"idx": 7, "plain": "put", "html": "p<span class=\"hl\">u</span>t", "mp3": "./audio/d36_w07.mp3"}, {"idx": 8, "plain": "want", "html": "w<span class=\"hl\">a</span>nt", "mp3": "./audio/d36_w08.mp3"}, {"idx": 9, "plain": "look", "html": "l<span class=\"hl\">oo</span>k", "mp3": "./audio/d36_w09.mp3"}, {"idx": 10, "plain": "find", "html": "f<span class=\"hl\">i</span>nd", "mp3": "./audio/d36_w10.mp3"}, {"idx": 11, "plain": "give", "html": "g<span class=\"hl\">i</span>v<span class=\"hl\">e</span>", "mp3": "./audio/d36_w11.mp3"}, {"idx": 12, "plain": "live", "html": "l<span class=\"hl\">i</span>v<span class=\"hl\">e</span>", "mp3": "./audio/d36_w12.mp3"}]}, {"day": 37, "unit_label": "Sight Words 5", "strand": "High-Frequency Sight Words", "title": "Sight Words 5: Question & Connecting Words", "chips": ["Wh-", "Connectors"], "words": [{"idx": 1, "plain": "who", "html": "wh<span class=\"hl\">o</span>", "mp3": "./audio/d37_w01.mp3"}, {"idx": 2, "plain": "what", "html": "wh<span class=\"hl\">a</span>t", "mp3": "./audio/d37_w02.mp3"}, {"idx": 3, "plain": "where", "html": "wh<span class=\"hl\">ere</span>", "mp3": "./audio/d37_w03.mp3"}, {"idx": 4, "plain": "when", "html": "wh<span class=\"hl\">e</span>n", "mp3": "./audio/d37_w04.mp3"}, {"idx": 5, "plain": "why", "html": "wh<span class=\"hl\">y</span>", "mp3": "./audio/d37_w05.mp3"}, {"idx": 6, "plain": "how", "html": "h<span class=\"hl\">ow</span>", "mp3": "./audio/d37_w06.mp3"}, {"idx": 7, "plain": "which", "html": "wh<span class=\"hl\">i</span>ch", "mp3": "./audio/d37_w07.mp3"}, {"idx": 8, "plain": "and", "html": "<span class=\"hl\">a</span>nd", "mp3": "./audio/d37_w08.mp3"}, {"idx": 9, "plain": "but", "html": "b<span class=\"hl\">u</span>t", "mp3": "./audio/d37_w09.mp3"}, {"idx": 10, "plain": "or", "html": "<span class=\"hl\">or</span>", "mp3": "./audio/d37_w10.mp3"}, {"idx": 11, "plain": "because", "html": "bec<span class=\"hl\">au</span>s<span class=\"hl\">e</span>", "mp3": "./audio/d37_w11.mp3"}, {"idx": 12, "plain": "if", "html": "<span class=\"hl\">i</span>f", "mp3": "./audio/d37_w12.mp3"}]}, {"day": 38, "unit_label": "Sight Words 6", "strand": "High-Frequency Sight Words", "title": "Sight Words 6: Position & Prepositions", "chips": ["In/On", "Into/About"], "words": [{"idx": 1, "plain": "in", "html": "<span class=\"hl\">i</span>n", "mp3": "./audio/d38_w01.mp3"}, {"idx": 2, "plain": "on", "html": "<span class=\"hl\">o</span>n", "mp3": "./audio/d38_w02.mp3"}, {"idx": 3, "plain": "at", "html": "<span class=\"hl\">a</span>t", "mp3": "./audio/d38_w03.mp3"}, {"idx": 4, "plain": "to", "html": "t<span class=\"hl\">o</span>", "mp3": "./audio/d38_w04.mp3"}, {"idx": 5, "plain": "for", "html": "f<span class=\"hl\">or</span>", "mp3": "./audio/d38_w05.mp3"}, {"idx": 6, "plain": "from", "html": "fr<span class=\"hl\">o</span>m", "mp3": "./audio/d38_w06.mp3"}, {"idx": 7, "plain": "with", "html": "w<span class=\"hl\">i</span>th", "mp3": "./audio/d38_w07.mp3"}, {"idx": 8, "plain": "of", "html": "<span class=\"hl\">o</span>f", "mp3": "./audio/d38_w08.mp3"}, {"idx": 9, "plain": "off", "html": "<span class=\"hl\">o</span>ff", "mp3": "./audio/d38_w09.mp3"}, {"idx": 10, "plain": "out", "html": "<span class=\"hl\">ou</span>t", "mp3": "./audio/d38_w10.mp3"}, {"idx": 11, "plain": "into", "html": "<span class=\"hl\">i</span>nt<span class=\"hl\">o</span>", "mp3": "./audio/d38_w11.mp3"}, {"idx": 12, "plain": "about", "html": "<span class=\"hl\">a</span>b<span class=\"hl\">ou</span>t", "mp3": "./audio/d38_w12.mp3"}]}, {"day": 39, "unit_label": "Sight Words 7", "strand": "High-Frequency Sight Words", "title": "Sight Words 7: Numbers & Quantity", "chips": ["Numbers", "Quantity"], "words": [{"idx": 1, "plain": "one", "html": "<span class=\"hl\">o</span>n<span class=\"hl\">e</span>", "mp3": "./audio/d39_w01.mp3"}, {"idx": 2, "plain": "two", "html": "tw<span class=\"hl\">o</span>", "mp3": "./audio/d39_w02.mp3"}, {"idx": 3, "plain": "four", "html": "f<span class=\"hl\">our</span>", "mp3": "./audio/d39_w03.mp3"}, {"idx": 4, "plain": "many", "html": "m<span class=\"hl\">a</span>n<span class=\"hl\">y</span>", "mp3": "./audio/d39_w04.mp3"}, {"idx": 5, "plain": "much", "html": "m<span class=\"hl\">u</span>ch", "mp3": "./audio/d39_w05.mp3"}, {"idx": 6, "plain": "some", "html": "s<span class=\"hl\">o</span>m<span class=\"hl\">e</span>", "mp3": "./audio/d39_w06.mp3"}, {"idx": 7, "plain": "all", "html": "<span class=\"hl\">all</span>", "mp3": "./audio/d39_w07.mp3"}, {"idx": 8, "plain": "any", "html": "<span class=\"hl\">a</span>n<span class=\"hl\">y</span>", "mp3": "./audio/d39_w08.mp3"}, {"idx": 9, "plain": "every", "html": "ev<span class=\"hl\">er</span>y", "mp3": "./audio/d39_w09.mp3"}, {"idx": 10, "plain": "very", "html": "v<span class=\"hl\">er</span>y", "mp3": "./audio/d39_w10.mp3"}, {"idx": 11, "plain": "only", "html": "<span class=\"hl\">o</span>nl<span class=\"hl\">y</span>", "mp3": "./audio/d39_w11.mp3"}, {"idx": 12, "plain": "again", "html": "ag<span class=\"hl\">ai</span>n", "mp3": "./audio/d39_w12.mp3"}]}, {"day": 40, "unit_label": "Sight Words 8", "strand": "High-Frequency Sight Words", "title": "Sight Words 8: Tricky Heart Words", "chips": ["Heart Words"], "words": [{"idx": 1, "plain": "here", "html": "h<span class=\"hl\">ere</span>", "mp3": "./audio/d40_w01.mp3"}, {"idx": 2, "plain": "friend", "html": "fr<span class=\"hl\">ie</span>nd", "mp3": "./audio/d40_w02.mp3"}, {"idx": 3, "plain": "people", "html": "p<span class=\"hl\">eo</span>pl<span class=\"hl\">e</span>", "mp3": "./audio/d40_w03.mp3"}, {"idx": 4, "plain": "water", "html": "w<span class=\"hl\">a</span>t<span class=\"hl\">er</span>", "mp3": "./audio/d40_w04.mp3"}, {"idx": 5, "plain": "pretty", "html": "pr<span class=\"hl\">e</span>tt<span class=\"hl\">y</span>", "mp3": "./audio/d40_w05.mp3"}, {"idx": 6, "plain": "busy", "html": "b<span class=\"hl\">u</span>s<span class=\"hl\">y</span>", "mp3": "./audio/d40_w06.mp3"}, {"idx": 7, "plain": "eye", "html": "<span class=\"hl\">eye</span>", "mp3": "./audio/d40_w07.mp3"}, {"idx": 8, "plain": "buy", "html": "b<span class=\"hl\">uy</span>", "mp3": "./audio/d40_w08.mp3"}, {"idx": 9, "plain": "once", "html": "<span class=\"hl\">o</span>nc<span class=\"hl\">e</span>", "mp3": "./audio/d40_w09.mp3"}, {"idx": 10, "plain": "always", "html": "<span class=\"hl\">al</span>w<span class=\"hl\">ay</span>s", "mp3": "./audio/d40_w10.mp3"}, {"idx": 11, "plain": "around", "html": "ar<span class=\"hl\">ou</span>nd", "mp3": "./audio/d40_w11.mp3"}, {"idx": 12, "plain": "together", "html": "t<span class=\"hl\">o</span>geth<span class=\"hl\">er</span>", "mp3": "./audio/d40_w12.mp3"}]}]};
+const audioEl = document.getElementById('hubAudio');
+let currentDayIdx = 0;
+let currentMode = 'words';
+let playbackSpeed = 1.0;
+let seqTimer = null;
+let quizState = { target: null, choices: [], score: 0, total: 0, locked: false };
+
+function stopAudio() {
+  if (seqTimer) { clearTimeout(seqTimer); seqTimer = null; }
+  audioEl.pause();
+  audioEl.onended = null;
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  document.querySelectorAll('.w-btn.playing').forEach(el => el.classList.remove('playing'));
+}
+
+function setSpeed(rate) {
+  playbackSpeed = rate;
+  document.getElementById('btnSlow').classList.toggle('active', rate < 0.9);
+  document.getElementById('btnNorm').classList.toggle('active', rate >= 0.9);
+}
+
+function playMp3OrFallback(wordObj, btnEl, onDone) {
+  stopAudio();
+  if (btnEl) btnEl.classList.add('playing');
+  const finish = () => {
+    if (btnEl) btnEl.classList.remove('playing');
+    if (onDone) onDone();
+  };
+  audioEl.src = wordObj.mp3;
+  audioEl.playbackRate = playbackSpeed;
+  audioEl.onended = finish;
+  audioEl.onerror = () => {
+    if (window.speechSynthesis) {
+      const u = new SpeechSynthesisUtterance(wordObj.plain);
+      u.lang = 'en-US';
+      u.rate = playbackSpeed * 0.92;
+      u.onend = finish;
+      window.speechSynthesis.speak(u);
+    } else {
+      finish();
+    }
+  };
+  const p = audioEl.play();
+  if (p && p.catch) {
+    p.catch(() => audioEl.onerror());
+  }
+}
+
+function selectDayByNumber(dayNum, updateHash) {
+  const idx = BOOK.days.findIndex(d => d.day === dayNum);
+  if (idx >= 0) {
+    currentDayIdx = idx;
+    if (updateHash) history.replaceState(null, '', '#d' + dayNum);
+    stopAudio();
+    renderTabs();
+    if (currentMode === 'quiz') initQuizRound();
+    renderStage();
+  }
+}
+
+function setMode(m) {
+  currentMode = m;
+  stopAudio();
+  document.getElementById('modeWords').classList.toggle('active', m === 'words');
+  document.getElementById('modeQuiz').classList.toggle('active', m === 'quiz');
+  document.getElementById('playAllBtn').style.display = (m === 'words') ? 'inline-flex' : 'none';
+  if (m === 'quiz') {
+    quizState.score = 0;
+    quizState.total = 0;
+    initQuizRound();
+  }
+  renderStage();
+}
+
+function renderTabs() {
+  const wrap = document.getElementById('dayTabs');
+  wrap.innerHTML = BOOK.days.map((d, i) =>
+    `<button type="button" class="day-tab ${i === currentDayIdx ? 'active' : ''}" onclick="selectDayByNumber(${d.day}, true)">Day ${d.day}</button>`
+  ).join('');
+}
+
+function renderStage() {
+  const d = BOOK.days[currentDayIdx];
+  const stage = document.getElementById('stageCard');
+  const chipsHtml = d.chips.map(c => `<span class="chip">${c}</span>`).join('');
+  const hdr = `
+    <div class="unit-hdr">
+      <div>
+        <div class="u-eye">Day ${d.day} &middot; ${d.strand}</div>
+        <div class="u-title">${d.title}</div>
+      </div>
+      <div class="chips">${chipsHtml}</div>
+    </div>
+  `;
+
+  if (currentMode === 'words') {
+    const cards = d.words.map((w, wi) => `
+      <button type="button" class="w-btn" id="wbtn_${wi}" onclick="playSingle(${wi})">
+        <span class="w-num">${w.idx}</span>
+        <span class="w-word">${w.html}</span>
+        <span class="w-icon">&#9654;</span>
+      </button>
+    `).join('');
+    stage.innerHTML = hdr + `<div class="words-grid">${cards}</div>`;
+  } else {
+    const chButtons = quizState.choices.map((w, ci) => `
+      <button type="button" class="q-choice" id="qch_${ci}" onclick="answerQuiz(${ci})">${w.html}</button>
+    `).join('');
+    stage.innerHTML = hdr + `
+      <div class="quiz-wrap">
+        <div class="quiz-score">Day ${d.day} Score: ${quizState.score} / ${quizState.total}</div>
+        <button type="button" class="hear-btn" onclick="hearQuizTarget()">&#128266; Hear Mystery Word</button>
+        <div class="q-choices">${chButtons}</div>
+        <div class="q-msg" id="quizMsg">Tap a word matching the sound!</div>
+      </div>
+    `;
+  }
+}
+
+function playSingle(wi) {
+  const d = BOOK.days[currentDayIdx];
+  const btn = document.getElementById('wbtn_' + wi);
+  playMp3OrFallback(d.words[wi], btn, null);
+}
+
+function playAllDay() {
+  const d = BOOK.days[currentDayIdx];
+  let i = 0;
+  function step() {
+    if (i >= d.words.length || currentMode !== 'words') return;
+    const btn = document.getElementById('wbtn_' + i);
+    playMp3OrFallback(d.words[i], btn, () => {
+      i++;
+      seqTimer = setTimeout(step, 340);
+    });
+  }
+  step();
+}
+
+function initQuizRound() {
+  const d = BOOK.days[currentDayIdx];
+  const pool = [...d.words];
+  const target = pool[Math.floor(Math.random() * pool.length)];
+  const others = pool.filter(x => x.plain !== target.plain).sort(() => Math.random() - 0.5).slice(0, 3);
+  const choices = [target, ...others].sort(() => Math.random() - 0.5);
+  quizState.target = target;
+  quizState.choices = choices;
+  quizState.locked = false;
+  setTimeout(() => hearQuizTarget(), 180);
+}
+
+function hearQuizTarget() {
+  if (quizState.target) playMp3OrFallback(quizState.target, null, null);
+}
+
+function answerQuiz(ci) {
+  if (quizState.locked) return;
+  const picked = quizState.choices[ci];
+  const btn = document.getElementById('qch_' + ci);
+  const msg = document.getElementById('quizMsg');
+  quizState.total++;
+  if (picked.plain === quizState.target.plain) {
+    quizState.locked = true;
+    quizState.score++;
+    btn.classList.add('correct');
+    msg.textContent = 'Great job! Next word coming up...';
+    playMp3OrFallback(picked, null, () => {
+      seqTimer = setTimeout(() => { initQuizRound(); renderStage(); }, 650);
+    });
+  } else {
+    btn.classList.add('wrong');
+    msg.textContent = 'Listen again and try another word!';
+    hearQuizTarget();
+  }
+  const scEl = document.querySelector('.quiz-score');
+  if (scEl) scEl.textContent = `Day ${BOOK.days[currentDayIdx].day} Score: ${quizState.score} / ${quizState.total}`;
+}
+
+function syncFromHash() {
+  const m = (location.hash || '').match(/^#d(\d+)$/i);
+  if (m) {
+    const dno = parseInt(m[1], 10);
+    selectDayByNumber(dno, false);
+  } else {
+    renderTabs();
+    renderStage();
+  }
+}
+
+window.addEventListener('hashchange', syncFromHash);
+window.addEventListener('DOMContentLoaded', syncFromHash);
+</script>
+</body>
+</html>
