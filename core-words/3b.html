@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"/>
+  <title>APPLE Core Words 3B — English Audio &amp; Self-Test Hub</title>
+  <style>
+    :root {
+      --navy: #142947;
+      --accent-bar: #78A589;
+      --accent-soft: #EEF6F0;
+      --bg: #F7F8FA;
+      --card: #FFFFFF;
+      --muted: #5C6B80;
+      --line: #E2E7EE;
+      --green: #15803D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.45;
+      padding-bottom: 48px;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 16px 16px 14px;
+      border-bottom: 4px solid var(--accent-bar);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: 0 2px 10px rgba(20,41,71,0.14);
+    }
+    .hdr-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FFE082;
+      font-weight: 700;
+    }
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 2px 0 0;
+    }
+    .unit-picker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    select.unit-select {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      background: #fff;
+      border: 2px solid var(--accent-bar);
+      border-radius: 8px;
+      padding: 7px 10px;
+      cursor: pointer;
+    }
+    .nav-btn {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,0.24); }
+    main {
+      max-width: 780px;
+      margin: 16px auto 0;
+      padding: 0 14px;
+    }
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mode-tab {
+      padding: 12px 10px;
+      border-radius: 10px;
+      border: 2px solid var(--line);
+      background: #fff;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 14.5px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+    .mode-tab span.sub {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .mode-tab.active {
+      border-color: var(--navy);
+      background: var(--accent-soft);
+      box-shadow: 0 2px 6px rgba(20,41,71,0.08);
+    }
+    .controls-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 4px rgba(15,23,42,0.04);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .primary-btn {
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 16px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .primary-btn.playing { background: #B91C1C; }
+    .sec-btn {
+      background: #F1F5F9;
+      color: var(--navy);
+      border: 1px solid #CBD5E1;
+      border-radius: 9px;
+      padding: 9px 13px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .opt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      align-items: center;
+    }
+    .opt-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .opt-row select {
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid #CBD5E1;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .status-banner {
+      margin-top: 10px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .en-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      background: #DCFCE7;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .word-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .word-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 13px;
+      display: grid;
+      grid-template-columns: 30px 1fr auto;
+      gap: 10px;
+      align-items: center;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .word-card.active {
+      border: 2px solid var(--navy);
+      background: var(--accent-soft);
+    }
+    .num-pill {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #EEF2F6;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 12.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .word-card.active .num-pill {
+      background: var(--navy);
+      color: #fff;
+    }
+    .hw {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .base-hint {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+    .ex-en {
+      font-size: 14px;
+      color: #1E293B;
+      margin-top: 2px;
+    }
+    .ko-gloss {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .masked-box {
+      font-size: 15px;
+      font-weight: 700;
+      color: #64748B;
+      letter-spacing: 0.08em;
+      background: #F1F5F9;
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+    .play-actions {
+      display: flex;
+      gap: 6px;
+    }
+    .mini-btn {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      color: var(--navy);
+      border-radius: 7px;
+      padding: 6px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mini-btn:hover { background: #E2E8F0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hdr-inner">
+      <div>
+        <div class="brand-eyebrow">APPLE English Vocabulary Series · English-Only Audio</div>
+        <div class="brand-title">APPLE Core Words 3B</div>
+      </div>
+      <div class="unit-picker">
+        <button class="nav-btn" id="prevUnitBtn" title="Previous Unit">&larr;</button>
+        <select class="unit-select" id="unitSelect" aria-label="Select Unit"></select>
+        <button class="nav-btn" id="nextUnitBtn" title="Next Unit">&rarr;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="mode-tabs">
+      <button class="mode-tab active" id="tabStudy" type="button">
+        1. Listen: Word &amp; Sentence
+        <span class="sub">단어 · 영어 예문 듣기 (English Only)</span>
+      </button>
+      <button class="mode-tab" id="tabTest" type="button">
+        2. Self-Test Dictation
+        <span class="sub">스스로 받아쓰기 시험 (철자 가림)</span>
+      </button>
+    </div>
+
+    <div class="controls-card">
+      <div class="btn-row">
+        <button class="primary-btn" id="playAllBtn" type="button">&#9654; Play All (1–20)</button>
+        <button class="sec-btn" id="stopBtn" type="button">&#9632; Stop</button>
+        <button class="sec-btn" id="revealBtn" type="button" style="display:none;">정답 보기 (Show Answers)</button>
+      </div>
+
+      <div class="opt-row" id="studyOpts">
+        <label>Speed
+          <select id="speedSelect">
+            <option value="0.82">0.82x (Clear &amp; Steady)</option>
+            <option value="0.95" selected>0.95x (Natural)</option>
+            <option value="1.05">1.05x (Fluent)</option>
+          </select>
+        </label>
+        <label>Pattern
+          <select id="studyPattern">
+            <option value="w1s1" selected>Word &rarr; Sentence</option>
+            <option value="w2s1">Word &times;2 &rarr; Sentence</option>
+            <option value="w1">Word Only</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="opt-row" id="testOpts" style="display:none;">
+        <label>Order
+          <select id="testOrder">
+            <option value="ordered" selected>1 &rarr; 20 (책 순서대로)</option>
+            <option value="shuffled">Shuffle (무작위 순서)</option>
+          </select>
+        </label>
+        <label>Dictation Audio
+          <select id="testPattern">
+            <option value="w2" selected>Word &times;2 (단어만 2번)</option>
+            <option value="wsw">Word &rarr; Sentence &rarr; Word</option>
+          </select>
+        </label>
+        <label>Writing Pause
+          <select id="pauseSec">
+            <option value="3500">3.5 sec</option>
+            <option value="5000" selected>5.0 sec</option>
+            <option value="7000">7.0 sec</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="status-banner">
+        <span id="statusText">Ready — Tap Play All or any word below.</span>
+        <span class="en-badge">English Audio Only</span>
+      </div>
+    </div>
+
+    <div class="word-list" id="wordList"></div>
+  </main>
+
+  <script>
+    const BOOK_DATA = {"1":[{"w":"introduction","en":"Our teacher made a cheerful introduction.","m":"소개"},{"w":"permission","en":"We asked for permission to pick apples.","m":"허락, 허가"},{"w":"boyfriend","en":"My sister met her kind boyfriend at noon.","m":"남자 친구"},{"w":"fortunate","en":"We felt fortunate to catch the last bus.","m":"운 좋은, 다행인"},{"w":"exchange","en":"Gardeners exchange flower seeds in spring.","m":"교환하다, 주고받다"},{"w":"opposite","en":"The bakery sits on the opposite corner.","m":"맞은편의, 반대의"},{"w":"sleeping","en":"A sleeping cat lies on the soft mat.","m":"자고 있는"},{"w":"blossom","en":"A white blossom opened on the apple branch.","m":"꽃, 과일나무 꽃"},{"w":"deceive","en":"Some insects deceive birds with leaf shapes.","m":"속이다"},{"w":"diagram","en":"Our science book shows a clear leaf diagram.","m":"도표, 설명 그림"},{"w":"examine","en":"Students examine tiny seeds with a lens.","m":"자세히 살펴보다"},{"w":"foliage","en":"Thick green foliage shades the forest path.","m":"나뭇잎들, 수풀"},{"w":"journal","en":"The boy writes in his plant journal daily.","m":"일기장, 기록장"},{"w":"anyway","en":"The hikers kept walking in the rain anyway.","m":"어쨌든, 그래도"},{"w":"calmly","en":"The teacher spoke calmly during the drill.","m":"침착하게, 차분히"},{"w":"pollen","en":"Yellow pollen sticks to the busy honeybee.","m":"꽃가루"},{"w":"unreal","en":"The glowing cave looked completely unreal.","m":"비현실적인"},{"w":"beast","en":"A hungry beast roams through the dark woods.","m":"짐승, 야수"},{"w":"rival","en":"The runner shook hands with her main rival.","m":"경쟁자, 상대"},{"w":"valid","en":"Every passenger needs a valid train ticket.","m":"유효한, 타당한"}]};
+    const MAX_UNITS = 1;
+    const ITEMS_PER_UNIT = 20;
+    let currentUnit = 1;
+    let mode = "study";
+    let testList = [];
+    let revealAnswers = false;
+    let isPlaying = false;
+    let playSession = 0;
+    let activeIdx = -1;
+    let preferredVoice = null;
+
+    function englishOnlyText(str) {
+      return String(str || "").replace(/[가-힣ㄱ-ㅎㅏ-ㅣ]+/g, "").replace(/\(\s*\)/g, "").replace(/\s+/g, " ").trim();
+    }
+
+    function pickEnglishVoice() {
+      if (!("speechSynthesis" in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const enVoices = voices.filter(v => /^en(-|_)(US|GB|CA|AU)/i.test(v.lang) || /^en/i.test(v.lang));
+      const ranked = enVoices.sort((a, b) => {
+        const score = v => (
+          (/en(-|_)US/i.test(v.lang) ? 40 : 0) +
+          (/(Natural|Neural|Online|Siri|Samantha|Ava|Allison|Jenny|Aria|Google US English)/i.test(v.name) ? 30 : 0) +
+          (v.localService ? 5 : 10)
+        );
+        return score(b) - score(a);
+      });
+      preferredVoice = ranked[0] || null;
+      return preferredVoice;
+    }
+
+    if ("speechSynthesis" in window) {
+      pickEnglishVoice();
+      window.speechSynthesis.onvoiceschanged = pickEnglishVoice;
+    }
+
+    function speakUtterance(text, rate, session) {
+      return new Promise(resolve => {
+        const clean = englishOnlyText(text);
+        if (!clean || !("speechSynthesis" in window) || session !== playSession) {
+          resolve();
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(clean);
+        u.lang = "en-US";
+        if (!preferredVoice) pickEnglishVoice();
+        if (preferredVoice) u.voice = preferredVoice;
+        u.rate = rate;
+        u.onend = () => resolve();
+        u.onerror = () => resolve();
+        window.speechSynthesis.speak(u);
+      });
+    }
+
+    function waitMs(ms, session) {
+      return new Promise(resolve => {
+        const id = setTimeout(() => resolve(), ms);
+        const check = setInterval(() => {
+          if (session !== playSession) {
+            clearTimeout(id);
+            clearInterval(check);
+            resolve();
+          }
+        }, 120);
+        setTimeout(() => clearInterval(check), ms + 50);
+      });
+    }
+
+    function stopPlayback(msg) {
+      playSession += 1;
+      isPlaying = false;
+      activeIdx = -1;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      const btn = document.getElementById("playAllBtn");
+      btn.classList.remove("playing");
+      btn.innerHTML = mode === "study"
+        ? `&#9654; Play All (1–${ITEMS_PER_UNIT})`
+        : `&#9654; Start Dictation Test (1–${ITEMS_PER_UNIT})`;
+      document.getElementById("statusText").textContent = msg || "Ready.";
+      renderList();
+    }
+
+    function getUnitEntries(uNum) {
+      const key = String(uNum);
+      return BOOK_DATA[key] || BOOK_DATA["1"] || [];
+    }
+
+    function prepareTestList() {
+      const base = getUnitEntries(currentUnit).map((item, i) => ({ ...item, origNum: i + 1 }));
+      if (document.getElementById("testOrder").value === "shuffled") {
+        for (let i = base.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [base[i], base[j]] = [base[j], base[i]];
+        }
+      }
+      testList = base;
+    }
+
+    function renderList() {
+      const container = document.getElementById("wordList");
+      container.innerHTML = "";
+      const items = mode === "study"
+        ? getUnitEntries(currentUnit).map((it, idx) => ({ ...it, dispNum: idx + 1 }))
+        : testList.map((it, idx) => ({ ...it, dispNum: idx + 1 }));
+
+      items.forEach((it, idx) => {
+        const card = document.createElement("div");
+        card.className = "word-card" + (idx === activeIdx ? " active" : "");
+
+        const num = document.createElement("div");
+        num.className = "num-pill";
+        num.textContent = it.dispNum;
+
+        const body = document.createElement("div");
+        if (mode === "study" || revealAnswers) {
+          const hwLine = document.createElement("div");
+          hwLine.className = "hw";
+          hwLine.textContent = it.w;
+          if (it.base) {
+            const bh = document.createElement("span");
+            bh.className = "base-hint";
+            bh.textContent = `(past of ${it.base})`;
+            hwLine.appendChild(bh);
+          }
+          const exLine = document.createElement("div");
+          exLine.className = "ex-en";
+          exLine.textContent = it.en;
+          const koLine = document.createElement("div");
+          koLine.className = "ko-gloss";
+          koLine.textContent = it.m;
+          body.appendChild(hwLine);
+          body.appendChild(exLine);
+          body.appendChild(koLine);
+        } else {
+          const mask = document.createElement("div");
+          mask.className = "masked-box";
+          mask.textContent = "••••••  (Listen & Write in Self-Test)";
+          body.appendChild(mask);
+        }
+
+        const actions = document.createElement("div");
+        actions.className = "play-actions";
+
+        const bWord = document.createElement("button");
+        bWord.className = "mini-btn";
+        bWord.type = "button";
+        bWord.textContent = "🔊 Word";
+        bWord.onclick = () => playSingle(idx, "word");
+
+        const bSent = document.createElement("button");
+        bSent.className = "mini-btn";
+        bSent.type = "button";
+        bSent.textContent = "🔊 Sentence";
+        bSent.onclick = () => playSingle(idx, "sentence");
+
+        actions.appendChild(bWord);
+        actions.appendChild(bSent);
+
+        card.appendChild(num);
+        card.appendChild(body);
+        card.appendChild(actions);
+        container.appendChild(card);
+      });
+    }
+
+    async function playSingle(idx, kind) {
+      stopPlayback();
+      const session = ++playSession;
+      isPlaying = true;
+      activeIdx = idx;
+      renderList();
+      const items = mode === "study" ? getUnitEntries(currentUnit) : testList;
+      const it = items[idx];
+      const rate = parseFloat(document.getElementById("speedSelect").value || "0.95");
+      document.getElementById("statusText").textContent =
+        kind === "word" ? `Playing #${idx + 1} Word (English Only)...` : `Playing #${idx + 1} Sentence (English Only)...`;
+      await speakUtterance(kind === "word" ? it.w : it.en, rate, session);
+      if (session === playSession) {
+        activeIdx = -1;
+        isPlaying = false;
+        document.getElementById("statusText").textContent = "Ready.";
+        renderList();
+      }
+    }
+
+    async function playAllSequence() {
+      if (isPlaying) {
+        stopPlayback("Paused.");
+        return;
+      }
+      const session = ++playSession;
+      isPlaying = true;
+      const btn = document.getElementById("playAllBtn");
+      btn.classList.add("playing");
+      btn.textContent = "⏸ Pause";
+
+      const rate = parseFloat(document.getElementById("speedSelect").value || "0.95");
+      const items = mode === "study" ? getUnitEntries(currentUnit) : testList;
+
+      for (let i = 0; i < items.length; i++) {
+        if (session !== playSession) return;
+        activeIdx = i;
+        renderList();
+        const cards = document.querySelectorAll(".word-card");
+        if (cards[i]) cards[i].scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        const it = items[i];
+        if (mode === "study") {
+          const pat = document.getElementById("studyPattern").value;
+          document.getElementById("statusText").textContent = `Unit ${String(currentUnit).padStart(2, "0")} · #${i + 1}/${items.length}: ${it.w}`;
+          await speakUtterance(it.w, rate, session);
+          if (pat === "w2s1") {
+            await waitMs(480, session);
+            await speakUtterance(it.w, rate, session);
+          }
+          if (pat !== "w1") {
+            await waitMs(520, session);
+            await speakUtterance(it.en, rate, session);
+          }
+          await waitMs(800, session);
+        } else {
+          const pat = document.getElementById("testPattern").value;
+          const pauseMs = parseInt(document.getElementById("pauseSec").value || "5000", 10);
+          document.getElementById("statusText").textContent = `Dictation #${i + 1} of ${items.length} — Listen & Write!`;
+          await speakUtterance(`Number ${i + 1}.`, 1.0, session);
+          await waitMs(350, session);
+          await speakUtterance(it.w, rate, session);
+          await waitMs(650, session);
+          if (pat === "wsw") {
+            await speakUtterance(it.en, rate, session);
+            await waitMs(650, session);
+          }
+          await speakUtterance(it.w, rate, session);
+          document.getElementById("statusText").textContent = `Dictation #${i + 1}/${items.length} — Write the English word now...`;
+          await waitMs(pauseMs, session);
+        }
+      }
+
+      if (session === playSession) {
+        stopPlayback(mode === "study" ? `Finished Unit Audio (1–${items.length})!` : "Dictation Complete! Tap '정답 보기' to check your spelling.");
+      }
+    }
+
+    function setUnit(uNum, pushUrl = true) {
+      const n = Math.max(1, Math.min(MAX_UNITS, parseInt(uNum, 10) || 1));
+      currentUnit = n;
+      document.getElementById("unitSelect").value = String(n);
+      if (pushUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("u", String(n).padStart(2, "0"));
+        window.history.replaceState({}, "", url.toString());
+      }
+      revealAnswers = false;
+      document.getElementById("revealBtn").textContent = "정답 보기 (Show Answers)";
+      prepareTestList();
+      stopPlayback(`Loaded Unit ${String(n).padStart(2, "0")} (${ITEMS_PER_UNIT} words).`);
+    }
+
+    function init() {
+      const sel = document.getElementById("unitSelect");
+      for (let u = 1; u <= MAX_UNITS; u++) {
+        const opt = document.createElement("option");
+        opt.value = String(u);
+        const entries = getUnitEntries(u);
+        const tag = (entries[0] && entries[0].base) ? `Unit ${String(u).padStart(2, "0")} (Irregular Past)` : `Unit ${String(u).padStart(2, "0")}`;
+        opt.textContent = tag;
+        sel.appendChild(opt);
+      }
+      sel.onchange = () => setUnit(sel.value);
+      document.getElementById("prevUnitBtn").onclick = () => setUnit(currentUnit > 1 ? currentUnit - 1 : MAX_UNITS);
+      document.getElementById("nextUnitBtn").onclick = () => setUnit(currentUnit < MAX_UNITS ? currentUnit + 1 : 1);
+
+      document.getElementById("tabStudy").onclick = () => {
+        mode = "study";
+        document.getElementById("tabStudy").classList.add("active");
+        document.getElementById("tabTest").classList.remove("active");
+        document.getElementById("studyOpts").style.display = "flex";
+        document.getElementById("testOpts").style.display = "none";
+        document.getElementById("revealBtn").style.display = "none";
+        stopPlayback("Listen Mode — Plays English words & example sentences.");
+      };
+
+      document.getElementById("tabTest").onclick = () => {
+        mode = "test";
+        revealAnswers = false;
+        document.getElementById("tabTest").classList.add("active");
+        document.getElementById("tabStudy").classList.remove("active");
+        document.getElementById("studyOpts").style.display = "none";
+        document.getElementById("testOpts").style.display = "flex";
+        document.getElementById("revealBtn").style.display = "inline-block";
+        document.getElementById("revealBtn").textContent = "정답 보기 (Show Answers)";
+        prepareTestList();
+        stopPlayback("Self-Test Dictation Mode — English spelling hidden. Listen & write!");
+      };
+
+      document.getElementById("testOrder").onchange = () => {
+        prepareTestList();
+        stopPlayback("Updated dictation order.");
+      };
+
+      document.getElementById("revealBtn").onclick = () => {
+        revealAnswers = !revealAnswers;
+        document.getElementById("revealBtn").textContent = revealAnswers ? "철자 가리기 (Hide Answers)" : "정답 보기 (Show Answers)";
+        renderList();
+      };
+
+      document.getElementById("playAllBtn").onclick = playAllSequence;
+      document.getElementById("stopBtn").onclick = () => stopPlayback("Stopped.");
+
+      const params = new URLSearchParams(window.location.search);
+      const uParam = parseInt(params.get("u") || "1", 10);
+      setUnit(isNaN(uParam) ? 1 : uParam, false);
+    }
+
+    init();
+  </script>
+</body>
+</html>
