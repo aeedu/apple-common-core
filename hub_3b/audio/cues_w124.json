@@ -1,7 +1,8 @@
 {
   "book_code": "3B",
   "version": "V32",
-  "source_mode": "edge_tts_v32",
+  "voice": "Aoede",
+  "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
     "p22": {
       "audio": "p22.mp3",
@@ -12,299 +13,158 @@
       ],
       "strand": "informational",
       "title": "Carving Four Presidents at Mount Rushmore",
-      "voice": "en-US-GuyNeural",
-      "rate": "-5%",
-      "duration": 96.792,
-      "source_mode": "edge_tts_v32",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 101.522,
+      "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "subhead",
           "text": "A Bold Plan for South Dakota",
-          "t0": 3.329,
-          "t1": 6.158
+          "t0": 3.44,
+          "t1": 6.16
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "South Dakota has wide green plains and tall pine hills.",
-          "t0": 6.158,
-          "t1": 10.197
+          "t0": 6.16,
+          "t1": 11.38
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Still, long ago, not many travelers came to visit the state.",
-          "t0": 10.197,
-          "t1": 14.934
+          "t0": 11.38,
+          "t1": 15.28
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "A historian named Doane Robinson wanted a smart way to attract visitors to the Black Hills.",
-          "t0": 14.934,
-          "t1": 20.816
+          "t0": 15.28,
+          "t1": 21.7
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "He wrote to a sculptor named Gutzon Borglum and shared a big plan.",
-          "t0": 20.816,
-          "t1": 25.289
+          "t0": 21.7,
+          "t1": 26.66
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Robinson pictured giant faces carved right into the high gray granite of a mountain!",
-          "t0": 25.289,
-          "t1": 30.592
+          "t0": 26.66,
+          "t1": 32.7
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Workers started carving on October 4, 1927.",
-          "t0": 30.592,
-          "t1": 35.355
+          "t0": 32.7,
+          "t1": 35.42
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Shaping the hard stone took fourteen long years to finish.",
-          "t0": 35.355,
-          "t1": 39.461
+          "t0": 35.42,
+          "t1": 39.34
         },
         {
           "idx": 9,
           "kind": "subhead",
           "text": "Four Presidents in Stone",
-          "t0": 39.461,
-          "t1": 42.0
+          "t0": 39.34,
+          "t1": 41.84
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Borglum liked the mountain plan right away.",
-          "t0": 42.0,
-          "t1": 45.263
+          "t0": 41.84,
+          "t1": 44.32
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "He picked four presidents of our country to carve into the cliff.",
-          "t0": 45.263,
-          "t1": 49.513
+          "t0": 44.32,
+          "t1": 50.46
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Those four men are George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.",
-          "t0": 49.513,
-          "t1": 55.829
+          "t0": 50.46,
+          "t1": 56.76
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Borglum chose them because their leadership stands for the first 150 years of American history.",
-          "t0": 55.829,
-          "t1": 62.224
+          "t0": 56.76,
+          "t1": 64.1
         },
         {
           "idx": 14,
           "kind": "subhead",
           "text": "Sidebar · Cool Facts for Park Guests",
-          "t0": 62.224,
-          "t1": 65.434
+          "t0": 64.1,
+          "t1": 67.52
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Mount Rushmore stands 5,725 feet tall.",
-          "t0": 65.434,
-          "t1": 70.197
+          "t0": 67.52,
+          "t1": 70.771
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "People named the peak in 1885 for Charles E.",
-          "t0": 70.197,
-          "t1": 73.374
+          "t0": 71.071,
+          "t1": 74.311
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Rushmore, a visiting lawyer from New York.",
-          "t0": 73.374,
-          "t1": 76.461
+          "t0": 74.311,
+          "t1": 78.391
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Each winter brings ten to twenty inches of snow to the hills.",
-          "t0": 76.461,
-          "t1": 80.658
+          "t0": 78.391,
+          "t1": 83.031
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Guests walking on the park trails often spot bison, elk, bighorn sheep, and bobcats.",
-          "t0": 80.658,
-          "t1": 86.776
+          "t0": 83.031,
+          "t1": 89.971
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "White mountain goats and mule deer climb the steep rocks too!",
-          "t0": 86.776,
-          "t1": 90.724
+          "t0": 89.971,
+          "t1": 94.391
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "Today, millions of families visit South Dakota each year to see this famous stone monument.",
-          "t0": 90.724,
-          "t1": 96.711
-        }
-      ]
-    },
-    "p54": {
-      "audio": "p54.mp3",
-      "folio": 54,
-      "folios": [
-        54,
-        55
-      ],
-      "strand": "literature",
-      "title": "Two Rivals by the Desert Spring",
-      "voice": "en-US-AriaNeural",
-      "rate": "-5%",
-      "duration": 100.344,
-      "source_mode": "edge_tts_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "On a scorching afternoon, a thirsty lion and a wild boar reached a small, cool spring at the exact same moment.",
-          "t0": 2.921,
-          "t1": 10.737
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Right away, both animals began to quarrel over who deserved the first drink of water.",
-          "t0": 10.737,
-          "t1": 16.803
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "\"Step aside!\" roared the golden lion, lifting his chin.",
-          "t0": 16.803,
-          "t1": 21.158
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "\"I rule these plains as king of beasts, so I drink before anyone else!\"",
-          "t0": 21.158,
-          "t1": 26.184
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "\"Not a chance!\" snorted the bristling boar, lowering his head.",
-          "t0": 26.184,
-          "t1": 30.737
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "\"My sharp tusks can rip through thick brush, so the water belongs to me first!\"",
-          "t0": 30.737,
-          "t1": 36.197
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Growling in anger, the boar charged forward and shoved the lion's shoulder.",
-          "t0": 36.197,
-          "t1": 41.355
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "The lion struck back with a heavy paw.",
-          "t0": 41.355,
-          "t1": 44.553
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Round and round the dusty rocks they struggled until both fighters were bruised, exhausted, and gasping for air.",
-          "t0": 44.553,
-          "t1": 52.066
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "As they paused to catch their breath, the lion glanced up at a crooked tree branch.",
-          "t0": 52.066,
-          "t1": 57.605
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "High overhead perched a dark, hungry vulture, watching their fight with eager eyes!",
-          "t0": 57.605,
-          "t1": 63.5
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "In a flash, both rivals realized what the bird was waiting for: whichever animal fell in battle would become the vulture's dinner.",
-          "t0": 63.5,
-          "t1": 71.921
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "\"Look up in that tree,\" the lion said quietly.",
-          "t0": 71.921,
-          "t1": 75.711
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "\"If one of us defeats the other, only that vulture wins.\"",
-          "t0": 75.711,
-          "t1": 79.895
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "\"You speak the truth,\" agreed the boar, stepping back from the water's edge.",
-          "t0": 79.895,
-          "t1": 85.039
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "\"Please, go ahead and drink first.\"",
-          "t0": 85.039,
-          "t1": 88.158
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "\"After you, my new friend,\" replied the lion politely.",
-          "t0": 88.158,
-          "t1": 92.382
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Side by side, the lion and the boar took turns drinking cool water, glad to choose friendship over foolish pride.",
-          "t0": 92.382,
-          "t1": 100.263
+          "t0": 94.391,
+          "t1": 101.522
         }
       ]
     },
@@ -317,792 +177,214 @@
       ],
       "strand": "literature",
       "title": "The Wise King and the Buried Coins",
-      "voice": "en-US-AriaNeural",
-      "rate": "-5%",
-      "duration": 142.056,
-      "source_mode": "edge_tts_v32",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 148.233,
+      "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Long ago in India, a clever man pretended to be very poor.",
-          "t0": 3.105,
-          "t1": 7.908
+          "t0": 3.02,
+          "t1": 8.54
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Every morning he sat in the town square beside a woven basket.",
-          "t0": 7.908,
-          "t1": 12.553
+          "t0": 8.54,
+          "t1": 12.96
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Kind neighbors dropped coins into his basket because they believed helping the poor brought good fortune.",
-          "t0": 12.553,
-          "t1": 18.842
+          "t0": 12.96,
+          "t1": 19.52
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "In return, the man shared wise advice.",
-          "t0": 18.842,
-          "t1": 22.461
+          "t0": 19.52,
+          "t1": 23.08
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Before long, people came from miles around to hear his counsel, and his basket filled with coins.",
-          "t0": 22.461,
-          "t1": 29.158
+          "t0": 23.08,
+          "t1": 30.16
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "The man could have shared his extra coins with hungry families, yet he kept every single piece for himself.",
-          "t0": 29.158,
-          "t1": 36.105
+          "t0": 30.16,
+          "t1": 37.78
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Each night he walked into the quiet forest and buried his treasure under a banyan tree.",
-          "t0": 36.105,
-          "t1": 41.934
+          "t0": 37.78,
+          "t1": 43.24
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Next morning, he put on his oldest ragged cloak and returned with an empty basket so townspeople would give him even more.",
-          "t0": 41.934,
-          "t1": 49.934
+          "t0": 43.24,
+          "t1": 51.9
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "One evening, the man dug beneath the tree and gasped.",
-          "t0": 49.934,
-          "t1": 54.026
+          "t0": 51.9,
+          "t1": 56.28
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Every coin was gone!",
-          "t0": 54.026,
-          "t1": 56.303
+          "t0": 56.28,
+          "t1": 58.14
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Furious, he ran back to the square and shouted out the whole secret.",
-          "t0": 56.303,
-          "t1": 61.382
+          "t0": 58.14,
+          "t1": 62.82
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "\"I am not poor at all!\" he cried.",
-          "t0": 61.382,
-          "t1": 64.421
+          "t0": 62.82,
+          "t1": 65.771
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "\"I saved piles of coins in the woods, and a thief stole them!",
-          "t0": 64.421,
-          "t1": 68.776
+          "t0": 66.071,
+          "t1": 71.131
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Help me get my gold back!\"",
-          "t0": 68.776,
-          "t1": 71.237
+          "t0": 71.131,
+          "t1": 73.231
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "The townspeople frowned.",
-          "t0": 71.237,
-          "t1": 73.645
+          "t0": 73.231,
+          "t1": 75.431
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "\"You tricked us by pretending to be poor,\" they answered.",
-          "t0": 73.645,
-          "t1": 77.697
+          "t0": 75.431,
+          "t1": 79.351
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "That only made the man shout louder.",
-          "t0": 77.697,
-          "t1": 80.763
+          "t0": 79.351,
+          "t1": 81.911
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "\"If nobody helps me, I will move to the Ganges River and never give advice again!\"",
-          "t0": 80.763,
-          "t1": 86.355
+          "t0": 81.911,
+          "t1": 87.991
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Because the neighbors still valued his advice, they led him to the king's palace.",
-          "t0": 86.355,
-          "t1": 91.763
+          "t0": 87.991,
+          "t1": 93.691
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "After hearing the tale, the wise king shook his head.",
-          "t0": 91.763,
-          "t1": 95.763
+          "t0": 93.691,
+          "t1": 97.691
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "\"You acted with a greedy heart, yet I promise to recover your coins,\" the king said.",
-          "t0": 95.763,
-          "t1": 101.632
+          "t0": 97.691,
+          "t1": 104.151
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "The king kept his word and soon found the thief.",
-          "t0": 101.632,
-          "t1": 105.263
+          "t0": 104.151,
+          "t1": 107.591
         },
         {
           "idx": 23,
           "kind": "sentence",
           "text": "Ashamed, the thief begged forgiveness and promised never to steal again, so the merciful king let him go and handed the bag of coins back to the beggar.",
-          "t0": 105.263,
-          "t1": 114.632
+          "t0": 107.591,
+          "t1": 117.891
         },
         {
           "idx": 24,
           "kind": "sentence",
           "text": "Still, the greedy man stamped his foot!",
-          "t0": 114.632,
-          "t1": 118.026
+          "t0": 117.891,
+          "t1": 121.111
         },
         {
           "idx": 25,
           "kind": "sentence",
           "text": "\"You must punish that thief!\" he demanded.",
-          "t0": 118.026,
-          "t1": 121.474
+          "t0": 121.111,
+          "t1": 124.511
         },
         {
           "idx": 26,
           "kind": "sentence",
           "text": "\"I refuse to leave your palace until you lock him up!\"",
-          "t0": 121.474,
-          "t1": 125.25
+          "t0": 124.511,
+          "t1": 128.642
         },
         {
           "idx": 27,
           "kind": "sentence",
           "text": "Tired of the man's selfish temper, the king whispered to two palace guards.",
-          "t0": 125.25,
-          "t1": 130.5
+          "t0": 128.942,
+          "t1": 135.502
         },
         {
           "idx": 28,
           "kind": "sentence",
           "text": "They carried the open bag of coins out past the front gate.",
-          "t0": 130.5,
-          "t1": 134.868
+          "t0": 135.502,
+          "t1": 139.962
         },
         {
           "idx": 29,
           "kind": "sentence",
           "text": "Unable to leave his gold behind, the greedy man chased his coins right out of the palace and never returned.",
-          "t0": 134.868,
-          "t1": 141.987
-        }
-      ]
-    },
-    "p86": {
-      "audio": "p86.mp3",
-      "folio": 86,
-      "folios": [
-        86
-      ],
-      "strand": "literature",
-      "title": "The Swing",
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 24.432,
-      "source_mode": "edge_tts_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "line",
-          "text": "How do you like to go up in a swing,",
-          "t0": 1.684,
-          "t1": 4.193
-        },
-        {
-          "idx": 2,
-          "kind": "line",
-          "text": "Up in the air so blue?",
-          "t0": 4.193,
-          "t1": 5.737
-        },
-        {
-          "idx": 3,
-          "kind": "line",
-          "text": "Oh, I do think it the pleasantest thing",
-          "t0": 5.737,
-          "t1": 8.628
-        },
-        {
-          "idx": 4,
-          "kind": "line",
-          "text": "Ever a child can do!",
-          "t0": 8.628,
-          "t1": 10.026
-        },
-        {
-          "idx": 5,
-          "kind": "line",
-          "text": "Up in the air and over the wall,",
-          "t0": 10.026,
-          "t1": 11.96
-        },
-        {
-          "idx": 6,
-          "kind": "line",
-          "text": "Till I can see so wide,",
-          "t0": 11.96,
-          "t1": 13.33
-        },
-        {
-          "idx": 7,
-          "kind": "line",
-          "text": "Rivers and trees and cattle and all",
-          "t0": 13.33,
-          "t1": 15.666
-        },
-        {
-          "idx": 8,
-          "kind": "line",
-          "text": "Over the countryside,",
-          "t0": 15.666,
-          "t1": 17.117
-        },
-        {
-          "idx": 9,
-          "kind": "line",
-          "text": "Till I look down on the garden green,",
-          "t0": 17.117,
-          "t1": 19.453
-        },
-        {
-          "idx": 10,
-          "kind": "line",
-          "text": "Down on the roof so brown,",
-          "t0": 19.453,
-          "t1": 21.065
-        },
-        {
-          "idx": 11,
-          "kind": "line",
-          "text": "Up in the air I go flying again,",
-          "t0": 21.065,
-          "t1": 22.999
-        },
-        {
-          "idx": 12,
-          "kind": "line",
-          "text": "Up in the air and down!",
-          "t0": 22.999,
-          "t1": 24.368
-        }
-      ]
-    },
-    "p48": {
-      "audio": "p48.mp3",
-      "folio": 48,
-      "folios": [
-        48,
-        49
-      ],
-      "strand": "informational",
-      "title": "Ellen Ochoa: From Concert Flute to Space Station",
-      "voice": "en-US-GuyNeural",
-      "rate": "-5%",
-      "duration": 153.48,
-      "source_mode": "edge_tts_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "subhead",
-          "text": "Setting a Big Goal",
-          "t0": 4.013,
-          "t1": 6.276
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Do people ever ask what job you want to do when you grow up?",
-          "t0": 6.276,
-          "t1": 10.316
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "If you are not sure yet, that is okay!",
-          "t0": 10.316,
-          "t1": 13.566
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Many kids feel the same way.",
-          "t0": 13.566,
-          "t1": 16.355
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "What matters most is picking a clear goal and working step by step to reach it.",
-          "t0": 16.355,
-          "t1": 21.263
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Ellen Ochoa did just that.",
-          "t0": 21.263,
-          "t1": 23.987
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "She became the first Hispanic woman in the world to fly in space!",
-          "t0": 23.987,
-          "t1": 28.553
-        },
-        {
-          "idx": 8,
-          "kind": "subhead",
-          "text": "Music and Math in California",
-          "t0": 28.553,
-          "t1": 31.434
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Ellen was born in California in 1958.",
-          "t0": 31.434,
-          "t1": 35.487
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "As a young student, she loved math and science projects.",
-          "t0": 35.487,
-          "t1": 39.658
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "She also played the flute every day and dreamed of playing music on stage.",
-          "t0": 39.658,
-          "t1": 44.329
-        },
-        {
-          "idx": 12,
-          "kind": "subhead",
-          "text": "Keeping Her Eyes on Her Dream",
-          "t0": 44.329,
-          "t1": 46.829
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "In high school, a few kids teased Ellen because she liked hard science books.",
-          "t0": 46.829,
-          "t1": 51.816
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Even some grown-ups did not think a girl could do well in science.",
-          "t0": 51.816,
-          "t1": 56.132
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Ellen did not listen to those unkind words.",
-          "t0": 56.132,
-          "t1": 59.539
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "She kept studying hard every year!",
-          "t0": 59.539,
-          "t1": 62.5
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "In college during the late 1970s, Ellen studied physics, the science of light and energy.",
-          "t0": 62.5,
-          "t1": 68.816
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Right around that time, NASA picked Sally Ride as its first woman astronaut.",
-          "t0": 68.816,
-          "t1": 73.908
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Seeing Sally Ride gave Ellen brave new hope.",
-          "t0": 73.908,
-          "t1": 77.408
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "After college, Ellen studied how machines work and sent her own form to NASA.",
-          "t0": 77.408,
-          "t1": 82.697
-        },
-        {
-          "idx": 21,
-          "kind": "subhead",
-          "text": "Never Losing Hope",
-          "t0": 82.697,
-          "t1": 84.908
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "The first time Ellen tried out for NASA, she was not picked.",
-          "t0": 84.908,
-          "t1": 89.132
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Still, she did not lose hope!",
-          "t0": 89.132,
-          "t1": 92.013
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "She kept working as an inventor in labs and tried again five years later in 1991.",
-          "t0": 92.013,
-          "t1": 97.882
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "That time, NASA said yes!",
-          "t0": 97.882,
-          "t1": 100.763
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Ellen trained hard with her crew.",
-          "t0": 100.763,
-          "t1": 103.5
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "In 1993, she flew into space for nine days on the shuttle Discovery.",
-          "t0": 103.5,
-          "t1": 108.921
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "Using a big robot arm, she set free and caught a satellite that studied the sun.",
-          "t0": 108.921,
-          "t1": 114.237
-        },
-        {
-          "idx": 29,
-          "kind": "sentence",
-          "text": "In 1994, she led science gear on the shuttle Atlantis.",
-          "t0": 114.237,
-          "t1": 119.0
-        },
-        {
-          "idx": 30,
-          "kind": "sentence",
-          "text": "She flew two more trips in 1999 and 2002, spending 719 hours in orbit!",
-          "t0": 119.0,
-          "t1": 126.039
-        },
-        {
-          "idx": 31,
-          "kind": "subhead",
-          "text": "New Tools, Family, and Kind Advice",
-          "t0": 126.039,
-          "t1": 129.421
-        },
-        {
-          "idx": 32,
-          "kind": "sentence",
-          "text": "Besides flying in space, Ellen invented camera systems that help NASA make space photos sharp and clear.",
-          "t0": 129.421,
-          "t1": 135.987
-        },
-        {
-          "idx": 33,
-          "kind": "sentence",
-          "text": "One of her proudest jobs is being a mom to her sons.",
-          "t0": 135.987,
-          "t1": 140.013
-        },
-        {
-          "idx": 34,
-          "kind": "sentence",
-          "text": "During space trips, she talked with her family on video calls!",
-          "t0": 140.013,
-          "t1": 144.408
-        },
-        {
-          "idx": 35,
-          "kind": "sentence",
-          "text": "Today, Ellen visits schools to cheer on young readers.",
-          "t0": 144.408,
-          "t1": 148.461
-        },
-        {
-          "idx": 36,
-          "kind": "sentence",
-          "text": "She tells kids that good teamwork and love for learning help any dream come true.",
-          "t0": 148.461,
-          "t1": 153.382
-        }
-      ]
-    },
-    "p87": {
-      "audio": "p87.mp3",
-      "folio": 87,
-      "folios": [
-        87
-      ],
-      "strand": "literature",
-      "title": "The Little Turtle",
-      "voice": "en-US-AriaNeural",
-      "rate": "-5%",
-      "duration": 27.888,
-      "source_mode": "edge_tts_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "line",
-          "text": "There was a little turtle.",
-          "t0": 1.908,
-          "t1": 4.092
-        },
-        {
-          "idx": 2,
-          "kind": "line",
-          "text": "He lived in a box.",
-          "t0": 4.092,
-          "t1": 6.289
-        },
-        {
-          "idx": 3,
-          "kind": "line",
-          "text": "He swam in a puddle.",
-          "t0": 6.289,
-          "t1": 8.434
-        },
-        {
-          "idx": 4,
-          "kind": "line",
-          "text": "He climbed on the rocks.",
-          "t0": 8.434,
-          "t1": 10.737
-        },
-        {
-          "idx": 5,
-          "kind": "line",
-          "text": "He snapped at a mosquito.",
-          "t0": 10.737,
-          "t1": 13.092
-        },
-        {
-          "idx": 6,
-          "kind": "line",
-          "text": "He snapped at a flea.",
-          "t0": 13.092,
-          "t1": 15.276
-        },
-        {
-          "idx": 7,
-          "kind": "line",
-          "text": "He snapped at a minnow.",
-          "t0": 15.276,
-          "t1": 17.513
-        },
-        {
-          "idx": 8,
-          "kind": "line",
-          "text": "And he snapped at me.",
-          "t0": 17.513,
-          "t1": 19.566
-        },
-        {
-          "idx": 9,
-          "kind": "line",
-          "text": "He caught the mosquito.",
-          "t0": 19.566,
-          "t1": 21.75
-        },
-        {
-          "idx": 10,
-          "kind": "line",
-          "text": "He caught the flea.",
-          "t0": 21.75,
-          "t1": 23.658
-        },
-        {
-          "idx": 11,
-          "kind": "line",
-          "text": "He caught the minnow.",
-          "t0": 23.658,
-          "t1": 25.618
-        },
-        {
-          "idx": 12,
-          "kind": "line",
-          "text": "But he didn't catch me.",
-          "t0": 25.618,
-          "t1": 27.816
-        }
-      ]
-    },
-    "p98": {
-      "audio": "p98.mp3",
-      "folio": 98,
-      "folios": [
-        98
-      ],
-      "strand": "literature",
-      "title": "The Thirsty Crow and the Tall Pitcher",
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 72.552,
-      "source_mode": "edge_tts_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "During a dry August week, streams shrank to thin trickles across the valley.",
-          "t0": 3.026,
-          "t1": 8.066
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "A black crow flew over dusty fields searching for water.",
-          "t0": 8.066,
-          "t1": 12.053
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "At last, she spotted a clay pitcher standing beside a farmhouse bench.",
-          "t0": 12.053,
-          "t1": 17.158
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Hopping onto the rim, the crow peered inside with hope.",
-          "t0": 17.158,
-          "t1": 21.053
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Clear water sat at the bottom, yet the pitcher's neck was narrow and deep!",
-          "t0": 21.053,
-          "t1": 25.855
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "She stretched her beak down as far as she could, but every drop stayed out of reach.",
-          "t0": 25.855,
-          "t1": 31.237
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "If she tipped the heavy jar over, all the precious water would soak into the dry dirt and vanish.",
-          "t0": 31.237,
-          "t1": 37.158
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Instead of flying away angry, the crow looked around the garden path.",
-          "t0": 37.158,
-          "t1": 41.974
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Dozens of small, round pebbles lay scattered beside the flowers.",
-          "t0": 41.974,
-          "t1": 46.697
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Picking up one pebble in her beak, she dropped it into the pitcher: plink!",
-          "t0": 46.697,
-          "t1": 51.842
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Then she dropped in a second stone, and a third.",
-          "t0": 51.842,
-          "t1": 55.487
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Stone after stone sank to the bottom and pushed the water higher up the clay neck.",
-          "t0": 55.487,
-          "t1": 60.632
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Because the patient crow refused to quit, cool water soon rose near the brim!",
-          "t0": 60.632,
-          "t1": 65.776
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Taking a long, refreshing drink, she proved that steady thinking solves what brute strength cannot.",
-          "t0": 65.776,
-          "t1": 72.487
+          "t0": 139.962,
+          "t1": 148.233
         }
       ]
     },
@@ -1115,234 +397,1104 @@
       ],
       "strand": "informational",
       "title": "Sally Ride Reaches Orbit",
-      "voice": "en-US-AndrewNeural",
-      "rate": "-5%",
-      "duration": 134.928,
-      "source_mode": "edge_tts_v32",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 155.633,
+      "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "subhead",
           "text": "A Campus Notice Opens the Sky",
-          "t0": 2.063,
-          "t1": 4.353
+          "t0": 2.64,
+          "t1": 4.36
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Have you ever looked at the night stars and dreamed of riding a rocket?",
-          "t0": 4.353,
-          "t1": 7.655
+          "t0": 4.36,
+          "t1": 11.1
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Sally Ride grew up in sunny California.",
-          "t0": 7.655,
-          "t1": 10.445
+          "t0": 11.1,
+          "t1": 12.88
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "As a girl, she loved tennis, puzzles, and science.",
-          "t0": 10.445,
-          "t1": 14.497
+          "t0": 12.88,
+          "t1": 18.5
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Back then, no American woman had ever flown in space.",
-          "t0": 14.497,
-          "t1": 18.195
+          "t0": 18.5,
+          "t1": 22.7
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "That changed one morning in 1977 at Stanford University, where Sally studied physics.",
-          "t0": 18.195,
-          "t1": 24.642
+          "t0": 22.7,
+          "t1": 28.12
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "A notice in her school paper shared big news from NASA.",
-          "t0": 24.642,
-          "t1": 28.05
+          "t0": 28.12,
+          "t1": 32.24
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "For the first time, NASA asked women to try out for the shuttle crew!",
-          "t0": 28.05,
-          "t1": 32.05
+          "t0": 32.24,
+          "t1": 37.52
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "More than eight thousand people sent in forms across the country.",
-          "t0": 32.05,
-          "t1": 35.642
+          "t0": 37.52,
+          "t1": 43.1
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "In 1978, NASA picked Sally to become an astronaut!",
-          "t0": 35.642,
-          "t1": 39.839
+          "t0": 43.1,
+          "t1": 45.52
         },
         {
           "idx": 11,
           "kind": "subhead",
           "text": "Hard Astronaut Training",
-          "t0": 39.839,
-          "t1": 41.497
+          "t0": 45.52,
+          "t1": 48.24
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Joining the astronaut corps meant years of daily practice in Houston, Texas.",
-          "t0": 41.497,
-          "t1": 46.313
+          "t0": 48.24,
+          "t1": 53.62
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Sally trained for water rescues, parachute jumps, and flight navigation.",
-          "t0": 46.313,
-          "t1": 51.129
+          "t0": 53.62,
+          "t1": 60.58
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "She also practiced clear radio talks with her crew.",
-          "t0": 51.129,
-          "t1": 54.247
+          "t0": 60.58,
+          "t1": 64.08
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Inside special planes and deep water tanks, she learned to use tools in weightlessness.",
-          "t0": 54.247,
-          "t1": 59.353
+          "t0": 64.08,
+          "t1": 70.331
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "She spent hundreds of hours inside a shuttle simulator and helped test a robot arm.",
-          "t0": 59.353,
-          "t1": 64.471
+          "t0": 70.631,
+          "t1": 76.391
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Sally loved flying fast jets so much that piloting planes became her favorite hobby.",
-          "t0": 64.471,
-          "t1": 69.668
+          "t0": 76.391,
+          "t1": 82.611
         },
         {
           "idx": 18,
           "kind": "subhead",
           "text": "Six Days Aboard Challenger",
-          "t0": 69.668,
-          "t1": 71.616
+          "t0": 82.611,
+          "t1": 85.191
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "On June 18, 1983, white rockets roared at Kennedy Space Center in Florida.",
-          "t0": 71.616,
-          "t1": 77.511
+          "t0": 85.191,
+          "t1": 90.511
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "Aboard the space shuttle Challenger, Sally Ride blasted into space at age thirty-two.",
-          "t0": 77.511,
-          "t1": 83.076
+          "t0": 90.511,
+          "t1": 97.251
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "She became the first American woman to reach orbit!",
-          "t0": 83.076,
-          "t1": 86.076
+          "t0": 97.251,
+          "t1": 99.471
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "During the six-day, 147-hour trip, Sally and four crewmates ran science tests above Earth.",
-          "t0": 86.076,
-          "t1": 93.247
+          "t0": 99.471,
+          "t1": 106.931
         },
         {
           "idx": 23,
           "kind": "sentence",
           "text": "They used the robot arm to launch and catch satellites.",
-          "t0": 93.247,
-          "t1": 96.655
+          "t0": 106.931,
+          "t1": 109.751
         },
         {
           "idx": 24,
           "kind": "sentence",
           "text": "One year later, Sally flew a second shuttle trip.",
-          "t0": 96.655,
-          "t1": 100.011
+          "t0": 109.751,
+          "t1": 114.311
         },
         {
           "idx": 25,
           "kind": "sentence",
           "text": "Later, she helped lead space teams and taught physics.",
-          "t0": 100.011,
-          "t1": 103.655
+          "t0": 114.311,
+          "t1": 119.231
         },
         {
           "idx": 26,
           "kind": "subhead",
           "text": "Helping Young Scientists Dream Big",
-          "t0": 103.655,
-          "t1": 105.826
+          "t0": 119.231,
+          "t1": 122.851
         },
         {
           "idx": 27,
           "kind": "sentence",
           "text": "For the rest of her life, Sally helped kids enjoy math and science.",
-          "t0": 105.826,
-          "t1": 110.247
+          "t0": 122.851,
+          "t1": 127.811
         },
         {
           "idx": 28,
           "kind": "sentence",
           "text": "She wrote fun space books for young readers across America.",
-          "t0": 110.247,
-          "t1": 113.945
+          "t0": 127.811,
+          "t1": 131.571
         },
         {
           "idx": 29,
           "kind": "sentence",
           "text": "In 2001, she started Sally Ride Science to welcome more girls and boys into science clubs.",
-          "t0": 113.945,
-          "t1": 120.221
+          "t0": 131.571,
+          "t1": 138.211
         },
         {
           "idx": 30,
           "kind": "sentence",
           "text": "Sally entered the Astronaut Hall of Fame for her brave flights.",
-          "t0": 120.221,
-          "t1": 123.905
+          "t0": 138.211,
+          "t1": 142.082
         },
         {
           "idx": 31,
           "kind": "sentence",
           "text": "After she passed away in 2012, she was awarded the Presidential Medal of Freedom, our nation's top civilian honor.",
-          "t0": 123.905,
-          "t1": 131.405
+          "t0": 142.382,
+          "t1": 151.262
         },
         {
           "idx": 32,
           "kind": "sentence",
           "text": "Her courage opened the sky for young explorers everywhere.",
-          "t0": 131.405,
-          "t1": 134.905
+          "t0": 151.262,
+          "t1": 155.633
+        }
+      ]
+    },
+    "p48": {
+      "audio": "p48.mp3",
+      "folio": 48,
+      "folios": [
+        48,
+        49
+      ],
+      "strand": "informational",
+      "title": "Ellen Ochoa: From Concert Flute to Space Station",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 168.153,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "Setting a Big Goal",
+          "t0": 4.4,
+          "t1": 6.66
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Do people ever ask what job you want to do when you grow up?",
+          "t0": 6.66,
+          "t1": 11.24
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "If you are not sure yet, that is okay!",
+          "t0": 11.24,
+          "t1": 14.14
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Many kids feel the same way.",
+          "t0": 14.14,
+          "t1": 16.46
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "What matters most is picking a clear goal and working step by step to reach it.",
+          "t0": 16.46,
+          "t1": 22.18
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Ellen Ochoa did just that.",
+          "t0": 22.18,
+          "t1": 24.82
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "She became the first Hispanic woman in the world to fly in space!",
+          "t0": 24.82,
+          "t1": 29.76
+        },
+        {
+          "idx": 8,
+          "kind": "subhead",
+          "text": "Music and Math in California",
+          "t0": 29.76,
+          "t1": 32.76
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Ellen was born in California in 1958.",
+          "t0": 32.76,
+          "t1": 35.42
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "As a young student, she loved math and science projects.",
+          "t0": 35.42,
+          "t1": 39.56
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "She also played the flute every day and dreamed of playing music on stage.",
+          "t0": 39.56,
+          "t1": 46.02
+        },
+        {
+          "idx": 12,
+          "kind": "subhead",
+          "text": "Keeping Her Eyes on Her Dream",
+          "t0": 46.02,
+          "t1": 48.88
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "In high school, a few kids teased Ellen because she liked hard science books.",
+          "t0": 48.88,
+          "t1": 55.28
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Even some grown-ups did not think a girl could do well in science.",
+          "t0": 55.28,
+          "t1": 59.58
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Ellen did not listen to those unkind words.",
+          "t0": 59.58,
+          "t1": 62.96
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "She kept studying hard every year!",
+          "t0": 62.96,
+          "t1": 65.771
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "In college during the late 1970s, Ellen studied physics, the science of light and energy.",
+          "t0": 66.071,
+          "t1": 73.491
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Right around that time, NASA picked Sally Ride as its first woman astronaut.",
+          "t0": 73.491,
+          "t1": 79.151
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Seeing Sally Ride gave Ellen brave new hope.",
+          "t0": 79.151,
+          "t1": 84.371
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "After college, Ellen studied how machines work and sent her own form to NASA.",
+          "t0": 84.371,
+          "t1": 90.531
+        },
+        {
+          "idx": 21,
+          "kind": "subhead",
+          "text": "Never Losing Hope",
+          "t0": 90.531,
+          "t1": 92.951
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "The first time Ellen tried out for NASA, she was not picked.",
+          "t0": 92.951,
+          "t1": 97.371
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Still, she did not lose hope!",
+          "t0": 97.371,
+          "t1": 100.551
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "She kept working as an inventor in labs and tried again five years later in 1991.",
+          "t0": 100.551,
+          "t1": 106.531
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "That time, NASA said yes!",
+          "t0": 106.531,
+          "t1": 110.171
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Ellen trained hard with her crew.",
+          "t0": 110.171,
+          "t1": 112.111
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "In 1993, she flew into space for nine days on the shuttle Discovery.",
+          "t0": 112.111,
+          "t1": 118.171
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "Using a big robot arm, she set free and caught a satellite that studied the sun.",
+          "t0": 118.171,
+          "t1": 123.631
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "In 1994, she led science gear on the shuttle Atlantis.",
+          "t0": 123.631,
+          "t1": 130.051
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "She flew two more trips in 1999 and 2002, spending 719 hours in orbit!",
+          "t0": 130.051,
+          "t1": 135.391
+        },
+        {
+          "idx": 31,
+          "kind": "subhead",
+          "text": "New Tools, Family, and Kind Advice",
+          "t0": 135.391,
+          "t1": 139.242
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "Besides flying in space, Ellen invented camera systems that help NASA make space photos sharp and clear.",
+          "t0": 139.542,
+          "t1": 147.942
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "One of her proudest jobs is being a mom to her sons.",
+          "t0": 147.942,
+          "t1": 152.962
+        },
+        {
+          "idx": 34,
+          "kind": "sentence",
+          "text": "During space trips, she talked with her family on video calls!",
+          "t0": 152.962,
+          "t1": 157.342
+        },
+        {
+          "idx": 35,
+          "kind": "sentence",
+          "text": "Today, Ellen visits schools to cheer on young readers.",
+          "t0": 157.342,
+          "t1": 161.802
+        },
+        {
+          "idx": 36,
+          "kind": "sentence",
+          "text": "She tells kids that good teamwork and love for learning help any dream come true.",
+          "t0": 161.802,
+          "t1": 168.153
+        }
+      ]
+    },
+    "p54": {
+      "audio": "p54.mp3",
+      "folio": 54,
+      "folios": [
+        54,
+        55
+      ],
+      "strand": "literature",
+      "title": "Two Rivals by the Desert Spring",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 105.282,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "On a scorching afternoon, a thirsty lion and a wild boar reached a small, cool spring at the exact same moment.",
+          "t0": 2.72,
+          "t1": 10.76
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Right away, both animals began to quarrel over who deserved the first drink of water.",
+          "t0": 10.76,
+          "t1": 17.46
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"Step aside!\" roared the golden lion, lifting his chin.",
+          "t0": 17.46,
+          "t1": 21.8
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "\"I rule these plains as king of beasts, so I drink before anyone else!\"",
+          "t0": 21.8,
+          "t1": 26.04
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"Not a chance!\" snorted the bristling boar, lowering his head.",
+          "t0": 26.04,
+          "t1": 31.84
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"My sharp tusks can rip through thick brush, so the water belongs to me first!\"",
+          "t0": 31.84,
+          "t1": 37.72
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Growling in anger, the boar charged forward and shoved the lion's shoulder.",
+          "t0": 37.72,
+          "t1": 43.08
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "The lion struck back with a heavy paw.",
+          "t0": 43.08,
+          "t1": 45.78
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Round and round the dusty rocks they struggled until both fighters were bruised, exhausted, and gasping for air.",
+          "t0": 45.78,
+          "t1": 54.08
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "As they paused to catch their breath, the lion glanced up at a crooked tree branch.",
+          "t0": 54.08,
+          "t1": 59.44
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "High overhead perched a dark, hungry vulture, watching their fight with eager eyes!",
+          "t0": 59.44,
+          "t1": 66.011
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "In a flash, both rivals realized what the bird was waiting for: whichever animal fell in battle would become the vulture's dinner.",
+          "t0": 66.311,
+          "t1": 76.031
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "\"Look up in that tree,\" the lion said quietly.",
+          "t0": 76.031,
+          "t1": 80.031
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "\"If one of us defeats the other, only that vulture wins.\"",
+          "t0": 80.031,
+          "t1": 83.211
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "\"You speak the truth,\" agreed the boar, stepping back from the water's edge.",
+          "t0": 83.211,
+          "t1": 89.671
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "\"Please, go ahead and drink first.\"",
+          "t0": 89.671,
+          "t1": 92.451
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "\"After you, my new friend,\" replied the lion politely.",
+          "t0": 92.451,
+          "t1": 96.451
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Side by side, the lion and the boar took turns drinking cool water, glad to choose friendship over foolish pride.",
+          "t0": 96.451,
+          "t1": 105.282
+        }
+      ]
+    },
+    "p86": {
+      "audio": "p86.mp3",
+      "folio": 86,
+      "folios": [
+        86
+      ],
+      "strand": "literature",
+      "title": "The Swing",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 33.051,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "line",
+          "text": "How do you like to go up in a swing,",
+          "t0": 1.38,
+          "t1": 4.7
+        },
+        {
+          "idx": 2,
+          "kind": "line",
+          "text": "Up in the air so blue?",
+          "t0": 4.7,
+          "t1": 6.9
+        },
+        {
+          "idx": 3,
+          "kind": "line",
+          "text": "Oh, I do think it the pleasantest thing",
+          "t0": 6.9,
+          "t1": 9.96
+        },
+        {
+          "idx": 4,
+          "kind": "line",
+          "text": "Ever a child can do!",
+          "t0": 9.96,
+          "t1": 12.16
+        },
+        {
+          "idx": 5,
+          "kind": "line",
+          "text": "Up in the air and over the wall,",
+          "t0": 12.16,
+          "t1": 15.02
+        },
+        {
+          "idx": 6,
+          "kind": "line",
+          "text": "Till I can see so wide,",
+          "t0": 15.02,
+          "t1": 17.16
+        },
+        {
+          "idx": 7,
+          "kind": "line",
+          "text": "Rivers and trees and cattle and all",
+          "t0": 17.16,
+          "t1": 20.38
+        },
+        {
+          "idx": 8,
+          "kind": "line",
+          "text": "Over the countryside,",
+          "t0": 20.38,
+          "t1": 22.18
+        },
+        {
+          "idx": 9,
+          "kind": "line",
+          "text": "Till I look down on the garden green,",
+          "t0": 22.18,
+          "t1": 25.32
+        },
+        {
+          "idx": 10,
+          "kind": "line",
+          "text": "Down on the roof so brown,",
+          "t0": 25.32,
+          "t1": 27.78
+        },
+        {
+          "idx": 11,
+          "kind": "line",
+          "text": "Up in the air I go flying again,",
+          "t0": 27.78,
+          "t1": 30.72
+        },
+        {
+          "idx": 12,
+          "kind": "line",
+          "text": "Up in the air and down!",
+          "t0": 30.72,
+          "t1": 33.051
+        }
+      ]
+    },
+    "p87": {
+      "audio": "p87.mp3",
+      "folio": 87,
+      "folios": [
+        87
+      ],
+      "strand": "literature",
+      "title": "The Little Turtle",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 23.811,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "line",
+          "text": "There was a little turtle.",
+          "t0": 1.74,
+          "t1": 3.86
+        },
+        {
+          "idx": 2,
+          "kind": "line",
+          "text": "He lived in a box.",
+          "t0": 3.86,
+          "t1": 5.64
+        },
+        {
+          "idx": 3,
+          "kind": "line",
+          "text": "He swam in a puddle.",
+          "t0": 5.64,
+          "t1": 7.28
+        },
+        {
+          "idx": 4,
+          "kind": "line",
+          "text": "He climbed on the rocks.",
+          "t0": 7.28,
+          "t1": 9.24
+        },
+        {
+          "idx": 5,
+          "kind": "line",
+          "text": "He snapped at a mosquito.",
+          "t0": 9.24,
+          "t1": 11.5
+        },
+        {
+          "idx": 6,
+          "kind": "line",
+          "text": "He snapped at a flea.",
+          "t0": 11.5,
+          "t1": 13.56
+        },
+        {
+          "idx": 7,
+          "kind": "line",
+          "text": "He snapped at a minnow.",
+          "t0": 13.56,
+          "t1": 15.22
+        },
+        {
+          "idx": 8,
+          "kind": "line",
+          "text": "And he snapped at me.",
+          "t0": 15.22,
+          "t1": 16.94
+        },
+        {
+          "idx": 9,
+          "kind": "line",
+          "text": "He caught the mosquito.",
+          "t0": 16.94,
+          "t1": 18.96
+        },
+        {
+          "idx": 10,
+          "kind": "line",
+          "text": "He caught the flea.",
+          "t0": 18.96,
+          "t1": 19.58
+        },
+        {
+          "idx": 11,
+          "kind": "line",
+          "text": "He caught the minnow.",
+          "t0": 19.58,
+          "t1": 21.72
+        },
+        {
+          "idx": 12,
+          "kind": "line",
+          "text": "But he didn't catch me.",
+          "t0": 21.72,
+          "t1": 23.811
+        }
+      ]
+    },
+    "p98": {
+      "audio": "p98.mp3",
+      "folio": 98,
+      "folios": [
+        98
+      ],
+      "strand": "literature",
+      "title": "The Thirsty Crow and the Tall Pitcher",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 81.402,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "During a dry August week, streams shrank to thin trickles across the valley.",
+          "t0": 3.06,
+          "t1": 9.16
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "A black crow flew over dusty fields searching for water.",
+          "t0": 9.16,
+          "t1": 13.4
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "At last, she spotted a clay pitcher standing beside a farmhouse bench.",
+          "t0": 13.4,
+          "t1": 18.72
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Hopping onto the rim, the crow peered inside with hope.",
+          "t0": 18.72,
+          "t1": 22.92
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Clear water sat at the bottom, yet the pitcher's neck was narrow and deep!",
+          "t0": 22.92,
+          "t1": 27.48
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "She stretched her beak down as far as she could, but every drop stayed out of reach.",
+          "t0": 27.48,
+          "t1": 32.68
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "If she tipped the heavy jar over, all the precious water would soak into the dry dirt and vanish.",
+          "t0": 32.68,
+          "t1": 40.42
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Instead of flying away angry, the crow looked around the garden path.",
+          "t0": 40.42,
+          "t1": 46.24
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Dozens of small, round pebbles lay scattered beside the flowers.",
+          "t0": 46.24,
+          "t1": 50.88
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Picking up one pebble in her beak, she dropped it into the pitcher: plink!",
+          "t0": 50.88,
+          "t1": 55.92
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Then she dropped in a second stone, and a third.",
+          "t0": 55.92,
+          "t1": 59.66
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Stone after stone sank to the bottom and pushed the water higher up the clay neck.",
+          "t0": 59.66,
+          "t1": 65.771
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Because the patient crow refused to quit, cool water soon rose near the brim!",
+          "t0": 66.071,
+          "t1": 72.871
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Taking a long, refreshing drink, she proved that steady thinking solves what brute strength cannot.",
+          "t0": 72.871,
+          "t1": 81.402
+        }
+      ]
+    },
+    "p102": {
+      "audio": "p102.mp3",
+      "folio": 102,
+      "folios": [
+        102,
+        103
+      ],
+      "strand": "informational",
+      "title": "Dr. Mae Jemison: Physician, Dancer, and Astronaut",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 115.362,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "Loving Both Stars and Dance",
+          "t0": 5.28,
+          "t1": 8.24
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Growing up in Chicago, Illinois, young Mae Jemison read library books at night about stars, rocks, and rockets.",
+          "t0": 8.24,
+          "t1": 18.02
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "She also practiced dance for hours every week!",
+          "t0": 18.02,
+          "t1": 21.64
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Some friends asked if she had to choose between art and science.",
+          "t0": 21.64,
+          "t1": 26.06
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Mae smiled and decided to keep both dreams.",
+          "t0": 26.06,
+          "t1": 29.92
+        },
+        {
+          "idx": 6,
+          "kind": "subhead",
+          "text": "Helping Sick People Before Space",
+          "t0": 29.92,
+          "t1": 32.96
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "At age sixteen, Mae started college at Stanford University, where she studied engineering and still put on dance shows with friends.",
+          "t0": 32.96,
+          "t1": 42.96
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Next, she earned her degree as a physician, a doctor who heals sick people.",
+          "t0": 42.96,
+          "t1": 49.04
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Serving in the Peace Corps for two years, she cared for families in West Africa.",
+          "t0": 49.04,
+          "t1": 57.8
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Watching Sally Ride fly in space showed Mae that she could join NASA too.",
+          "t0": 57.8,
+          "t1": 62.84
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "In 1987, NASA picked Mae from two thousand applicants!",
+          "t0": 62.84,
+          "t1": 66.92
+        },
+        {
+          "idx": 12,
+          "kind": "subhead",
+          "text": "Eight Days on Shuttle Endeavour",
+          "t0": 66.92,
+          "t1": 69.62
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "On September 12, 1992, Mae Jemison blasted off from Florida aboard the space shuttle Endeavour.",
+          "t0": 69.62,
+          "t1": 77.891
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "She became the first Black woman in the world to travel in space!",
+          "t0": 78.191,
+          "t1": 83.791
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Inside the shuttle's science laboratory, she ran tests on bone cells and motion sickness in zero gravity.",
+          "t0": 83.791,
+          "t1": 91.351
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "She even brought a poster from her dance school to honor creativity alongside science!",
+          "t0": 91.351,
+          "t1": 97.731
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Each day, she looked down at Chicago from high above Earth and remembered her childhood library books.",
+          "t0": 97.731,
+          "t1": 105.391
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "After leaving NASA, Mae started international science camps so curious students everywhere would use their imagination and aim high.",
+          "t0": 105.391,
+          "t1": 115.362
         }
       ]
     },
@@ -1355,283 +1507,284 @@
       ],
       "strand": "literature",
       "title": "Abadeja and the Enchanted Chicken",
-      "voice": "en-US-AriaNeural",
-      "rate": "-5%",
-      "duration": 224.352,
-      "source_mode": "edge_tts_v32",
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 240.944,
+      "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Once upon a time in the Philippines, a gentle girl named Abadeja lived in a coastal village with her father, her stepmother, and three stepsisters.",
-          "t0": 3.132,
-          "t1": 12.829
+          "t0": 2.92,
+          "t1": 14.86
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Because Abadeja was kindhearted and graceful, her jealous stepmother frowned at her every day and forced her to do the hardest chores in the house.",
-          "t0": 12.829,
-          "t1": 21.855
+          "t0": 14.86,
+          "t1": 24.14
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "One morning, the stepmother shoved two squares of cloth into Abadeja's hands.",
-          "t0": 21.855,
-          "t1": 27.763
+          "t0": 24.14,
+          "t1": 29.6
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "One cloth was snowy white, and the other was coal black.",
-          "t0": 27.763,
-          "t1": 32.053
+          "t0": 29.6,
+          "t1": 34.5
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "\"Carry these down to the river,\" her stepmother ordered.",
-          "t0": 32.053,
-          "t1": 36.039
+          "t0": 34.5,
+          "t1": 39.5
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "\"Scrub them until the white cloth turns black and the black cloth turns white!",
-          "t0": 36.039,
-          "t1": 41.25
+          "t0": 39.5,
+          "t1": 44.82
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Do not come home until it is done, or you will be punished.\"",
-          "t0": 41.25,
-          "t1": 45.447
+          "t0": 44.82,
+          "t1": 49.36
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Knowing the task was impossible, Abadeja knelt beside the riverbanks and wept.",
-          "t0": 45.447,
-          "t1": 51.026
+          "t0": 49.36,
+          "t1": 55.38
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "All at once, a kind woman in shimmering robes stepped out from the bamboo shade.",
-          "t0": 51.026,
-          "t1": 56.461
+          "t0": 55.38,
+          "t1": 61.66
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "\"Why are you crying, child?\" she asked gently.",
-          "t0": 56.461,
-          "t1": 60.276
+          "t0": 61.66,
+          "t1": 65.42
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "When Abadeja explained her trouble, the woman lightly touched both cloths.",
-          "t0": 60.276,
-          "t1": 65.553
+          "t0": 65.42,
+          "t1": 70.851
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "In a single blink, the white square turned deep black and the black square turned snowy white!",
-          "t0": 65.553,
-          "t1": 71.737
+          "t0": 71.151,
+          "t1": 78.471
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "\"Return to this bend in the river whenever you need help,\" the woman promised.",
-          "t0": 71.737,
-          "t1": 76.724
+          "t0": 78.471,
+          "t1": 84.111
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Abadeja hurried home safely, leaving her stepmother speechless.",
-          "t0": 76.724,
-          "t1": 81.658
+          "t0": 84.111,
+          "t1": 89.351
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "The very next afternoon, a wild boar wandered into the yard and ripped a woven straw floor mat to shreds.",
-          "t0": 81.658,
-          "t1": 88.921
+          "t0": 89.351,
+          "t1": 97.751
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "Furious, the stepmother tossed the ruined mat at Abadeja.",
-          "t0": 88.921,
-          "t1": 93.447
+          "t0": 97.751,
+          "t1": 101.831
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "\"Mend every strip until this mat looks good as new, or face punishment!\" she barked.",
-          "t0": 93.447,
-          "t1": 99.289
+          "t0": 101.831,
+          "t1": 108.251
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Crying softly, Abadeja carried the torn straw back to the river.",
-          "t0": 99.289,
-          "t1": 104.303
+          "t0": 108.251,
+          "t1": 113.211
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Her kind helper appeared once more, shook the mat in the breeze, and made every strand whole and spotless!",
-          "t0": 104.303,
-          "t1": 111.592
+          "t0": 113.211,
+          "t1": 122.371
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "Before Abadeja left, the woman also placed a bright, feathered pet chicken in her arms.",
-          "t0": 111.592,
-          "t1": 117.987
+          "t0": 122.371,
+          "t1": 129.131
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "Seeing the fixed mat and happy chicken only made the stepmother angrier.",
-          "t0": 117.987,
-          "t1": 122.987
+          "t0": 129.131,
+          "t1": 133.691
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "Next day, while Abadeja was gathering firewood, her cruel stepmother cooked the pet chicken for supper!",
-          "t0": 122.987,
-          "t1": 130.171
+          "t0": 133.691,
+          "t1": 142.042
         },
         {
           "idx": 23,
           "kind": "sentence",
           "text": "Heartbroken, Abadeja ran back to the river with the chicken's two little feet.",
-          "t0": 130.171,
-          "t1": 135.474
+          "t0": 142.342,
+          "t1": 148.122
         },
         {
           "idx": 24,
           "kind": "sentence",
           "text": "\"Do not despair,\" her helper comforted her.",
-          "t0": 135.474,
-          "t1": 139.066
+          "t0": 148.122,
+          "t1": 151.402
         },
         {
           "idx": 25,
           "kind": "sentence",
           "text": "\"Bury those feet in a quiet clearing deep inside the forest.\"",
-          "t0": 139.066,
-          "t1": 143.526
+          "t0": 151.402,
+          "t1": 156.202
         },
         {
           "idx": 26,
           "kind": "sentence",
           "text": "Abadeja planted the feet carefully and waited one full month.",
-          "t0": 143.526,
-          "t1": 148.158
+          "t0": 156.202,
+          "t1": 160.982
         },
         {
           "idx": 27,
           "kind": "sentence",
           "text": "When she visited the clearing again, two wondrous trees had sprouted from the soil!",
-          "t0": 148.158,
-          "t1": 153.789
+          "t0": 160.982,
+          "t1": 166.862
         },
         {
           "idx": 28,
           "kind": "sentence",
           "text": "Their branches sparkled with silk gowns, golden necklaces, and jewel rings.",
-          "t0": 153.789,
-          "t1": 159.355
+          "t0": 166.862,
+          "t1": 173.022
         },
         {
           "idx": 29,
           "kind": "sentence",
           "text": "Abadeja smiled with gratitude, keeping the secret garden safe from her greedy stepmother.",
-          "t0": 159.355,
-          "t1": 165.658
+          "t0": 173.022,
+          "t1": 179.622
         },
         {
           "idx": 30,
           "kind": "sentence",
           "text": "Soon after, the son of the richest merchant in the village walked along a forest trail and discovered the shining trees.",
-          "t0": 165.658,
-          "t1": 173.211
+          "t0": 179.622,
+          "t1": 188.042
         },
         {
           "idx": 31,
           "kind": "sentence",
           "text": "Admiring a gold ring on a low branch, he slipped it onto his finger.",
-          "t0": 173.211,
-          "t1": 178.118
+          "t0": 188.042,
+          "t1": 193.242
         },
         {
           "idx": 32,
           "kind": "sentence",
           "text": "Instantly, the band held tight and refused to budge!",
-          "t0": 178.118,
-          "t1": 182.25
+          "t0": 193.242,
+          "t1": 197.782
         },
         {
           "idx": 33,
           "kind": "sentence",
           "text": "Back in the village, his wise father announced a plan: \"Invite every young woman to try sliding this ring free.",
-          "t0": 182.25,
-          "t1": 189.855
+          "t0": 197.782,
+          "t1": 206.142
         },
         {
           "idx": 34,
           "kind": "sentence",
           "text": "Whoever removes it with ease shall become your bride.\"",
-          "t0": 189.855,
-          "t1": 193.487
+          "t0": 206.142,
+          "t1": 209.913
         },
         {
           "idx": 35,
           "kind": "sentence",
           "text": "Girl after girl tugged at the ring, including Abadeja's three stepsisters, while the stepmother hid Abadeja indoors.",
-          "t0": 193.487,
-          "t1": 201.855
+          "t0": 210.213,
+          "t1": 219.273
         },
         {
           "idx": 36,
           "kind": "sentence",
           "text": "Yet the gold band stayed locked fast.",
-          "t0": 201.855,
-          "t1": 205.092
+          "t0": 219.273,
+          "t1": 221.173
         },
         {
           "idx": 37,
           "kind": "sentence",
           "text": "Hearing that one daughter had not tried, the merchant insisted that Abadeja step forward.",
-          "t0": 205.092,
-          "t1": 211.355
+          "t0": 221.173,
+          "t1": 228.053
         },
         {
           "idx": 38,
           "kind": "sentence",
           "text": "The moment Abadeja's gentle fingers touched the ring, it slid right off!",
-          "t0": 211.355,
-          "t1": 216.697
+          "t0": 228.053,
+          "t1": 233.413
         },
         {
           "idx": 39,
           "kind": "sentence",
           "text": "Soon Abadeja and the merchant's son were joyfully married, and her patience brought happiness for all the years ahead.",
-          "t0": 216.697,
-          "t1": 224.25
+          "t0": 233.413,
+          "t1": 240.944
         }
       ]
     },
@@ -1645,530 +1798,389 @@
       ],
       "strand": "literature",
       "title": "Cinderella and the Glass Slipper",
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 267.288,
-      "source_mode": "edge_tts_v32",
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 301.455,
+      "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Long ago in a French town lived a kind man and his gentle daughter.",
-          "t0": 2.842,
-          "t1": 7.329
+          "t0": 2.92,
+          "t1": 7.86
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "After his first wife passed away, he married a proud woman with two daughters of her own.",
-          "t0": 7.329,
-          "t1": 13.039
+          "t0": 7.86,
+          "t1": 13.98
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "The stepmother and her daughters wore silk bows, yet their hearts were cold and envious.",
-          "t0": 13.039,
-          "t1": 18.645
+          "t0": 13.98,
+          "t1": 20.76
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "Because the girl was sweet and patient, her stepmother gave her every chore from dawn to night.",
-          "t0": 18.645,
-          "t1": 24.474
+          "t0": 20.76,
+          "t1": 28.94
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "When work ended, the tired girl sat near the fireplace cinders to stay warm.",
-          "t0": 24.474,
-          "t1": 29.895
+          "t0": 28.94,
+          "t1": 35.8
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Her stepsisters teased her apron and called her Cinderella.",
-          "t0": 29.895,
-          "t1": 33.961
+          "t0": 35.8,
+          "t1": 38.38
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "One morning, riders brought a royal letter to every house in the valley.",
-          "t0": 33.961,
-          "t1": 38.776
+          "t0": 38.38,
+          "t1": 46.0
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "The king's son was holding a grand ball at the palace, and every young lady was invited!",
-          "t0": 38.776,
-          "t1": 44.539
+          "t0": 46.0,
+          "t1": 50.22
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "For days, Cinderella ironed velvet skirts and curled her stepsisters' hair while they bragged about court.",
-          "t0": 44.539,
-          "t1": 51.171
+          "t0": 50.22,
+          "t1": 59.86
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "When she asked to go too, her stepmother laughed.",
-          "t0": 51.171,
-          "t1": 54.921
+          "t0": 59.86,
+          "t1": 62.64
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "\"Look at your dusty clothes!\" she snapped.",
-          "t0": 54.921,
-          "t1": 58.342
+          "t0": 62.64,
+          "t1": 66.66
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "\"Stay by the kitchen hearth where nobody will laugh at you.\"",
-          "t0": 58.342,
-          "t1": 62.105
+          "t0": 66.66,
+          "t1": 71.371
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Cinderella held back her tears until their coach rolled away, and then she wept by the garden gate.",
-          "t0": 62.105,
-          "t1": 68.382
+          "t0": 71.671,
+          "t1": 79.011
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "All at once, soft starlight shone on the garden stones.",
-          "t0": 68.382,
-          "t1": 72.579
+          "t0": 79.011,
+          "t1": 83.351
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Her fairy godmother stood beside her in a blue cloak.",
-          "t0": 72.579,
-          "t1": 76.421
+          "t0": 83.351,
+          "t1": 87.511
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "\"Tell me why you are crying, child,\" she said.",
-          "t0": 76.421,
-          "t1": 79.934
+          "t0": 87.511,
+          "t1": 91.051
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "\"I wish I could visit the ball,\"",
-          "t0": 79.934,
-          "t1": 81.825
+          "t0": 91.051,
+          "t1": 94.591
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Cinderella whispered, \"yet I have only tattered clothes.\"",
-          "t0": 81.825,
-          "t1": 85.605
+          "t0": 94.591,
+          "t1": 98.351
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Smiling, the fairy tapped an orange pumpkin with her wand.",
-          "t0": 85.605,
-          "t1": 89.895
+          "t0": 98.351,
+          "t1": 102.811
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "In a flash, it turned into a golden carriage!",
-          "t0": 89.895,
-          "t1": 93.447
+          "t0": 102.811,
+          "t1": 106.831
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "Next, she tapped six mice until six white horses stood in harness, and a whiskered rat became a driver.",
-          "t0": 93.447,
-          "t1": 100.776
+          "t0": 106.831,
+          "t1": 114.131
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "With one more wave of the wand, Cinderella's old apron turned into a spotless gown of blue and gold.",
-          "t0": 100.776,
-          "t1": 107.197
+          "t0": 114.131,
+          "t1": 121.991
         },
         {
           "idx": 23,
           "kind": "sentence",
           "text": "On her feet shone glass slippers that sparkled like frost!",
-          "t0": 107.197,
-          "t1": 111.316
+          "t0": 121.991,
+          "t1": 126.651
         },
         {
           "idx": 24,
           "kind": "sentence",
           "text": "\"Enjoy the dance, child,\" her helper warned.",
-          "t0": 111.316,
-          "t1": 115.0
+          "t0": 126.651,
+          "t1": 129.791
         },
         {
           "idx": 25,
           "kind": "sentence",
           "text": "\"Just promise to leave before the palace clock strikes the final chime of twelve!",
-          "t0": 115.0,
-          "t1": 119.974
+          "t0": 129.791,
+          "t1": 135.811
         },
         {
           "idx": 26,
           "kind": "sentence",
           "text": "At midnight, every spell will end.\"",
-          "t0": 119.974,
-          "t1": 122.987
+          "t0": 135.811,
+          "t1": 138.682
         },
         {
           "idx": 27,
           "kind": "sentence",
           "text": "When Cinderella entered the bright ballroom, the music paused and guests turned in wonder.",
-          "t0": 122.987,
-          "t1": 128.566
+          "t0": 138.982,
+          "t1": 145.622
         },
         {
           "idx": 28,
           "kind": "sentence",
           "text": "Even her stepmother and stepsisters did not recognize the stranger without ashes on her cheeks!",
-          "t0": 128.566,
-          "t1": 134.553
+          "t0": 145.622,
+          "t1": 151.482
         },
         {
           "idx": 29,
           "kind": "sentence",
           "text": "The prince greeted her right away, charmed by her kind manners.",
-          "t0": 134.553,
-          "t1": 138.987
+          "t0": 151.482,
+          "t1": 155.922
         },
         {
           "idx": 30,
           "kind": "sentence",
           "text": "Hour after hour flew past as they danced across the floor.",
-          "t0": 138.987,
-          "t1": 143.342
+          "t0": 155.922,
+          "t1": 160.302
         },
         {
           "idx": 31,
           "kind": "sentence",
           "text": "Cinderella even shared a plate of sweet oranges with her two stepsisters.",
-          "t0": 143.342,
-          "t1": 148.197
+          "t0": 160.302,
+          "t1": 165.162
         },
         {
           "idx": 32,
           "kind": "sentence",
           "text": "Suddenly, the bell in the high clock tower began to ring: bong, bong, bong!",
-          "t0": 148.197,
-          "t1": 154.316
+          "t0": 165.162,
+          "t1": 171.142
         },
         {
           "idx": 33,
           "kind": "sentence",
           "text": "Looking up with a gasp, Cinderella saw the hands reaching midnight!",
-          "t0": 154.316,
-          "t1": 158.842
+          "t0": 171.142,
+          "t1": 176.762
         },
         {
           "idx": 34,
           "kind": "sentence",
           "text": "She bowed and ran down the palace stairs.",
-          "t0": 158.842,
-          "t1": 162.0
+          "t0": 176.762,
+          "t1": 179.702
         },
         {
           "idx": 35,
           "kind": "sentence",
           "text": "As she hurried down the steps, one glass slipper slid off her heel, yet she could not stop.",
-          "t0": 162.0,
-          "t1": 168.105
+          "t0": 179.702,
+          "t1": 185.962
         },
         {
           "idx": 36,
           "kind": "sentence",
           "text": "At the twelfth chime, the carriage and horses vanished into thin air!",
-          "t0": 168.105,
-          "t1": 172.816
+          "t0": 185.962,
+          "t1": 189.902
         },
         {
           "idx": 37,
           "kind": "sentence",
           "text": "Out on the dark road stood a girl in a plain apron with one glass slipper tucked inside her pocket.",
-          "t0": 172.816,
-          "t1": 179.092
+          "t0": 189.902,
+          "t1": 197.662
         },
         {
           "idx": 38,
           "kind": "sentence",
           "text": "Back on the stairs, the prince knelt and picked up the lone glass slipper.",
-          "t0": 179.092,
-          "t1": 183.947
+          "t0": 197.662,
+          "t1": 202.513
         },
         {
           "idx": 39,
           "kind": "sentence",
           "text": "At sunrise, riders rode down every street with news from the palace.",
-          "t0": 183.947,
-          "t1": 188.961
+          "t0": 202.813,
+          "t1": 208.853
         },
         {
           "idx": 40,
           "kind": "sentence",
           "text": "The prince would marry the young woman whose foot fit the delicate shoe with ease.",
-          "t0": 188.961,
-          "t1": 193.684
+          "t0": 208.853,
+          "t1": 215.073
         },
         {
           "idx": 41,
           "kind": "sentence",
           "text": "House after house, eager daughters pushed their toes toward the velvet cushion.",
-          "t0": 193.684,
-          "t1": 198.75
+          "t0": 215.073,
+          "t1": 221.513
         },
         {
           "idx": 42,
           "kind": "sentence",
           "text": "Still, the glass slipper was too small for every foot.",
-          "t0": 198.75,
-          "t1": 202.974
+          "t0": 221.513,
+          "t1": 225.953
         },
         {
           "idx": 43,
           "kind": "sentence",
           "text": "At last, the prince and his messenger reached Cinderella's cottage.",
-          "t0": 202.974,
-          "t1": 207.724
+          "t0": 225.953,
+          "t1": 231.793
         },
         {
           "idx": 44,
           "kind": "sentence",
           "text": "Both stepsisters squeezed with all their strength, but neither foot could fit inside.",
-          "t0": 207.724,
-          "t1": 213.289
+          "t0": 231.793,
+          "t1": 238.313
         },
         {
           "idx": 45,
           "kind": "sentence",
           "text": "Stepping forward, Cinderella asked softly, \"May I try it on too?\"",
-          "t0": 213.289,
-          "t1": 218.303
+          "t0": 238.313,
+          "t1": 244.033
         },
         {
           "idx": 46,
           "kind": "sentence",
           "text": "Her stepsisters burst out laughing, yet the prince noticed her calm, honest eyes.",
-          "t0": 218.303,
-          "t1": 223.947
+          "t0": 244.033,
+          "t1": 251.513
         },
         {
           "idx": 47,
           "kind": "sentence",
           "text": "He asked his helper to kneel before her chair.",
-          "t0": 223.947,
-          "t1": 227.329
+          "t0": 251.513,
+          "t1": 254.573
         },
         {
           "idx": 48,
           "kind": "sentence",
           "text": "When Cinderella placed her foot on the cushion, the glass slipper slid on smoothly!",
-          "t0": 227.329,
-          "t1": 232.829
+          "t0": 254.573,
+          "t1": 261.673
         },
         {
           "idx": 49,
           "kind": "sentence",
           "text": "Then she pulled its matching twin out of her pocket.",
-          "t0": 232.829,
-          "t1": 236.316
+          "t0": 261.673,
+          "t1": 265.693
         },
         {
           "idx": 50,
           "kind": "sentence",
           "text": "In an instant, her fairy godmother appeared and restored her shining gown, leaving her sisters speechless.",
-          "t0": 236.316,
-          "t1": 243.105
+          "t0": 265.693,
+          "t1": 274.313
         },
         {
           "idx": 51,
           "kind": "sentence",
           "text": "Falling to their knees, both stepsisters begged Cinderella to forgive their cruel words.",
-          "t0": 243.105,
-          "t1": 248.789
+          "t0": 274.313,
+          "t1": 281.224
         },
         {
           "idx": 52,
           "kind": "sentence",
           "text": "Because Cinderella had a warm, forgiving heart, she lifted them up and made peace right away.",
-          "t0": 248.789,
-          "t1": 254.803
+          "t0": 281.524,
+          "t1": 288.264
         },
         {
           "idx": 53,
           "kind": "sentence",
           "text": "Soon Cinderella and the prince celebrated a joyful wedding at the palace.",
-          "t0": 254.803,
-          "t1": 259.658
+          "t0": 288.264,
+          "t1": 293.204
         },
         {
           "idx": 54,
           "kind": "sentence",
           "text": "Instead of repaying meanness with anger, she welcomed her sisters to court and treated them with kindness for years to come.",
-          "t0": 259.658,
-          "t1": 267.197
-        }
-      ]
-    },
-    "p102": {
-      "audio": "p102.mp3",
-      "folio": 102,
-      "folios": [
-        102,
-        103
-      ],
-      "strand": "informational",
-      "title": "Dr. Mae Jemison: Physician, Dancer, and Astronaut",
-      "voice": "en-US-AndrewNeural",
-      "rate": "-5%",
-      "duration": 89.352,
-      "source_mode": "edge_tts_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "subhead",
-          "text": "Loving Both Stars and Dance",
-          "t0": 4.432,
-          "t1": 6.484
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Growing up in Chicago, Illinois, young Mae Jemison read library books at night about stars, rocks, and rockets.",
-          "t0": 6.484,
-          "t1": 14.195
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "She also practiced dance for hours every week!",
-          "t0": 14.195,
-          "t1": 17.063
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Some friends asked if she had to choose between art and science.",
-          "t0": 17.063,
-          "t1": 20.708
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Mae smiled and decided to keep both dreams.",
-          "t0": 20.708,
-          "t1": 23.603
-        },
-        {
-          "idx": 6,
-          "kind": "subhead",
-          "text": "Helping Sick People Before Space",
-          "t0": 23.603,
-          "t1": 25.853
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "At age sixteen, Mae started college at Stanford University, where she studied engineering and still put on dance shows with friends.",
-          "t0": 25.853,
-          "t1": 33.576
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Next, she earned her degree as a physician, a doctor who heals sick people.",
-          "t0": 33.576,
-          "t1": 38.3
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Serving in the Peace Corps for two years, she cared for families in West Africa.",
-          "t0": 38.3,
-          "t1": 43.089
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Watching Sally Ride fly in space showed Mae that she could join NASA too.",
-          "t0": 43.089,
-          "t1": 47.511
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "In 1987, NASA picked Mae from two thousand applicants!",
-          "t0": 47.511,
-          "t1": 51.616
-        },
-        {
-          "idx": 12,
-          "kind": "subhead",
-          "text": "Eight Days on Shuttle Endeavour",
-          "t0": 51.616,
-          "t1": 53.55
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "On September 12, 1992, Mae Jemison blasted off from Florida aboard the space shuttle Endeavour.",
-          "t0": 53.55,
-          "t1": 60.3
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "She became the first Black woman in the world to travel in space!",
-          "t0": 60.3,
-          "t1": 64.182
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Inside the shuttle's science laboratory, she ran tests on bone cells and motion sickness in zero gravity.",
-          "t0": 64.182,
-          "t1": 70.721
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "She even brought a poster from her dance school to honor creativity alongside science!",
-          "t0": 70.721,
-          "t1": 75.839
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Each day, she looked down at Chicago from high above Earth and remembered her childhood library books.",
-          "t0": 75.839,
-          "t1": 81.668
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "After leaving NASA, Mae started international science camps so curious students everywhere would use their imagination and aim high.",
-          "t0": 81.668,
-          "t1": 89.326
+          "t0": 293.204,
+          "t1": 301.455
         }
       ]
     }
@@ -2176,63 +2188,63 @@
   "openers": {
     "u1_opener": {
       "audio": "u1_opener.mp3",
-      "video": "u1_opener.mp4",
       "unit_num": 1,
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 19.272,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 18.971,
       "text": "Unit 1. Sally Ride Reaches Orbit · American Space Pioneers. Use glossaries, dictionary guide words, and root clues. Use bold subheadings, author's purpose, and a timeline. Write one question you would ask an astronaut back from space.",
-      "source_mode": "edge_tts_v32"
+      "source_mode": "gemini_aoede_natural_v32"
     },
     "u2_opener": {
       "audio": "u2_opener.mp3",
-      "video": "u2_opener.mp4",
       "unit_num": 2,
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 21.36,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 18.851,
       "text": "Unit 2. Carving Four Presidents in Granite · National Landmarks. Read digital web menus, sidebars, bold print, and photo captions. Find the main idea and supporting historical facts in a web feature. Name one famous landmark you have seen or want to visit, and tell why.",
-      "source_mode": "edge_tts_v32"
-    },
-    "u3_opener": {
-      "audio": "u3_opener.mp3",
-      "video": "u3_opener.mp4",
-      "unit_num": 3,
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 19.896,
-      "text": "Unit 3. The Wise King and the Buried Coins · World Folktales. Use sentence context clues and prefixes (un-, dis-, re-). Find a folktale's central lesson and map plot with S.W.B.S.T. Write about a time someone solved a problem in a clever, fair way.",
-      "source_mode": "edge_tts_v32"
-    },
-    "u4_opener": {
-      "audio": "u4_opener.mp3",
-      "video": "u4_opener.mp4",
-      "unit_num": 4,
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 20.448,
-      "text": "Unit 4. Two Rivals by the Desert Spring · Classic Aesop Fables. Compare shades of meaning among related verbs and adjectives. Identify a fable's moral and map cause and effect in character change. Write one fair way two friends can take turns when they want the same thing.",
-      "source_mode": "edge_tts_v32"
+      "source_mode": "gemini_aoede_natural_v32"
     },
     "u5_opener": {
       "audio": "u5_opener.mp3",
-      "video": "u5_opener.mp4",
       "unit_num": 5,
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 19.8,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 19.371,
       "text": "Unit 5. Cinderella & Abadeja · Comparing World Fairytales. Explore shades of feeling and compound words in world tales. Read uncut French Cinderella and Philippine Abadeja side by side. Name one story you love and tell what wise lesson it teaches.",
-      "source_mode": "edge_tts_v32"
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "unit_num": 4,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 20.691,
+      "text": "Unit 4. Two Rivals by the Desert Spring · Classic Aesop Fables. Compare shades of meaning among related verbs and adjectives. Identify a fable's moral and map cause and effect in character change. Write one fair way two friends can take turns when they want the same thing.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "unit_num": 3,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 21.571,
+      "text": "Unit 3. The Wise King and the Buried Coins · World Folktales. Use sentence context clues and prefixes (un-, dis-, re-). Find a folktale's central lesson and map plot with S.W.B.S.T. Write about a time someone solved a problem in a clever, fair way.",
+      "source_mode": "gemini_aoede_natural_v32"
     },
     "u6_opener": {
       "audio": "u6_opener.mp3",
-      "video": "u6_opener.mp4",
       "unit_num": 6,
-      "voice": "en-US-JennyNeural",
-      "rate": "-5%",
-      "duration": 20.616,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 21.971,
       "text": "Unit 6. The Swing & The Little Turtle · Classic Lyric Poetry. Make real-life sensory connections to descriptive words in verse. Hear rhythm beats, rhyme patterns, stanzas, and playful repetition. Describe what you see and feel when you swing high or play outdoors on a sunny day.",
-      "source_mode": "edge_tts_v32"
+      "source_mode": "gemini_aoede_natural_v32"
     }
   },
   "p22": {
@@ -2244,299 +2256,158 @@
     ],
     "strand": "informational",
     "title": "Carving Four Presidents at Mount Rushmore",
-    "voice": "en-US-GuyNeural",
-    "rate": "-5%",
-    "duration": 96.792,
-    "source_mode": "edge_tts_v32",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 101.522,
+    "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "subhead",
         "text": "A Bold Plan for South Dakota",
-        "t0": 3.329,
-        "t1": 6.158
+        "t0": 3.44,
+        "t1": 6.16
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "South Dakota has wide green plains and tall pine hills.",
-        "t0": 6.158,
-        "t1": 10.197
+        "t0": 6.16,
+        "t1": 11.38
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Still, long ago, not many travelers came to visit the state.",
-        "t0": 10.197,
-        "t1": 14.934
+        "t0": 11.38,
+        "t1": 15.28
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "A historian named Doane Robinson wanted a smart way to attract visitors to the Black Hills.",
-        "t0": 14.934,
-        "t1": 20.816
+        "t0": 15.28,
+        "t1": 21.7
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "He wrote to a sculptor named Gutzon Borglum and shared a big plan.",
-        "t0": 20.816,
-        "t1": 25.289
+        "t0": 21.7,
+        "t1": 26.66
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Robinson pictured giant faces carved right into the high gray granite of a mountain!",
-        "t0": 25.289,
-        "t1": 30.592
+        "t0": 26.66,
+        "t1": 32.7
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Workers started carving on October 4, 1927.",
-        "t0": 30.592,
-        "t1": 35.355
+        "t0": 32.7,
+        "t1": 35.42
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Shaping the hard stone took fourteen long years to finish.",
-        "t0": 35.355,
-        "t1": 39.461
+        "t0": 35.42,
+        "t1": 39.34
       },
       {
         "idx": 9,
         "kind": "subhead",
         "text": "Four Presidents in Stone",
-        "t0": 39.461,
-        "t1": 42.0
+        "t0": 39.34,
+        "t1": 41.84
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Borglum liked the mountain plan right away.",
-        "t0": 42.0,
-        "t1": 45.263
+        "t0": 41.84,
+        "t1": 44.32
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "He picked four presidents of our country to carve into the cliff.",
-        "t0": 45.263,
-        "t1": 49.513
+        "t0": 44.32,
+        "t1": 50.46
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Those four men are George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.",
-        "t0": 49.513,
-        "t1": 55.829
+        "t0": 50.46,
+        "t1": 56.76
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Borglum chose them because their leadership stands for the first 150 years of American history.",
-        "t0": 55.829,
-        "t1": 62.224
+        "t0": 56.76,
+        "t1": 64.1
       },
       {
         "idx": 14,
         "kind": "subhead",
         "text": "Sidebar · Cool Facts for Park Guests",
-        "t0": 62.224,
-        "t1": 65.434
+        "t0": 64.1,
+        "t1": 67.52
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Mount Rushmore stands 5,725 feet tall.",
-        "t0": 65.434,
-        "t1": 70.197
+        "t0": 67.52,
+        "t1": 70.771
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "People named the peak in 1885 for Charles E.",
-        "t0": 70.197,
-        "t1": 73.374
+        "t0": 71.071,
+        "t1": 74.311
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Rushmore, a visiting lawyer from New York.",
-        "t0": 73.374,
-        "t1": 76.461
+        "t0": 74.311,
+        "t1": 78.391
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Each winter brings ten to twenty inches of snow to the hills.",
-        "t0": 76.461,
-        "t1": 80.658
+        "t0": 78.391,
+        "t1": 83.031
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Guests walking on the park trails often spot bison, elk, bighorn sheep, and bobcats.",
-        "t0": 80.658,
-        "t1": 86.776
+        "t0": 83.031,
+        "t1": 89.971
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "White mountain goats and mule deer climb the steep rocks too!",
-        "t0": 86.776,
-        "t1": 90.724
+        "t0": 89.971,
+        "t1": 94.391
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "Today, millions of families visit South Dakota each year to see this famous stone monument.",
-        "t0": 90.724,
-        "t1": 96.711
-      }
-    ]
-  },
-  "p54": {
-    "audio": "p54.mp3",
-    "folio": 54,
-    "folios": [
-      54,
-      55
-    ],
-    "strand": "literature",
-    "title": "Two Rivals by the Desert Spring",
-    "voice": "en-US-AriaNeural",
-    "rate": "-5%",
-    "duration": 100.344,
-    "source_mode": "edge_tts_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "On a scorching afternoon, a thirsty lion and a wild boar reached a small, cool spring at the exact same moment.",
-        "t0": 2.921,
-        "t1": 10.737
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Right away, both animals began to quarrel over who deserved the first drink of water.",
-        "t0": 10.737,
-        "t1": 16.803
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "\"Step aside!\" roared the golden lion, lifting his chin.",
-        "t0": 16.803,
-        "t1": 21.158
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "\"I rule these plains as king of beasts, so I drink before anyone else!\"",
-        "t0": 21.158,
-        "t1": 26.184
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "\"Not a chance!\" snorted the bristling boar, lowering his head.",
-        "t0": 26.184,
-        "t1": 30.737
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "\"My sharp tusks can rip through thick brush, so the water belongs to me first!\"",
-        "t0": 30.737,
-        "t1": 36.197
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Growling in anger, the boar charged forward and shoved the lion's shoulder.",
-        "t0": 36.197,
-        "t1": 41.355
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "The lion struck back with a heavy paw.",
-        "t0": 41.355,
-        "t1": 44.553
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Round and round the dusty rocks they struggled until both fighters were bruised, exhausted, and gasping for air.",
-        "t0": 44.553,
-        "t1": 52.066
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "As they paused to catch their breath, the lion glanced up at a crooked tree branch.",
-        "t0": 52.066,
-        "t1": 57.605
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "High overhead perched a dark, hungry vulture, watching their fight with eager eyes!",
-        "t0": 57.605,
-        "t1": 63.5
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "In a flash, both rivals realized what the bird was waiting for: whichever animal fell in battle would become the vulture's dinner.",
-        "t0": 63.5,
-        "t1": 71.921
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "\"Look up in that tree,\" the lion said quietly.",
-        "t0": 71.921,
-        "t1": 75.711
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "\"If one of us defeats the other, only that vulture wins.\"",
-        "t0": 75.711,
-        "t1": 79.895
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "\"You speak the truth,\" agreed the boar, stepping back from the water's edge.",
-        "t0": 79.895,
-        "t1": 85.039
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "\"Please, go ahead and drink first.\"",
-        "t0": 85.039,
-        "t1": 88.158
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "\"After you, my new friend,\" replied the lion politely.",
-        "t0": 88.158,
-        "t1": 92.382
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Side by side, the lion and the boar took turns drinking cool water, glad to choose friendship over foolish pride.",
-        "t0": 92.382,
-        "t1": 100.263
+        "t0": 94.391,
+        "t1": 101.522
       }
     ]
   },
@@ -2549,792 +2420,214 @@
     ],
     "strand": "literature",
     "title": "The Wise King and the Buried Coins",
-    "voice": "en-US-AriaNeural",
-    "rate": "-5%",
-    "duration": 142.056,
-    "source_mode": "edge_tts_v32",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 148.233,
+    "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Long ago in India, a clever man pretended to be very poor.",
-        "t0": 3.105,
-        "t1": 7.908
+        "t0": 3.02,
+        "t1": 8.54
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Every morning he sat in the town square beside a woven basket.",
-        "t0": 7.908,
-        "t1": 12.553
+        "t0": 8.54,
+        "t1": 12.96
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Kind neighbors dropped coins into his basket because they believed helping the poor brought good fortune.",
-        "t0": 12.553,
-        "t1": 18.842
+        "t0": 12.96,
+        "t1": 19.52
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "In return, the man shared wise advice.",
-        "t0": 18.842,
-        "t1": 22.461
+        "t0": 19.52,
+        "t1": 23.08
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Before long, people came from miles around to hear his counsel, and his basket filled with coins.",
-        "t0": 22.461,
-        "t1": 29.158
+        "t0": 23.08,
+        "t1": 30.16
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "The man could have shared his extra coins with hungry families, yet he kept every single piece for himself.",
-        "t0": 29.158,
-        "t1": 36.105
+        "t0": 30.16,
+        "t1": 37.78
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Each night he walked into the quiet forest and buried his treasure under a banyan tree.",
-        "t0": 36.105,
-        "t1": 41.934
+        "t0": 37.78,
+        "t1": 43.24
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Next morning, he put on his oldest ragged cloak and returned with an empty basket so townspeople would give him even more.",
-        "t0": 41.934,
-        "t1": 49.934
+        "t0": 43.24,
+        "t1": 51.9
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "One evening, the man dug beneath the tree and gasped.",
-        "t0": 49.934,
-        "t1": 54.026
+        "t0": 51.9,
+        "t1": 56.28
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Every coin was gone!",
-        "t0": 54.026,
-        "t1": 56.303
+        "t0": 56.28,
+        "t1": 58.14
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Furious, he ran back to the square and shouted out the whole secret.",
-        "t0": 56.303,
-        "t1": 61.382
+        "t0": 58.14,
+        "t1": 62.82
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "\"I am not poor at all!\" he cried.",
-        "t0": 61.382,
-        "t1": 64.421
+        "t0": 62.82,
+        "t1": 65.771
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "\"I saved piles of coins in the woods, and a thief stole them!",
-        "t0": 64.421,
-        "t1": 68.776
+        "t0": 66.071,
+        "t1": 71.131
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Help me get my gold back!\"",
-        "t0": 68.776,
-        "t1": 71.237
+        "t0": 71.131,
+        "t1": 73.231
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "The townspeople frowned.",
-        "t0": 71.237,
-        "t1": 73.645
+        "t0": 73.231,
+        "t1": 75.431
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "\"You tricked us by pretending to be poor,\" they answered.",
-        "t0": 73.645,
-        "t1": 77.697
+        "t0": 75.431,
+        "t1": 79.351
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "That only made the man shout louder.",
-        "t0": 77.697,
-        "t1": 80.763
+        "t0": 79.351,
+        "t1": 81.911
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "\"If nobody helps me, I will move to the Ganges River and never give advice again!\"",
-        "t0": 80.763,
-        "t1": 86.355
+        "t0": 81.911,
+        "t1": 87.991
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Because the neighbors still valued his advice, they led him to the king's palace.",
-        "t0": 86.355,
-        "t1": 91.763
+        "t0": 87.991,
+        "t1": 93.691
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "After hearing the tale, the wise king shook his head.",
-        "t0": 91.763,
-        "t1": 95.763
+        "t0": 93.691,
+        "t1": 97.691
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "\"You acted with a greedy heart, yet I promise to recover your coins,\" the king said.",
-        "t0": 95.763,
-        "t1": 101.632
+        "t0": 97.691,
+        "t1": 104.151
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "The king kept his word and soon found the thief.",
-        "t0": 101.632,
-        "t1": 105.263
+        "t0": 104.151,
+        "t1": 107.591
       },
       {
         "idx": 23,
         "kind": "sentence",
         "text": "Ashamed, the thief begged forgiveness and promised never to steal again, so the merciful king let him go and handed the bag of coins back to the beggar.",
-        "t0": 105.263,
-        "t1": 114.632
+        "t0": 107.591,
+        "t1": 117.891
       },
       {
         "idx": 24,
         "kind": "sentence",
         "text": "Still, the greedy man stamped his foot!",
-        "t0": 114.632,
-        "t1": 118.026
+        "t0": 117.891,
+        "t1": 121.111
       },
       {
         "idx": 25,
         "kind": "sentence",
         "text": "\"You must punish that thief!\" he demanded.",
-        "t0": 118.026,
-        "t1": 121.474
+        "t0": 121.111,
+        "t1": 124.511
       },
       {
         "idx": 26,
         "kind": "sentence",
         "text": "\"I refuse to leave your palace until you lock him up!\"",
-        "t0": 121.474,
-        "t1": 125.25
+        "t0": 124.511,
+        "t1": 128.642
       },
       {
         "idx": 27,
         "kind": "sentence",
         "text": "Tired of the man's selfish temper, the king whispered to two palace guards.",
-        "t0": 125.25,
-        "t1": 130.5
+        "t0": 128.942,
+        "t1": 135.502
       },
       {
         "idx": 28,
         "kind": "sentence",
         "text": "They carried the open bag of coins out past the front gate.",
-        "t0": 130.5,
-        "t1": 134.868
+        "t0": 135.502,
+        "t1": 139.962
       },
       {
         "idx": 29,
         "kind": "sentence",
         "text": "Unable to leave his gold behind, the greedy man chased his coins right out of the palace and never returned.",
-        "t0": 134.868,
-        "t1": 141.987
-      }
-    ]
-  },
-  "p86": {
-    "audio": "p86.mp3",
-    "folio": 86,
-    "folios": [
-      86
-    ],
-    "strand": "literature",
-    "title": "The Swing",
-    "voice": "en-US-JennyNeural",
-    "rate": "-5%",
-    "duration": 24.432,
-    "source_mode": "edge_tts_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "line",
-        "text": "How do you like to go up in a swing,",
-        "t0": 1.684,
-        "t1": 4.193
-      },
-      {
-        "idx": 2,
-        "kind": "line",
-        "text": "Up in the air so blue?",
-        "t0": 4.193,
-        "t1": 5.737
-      },
-      {
-        "idx": 3,
-        "kind": "line",
-        "text": "Oh, I do think it the pleasantest thing",
-        "t0": 5.737,
-        "t1": 8.628
-      },
-      {
-        "idx": 4,
-        "kind": "line",
-        "text": "Ever a child can do!",
-        "t0": 8.628,
-        "t1": 10.026
-      },
-      {
-        "idx": 5,
-        "kind": "line",
-        "text": "Up in the air and over the wall,",
-        "t0": 10.026,
-        "t1": 11.96
-      },
-      {
-        "idx": 6,
-        "kind": "line",
-        "text": "Till I can see so wide,",
-        "t0": 11.96,
-        "t1": 13.33
-      },
-      {
-        "idx": 7,
-        "kind": "line",
-        "text": "Rivers and trees and cattle and all",
-        "t0": 13.33,
-        "t1": 15.666
-      },
-      {
-        "idx": 8,
-        "kind": "line",
-        "text": "Over the countryside,",
-        "t0": 15.666,
-        "t1": 17.117
-      },
-      {
-        "idx": 9,
-        "kind": "line",
-        "text": "Till I look down on the garden green,",
-        "t0": 17.117,
-        "t1": 19.453
-      },
-      {
-        "idx": 10,
-        "kind": "line",
-        "text": "Down on the roof so brown,",
-        "t0": 19.453,
-        "t1": 21.065
-      },
-      {
-        "idx": 11,
-        "kind": "line",
-        "text": "Up in the air I go flying again,",
-        "t0": 21.065,
-        "t1": 22.999
-      },
-      {
-        "idx": 12,
-        "kind": "line",
-        "text": "Up in the air and down!",
-        "t0": 22.999,
-        "t1": 24.368
-      }
-    ]
-  },
-  "p48": {
-    "audio": "p48.mp3",
-    "folio": 48,
-    "folios": [
-      48,
-      49
-    ],
-    "strand": "informational",
-    "title": "Ellen Ochoa: From Concert Flute to Space Station",
-    "voice": "en-US-GuyNeural",
-    "rate": "-5%",
-    "duration": 153.48,
-    "source_mode": "edge_tts_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "subhead",
-        "text": "Setting a Big Goal",
-        "t0": 4.013,
-        "t1": 6.276
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Do people ever ask what job you want to do when you grow up?",
-        "t0": 6.276,
-        "t1": 10.316
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "If you are not sure yet, that is okay!",
-        "t0": 10.316,
-        "t1": 13.566
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Many kids feel the same way.",
-        "t0": 13.566,
-        "t1": 16.355
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "What matters most is picking a clear goal and working step by step to reach it.",
-        "t0": 16.355,
-        "t1": 21.263
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Ellen Ochoa did just that.",
-        "t0": 21.263,
-        "t1": 23.987
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "She became the first Hispanic woman in the world to fly in space!",
-        "t0": 23.987,
-        "t1": 28.553
-      },
-      {
-        "idx": 8,
-        "kind": "subhead",
-        "text": "Music and Math in California",
-        "t0": 28.553,
-        "t1": 31.434
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Ellen was born in California in 1958.",
-        "t0": 31.434,
-        "t1": 35.487
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "As a young student, she loved math and science projects.",
-        "t0": 35.487,
-        "t1": 39.658
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "She also played the flute every day and dreamed of playing music on stage.",
-        "t0": 39.658,
-        "t1": 44.329
-      },
-      {
-        "idx": 12,
-        "kind": "subhead",
-        "text": "Keeping Her Eyes on Her Dream",
-        "t0": 44.329,
-        "t1": 46.829
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "In high school, a few kids teased Ellen because she liked hard science books.",
-        "t0": 46.829,
-        "t1": 51.816
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Even some grown-ups did not think a girl could do well in science.",
-        "t0": 51.816,
-        "t1": 56.132
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Ellen did not listen to those unkind words.",
-        "t0": 56.132,
-        "t1": 59.539
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "She kept studying hard every year!",
-        "t0": 59.539,
-        "t1": 62.5
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "In college during the late 1970s, Ellen studied physics, the science of light and energy.",
-        "t0": 62.5,
-        "t1": 68.816
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Right around that time, NASA picked Sally Ride as its first woman astronaut.",
-        "t0": 68.816,
-        "t1": 73.908
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Seeing Sally Ride gave Ellen brave new hope.",
-        "t0": 73.908,
-        "t1": 77.408
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "After college, Ellen studied how machines work and sent her own form to NASA.",
-        "t0": 77.408,
-        "t1": 82.697
-      },
-      {
-        "idx": 21,
-        "kind": "subhead",
-        "text": "Never Losing Hope",
-        "t0": 82.697,
-        "t1": 84.908
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "The first time Ellen tried out for NASA, she was not picked.",
-        "t0": 84.908,
-        "t1": 89.132
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Still, she did not lose hope!",
-        "t0": 89.132,
-        "t1": 92.013
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "She kept working as an inventor in labs and tried again five years later in 1991.",
-        "t0": 92.013,
-        "t1": 97.882
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "That time, NASA said yes!",
-        "t0": 97.882,
-        "t1": 100.763
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Ellen trained hard with her crew.",
-        "t0": 100.763,
-        "t1": 103.5
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "In 1993, she flew into space for nine days on the shuttle Discovery.",
-        "t0": 103.5,
-        "t1": 108.921
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "Using a big robot arm, she set free and caught a satellite that studied the sun.",
-        "t0": 108.921,
-        "t1": 114.237
-      },
-      {
-        "idx": 29,
-        "kind": "sentence",
-        "text": "In 1994, she led science gear on the shuttle Atlantis.",
-        "t0": 114.237,
-        "t1": 119.0
-      },
-      {
-        "idx": 30,
-        "kind": "sentence",
-        "text": "She flew two more trips in 1999 and 2002, spending 719 hours in orbit!",
-        "t0": 119.0,
-        "t1": 126.039
-      },
-      {
-        "idx": 31,
-        "kind": "subhead",
-        "text": "New Tools, Family, and Kind Advice",
-        "t0": 126.039,
-        "t1": 129.421
-      },
-      {
-        "idx": 32,
-        "kind": "sentence",
-        "text": "Besides flying in space, Ellen invented camera systems that help NASA make space photos sharp and clear.",
-        "t0": 129.421,
-        "t1": 135.987
-      },
-      {
-        "idx": 33,
-        "kind": "sentence",
-        "text": "One of her proudest jobs is being a mom to her sons.",
-        "t0": 135.987,
-        "t1": 140.013
-      },
-      {
-        "idx": 34,
-        "kind": "sentence",
-        "text": "During space trips, she talked with her family on video calls!",
-        "t0": 140.013,
-        "t1": 144.408
-      },
-      {
-        "idx": 35,
-        "kind": "sentence",
-        "text": "Today, Ellen visits schools to cheer on young readers.",
-        "t0": 144.408,
-        "t1": 148.461
-      },
-      {
-        "idx": 36,
-        "kind": "sentence",
-        "text": "She tells kids that good teamwork and love for learning help any dream come true.",
-        "t0": 148.461,
-        "t1": 153.382
-      }
-    ]
-  },
-  "p87": {
-    "audio": "p87.mp3",
-    "folio": 87,
-    "folios": [
-      87
-    ],
-    "strand": "literature",
-    "title": "The Little Turtle",
-    "voice": "en-US-AriaNeural",
-    "rate": "-5%",
-    "duration": 27.888,
-    "source_mode": "edge_tts_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "line",
-        "text": "There was a little turtle.",
-        "t0": 1.908,
-        "t1": 4.092
-      },
-      {
-        "idx": 2,
-        "kind": "line",
-        "text": "He lived in a box.",
-        "t0": 4.092,
-        "t1": 6.289
-      },
-      {
-        "idx": 3,
-        "kind": "line",
-        "text": "He swam in a puddle.",
-        "t0": 6.289,
-        "t1": 8.434
-      },
-      {
-        "idx": 4,
-        "kind": "line",
-        "text": "He climbed on the rocks.",
-        "t0": 8.434,
-        "t1": 10.737
-      },
-      {
-        "idx": 5,
-        "kind": "line",
-        "text": "He snapped at a mosquito.",
-        "t0": 10.737,
-        "t1": 13.092
-      },
-      {
-        "idx": 6,
-        "kind": "line",
-        "text": "He snapped at a flea.",
-        "t0": 13.092,
-        "t1": 15.276
-      },
-      {
-        "idx": 7,
-        "kind": "line",
-        "text": "He snapped at a minnow.",
-        "t0": 15.276,
-        "t1": 17.513
-      },
-      {
-        "idx": 8,
-        "kind": "line",
-        "text": "And he snapped at me.",
-        "t0": 17.513,
-        "t1": 19.566
-      },
-      {
-        "idx": 9,
-        "kind": "line",
-        "text": "He caught the mosquito.",
-        "t0": 19.566,
-        "t1": 21.75
-      },
-      {
-        "idx": 10,
-        "kind": "line",
-        "text": "He caught the flea.",
-        "t0": 21.75,
-        "t1": 23.658
-      },
-      {
-        "idx": 11,
-        "kind": "line",
-        "text": "He caught the minnow.",
-        "t0": 23.658,
-        "t1": 25.618
-      },
-      {
-        "idx": 12,
-        "kind": "line",
-        "text": "But he didn't catch me.",
-        "t0": 25.618,
-        "t1": 27.816
-      }
-    ]
-  },
-  "p98": {
-    "audio": "p98.mp3",
-    "folio": 98,
-    "folios": [
-      98
-    ],
-    "strand": "literature",
-    "title": "The Thirsty Crow and the Tall Pitcher",
-    "voice": "en-US-JennyNeural",
-    "rate": "-5%",
-    "duration": 72.552,
-    "source_mode": "edge_tts_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "During a dry August week, streams shrank to thin trickles across the valley.",
-        "t0": 3.026,
-        "t1": 8.066
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "A black crow flew over dusty fields searching for water.",
-        "t0": 8.066,
-        "t1": 12.053
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "At last, she spotted a clay pitcher standing beside a farmhouse bench.",
-        "t0": 12.053,
-        "t1": 17.158
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Hopping onto the rim, the crow peered inside with hope.",
-        "t0": 17.158,
-        "t1": 21.053
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Clear water sat at the bottom, yet the pitcher's neck was narrow and deep!",
-        "t0": 21.053,
-        "t1": 25.855
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "She stretched her beak down as far as she could, but every drop stayed out of reach.",
-        "t0": 25.855,
-        "t1": 31.237
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "If she tipped the heavy jar over, all the precious water would soak into the dry dirt and vanish.",
-        "t0": 31.237,
-        "t1": 37.158
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Instead of flying away angry, the crow looked around the garden path.",
-        "t0": 37.158,
-        "t1": 41.974
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Dozens of small, round pebbles lay scattered beside the flowers.",
-        "t0": 41.974,
-        "t1": 46.697
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Picking up one pebble in her beak, she dropped it into the pitcher: plink!",
-        "t0": 46.697,
-        "t1": 51.842
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Then she dropped in a second stone, and a third.",
-        "t0": 51.842,
-        "t1": 55.487
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Stone after stone sank to the bottom and pushed the water higher up the clay neck.",
-        "t0": 55.487,
-        "t1": 60.632
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Because the patient crow refused to quit, cool water soon rose near the brim!",
-        "t0": 60.632,
-        "t1": 65.776
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Taking a long, refreshing drink, she proved that steady thinking solves what brute strength cannot.",
-        "t0": 65.776,
-        "t1": 72.487
+        "t0": 139.962,
+        "t1": 148.233
       }
     ]
   },
@@ -3347,234 +2640,1104 @@
     ],
     "strand": "informational",
     "title": "Sally Ride Reaches Orbit",
-    "voice": "en-US-AndrewNeural",
-    "rate": "-5%",
-    "duration": 134.928,
-    "source_mode": "edge_tts_v32",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 155.633,
+    "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "subhead",
         "text": "A Campus Notice Opens the Sky",
-        "t0": 2.063,
-        "t1": 4.353
+        "t0": 2.64,
+        "t1": 4.36
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Have you ever looked at the night stars and dreamed of riding a rocket?",
-        "t0": 4.353,
-        "t1": 7.655
+        "t0": 4.36,
+        "t1": 11.1
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Sally Ride grew up in sunny California.",
-        "t0": 7.655,
-        "t1": 10.445
+        "t0": 11.1,
+        "t1": 12.88
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "As a girl, she loved tennis, puzzles, and science.",
-        "t0": 10.445,
-        "t1": 14.497
+        "t0": 12.88,
+        "t1": 18.5
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Back then, no American woman had ever flown in space.",
-        "t0": 14.497,
-        "t1": 18.195
+        "t0": 18.5,
+        "t1": 22.7
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "That changed one morning in 1977 at Stanford University, where Sally studied physics.",
-        "t0": 18.195,
-        "t1": 24.642
+        "t0": 22.7,
+        "t1": 28.12
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "A notice in her school paper shared big news from NASA.",
-        "t0": 24.642,
-        "t1": 28.05
+        "t0": 28.12,
+        "t1": 32.24
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "For the first time, NASA asked women to try out for the shuttle crew!",
-        "t0": 28.05,
-        "t1": 32.05
+        "t0": 32.24,
+        "t1": 37.52
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "More than eight thousand people sent in forms across the country.",
-        "t0": 32.05,
-        "t1": 35.642
+        "t0": 37.52,
+        "t1": 43.1
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "In 1978, NASA picked Sally to become an astronaut!",
-        "t0": 35.642,
-        "t1": 39.839
+        "t0": 43.1,
+        "t1": 45.52
       },
       {
         "idx": 11,
         "kind": "subhead",
         "text": "Hard Astronaut Training",
-        "t0": 39.839,
-        "t1": 41.497
+        "t0": 45.52,
+        "t1": 48.24
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Joining the astronaut corps meant years of daily practice in Houston, Texas.",
-        "t0": 41.497,
-        "t1": 46.313
+        "t0": 48.24,
+        "t1": 53.62
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Sally trained for water rescues, parachute jumps, and flight navigation.",
-        "t0": 46.313,
-        "t1": 51.129
+        "t0": 53.62,
+        "t1": 60.58
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "She also practiced clear radio talks with her crew.",
-        "t0": 51.129,
-        "t1": 54.247
+        "t0": 60.58,
+        "t1": 64.08
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Inside special planes and deep water tanks, she learned to use tools in weightlessness.",
-        "t0": 54.247,
-        "t1": 59.353
+        "t0": 64.08,
+        "t1": 70.331
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "She spent hundreds of hours inside a shuttle simulator and helped test a robot arm.",
-        "t0": 59.353,
-        "t1": 64.471
+        "t0": 70.631,
+        "t1": 76.391
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Sally loved flying fast jets so much that piloting planes became her favorite hobby.",
-        "t0": 64.471,
-        "t1": 69.668
+        "t0": 76.391,
+        "t1": 82.611
       },
       {
         "idx": 18,
         "kind": "subhead",
         "text": "Six Days Aboard Challenger",
-        "t0": 69.668,
-        "t1": 71.616
+        "t0": 82.611,
+        "t1": 85.191
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "On June 18, 1983, white rockets roared at Kennedy Space Center in Florida.",
-        "t0": 71.616,
-        "t1": 77.511
+        "t0": 85.191,
+        "t1": 90.511
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "Aboard the space shuttle Challenger, Sally Ride blasted into space at age thirty-two.",
-        "t0": 77.511,
-        "t1": 83.076
+        "t0": 90.511,
+        "t1": 97.251
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "She became the first American woman to reach orbit!",
-        "t0": 83.076,
-        "t1": 86.076
+        "t0": 97.251,
+        "t1": 99.471
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "During the six-day, 147-hour trip, Sally and four crewmates ran science tests above Earth.",
-        "t0": 86.076,
-        "t1": 93.247
+        "t0": 99.471,
+        "t1": 106.931
       },
       {
         "idx": 23,
         "kind": "sentence",
         "text": "They used the robot arm to launch and catch satellites.",
-        "t0": 93.247,
-        "t1": 96.655
+        "t0": 106.931,
+        "t1": 109.751
       },
       {
         "idx": 24,
         "kind": "sentence",
         "text": "One year later, Sally flew a second shuttle trip.",
-        "t0": 96.655,
-        "t1": 100.011
+        "t0": 109.751,
+        "t1": 114.311
       },
       {
         "idx": 25,
         "kind": "sentence",
         "text": "Later, she helped lead space teams and taught physics.",
-        "t0": 100.011,
-        "t1": 103.655
+        "t0": 114.311,
+        "t1": 119.231
       },
       {
         "idx": 26,
         "kind": "subhead",
         "text": "Helping Young Scientists Dream Big",
-        "t0": 103.655,
-        "t1": 105.826
+        "t0": 119.231,
+        "t1": 122.851
       },
       {
         "idx": 27,
         "kind": "sentence",
         "text": "For the rest of her life, Sally helped kids enjoy math and science.",
-        "t0": 105.826,
-        "t1": 110.247
+        "t0": 122.851,
+        "t1": 127.811
       },
       {
         "idx": 28,
         "kind": "sentence",
         "text": "She wrote fun space books for young readers across America.",
-        "t0": 110.247,
-        "t1": 113.945
+        "t0": 127.811,
+        "t1": 131.571
       },
       {
         "idx": 29,
         "kind": "sentence",
         "text": "In 2001, she started Sally Ride Science to welcome more girls and boys into science clubs.",
-        "t0": 113.945,
-        "t1": 120.221
+        "t0": 131.571,
+        "t1": 138.211
       },
       {
         "idx": 30,
         "kind": "sentence",
         "text": "Sally entered the Astronaut Hall of Fame for her brave flights.",
-        "t0": 120.221,
-        "t1": 123.905
+        "t0": 138.211,
+        "t1": 142.082
       },
       {
         "idx": 31,
         "kind": "sentence",
         "text": "After she passed away in 2012, she was awarded the Presidential Medal of Freedom, our nation's top civilian honor.",
-        "t0": 123.905,
-        "t1": 131.405
+        "t0": 142.382,
+        "t1": 151.262
       },
       {
         "idx": 32,
         "kind": "sentence",
         "text": "Her courage opened the sky for young explorers everywhere.",
-        "t0": 131.405,
-        "t1": 134.905
+        "t0": 151.262,
+        "t1": 155.633
+      }
+    ]
+  },
+  "p48": {
+    "audio": "p48.mp3",
+    "folio": 48,
+    "folios": [
+      48,
+      49
+    ],
+    "strand": "informational",
+    "title": "Ellen Ochoa: From Concert Flute to Space Station",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 168.153,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "Setting a Big Goal",
+        "t0": 4.4,
+        "t1": 6.66
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Do people ever ask what job you want to do when you grow up?",
+        "t0": 6.66,
+        "t1": 11.24
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "If you are not sure yet, that is okay!",
+        "t0": 11.24,
+        "t1": 14.14
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Many kids feel the same way.",
+        "t0": 14.14,
+        "t1": 16.46
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "What matters most is picking a clear goal and working step by step to reach it.",
+        "t0": 16.46,
+        "t1": 22.18
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Ellen Ochoa did just that.",
+        "t0": 22.18,
+        "t1": 24.82
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "She became the first Hispanic woman in the world to fly in space!",
+        "t0": 24.82,
+        "t1": 29.76
+      },
+      {
+        "idx": 8,
+        "kind": "subhead",
+        "text": "Music and Math in California",
+        "t0": 29.76,
+        "t1": 32.76
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Ellen was born in California in 1958.",
+        "t0": 32.76,
+        "t1": 35.42
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "As a young student, she loved math and science projects.",
+        "t0": 35.42,
+        "t1": 39.56
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "She also played the flute every day and dreamed of playing music on stage.",
+        "t0": 39.56,
+        "t1": 46.02
+      },
+      {
+        "idx": 12,
+        "kind": "subhead",
+        "text": "Keeping Her Eyes on Her Dream",
+        "t0": 46.02,
+        "t1": 48.88
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "In high school, a few kids teased Ellen because she liked hard science books.",
+        "t0": 48.88,
+        "t1": 55.28
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Even some grown-ups did not think a girl could do well in science.",
+        "t0": 55.28,
+        "t1": 59.58
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Ellen did not listen to those unkind words.",
+        "t0": 59.58,
+        "t1": 62.96
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "She kept studying hard every year!",
+        "t0": 62.96,
+        "t1": 65.771
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "In college during the late 1970s, Ellen studied physics, the science of light and energy.",
+        "t0": 66.071,
+        "t1": 73.491
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Right around that time, NASA picked Sally Ride as its first woman astronaut.",
+        "t0": 73.491,
+        "t1": 79.151
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Seeing Sally Ride gave Ellen brave new hope.",
+        "t0": 79.151,
+        "t1": 84.371
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "After college, Ellen studied how machines work and sent her own form to NASA.",
+        "t0": 84.371,
+        "t1": 90.531
+      },
+      {
+        "idx": 21,
+        "kind": "subhead",
+        "text": "Never Losing Hope",
+        "t0": 90.531,
+        "t1": 92.951
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "The first time Ellen tried out for NASA, she was not picked.",
+        "t0": 92.951,
+        "t1": 97.371
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Still, she did not lose hope!",
+        "t0": 97.371,
+        "t1": 100.551
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "She kept working as an inventor in labs and tried again five years later in 1991.",
+        "t0": 100.551,
+        "t1": 106.531
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "That time, NASA said yes!",
+        "t0": 106.531,
+        "t1": 110.171
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Ellen trained hard with her crew.",
+        "t0": 110.171,
+        "t1": 112.111
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "In 1993, she flew into space for nine days on the shuttle Discovery.",
+        "t0": 112.111,
+        "t1": 118.171
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "Using a big robot arm, she set free and caught a satellite that studied the sun.",
+        "t0": 118.171,
+        "t1": 123.631
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "In 1994, she led science gear on the shuttle Atlantis.",
+        "t0": 123.631,
+        "t1": 130.051
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "She flew two more trips in 1999 and 2002, spending 719 hours in orbit!",
+        "t0": 130.051,
+        "t1": 135.391
+      },
+      {
+        "idx": 31,
+        "kind": "subhead",
+        "text": "New Tools, Family, and Kind Advice",
+        "t0": 135.391,
+        "t1": 139.242
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "Besides flying in space, Ellen invented camera systems that help NASA make space photos sharp and clear.",
+        "t0": 139.542,
+        "t1": 147.942
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "One of her proudest jobs is being a mom to her sons.",
+        "t0": 147.942,
+        "t1": 152.962
+      },
+      {
+        "idx": 34,
+        "kind": "sentence",
+        "text": "During space trips, she talked with her family on video calls!",
+        "t0": 152.962,
+        "t1": 157.342
+      },
+      {
+        "idx": 35,
+        "kind": "sentence",
+        "text": "Today, Ellen visits schools to cheer on young readers.",
+        "t0": 157.342,
+        "t1": 161.802
+      },
+      {
+        "idx": 36,
+        "kind": "sentence",
+        "text": "She tells kids that good teamwork and love for learning help any dream come true.",
+        "t0": 161.802,
+        "t1": 168.153
+      }
+    ]
+  },
+  "p54": {
+    "audio": "p54.mp3",
+    "folio": 54,
+    "folios": [
+      54,
+      55
+    ],
+    "strand": "literature",
+    "title": "Two Rivals by the Desert Spring",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 105.282,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "On a scorching afternoon, a thirsty lion and a wild boar reached a small, cool spring at the exact same moment.",
+        "t0": 2.72,
+        "t1": 10.76
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Right away, both animals began to quarrel over who deserved the first drink of water.",
+        "t0": 10.76,
+        "t1": 17.46
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"Step aside!\" roared the golden lion, lifting his chin.",
+        "t0": 17.46,
+        "t1": 21.8
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "\"I rule these plains as king of beasts, so I drink before anyone else!\"",
+        "t0": 21.8,
+        "t1": 26.04
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"Not a chance!\" snorted the bristling boar, lowering his head.",
+        "t0": 26.04,
+        "t1": 31.84
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"My sharp tusks can rip through thick brush, so the water belongs to me first!\"",
+        "t0": 31.84,
+        "t1": 37.72
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Growling in anger, the boar charged forward and shoved the lion's shoulder.",
+        "t0": 37.72,
+        "t1": 43.08
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "The lion struck back with a heavy paw.",
+        "t0": 43.08,
+        "t1": 45.78
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Round and round the dusty rocks they struggled until both fighters were bruised, exhausted, and gasping for air.",
+        "t0": 45.78,
+        "t1": 54.08
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "As they paused to catch their breath, the lion glanced up at a crooked tree branch.",
+        "t0": 54.08,
+        "t1": 59.44
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "High overhead perched a dark, hungry vulture, watching their fight with eager eyes!",
+        "t0": 59.44,
+        "t1": 66.011
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "In a flash, both rivals realized what the bird was waiting for: whichever animal fell in battle would become the vulture's dinner.",
+        "t0": 66.311,
+        "t1": 76.031
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "\"Look up in that tree,\" the lion said quietly.",
+        "t0": 76.031,
+        "t1": 80.031
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "\"If one of us defeats the other, only that vulture wins.\"",
+        "t0": 80.031,
+        "t1": 83.211
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "\"You speak the truth,\" agreed the boar, stepping back from the water's edge.",
+        "t0": 83.211,
+        "t1": 89.671
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "\"Please, go ahead and drink first.\"",
+        "t0": 89.671,
+        "t1": 92.451
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "\"After you, my new friend,\" replied the lion politely.",
+        "t0": 92.451,
+        "t1": 96.451
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Side by side, the lion and the boar took turns drinking cool water, glad to choose friendship over foolish pride.",
+        "t0": 96.451,
+        "t1": 105.282
+      }
+    ]
+  },
+  "p86": {
+    "audio": "p86.mp3",
+    "folio": 86,
+    "folios": [
+      86
+    ],
+    "strand": "literature",
+    "title": "The Swing",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 33.051,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "line",
+        "text": "How do you like to go up in a swing,",
+        "t0": 1.38,
+        "t1": 4.7
+      },
+      {
+        "idx": 2,
+        "kind": "line",
+        "text": "Up in the air so blue?",
+        "t0": 4.7,
+        "t1": 6.9
+      },
+      {
+        "idx": 3,
+        "kind": "line",
+        "text": "Oh, I do think it the pleasantest thing",
+        "t0": 6.9,
+        "t1": 9.96
+      },
+      {
+        "idx": 4,
+        "kind": "line",
+        "text": "Ever a child can do!",
+        "t0": 9.96,
+        "t1": 12.16
+      },
+      {
+        "idx": 5,
+        "kind": "line",
+        "text": "Up in the air and over the wall,",
+        "t0": 12.16,
+        "t1": 15.02
+      },
+      {
+        "idx": 6,
+        "kind": "line",
+        "text": "Till I can see so wide,",
+        "t0": 15.02,
+        "t1": 17.16
+      },
+      {
+        "idx": 7,
+        "kind": "line",
+        "text": "Rivers and trees and cattle and all",
+        "t0": 17.16,
+        "t1": 20.38
+      },
+      {
+        "idx": 8,
+        "kind": "line",
+        "text": "Over the countryside,",
+        "t0": 20.38,
+        "t1": 22.18
+      },
+      {
+        "idx": 9,
+        "kind": "line",
+        "text": "Till I look down on the garden green,",
+        "t0": 22.18,
+        "t1": 25.32
+      },
+      {
+        "idx": 10,
+        "kind": "line",
+        "text": "Down on the roof so brown,",
+        "t0": 25.32,
+        "t1": 27.78
+      },
+      {
+        "idx": 11,
+        "kind": "line",
+        "text": "Up in the air I go flying again,",
+        "t0": 27.78,
+        "t1": 30.72
+      },
+      {
+        "idx": 12,
+        "kind": "line",
+        "text": "Up in the air and down!",
+        "t0": 30.72,
+        "t1": 33.051
+      }
+    ]
+  },
+  "p87": {
+    "audio": "p87.mp3",
+    "folio": 87,
+    "folios": [
+      87
+    ],
+    "strand": "literature",
+    "title": "The Little Turtle",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 23.811,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "line",
+        "text": "There was a little turtle.",
+        "t0": 1.74,
+        "t1": 3.86
+      },
+      {
+        "idx": 2,
+        "kind": "line",
+        "text": "He lived in a box.",
+        "t0": 3.86,
+        "t1": 5.64
+      },
+      {
+        "idx": 3,
+        "kind": "line",
+        "text": "He swam in a puddle.",
+        "t0": 5.64,
+        "t1": 7.28
+      },
+      {
+        "idx": 4,
+        "kind": "line",
+        "text": "He climbed on the rocks.",
+        "t0": 7.28,
+        "t1": 9.24
+      },
+      {
+        "idx": 5,
+        "kind": "line",
+        "text": "He snapped at a mosquito.",
+        "t0": 9.24,
+        "t1": 11.5
+      },
+      {
+        "idx": 6,
+        "kind": "line",
+        "text": "He snapped at a flea.",
+        "t0": 11.5,
+        "t1": 13.56
+      },
+      {
+        "idx": 7,
+        "kind": "line",
+        "text": "He snapped at a minnow.",
+        "t0": 13.56,
+        "t1": 15.22
+      },
+      {
+        "idx": 8,
+        "kind": "line",
+        "text": "And he snapped at me.",
+        "t0": 15.22,
+        "t1": 16.94
+      },
+      {
+        "idx": 9,
+        "kind": "line",
+        "text": "He caught the mosquito.",
+        "t0": 16.94,
+        "t1": 18.96
+      },
+      {
+        "idx": 10,
+        "kind": "line",
+        "text": "He caught the flea.",
+        "t0": 18.96,
+        "t1": 19.58
+      },
+      {
+        "idx": 11,
+        "kind": "line",
+        "text": "He caught the minnow.",
+        "t0": 19.58,
+        "t1": 21.72
+      },
+      {
+        "idx": 12,
+        "kind": "line",
+        "text": "But he didn't catch me.",
+        "t0": 21.72,
+        "t1": 23.811
+      }
+    ]
+  },
+  "p98": {
+    "audio": "p98.mp3",
+    "folio": 98,
+    "folios": [
+      98
+    ],
+    "strand": "literature",
+    "title": "The Thirsty Crow and the Tall Pitcher",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 81.402,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "During a dry August week, streams shrank to thin trickles across the valley.",
+        "t0": 3.06,
+        "t1": 9.16
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "A black crow flew over dusty fields searching for water.",
+        "t0": 9.16,
+        "t1": 13.4
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "At last, she spotted a clay pitcher standing beside a farmhouse bench.",
+        "t0": 13.4,
+        "t1": 18.72
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Hopping onto the rim, the crow peered inside with hope.",
+        "t0": 18.72,
+        "t1": 22.92
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Clear water sat at the bottom, yet the pitcher's neck was narrow and deep!",
+        "t0": 22.92,
+        "t1": 27.48
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "She stretched her beak down as far as she could, but every drop stayed out of reach.",
+        "t0": 27.48,
+        "t1": 32.68
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "If she tipped the heavy jar over, all the precious water would soak into the dry dirt and vanish.",
+        "t0": 32.68,
+        "t1": 40.42
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Instead of flying away angry, the crow looked around the garden path.",
+        "t0": 40.42,
+        "t1": 46.24
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Dozens of small, round pebbles lay scattered beside the flowers.",
+        "t0": 46.24,
+        "t1": 50.88
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Picking up one pebble in her beak, she dropped it into the pitcher: plink!",
+        "t0": 50.88,
+        "t1": 55.92
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Then she dropped in a second stone, and a third.",
+        "t0": 55.92,
+        "t1": 59.66
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Stone after stone sank to the bottom and pushed the water higher up the clay neck.",
+        "t0": 59.66,
+        "t1": 65.771
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Because the patient crow refused to quit, cool water soon rose near the brim!",
+        "t0": 66.071,
+        "t1": 72.871
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Taking a long, refreshing drink, she proved that steady thinking solves what brute strength cannot.",
+        "t0": 72.871,
+        "t1": 81.402
+      }
+    ]
+  },
+  "p102": {
+    "audio": "p102.mp3",
+    "folio": 102,
+    "folios": [
+      102,
+      103
+    ],
+    "strand": "informational",
+    "title": "Dr. Mae Jemison: Physician, Dancer, and Astronaut",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 115.362,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "Loving Both Stars and Dance",
+        "t0": 5.28,
+        "t1": 8.24
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Growing up in Chicago, Illinois, young Mae Jemison read library books at night about stars, rocks, and rockets.",
+        "t0": 8.24,
+        "t1": 18.02
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "She also practiced dance for hours every week!",
+        "t0": 18.02,
+        "t1": 21.64
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Some friends asked if she had to choose between art and science.",
+        "t0": 21.64,
+        "t1": 26.06
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Mae smiled and decided to keep both dreams.",
+        "t0": 26.06,
+        "t1": 29.92
+      },
+      {
+        "idx": 6,
+        "kind": "subhead",
+        "text": "Helping Sick People Before Space",
+        "t0": 29.92,
+        "t1": 32.96
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "At age sixteen, Mae started college at Stanford University, where she studied engineering and still put on dance shows with friends.",
+        "t0": 32.96,
+        "t1": 42.96
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Next, she earned her degree as a physician, a doctor who heals sick people.",
+        "t0": 42.96,
+        "t1": 49.04
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Serving in the Peace Corps for two years, she cared for families in West Africa.",
+        "t0": 49.04,
+        "t1": 57.8
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Watching Sally Ride fly in space showed Mae that she could join NASA too.",
+        "t0": 57.8,
+        "t1": 62.84
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "In 1987, NASA picked Mae from two thousand applicants!",
+        "t0": 62.84,
+        "t1": 66.92
+      },
+      {
+        "idx": 12,
+        "kind": "subhead",
+        "text": "Eight Days on Shuttle Endeavour",
+        "t0": 66.92,
+        "t1": 69.62
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "On September 12, 1992, Mae Jemison blasted off from Florida aboard the space shuttle Endeavour.",
+        "t0": 69.62,
+        "t1": 77.891
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "She became the first Black woman in the world to travel in space!",
+        "t0": 78.191,
+        "t1": 83.791
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Inside the shuttle's science laboratory, she ran tests on bone cells and motion sickness in zero gravity.",
+        "t0": 83.791,
+        "t1": 91.351
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "She even brought a poster from her dance school to honor creativity alongside science!",
+        "t0": 91.351,
+        "t1": 97.731
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Each day, she looked down at Chicago from high above Earth and remembered her childhood library books.",
+        "t0": 97.731,
+        "t1": 105.391
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "After leaving NASA, Mae started international science camps so curious students everywhere would use their imagination and aim high.",
+        "t0": 105.391,
+        "t1": 115.362
       }
     ]
   },
@@ -3587,283 +3750,284 @@
     ],
     "strand": "literature",
     "title": "Abadeja and the Enchanted Chicken",
-    "voice": "en-US-AriaNeural",
-    "rate": "-5%",
-    "duration": 224.352,
-    "source_mode": "edge_tts_v32",
+    "voice": "Aoede",
+    "model": "gemini-2.5-flash-preview-tts",
+    "rate": "+0%",
+    "duration": 240.944,
+    "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Once upon a time in the Philippines, a gentle girl named Abadeja lived in a coastal village with her father, her stepmother, and three stepsisters.",
-        "t0": 3.132,
-        "t1": 12.829
+        "t0": 2.92,
+        "t1": 14.86
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Because Abadeja was kindhearted and graceful, her jealous stepmother frowned at her every day and forced her to do the hardest chores in the house.",
-        "t0": 12.829,
-        "t1": 21.855
+        "t0": 14.86,
+        "t1": 24.14
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "One morning, the stepmother shoved two squares of cloth into Abadeja's hands.",
-        "t0": 21.855,
-        "t1": 27.763
+        "t0": 24.14,
+        "t1": 29.6
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "One cloth was snowy white, and the other was coal black.",
-        "t0": 27.763,
-        "t1": 32.053
+        "t0": 29.6,
+        "t1": 34.5
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "\"Carry these down to the river,\" her stepmother ordered.",
-        "t0": 32.053,
-        "t1": 36.039
+        "t0": 34.5,
+        "t1": 39.5
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "\"Scrub them until the white cloth turns black and the black cloth turns white!",
-        "t0": 36.039,
-        "t1": 41.25
+        "t0": 39.5,
+        "t1": 44.82
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Do not come home until it is done, or you will be punished.\"",
-        "t0": 41.25,
-        "t1": 45.447
+        "t0": 44.82,
+        "t1": 49.36
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Knowing the task was impossible, Abadeja knelt beside the riverbanks and wept.",
-        "t0": 45.447,
-        "t1": 51.026
+        "t0": 49.36,
+        "t1": 55.38
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "All at once, a kind woman in shimmering robes stepped out from the bamboo shade.",
-        "t0": 51.026,
-        "t1": 56.461
+        "t0": 55.38,
+        "t1": 61.66
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "\"Why are you crying, child?\" she asked gently.",
-        "t0": 56.461,
-        "t1": 60.276
+        "t0": 61.66,
+        "t1": 65.42
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "When Abadeja explained her trouble, the woman lightly touched both cloths.",
-        "t0": 60.276,
-        "t1": 65.553
+        "t0": 65.42,
+        "t1": 70.851
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "In a single blink, the white square turned deep black and the black square turned snowy white!",
-        "t0": 65.553,
-        "t1": 71.737
+        "t0": 71.151,
+        "t1": 78.471
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "\"Return to this bend in the river whenever you need help,\" the woman promised.",
-        "t0": 71.737,
-        "t1": 76.724
+        "t0": 78.471,
+        "t1": 84.111
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Abadeja hurried home safely, leaving her stepmother speechless.",
-        "t0": 76.724,
-        "t1": 81.658
+        "t0": 84.111,
+        "t1": 89.351
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "The very next afternoon, a wild boar wandered into the yard and ripped a woven straw floor mat to shreds.",
-        "t0": 81.658,
-        "t1": 88.921
+        "t0": 89.351,
+        "t1": 97.751
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "Furious, the stepmother tossed the ruined mat at Abadeja.",
-        "t0": 88.921,
-        "t1": 93.447
+        "t0": 97.751,
+        "t1": 101.831
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "\"Mend every strip until this mat looks good as new, or face punishment!\" she barked.",
-        "t0": 93.447,
-        "t1": 99.289
+        "t0": 101.831,
+        "t1": 108.251
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Crying softly, Abadeja carried the torn straw back to the river.",
-        "t0": 99.289,
-        "t1": 104.303
+        "t0": 108.251,
+        "t1": 113.211
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Her kind helper appeared once more, shook the mat in the breeze, and made every strand whole and spotless!",
-        "t0": 104.303,
-        "t1": 111.592
+        "t0": 113.211,
+        "t1": 122.371
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "Before Abadeja left, the woman also placed a bright, feathered pet chicken in her arms.",
-        "t0": 111.592,
-        "t1": 117.987
+        "t0": 122.371,
+        "t1": 129.131
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "Seeing the fixed mat and happy chicken only made the stepmother angrier.",
-        "t0": 117.987,
-        "t1": 122.987
+        "t0": 129.131,
+        "t1": 133.691
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "Next day, while Abadeja was gathering firewood, her cruel stepmother cooked the pet chicken for supper!",
-        "t0": 122.987,
-        "t1": 130.171
+        "t0": 133.691,
+        "t1": 142.042
       },
       {
         "idx": 23,
         "kind": "sentence",
         "text": "Heartbroken, Abadeja ran back to the river with the chicken's two little feet.",
-        "t0": 130.171,
-        "t1": 135.474
+        "t0": 142.342,
+        "t1": 148.122
       },
       {
         "idx": 24,
         "kind": "sentence",
         "text": "\"Do not despair,\" her helper comforted her.",
-        "t0": 135.474,
-        "t1": 139.066
+        "t0": 148.122,
+        "t1": 151.402
       },
       {
         "idx": 25,
         "kind": "sentence",
         "text": "\"Bury those feet in a quiet clearing deep inside the forest.\"",
-        "t0": 139.066,
-        "t1": 143.526
+        "t0": 151.402,
+        "t1": 156.202
       },
       {
         "idx": 26,
         "kind": "sentence",
         "text": "Abadeja planted the feet carefully and waited one full month.",
-        "t0": 143.526,
-        "t1": 148.158
+        "t0": 156.202,
+        "t1": 160.982
       },
       {
         "idx": 27,
         "kind": "sentence",
         "text": "When she visited the clearing again, two wondrous trees had sprouted from the soil!",
-        "t0": 148.158,
-        "t1": 153.789
+        "t0": 160.982,
+        "t1": 166.862
       },
       {
         "idx": 28,
         "kind": "sentence",
         "text": "Their branches sparkled with silk gowns, golden necklaces, and jewel rings.",
-        "t0": 153.789,
-        "t1": 159.355
+        "t0": 166.862,
+        "t1": 173.022
       },
       {
         "idx": 29,
         "kind": "sentence",
         "text": "Abadeja smiled with gratitude, keeping the secret garden safe from her greedy stepmother.",
-        "t0": 159.355,
-        "t1": 165.658
+        "t0": 173.022,
+        "t1": 179.622
       },
       {
         "idx": 30,
         "kind": "sentence",
         "text": "Soon after, the son of the richest merchant in the village walked along a forest trail and discovered the shining trees.",
-        "t0": 165.658,
-        "t1": 173.211
+        "t0": 179.622,
+        "t1": 188.042
       },
       {
         "idx": 31,
         "kind": "sentence",
         "text": "Admiring a gold ring on a low branch, he slipped it onto his finger.",
-        "t0": 173.211,
-        "t1": 178.118
+        "t0": 188.042,
+        "t1": 193.242
       },
       {
         "idx": 32,
         "kind": "sentence",
         "text": "Instantly, the band held tight and refused to budge!",
-        "t0": 178.118,
-        "t1": 182.25
+        "t0": 193.242,
+        "t1": 197.782
       },
       {
         "idx": 33,
         "kind": "sentence",
         "text": "Back in the village, his wise father announced a plan: \"Invite every young woman to try sliding this ring free.",
-        "t0": 182.25,
-        "t1": 189.855
+        "t0": 197.782,
+        "t1": 206.142
       },
       {
         "idx": 34,
         "kind": "sentence",
         "text": "Whoever removes it with ease shall become your bride.\"",
-        "t0": 189.855,
-        "t1": 193.487
+        "t0": 206.142,
+        "t1": 209.913
       },
       {
         "idx": 35,
         "kind": "sentence",
         "text": "Girl after girl tugged at the ring, including Abadeja's three stepsisters, while the stepmother hid Abadeja indoors.",
-        "t0": 193.487,
-        "t1": 201.855
+        "t0": 210.213,
+        "t1": 219.273
       },
       {
         "idx": 36,
         "kind": "sentence",
         "text": "Yet the gold band stayed locked fast.",
-        "t0": 201.855,
-        "t1": 205.092
+        "t0": 219.273,
+        "t1": 221.173
       },
       {
         "idx": 37,
         "kind": "sentence",
         "text": "Hearing that one daughter had not tried, the merchant insisted that Abadeja step forward.",
-        "t0": 205.092,
-        "t1": 211.355
+        "t0": 221.173,
+        "t1": 228.053
       },
       {
         "idx": 38,
         "kind": "sentence",
         "text": "The moment Abadeja's gentle fingers touched the ring, it slid right off!",
-        "t0": 211.355,
-        "t1": 216.697
+        "t0": 228.053,
+        "t1": 233.413
       },
       {
         "idx": 39,
         "kind": "sentence",
         "text": "Soon Abadeja and the merchant's son were joyfully married, and her patience brought happiness for all the years ahead.",
-        "t0": 216.697,
-        "t1": 224.25
+        "t0": 233.413,
+        "t1": 240.944
       }
     ]
   },
@@ -3877,530 +4041,389 @@
     ],
     "strand": "literature",
     "title": "Cinderella and the Glass Slipper",
-    "voice": "en-US-JennyNeural",
-    "rate": "-5%",
-    "duration": 267.288,
-    "source_mode": "edge_tts_v32",
+    "voice": "Aoede",
+    "model": "gemini-2.5-flash-preview-tts",
+    "rate": "+0%",
+    "duration": 301.455,
+    "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Long ago in a French town lived a kind man and his gentle daughter.",
-        "t0": 2.842,
-        "t1": 7.329
+        "t0": 2.92,
+        "t1": 7.86
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "After his first wife passed away, he married a proud woman with two daughters of her own.",
-        "t0": 7.329,
-        "t1": 13.039
+        "t0": 7.86,
+        "t1": 13.98
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "The stepmother and her daughters wore silk bows, yet their hearts were cold and envious.",
-        "t0": 13.039,
-        "t1": 18.645
+        "t0": 13.98,
+        "t1": 20.76
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "Because the girl was sweet and patient, her stepmother gave her every chore from dawn to night.",
-        "t0": 18.645,
-        "t1": 24.474
+        "t0": 20.76,
+        "t1": 28.94
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "When work ended, the tired girl sat near the fireplace cinders to stay warm.",
-        "t0": 24.474,
-        "t1": 29.895
+        "t0": 28.94,
+        "t1": 35.8
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Her stepsisters teased her apron and called her Cinderella.",
-        "t0": 29.895,
-        "t1": 33.961
+        "t0": 35.8,
+        "t1": 38.38
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "One morning, riders brought a royal letter to every house in the valley.",
-        "t0": 33.961,
-        "t1": 38.776
+        "t0": 38.38,
+        "t1": 46.0
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "The king's son was holding a grand ball at the palace, and every young lady was invited!",
-        "t0": 38.776,
-        "t1": 44.539
+        "t0": 46.0,
+        "t1": 50.22
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "For days, Cinderella ironed velvet skirts and curled her stepsisters' hair while they bragged about court.",
-        "t0": 44.539,
-        "t1": 51.171
+        "t0": 50.22,
+        "t1": 59.86
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "When she asked to go too, her stepmother laughed.",
-        "t0": 51.171,
-        "t1": 54.921
+        "t0": 59.86,
+        "t1": 62.64
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "\"Look at your dusty clothes!\" she snapped.",
-        "t0": 54.921,
-        "t1": 58.342
+        "t0": 62.64,
+        "t1": 66.66
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "\"Stay by the kitchen hearth where nobody will laugh at you.\"",
-        "t0": 58.342,
-        "t1": 62.105
+        "t0": 66.66,
+        "t1": 71.371
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Cinderella held back her tears until their coach rolled away, and then she wept by the garden gate.",
-        "t0": 62.105,
-        "t1": 68.382
+        "t0": 71.671,
+        "t1": 79.011
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "All at once, soft starlight shone on the garden stones.",
-        "t0": 68.382,
-        "t1": 72.579
+        "t0": 79.011,
+        "t1": 83.351
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Her fairy godmother stood beside her in a blue cloak.",
-        "t0": 72.579,
-        "t1": 76.421
+        "t0": 83.351,
+        "t1": 87.511
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "\"Tell me why you are crying, child,\" she said.",
-        "t0": 76.421,
-        "t1": 79.934
+        "t0": 87.511,
+        "t1": 91.051
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "\"I wish I could visit the ball,\"",
-        "t0": 79.934,
-        "t1": 81.825
+        "t0": 91.051,
+        "t1": 94.591
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Cinderella whispered, \"yet I have only tattered clothes.\"",
-        "t0": 81.825,
-        "t1": 85.605
+        "t0": 94.591,
+        "t1": 98.351
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Smiling, the fairy tapped an orange pumpkin with her wand.",
-        "t0": 85.605,
-        "t1": 89.895
+        "t0": 98.351,
+        "t1": 102.811
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "In a flash, it turned into a golden carriage!",
-        "t0": 89.895,
-        "t1": 93.447
+        "t0": 102.811,
+        "t1": 106.831
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "Next, she tapped six mice until six white horses stood in harness, and a whiskered rat became a driver.",
-        "t0": 93.447,
-        "t1": 100.776
+        "t0": 106.831,
+        "t1": 114.131
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "With one more wave of the wand, Cinderella's old apron turned into a spotless gown of blue and gold.",
-        "t0": 100.776,
-        "t1": 107.197
+        "t0": 114.131,
+        "t1": 121.991
       },
       {
         "idx": 23,
         "kind": "sentence",
         "text": "On her feet shone glass slippers that sparkled like frost!",
-        "t0": 107.197,
-        "t1": 111.316
+        "t0": 121.991,
+        "t1": 126.651
       },
       {
         "idx": 24,
         "kind": "sentence",
         "text": "\"Enjoy the dance, child,\" her helper warned.",
-        "t0": 111.316,
-        "t1": 115.0
+        "t0": 126.651,
+        "t1": 129.791
       },
       {
         "idx": 25,
         "kind": "sentence",
         "text": "\"Just promise to leave before the palace clock strikes the final chime of twelve!",
-        "t0": 115.0,
-        "t1": 119.974
+        "t0": 129.791,
+        "t1": 135.811
       },
       {
         "idx": 26,
         "kind": "sentence",
         "text": "At midnight, every spell will end.\"",
-        "t0": 119.974,
-        "t1": 122.987
+        "t0": 135.811,
+        "t1": 138.682
       },
       {
         "idx": 27,
         "kind": "sentence",
         "text": "When Cinderella entered the bright ballroom, the music paused and guests turned in wonder.",
-        "t0": 122.987,
-        "t1": 128.566
+        "t0": 138.982,
+        "t1": 145.622
       },
       {
         "idx": 28,
         "kind": "sentence",
         "text": "Even her stepmother and stepsisters did not recognize the stranger without ashes on her cheeks!",
-        "t0": 128.566,
-        "t1": 134.553
+        "t0": 145.622,
+        "t1": 151.482
       },
       {
         "idx": 29,
         "kind": "sentence",
         "text": "The prince greeted her right away, charmed by her kind manners.",
-        "t0": 134.553,
-        "t1": 138.987
+        "t0": 151.482,
+        "t1": 155.922
       },
       {
         "idx": 30,
         "kind": "sentence",
         "text": "Hour after hour flew past as they danced across the floor.",
-        "t0": 138.987,
-        "t1": 143.342
+        "t0": 155.922,
+        "t1": 160.302
       },
       {
         "idx": 31,
         "kind": "sentence",
         "text": "Cinderella even shared a plate of sweet oranges with her two stepsisters.",
-        "t0": 143.342,
-        "t1": 148.197
+        "t0": 160.302,
+        "t1": 165.162
       },
       {
         "idx": 32,
         "kind": "sentence",
         "text": "Suddenly, the bell in the high clock tower began to ring: bong, bong, bong!",
-        "t0": 148.197,
-        "t1": 154.316
+        "t0": 165.162,
+        "t1": 171.142
       },
       {
         "idx": 33,
         "kind": "sentence",
         "text": "Looking up with a gasp, Cinderella saw the hands reaching midnight!",
-        "t0": 154.316,
-        "t1": 158.842
+        "t0": 171.142,
+        "t1": 176.762
       },
       {
         "idx": 34,
         "kind": "sentence",
         "text": "She bowed and ran down the palace stairs.",
-        "t0": 158.842,
-        "t1": 162.0
+        "t0": 176.762,
+        "t1": 179.702
       },
       {
         "idx": 35,
         "kind": "sentence",
         "text": "As she hurried down the steps, one glass slipper slid off her heel, yet she could not stop.",
-        "t0": 162.0,
-        "t1": 168.105
+        "t0": 179.702,
+        "t1": 185.962
       },
       {
         "idx": 36,
         "kind": "sentence",
         "text": "At the twelfth chime, the carriage and horses vanished into thin air!",
-        "t0": 168.105,
-        "t1": 172.816
+        "t0": 185.962,
+        "t1": 189.902
       },
       {
         "idx": 37,
         "kind": "sentence",
         "text": "Out on the dark road stood a girl in a plain apron with one glass slipper tucked inside her pocket.",
-        "t0": 172.816,
-        "t1": 179.092
+        "t0": 189.902,
+        "t1": 197.662
       },
       {
         "idx": 38,
         "kind": "sentence",
         "text": "Back on the stairs, the prince knelt and picked up the lone glass slipper.",
-        "t0": 179.092,
-        "t1": 183.947
+        "t0": 197.662,
+        "t1": 202.513
       },
       {
         "idx": 39,
         "kind": "sentence",
         "text": "At sunrise, riders rode down every street with news from the palace.",
-        "t0": 183.947,
-        "t1": 188.961
+        "t0": 202.813,
+        "t1": 208.853
       },
       {
         "idx": 40,
         "kind": "sentence",
         "text": "The prince would marry the young woman whose foot fit the delicate shoe with ease.",
-        "t0": 188.961,
-        "t1": 193.684
+        "t0": 208.853,
+        "t1": 215.073
       },
       {
         "idx": 41,
         "kind": "sentence",
         "text": "House after house, eager daughters pushed their toes toward the velvet cushion.",
-        "t0": 193.684,
-        "t1": 198.75
+        "t0": 215.073,
+        "t1": 221.513
       },
       {
         "idx": 42,
         "kind": "sentence",
         "text": "Still, the glass slipper was too small for every foot.",
-        "t0": 198.75,
-        "t1": 202.974
+        "t0": 221.513,
+        "t1": 225.953
       },
       {
         "idx": 43,
         "kind": "sentence",
         "text": "At last, the prince and his messenger reached Cinderella's cottage.",
-        "t0": 202.974,
-        "t1": 207.724
+        "t0": 225.953,
+        "t1": 231.793
       },
       {
         "idx": 44,
         "kind": "sentence",
         "text": "Both stepsisters squeezed with all their strength, but neither foot could fit inside.",
-        "t0": 207.724,
-        "t1": 213.289
+        "t0": 231.793,
+        "t1": 238.313
       },
       {
         "idx": 45,
         "kind": "sentence",
         "text": "Stepping forward, Cinderella asked softly, \"May I try it on too?\"",
-        "t0": 213.289,
-        "t1": 218.303
+        "t0": 238.313,
+        "t1": 244.033
       },
       {
         "idx": 46,
         "kind": "sentence",
         "text": "Her stepsisters burst out laughing, yet the prince noticed her calm, honest eyes.",
-        "t0": 218.303,
-        "t1": 223.947
+        "t0": 244.033,
+        "t1": 251.513
       },
       {
         "idx": 47,
         "kind": "sentence",
         "text": "He asked his helper to kneel before her chair.",
-        "t0": 223.947,
-        "t1": 227.329
+        "t0": 251.513,
+        "t1": 254.573
       },
       {
         "idx": 48,
         "kind": "sentence",
         "text": "When Cinderella placed her foot on the cushion, the glass slipper slid on smoothly!",
-        "t0": 227.329,
-        "t1": 232.829
+        "t0": 254.573,
+        "t1": 261.673
       },
       {
         "idx": 49,
         "kind": "sentence",
         "text": "Then she pulled its matching twin out of her pocket.",
-        "t0": 232.829,
-        "t1": 236.316
+        "t0": 261.673,
+        "t1": 265.693
       },
       {
         "idx": 50,
         "kind": "sentence",
         "text": "In an instant, her fairy godmother appeared and restored her shining gown, leaving her sisters speechless.",
-        "t0": 236.316,
-        "t1": 243.105
+        "t0": 265.693,
+        "t1": 274.313
       },
       {
         "idx": 51,
         "kind": "sentence",
         "text": "Falling to their knees, both stepsisters begged Cinderella to forgive their cruel words.",
-        "t0": 243.105,
-        "t1": 248.789
+        "t0": 274.313,
+        "t1": 281.224
       },
       {
         "idx": 52,
         "kind": "sentence",
         "text": "Because Cinderella had a warm, forgiving heart, she lifted them up and made peace right away.",
-        "t0": 248.789,
-        "t1": 254.803
+        "t0": 281.524,
+        "t1": 288.264
       },
       {
         "idx": 53,
         "kind": "sentence",
         "text": "Soon Cinderella and the prince celebrated a joyful wedding at the palace.",
-        "t0": 254.803,
-        "t1": 259.658
+        "t0": 288.264,
+        "t1": 293.204
       },
       {
         "idx": 54,
         "kind": "sentence",
         "text": "Instead of repaying meanness with anger, she welcomed her sisters to court and treated them with kindness for years to come.",
-        "t0": 259.658,
-        "t1": 267.197
-      }
-    ]
-  },
-  "p102": {
-    "audio": "p102.mp3",
-    "folio": 102,
-    "folios": [
-      102,
-      103
-    ],
-    "strand": "informational",
-    "title": "Dr. Mae Jemison: Physician, Dancer, and Astronaut",
-    "voice": "en-US-AndrewNeural",
-    "rate": "-5%",
-    "duration": 89.352,
-    "source_mode": "edge_tts_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "subhead",
-        "text": "Loving Both Stars and Dance",
-        "t0": 4.432,
-        "t1": 6.484
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Growing up in Chicago, Illinois, young Mae Jemison read library books at night about stars, rocks, and rockets.",
-        "t0": 6.484,
-        "t1": 14.195
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "She also practiced dance for hours every week!",
-        "t0": 14.195,
-        "t1": 17.063
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Some friends asked if she had to choose between art and science.",
-        "t0": 17.063,
-        "t1": 20.708
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Mae smiled and decided to keep both dreams.",
-        "t0": 20.708,
-        "t1": 23.603
-      },
-      {
-        "idx": 6,
-        "kind": "subhead",
-        "text": "Helping Sick People Before Space",
-        "t0": 23.603,
-        "t1": 25.853
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "At age sixteen, Mae started college at Stanford University, where she studied engineering and still put on dance shows with friends.",
-        "t0": 25.853,
-        "t1": 33.576
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Next, she earned her degree as a physician, a doctor who heals sick people.",
-        "t0": 33.576,
-        "t1": 38.3
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Serving in the Peace Corps for two years, she cared for families in West Africa.",
-        "t0": 38.3,
-        "t1": 43.089
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Watching Sally Ride fly in space showed Mae that she could join NASA too.",
-        "t0": 43.089,
-        "t1": 47.511
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "In 1987, NASA picked Mae from two thousand applicants!",
-        "t0": 47.511,
-        "t1": 51.616
-      },
-      {
-        "idx": 12,
-        "kind": "subhead",
-        "text": "Eight Days on Shuttle Endeavour",
-        "t0": 51.616,
-        "t1": 53.55
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "On September 12, 1992, Mae Jemison blasted off from Florida aboard the space shuttle Endeavour.",
-        "t0": 53.55,
-        "t1": 60.3
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "She became the first Black woman in the world to travel in space!",
-        "t0": 60.3,
-        "t1": 64.182
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Inside the shuttle's science laboratory, she ran tests on bone cells and motion sickness in zero gravity.",
-        "t0": 64.182,
-        "t1": 70.721
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "She even brought a poster from her dance school to honor creativity alongside science!",
-        "t0": 70.721,
-        "t1": 75.839
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Each day, she looked down at Chicago from high above Earth and remembered her childhood library books.",
-        "t0": 75.839,
-        "t1": 81.668
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "After leaving NASA, Mae started international science camps so curious students everywhere would use their imagination and aim high.",
-        "t0": 81.668,
-        "t1": 89.326
+        "t0": 293.204,
+        "t1": 301.455
       }
     ]
   }

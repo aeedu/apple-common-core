@@ -114,9 +114,9 @@
   <!-- Student Class Access Code Gate -->
   <div id="studentGate" class="gate-overlay no-print">
     <div class="modal-box" style="text-align:center;max-width:430px;">
-      <img src="./ae_edu_cap_logo_trimmed.png" draggable="false" alt="AE EDU" style="height:42px;margin:0 auto 10px;display:block;"/>
-      <h2 style="margin:0 0 6px;font-family:'SourceSerif4',Georgia,serif;font-size:23px;">APPLE Student Class Access</h2>
-      <p style="color:#475569;font-size:14.5px;margin:0 0 15px;line-height:1.45;">Enter your AE EDU Class Code once to open your Google Classroom digital workbook.</p>
+      <img src="./ae_edu_cap_logo_trimmed.png" draggable="false" alt="AE Edu" style="height:42px;margin:0 auto 10px;display:block;"/>
+      <h2 style="margin:0 0 6px;font-family:'SourceSerif4',Georgia,serif;font-size:23px;">AE Edu Student Class Access</h2>
+      <p style="color:#475569;font-size:14.5px;margin:0 0 15px;line-height:1.45;">Enter your AE Edu Class Code once to open your Google Classroom digital workbook.</p>
       <input type="text" id="stuCodeInp" class="stu-input" style="width:100%;text-align:center;font-size:17px;letter-spacing:0.06em;" placeholder="Enter Class Code..." onkeydown="if(event.key==='Enter')unlockStudent()"/>
       <div id="stuGateErr" style="color:#DC2626;font-size:13.5px;font-weight:700;margin-top:8px;min-height:18px;"></div>
       <div style="display:flex;justify-content:center;gap:10px;margin-top:10px;">
@@ -157,7 +157,7 @@
   <div class="assign-bar no-print">
     <a class="brand-mini" id="backBookLink" href="./index.html">
       <img src="./ae_edu_cap_logo_trimmed.png" draggable="false" alt="AE EDU"/>
-      <div class="brand-mini-txt">APPLE <span>Common Core</span></div>
+      <div class="brand-mini-txt">AE Edu &middot; <span>Common Core</span></div>
     </a>
     <input type="text" id="studentNameInp" class="stu-input" placeholder="Student Full Name *" oninput="saveMetaAndRefresh()"/>
     <input type="text" id="classNameInp" class="stu-input" style="min-width:125px;" placeholder="Class (e.g. MWF 4:00)" oninput="saveMetaAndRefresh()"/>
@@ -295,7 +295,7 @@ function sha256Hex(ascii) {
         try { localStorage.setItem('apple_cc_student_gate_v1', STUDENT_HASH); } catch(e) {}
         document.getElementById('studentGate').style.display = 'none';
       } else {
-        document.getElementById('stuGateErr').textContent = 'Incorrect Class Access Code. Check your Google Classroom stream for the APPLE Class Code.';
+        document.getElementById('stuGateErr').textContent = 'Incorrect Class Access Code. Check your Google Classroom stream for the AE Edu Class Code.';
       }
     }
 
@@ -304,13 +304,17 @@ function sha256Hex(ascii) {
       const total = bookData.total_pages || 120;
       const rawPages = (params.get('pages') || '').trim();
       const rawUnit = parseInt(params.get('unit') || '0', 10);
-      let start = 4, end = 19;
+      const uRanges = bookData.unit_ranges || {};
+      let start = 4, end = (uRanges["1"] ? uRanges["1"][1] : 19);
       if (rawPages) {
         const m = rawPages.match(/^(\d+)(?:\s*[-–]\s*(\d+))?$/);
         if (m) {
           start = parseInt(m[1], 10);
           end = m[2] ? parseInt(m[2], 10) : start;
         }
+      } else if (rawUnit >= 1 && uRanges[String(rawUnit)]) {
+        start = uRanges[String(rawUnit)][0];
+        end = uRanges[String(rawUnit)][1];
       } else if (rawUnit >= 1 && rawUnit <= 6) {
         start = 4 + (rawUnit - 1) * 16;
         end = start + 15;
@@ -902,7 +906,7 @@ function sha256Hex(ascii) {
       const rg = window._ASSIGN_RANGE || { start: 4, end: 19 };
       const code = BOOK_DATA ? BOOK_DATA.code : '3A';
       const safeName = (STATE.studentName || 'Student').trim().replace(/[^A-Za-z0-9_-]+/g, '_') || 'Student';
-      return `APPLE_${code}_pp${rg.start}-${rg.end}_${safeName}`;
+      return `AE_Edu_${code}_pp${rg.start}-${rg.end}_${safeName}`;
     }
 
     function openTurnInFlow() {
@@ -917,7 +921,7 @@ function sha256Hex(ascii) {
       const fn = suggestedFilename();
       document.title = fn;
       document.getElementById('suggestedPdfName').textContent = fn + '.pdf';
-      document.getElementById('modalSummary').textContent = `${STATE.studentName} · ${STATE.className || 'APPLE English'} · ${document.getElementById('progressPill').textContent}`;
+      document.getElementById('modalSummary').textContent = `${STATE.studentName} · ${STATE.className || 'AE Edu'} · ${document.getElementById('progressPill').textContent}`;
       document.getElementById('turnInModal').style.display = 'flex';
     }
 
@@ -973,7 +977,7 @@ function sha256Hex(ascii) {
         if (!resp.ok) throw new Error('HTTP ' + resp.status);
         BOOK_DATA = await resp.json();
       } catch(err) {
-        document.getElementById('assignBanner').innerHTML = `<strong style="color:#DC2626;">Could not load Book data (${escH(bookLow)}). Please open via the APPLE English Hub.</strong>`;
+        document.getElementById('assignBanner').innerHTML = `<strong style="color:#DC2626;">Could not load Book data (${escH(bookLow)}). Please open via the AE Edu Hub.</strong>`;
         return;
       }
 
