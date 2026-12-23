@@ -1,0 +1,1041 @@
+{
+  "slug": "the-giver",
+  "novel_title": "The Giver",
+  "voice": "Charon",
+  "engine": "gemini-native-tts-24khz-pcm",
+  "units": {
+    "1": {
+      "unit": 1,
+      "chapters": "Chapters 1–3",
+      "title": "Exact Words, Strict Rules & The Apple That Changed",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "The_Giver_Story_So_Far_U01.mp3",
+      "story_so_far_dur": 31.97,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, by Lois Lowry. Unit 1, Chapters 1–3: Exact Words, Strict Rules & The Apple That Changed.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 7.92
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Winter is near, and Jonas looks for the right word for how he feels (pp. 1–5).",
+          "is_body": true,
+          "t0": 7.92,
+          "t1": 13.7
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "'Frightened' is too strong.",
+          "is_body": true,
+          "t0": 13.7,
+          "t1": 16.48
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "That felt like the strange day a lost jet flew low over town (pp. 1–3).",
+          "is_body": true,
+          "t0": 16.48,
+          "t1": 21.28
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "So Jonas picks 'apprehensive' at dinner (pp. 5–11).",
+          "is_body": true,
+          "t0": 21.28,
+          "t1": 24.22
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Soon his dad brings home pale-eyed baby Gabriel (p. 25).",
+          "is_body": true,
+          "t0": 24.22,
+          "t1": 28.72
+        },
+        {
+          "idx": 6,
+          "kind": "body",
+          "text": "Then a plain apple shifts in mid-air (p. 30)!",
+          "is_body": true,
+          "t0": 28.72,
+          "t1": 31.97
+        }
+      ],
+      "story_words_mp3": "The_Giver_Story_Words_U01.mp3",
+      "story_words_dur": 72.35,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, Unit 1 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.48
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "palpable",
+          "text": "palpable — So strong you can almost feel it in the air, like fear in the streets (p. 4).",
+          "t0": 4.48,
+          "t1": 12.28
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "apprehensive",
+          "text": "apprehensive — Uneasy and worried about what will happen soon (p. 6).",
+          "t0": 12.28,
+          "t1": 18.0
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "transgression",
+          "text": "transgression — An act that breaks a town law. Three big ones bring Release (p. 11).",
+          "t0": 18.0,
+          "t1": 24.9
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "Release",
+          "text": "Release — A soft euphemism (완곡어법) for sending weak babies, elders, or rule-breakers away for good (p. 3).",
+          "t0": 24.9,
+          "t1": 34.2
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "adherence",
+          "text": "adherence — Following rules and schedules closely without talking back (p. 16).",
+          "t0": 34.2,
+          "t1": 40.52
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "aptitude",
+          "text": "aptitude — A natural gift Elders watch to pick each child's life job (p. 19).",
+          "t0": 40.52,
+          "t1": 46.8
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "Ceremony of Twelve",
+          "text": "Ceremony of Twelve — The last age rite where kids get their adult life jobs (pp. 18–22).",
+          "t0": 46.8,
+          "t1": 54.0
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "chastise",
+          "text": "chastise — To scold someone firmly for breaking a town rule (p. 25).",
+          "t0": 54.0,
+          "t1": 59.98
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "hoarded",
+          "text": "hoarded — Hid food or things instead of using them at the play field (p. 29).",
+          "t0": 59.98,
+          "t1": 66.06
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "mystified",
+          "text": "mystified — Stumped and puzzled by why the apple changed in the air (p. 31).",
+          "t0": 66.06,
+          "t1": 72.35
+        }
+      ]
+    },
+    "2": {
+      "unit": 2,
+      "chapters": "Chapters 4–6",
+      "title": "The House of the Old, Stirrings & Ceremonies of Sameness",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "The_Giver_Story_So_Far_U02.mp3",
+      "story_so_far_dur": 39.61,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, by Lois Lowry. Unit 2, Chapters 4–6: The House of the Old, Stirrings & Ceremonies of Sameness.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.22
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "At the House of the Old, Jonas helps bathe frail Larissa.",
+          "is_body": true,
+          "t0": 9.22,
+          "t1": 13.68
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "She tells him about Roberto's glad Release speech, yet no one there has seen where Released elders go (pp. 37–42).",
+          "is_body": true,
+          "t0": 13.68,
+          "t1": 22.82
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Next morning, Jonas shares a warm dream about Fiona.",
+          "is_body": true,
+          "t0": 22.82,
+          "t1": 26.66
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "His mom hands him his first daily pill to block 'Stirrings' (pp. 45–49).",
+          "is_body": true,
+          "t0": 26.66,
+          "t1": 32.78
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Soon winter rites start, and Father wins one more safe year for Gabriel (pp. 51–58).",
+          "is_body": true,
+          "t0": 32.78,
+          "t1": 39.61
+        }
+      ],
+      "story_words_mp3": "The_Giver_Story_Words_U02.mp3",
+      "story_words_dur": 57.66,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, Unit 2 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 3.4
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "invariably",
+          "text": "invariably — In the exact same way each and every time (p. 34).",
+          "t0": 3.4,
+          "t1": 8.44
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "tabulated",
+          "text": "tabulated — Counted and written down neatly on work charts (p. 36).",
+          "t0": 8.44,
+          "t1": 13.1
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "serene",
+          "text": "serene — Calm, quiet, and at peace, like Roberto's face at his talk (p. 41).",
+          "t0": 13.1,
+          "t1": 18.44
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "Stirrings",
+          "text": "Stirrings — The town word for crushes or strong feelings, blocked by white pills (pp. 47–49).",
+          "t0": 18.44,
+          "t1": 25.22
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "vague",
+          "text": "vague — Faint and not clear, like the warm wish left after the pill (p. 49).",
+          "t0": 25.22,
+          "t1": 29.9
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "interdependence",
+          "text": "interdependence — Needing one another's help, taught by coats buttoned in back (p. 51).",
+          "t0": 29.9,
+          "t1": 36.32
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "reprieve",
+          "text": "reprieve — A short delay that saves baby Gabriel for one more year (p. 54).",
+          "t0": 36.32,
+          "t1": 41.44
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "infraction",
+          "text": "infraction — A small broken rule, like loose hair ribbons or early bike rides (p. 55).",
+          "t0": 41.44,
+          "t1": 47.18
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "throng",
+          "text": "throng — A huge crowd of people packed inside the big hall (p. 53).",
+          "t0": 47.18,
+          "t1": 52.12
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "meticulously",
+          "text": "meticulously — With great care for each small fact when matching jobs or pairs (p. 61).",
+          "t0": 52.12,
+          "t1": 57.66
+        }
+      ]
+    },
+    "3": {
+      "unit": 3,
+      "chapters": "Chapters 7–9",
+      "title": "The Ceremony of Twelve & The Single Sheet of Rules",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "The_Giver_Story_So_Far_U03.mp3",
+      "story_so_far_dur": 38.83,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, by Lois Lowry. Unit 3, Chapters 7–9: The Ceremony of Twelve & The Single Sheet of Rules.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 8.36
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "At the Ceremony of Twelve, the Chief Elder tells how young Asher was hit with a wand each time he asked for a 'smack' instead of a 'snack' (pp. 69–70).",
+          "is_body": true,
+          "t0": 8.36,
+          "t1": 19.88
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Then a shock hits the hall!",
+          "is_body": true,
+          "t0": 19.88,
+          "t1": 21.48
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "She skips right past Number Nineteen, and Jonas sinks in shame (pp. 72–73).",
+          "is_body": true,
+          "t0": 21.48,
+          "t1": 28.36
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Soon she names him the next Receiver of Memory (pp. 76–80).",
+          "is_body": true,
+          "t0": 28.36,
+          "t1": 33.08
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "In his folder sits one sheet of eight rules that shakes his trust on page 89!",
+          "is_body": true,
+          "t0": 33.08,
+          "t1": 38.83
+        }
+      ],
+      "story_words_mp3": "The_Giver_Story_Words_U03.mp3",
+      "story_words_dur": 66.13,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, Unit 3 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.6
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "exasperated",
+          "text": "exasperated — Fed up and worn out by repeated slips (p. 63).",
+          "t0": 4.6,
+          "t1": 9.96
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "discipline wand",
+          "text": "discipline wand — A thin stick staff used to hit toddlers for wrong words (pp. 69–70).",
+          "t0": 9.96,
+          "t1": 17.02
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "dazed",
+          "text": "dazed — Stunned and numb when Number Nineteen is skipped (p. 72).",
+          "t0": 17.02,
+          "t1": 22.64
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "benign",
+          "text": "benign — Gentle, kind, and warm, like the Chief Elder's smile (p. 75).",
+          "t0": 22.64,
+          "t1": 29.32
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "anguish",
+          "text": "anguish — Deep pain of body or heart that Jonas has not felt yet (p. 75).",
+          "t0": 29.32,
+          "t1": 35.72
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "attribute",
+          "text": "attribute — A key trait needed for the job, like courage or wisdom (p. 77).",
+          "t0": 35.72,
+          "t1": 42.22
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "unanimous",
+          "text": "unanimous — Agreed on by each and every Elder with zero doubt (p. 77).",
+          "t0": 42.22,
+          "t1": 47.54
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "Not-to-Be-Spoken",
+          "text": "Not-to-Be-Spoken — A shameful mark banning a failed trainee's name for good (p. 85).",
+          "t0": 47.54,
+          "t1": 54.78
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "exempted",
+          "text": "exempted — Freed from a rule so Jonas may ask any question (p. 86).",
+          "t0": 54.78,
+          "t1": 60.56
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "compel",
+          "text": "compel — To push someone strongly toward a hard new thought (p. 89).",
+          "t0": 60.56,
+          "t1": 66.13
+        }
+      ]
+    },
+    "4": {
+      "unit": 4,
+      "chapters": "Chapters 10–12",
+      "title": "Behind the Locked Annex Door: Snow, Sunshine & Seeing Red",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "The_Giver_Story_So_Far_U04.mp3",
+      "story_so_far_dur": 36.91,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, by Lois Lowry. Unit 4, Chapters 10–12: Behind the Locked Annex Door: Snow, Sunshine & Seeing Red.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 8.76
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Inside the locked Annex room, Jonas gasps at two rare sights.",
+          "is_body": true,
+          "t0": 8.76,
+          "t1": 13.5
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Every wall holds books, and the old man clicks the wall speaker OFF (pp. 92–96)!",
+          "is_body": true,
+          "t0": 13.5,
+          "t1": 18.34
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "With his hands on Jonas's back, he shares a first gift: cold snow and a fast sled ride down a hill, then warm sun and a sharp sunburn (pp. 101–109).",
+          "is_body": true,
+          "t0": 18.34,
+          "t1": 29.24
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Jonas calls him The Giver (p. 110) and soon learns why the apple changed: Jonas is starting to see red (pp. 115–120)!",
+          "is_body": true,
+          "t0": 29.24,
+          "t1": 36.91
+        }
+      ],
+      "story_words_mp3": "The_Giver_Story_Words_U04.mp3",
+      "story_words_dur": 69.89,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, Unit 4 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.22
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "conspicuous",
+          "text": "conspicuous — Easy to spot right away, like the big lock on the door (p. 92).",
+          "t0": 4.22,
+          "t1": 11.06
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "intricate",
+          "text": "intricate — Carved with fine, rich detail unlike plain town tables (p. 94).",
+          "t0": 11.06,
+          "t1": 16.88
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "transmit",
+          "text": "transmit — To pass past scenes and feelings straight from mind to mind (p. 97).",
+          "t0": 16.88,
+          "t1": 23.68
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "frigid",
+          "text": "frigid — Biting cold, like the winter air Jonas feels on the hill (p. 102).",
+          "t0": 23.68,
+          "t1": 29.68
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "obsolete",
+          "text": "obsolete — No longer used after Sameness ended snow and hills (p. 106).",
+          "t0": 29.68,
+          "t1": 34.88
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "Climate Control / Sameness",
+          "text": "Climate Control / Sameness — Long ago, leaders made hills flat and wiped out snow and color (pp. 106, 119).",
+          "t0": 34.88,
+          "t1": 44.48
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "quizzically",
+          "text": "quizzically — With a puzzled look while waiting for Jonas to catch on (p. 108).",
+          "t0": 44.48,
+          "t1": 50.36
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "admonition",
+          "text": "admonition — A firm rule reminder not to tell friends about his work (p. 112).",
+          "t0": 50.36,
+          "t1": 56.5
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "phenomenon",
+          "text": "phenomenon — A rare sight or event, like flashes of red in a gray town (p. 116).",
+          "t0": 56.5,
+          "t1": 63.12
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "relinquish",
+          "text": "relinquish — To give up sun, snow, and color in trade for flat order (p. 120).",
+          "t0": 63.12,
+          "t1": 69.89
+        }
+      ]
+    },
+    "5": {
+      "unit": 5,
+      "chapters": "Chapters 13–15",
+      "title": "Freedom to Choose Wrongly & The Weight of Shared Pain",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "The_Giver_Story_So_Far_U05.mp3",
+      "story_so_far_dur": 39.19,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, by Lois Lowry. Unit 5, Chapters 13–15: Freedom to Choose Wrongly & The Weight of Shared Pain.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 8.38
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "As more colors flash around town, Jonas says on pages 123–124 that people should be free to pick.",
+          "is_body": true,
+          "t0": 8.38,
+          "t1": 16.38
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "The Giver warns that free people might pick wrong!",
+          "is_body": true,
+          "t0": 16.38,
+          "t1": 19.76
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Soon an icy sled crash breaks Jonas's leg with no pain pills, and he feels lonely at home (pp. 136–143).",
+          "is_body": true,
+          "t0": 19.76,
+          "t1": 27.88
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Late at night, Jonas calms baby Gabriel with a bright sailboat scene (p. 147).",
+          "is_body": true,
+          "t0": 27.88,
+          "t1": 33.38
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Next day, he bravely helps The Giver bear a dark war memory (pp. 149–151).",
+          "is_body": true,
+          "t0": 33.38,
+          "t1": 39.19
+        }
+      ],
+      "story_words_mp3": "The_Giver_Story_Words_U05.mp3",
+      "story_words_dur": 67.51,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, Unit 5 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.04
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "irrationally",
+          "text": "irrationally — Without clear reason, like Jonas's sudden anger at dull gray life (p. 122).",
+          "t0": 5.04,
+          "t1": 12.34
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "mutilated",
+          "text": "mutilated — Badly hurt and torn, like the sad elephant scene (p. 126).",
+          "t0": 12.34,
+          "t1": 18.96
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "assimilated",
+          "text": "assimilated — Taken in slowly by townsfolk after old scenes broke loose (p. 131).",
+          "t0": 18.96,
+          "t1": 24.98
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "agony",
+          "text": "agony — Fierce pain of body or mind, like a broken bone on ice (p. 138).",
+          "t0": 24.98,
+          "t1": 31.64
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "assuage",
+          "text": "assuage — To calm or ease sharp pain, hunger, or fear (p. 139).",
+          "t0": 31.64,
+          "t1": 37.22
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "ominous",
+          "text": "ominous — Giving a dark sign that harm or trouble is near (p. 143).",
+          "t0": 37.22,
+          "t1": 43.1
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "placidly",
+          "text": "placidly — Calmly and softly, like Gabe sleeping in the boat scene (p. 147).",
+          "t0": 43.1,
+          "t1": 49.72
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "contorted",
+          "text": "contorted — Twisted out of shape by sharp pain, like The Giver's face (p. 149).",
+          "t0": 49.72,
+          "t1": 56.54
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "carnage",
+          "text": "carnage — Great loss of life on a smoky field of war (p. 150).",
+          "t0": 56.54,
+          "t1": 62.28
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "immobile",
+          "text": "immobile — Not able to move at all while pinned in the mud (p. 150).",
+          "t0": 62.28,
+          "t1": 67.51
+        }
+      ]
+    },
+    "6": {
+      "unit": 6,
+      "chapters": "Chapters 16–19",
+      "title": "Warmth, Family & Testing Official Words",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "The_Giver_Story_So_Far_U06.mp3",
+      "story_so_far_dur": 48.13,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, by Lois Lowry. Unit 6, Chapters 16–19: Warmth, Family & Testing Official Words.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 8.48
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "To heal Jonas after the war scene, The Giver shares his best gift: a warm hearth room where grandparents, parents, and kids share real love (pp. 155–158).",
+          "is_body": true,
+          "t0": 8.48,
+          "t1": 21.46
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "That night Jonas asks his parents if they love him.",
+          "is_body": true,
+          "t0": 21.46,
+          "t1": 26.22
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "They laugh at his vague word, so Jonas stops taking his morning pill (pp. 159–162).",
+          "is_body": true,
+          "t0": 26.22,
+          "t1": 32.86
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Soon Asher's play war game breaks Jonas's heart (p. 168), The Giver tells of lost trainee Rosemary (pp. 175–180), and Jonas asks to watch his dad perform a twin's 'Release' on screen (pp. 182–189).",
+          "is_body": true,
+          "t0": 32.86,
+          "t1": 48.13
+        }
+      ],
+      "story_words_mp3": "The_Giver_Story_Words_U06.mp3",
+      "story_words_dur": 73.33,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, Unit 6 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.2
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "solitude",
+          "text": "solitude — Quiet, calm time spent all alone in thought (p. 153).",
+          "t0": 5.2,
+          "t1": 10.7
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "obsolete word: 'love'",
+          "text": "obsolete word: 'love' — Parents call 'love' too vague and offer 'enjoy' or 'pride' (pp. 159–160).",
+          "t0": 10.7,
+          "t1": 19.58
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "permeate",
+          "text": "permeate — To spread deep into every part of Jonas's heart (p. 164).",
+          "t0": 19.58,
+          "t1": 25.66
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "realm",
+          "text": "realm — A rich world of deep feeling hidden from his peers (p. 164).",
+          "t0": 25.66,
+          "t1": 32.04
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "imploring",
+          "text": "imploring — Begging friends with all his heart to stop the war game (p. 169).",
+          "t0": 32.04,
+          "t1": 38.7
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "dejected",
+          "text": "dejected — Sad and low after friends could not share his feelings (p. 174).",
+          "t0": 38.7,
+          "t1": 45.04
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "devastated",
+          "text": "devastated — Crushed with grief after Rosemary asked for Release (p. 179).",
+          "t0": 45.04,
+          "t1": 51.78
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "identical twins rule",
+          "text": "identical twins rule — Two same faces break Sameness, so Father Releases the smaller twin (p. 185).",
+          "t0": 51.78,
+          "t1": 60.38
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "syringe",
+          "text": "syringe — A sharp needle tool on Father's tray in the nursery video (p. 187).",
+          "t0": 60.38,
+          "t1": 67.32
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "numb",
+          "text": "numb — Cold and frozen with shock while watching the wall screen (p. 188).",
+          "t0": 67.32,
+          "t1": 73.33
+        }
+      ]
+    },
+    "7": {
+      "unit": 7,
+      "chapters": "Chapters 20–23",
+      "title": "The Midnight Escape, Selfless Love & The Snowy Hill Ahead",
+      "voice": "Charon",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "The_Giver_Story_So_Far_U07.mp3",
+      "story_so_far_dur": 35.98,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, by Lois Lowry. Unit 7, Chapters 20–23: The Midnight Escape, Selfless Love & The Snowy Hill Ahead.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 8.88
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Shaken to the core after watching the screen in Chapter 19, Jonas refuses to go home.",
+          "is_body": true,
+          "t0": 8.88,
+          "t1": 14.82
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "He stays overnight in the Annex with The Giver to build a daring escape plan so the town must face its lost memories (pp. 190–203).",
+          "is_body": true,
+          "t0": 14.82,
+          "t1": 23.9
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Yet when sudden news threatens baby Gabriel before dawn, Jonas must pedal into the dark night, brave wild woods and cold snow, and climb one last hill (pp. 204–225)!",
+          "is_body": true,
+          "t0": 23.9,
+          "t1": 35.98
+        }
+      ],
+      "story_words_mp3": "The_Giver_Story_Words_U07.mp3",
+      "story_words_dur": 72.42,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Giver, Unit 7 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.06
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "empowered",
+          "text": "empowered — Given bold strength or the right to act (p. 191).",
+          "t0": 5.06,
+          "t1": 11.42
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "rueful",
+          "text": "rueful — Showing soft regret mixed with honest truth (p. 194).",
+          "t0": 11.42,
+          "t1": 16.98
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "solace",
+          "text": "solace — Quiet peace and comfort during deep grief (p. 202).",
+          "t0": 16.98,
+          "t1": 22.78
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "fugitives",
+          "text": "fugitives — People running from capture, like Jonas and Gabe at night (p. 206).",
+          "t0": 22.78,
+          "t1": 30.08
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "stealthily",
+          "text": "stealthily — Moving softly in secret so no one hears (p. 207).",
+          "t0": 30.08,
+          "t1": 36.34
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "vigilant",
+          "text": "vigilant — Staying wide awake and watchful for search planes (p. 211).",
+          "t0": 36.34,
+          "t1": 42.74
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "exquisite",
+          "text": "exquisite — Rare and lovely, like wild birds and flowers outside town (p. 215).",
+          "t0": 42.74,
+          "t1": 50.22
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "perils",
+          "text": "perils — Real dangers like cold rain, hunger, and hurt ankles (p. 216).",
+          "t0": 50.22,
+          "t1": 57.88
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "lethargy",
+          "text": "lethargy — Heavy, risky sleepiness caused by bitter cold (p. 220).",
+          "t0": 57.88,
+          "t1": 64.5
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "incision",
+          "text": "incision — Sled runners cutting crisp tracks toward warm lights and song (pp. 224–225).",
+          "t0": 64.5,
+          "t1": 72.42
+        }
+      ]
+    }
+  }
+}
