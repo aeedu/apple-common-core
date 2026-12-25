@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"/>
+  <title>APPLE Core Words 4A — English Audio &amp; Self-Test Hub</title>
+  <style>
+    :root {
+      --navy: #142947;
+      --accent-bar: #0284C7;
+      --accent-soft: #EFF8FF;
+      --bg: #F7F8FA;
+      --card: #FFFFFF;
+      --muted: #5C6B80;
+      --line: #E2E7EE;
+      --green: #15803D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.45;
+      padding-bottom: 48px;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 16px 16px 14px;
+      border-bottom: 4px solid var(--accent-bar);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: 0 2px 10px rgba(20,41,71,0.14);
+    }
+    .hdr-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FFE082;
+      font-weight: 700;
+    }
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 2px 0 0;
+    }
+    .unit-picker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    select.unit-select {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      background: #fff;
+      border: 2px solid var(--accent-bar);
+      border-radius: 8px;
+      padding: 7px 10px;
+      cursor: pointer;
+    }
+    .nav-btn {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,0.24); }
+    main {
+      max-width: 780px;
+      margin: 16px auto 0;
+      padding: 0 14px;
+    }
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mode-tab {
+      padding: 12px 10px;
+      border-radius: 10px;
+      border: 2px solid var(--line);
+      background: #fff;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 14.5px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+    .mode-tab span.sub {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .mode-tab.active {
+      border-color: var(--navy);
+      background: var(--accent-soft);
+      box-shadow: 0 2px 6px rgba(20,41,71,0.08);
+    }
+    .controls-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 4px rgba(15,23,42,0.04);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .primary-btn {
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 16px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .primary-btn.playing { background: #B91C1C; }
+    .sec-btn {
+      background: #F1F5F9;
+      color: var(--navy);
+      border: 1px solid #CBD5E1;
+      border-radius: 9px;
+      padding: 9px 13px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .opt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      align-items: center;
+    }
+    .opt-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .opt-row select {
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid #CBD5E1;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .status-banner {
+      margin-top: 10px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .en-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      background: #DCFCE7;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .word-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .word-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 13px;
+      display: grid;
+      grid-template-columns: 30px 1fr auto;
+      gap: 10px;
+      align-items: center;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .word-card.active {
+      border: 2px solid var(--navy);
+      background: var(--accent-soft);
+    }
+    .num-pill {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #EEF2F6;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 12.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .word-card.active .num-pill {
+      background: var(--navy);
+      color: #fff;
+    }
+    .hw {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .base-hint {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+    .ex-en {
+      font-size: 14px;
+      color: #1E293B;
+      margin-top: 2px;
+    }
+    .ko-gloss {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .masked-box {
+      font-size: 15px;
+      font-weight: 700;
+      color: #64748B;
+      letter-spacing: 0.08em;
+      background: #F1F5F9;
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+    .play-actions {
+      display: flex;
+      gap: 6px;
+    }
+    .mini-btn {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      color: var(--navy);
+      border-radius: 7px;
+      padding: 6px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mini-btn:hover { background: #E2E8F0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hdr-inner">
+      <div>
+        <div class="brand-eyebrow">APPLE English Vocabulary Series · English-Only Audio</div>
+        <div class="brand-title">APPLE Core Words 4A</div>
+      </div>
+      <div class="unit-picker">
+        <button class="nav-btn" id="prevUnitBtn" title="Previous Unit">&larr;</button>
+        <select class="unit-select" id="unitSelect" aria-label="Select Unit"></select>
+        <button class="nav-btn" id="nextUnitBtn" title="Next Unit">&rarr;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="mode-tabs">
+      <button class="mode-tab active" id="tabStudy" type="button">
+        1. Listen: Word &amp; Sentence
+        <span class="sub">단어 · 영어 예문 듣기 (English Only)</span>
+      </button>
+      <button class="mode-tab" id="tabTest" type="button">
+        2. Self-Test Dictation
+        <span class="sub">스스로 받아쓰기 시험 (철자 가림)</span>
+      </button>
+    </div>
+
+    <div class="controls-card">
+      <div class="btn-row">
+        <button class="primary-btn" id="playAllBtn" type="button">&#9654; Play All (1–20)</button>
+        <button class="sec-btn" id="stopBtn" type="button">&#9632; Stop</button>
+        <button class="sec-btn" id="revealBtn" type="button" style="display:none;">정답 보기 (Show Answers)</button>
+      </div>
+
+      <div class="opt-row" id="studyOpts">
+        <label>Speed
+          <select id="speedSelect">
+            <option value="0.82">0.82x (Clear &amp; Steady)</option>
+            <option value="0.95" selected>0.95x (Natural)</option>
+            <option value="1.05">1.05x (Fluent)</option>
+          </select>
+        </label>
+        <label>Pattern
+          <select id="studyPattern">
+            <option value="w1s1" selected>Word &rarr; Sentence</option>
+            <option value="w2s1">Word &times;2 &rarr; Sentence</option>
+            <option value="w1">Word Only</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="opt-row" id="testOpts" style="display:none;">
+        <label>Order
+          <select id="testOrder">
+            <option value="ordered" selected>1 &rarr; 20 (책 순서대로)</option>
+            <option value="shuffled">Shuffle (무작위 순서)</option>
+          </select>
+        </label>
+        <label>Dictation Audio
+          <select id="testPattern">
+            <option value="w2" selected>Word &times;2 (단어만 2번)</option>
+            <option value="wsw">Word &rarr; Sentence &rarr; Word</option>
+          </select>
+        </label>
+        <label>Writing Pause
+          <select id="pauseSec">
+            <option value="3500">3.5 sec</option>
+            <option value="5000" selected>5.0 sec</option>
+            <option value="7000">7.0 sec</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="status-banner">
+        <span id="statusText">Ready — Tap Play All or any word below.</span>
+        <span class="en-badge">English Audio Only</span>
+      </div>
+    </div>
+
+    <div class="word-list" id="wordList"></div>
+  </main>
+
+  <script>
+    const BOOK_DATA = {"1":[{"w":"be addicted to","en":"Some teens are addicted to late-night video games.","m":"~에 중독되어 있다"},{"w":"be located in","en":"The ancient stone temple is located in a quiet valley.","m":"~에 위치하다"},{"w":"demonstrate","en":"Our chef will demonstrate how to knead bread dough.","m":"보여 주다, 설명하다"},{"w":"be amazed at","en":"Visitors were amazed at the height of the waterfall.","m":"~에 크게 놀라다"},{"w":"nutrition","en":"Balanced nutrition helps young athletes stay strong.","m":"영양, 영양 섭취"},{"w":"exchange","en":"Pen pals exchange handwritten letters every month. / Our school hosted a book exchange in the library.","m":"v. 교환하다, 주고받다 · n. 교환, 맞바꿈"},{"w":"fragrant","en":"A fragrant breeze drifted across the rose garden.","m":"향기로운"},{"w":"juvenile","en":"A juvenile flamingo has soft gray feathers at first. / The wildlife vet fed a healthy fish to the juvenile.","m":"adj. 어린, 아직 다 자라지 않은 · n. 어린 동물; 청소년"},{"w":"position","en":"The hiker checked her position on the trail map.","m":"위치, 자세"},{"w":"collage","en":"Students glued autumn leaves onto a bright collage.","m":"콜라주(오려 붙인 작품)"},{"w":"further","en":"Please call the office if you need further details.","m":"추가의, 더 이상의"},{"w":"pigment","en":"Pink shrimp contain a bright natural pigment.","m":"색소"},{"w":"boiled","en":"My brother packed two boiled eggs for the picnic.","m":"삶은, 끓인"},{"w":"report","en":"Rangers report trail damage after heavy storms. / Each group wrote a science report on wetland birds.","m":"v. 보고하다, 알리다 · n. 보고서, 보도"},{"w":"wander","en":"Mountain goats wander across the rocky hillside.","m":"돌아다니다, 거닐다"},{"w":"alert","en":"An alert guard dog noticed footsteps by the gate. / The weather station issued a storm alert at noon. / Bright flares alert rescue boats during foggy nights.","m":"adj. 경계하는, 기민한 · n. 경보, 주의보 · v. (위험을) 알리다, 경고하다"},{"w":"fresh","en":"The baker sliced fresh strawberries onto the tart.","m":"신선한, 갓 수확한"},{"w":"coax","en":"The vet tried to coax the shy kitten out of its box.","m":"달래다, 구슬려 설득하다"},{"w":"turn","en":"Peeled apple slices turn brown in the open air.","m":"(빛깔·상태가) 변하다, ~이 되다"},{"w":"wild","en":"A herd of wild ponies crossed the grassy plain. / The healed eagle returned safely to the wild.","m":"adj. 야생의, 길들여지지 않은 · n. 야생, 자연 그대로의 곳"}],"2":[{"w":"communicate","en":"communicate.","m":"의사소통을 하다"},{"w":"environment","en":"environment.","m":"환경"},{"w":"particular","en":"particular.","m":"특정한"},{"w":"blend into","en":"blend into.","m":"(구별이 어렵게) ~와 뒤섞이다, 섞여 위장하다"},{"w":"flexible","en":"flexible.","m":"잘 휘어지는; 융통성 있는"},{"w":"floating","en":"floating.","m":"(물 등에) 떠있는"},{"w":"increase","en":"increase.","m":"증가하다; 증가"},{"w":"overheat","en":"overheat.","m":"과열되다"},{"w":"attract","en":"attract.","m":"마음 관심을 끌다"},{"w":"crystal","en":"crystal.","m":"크리스털"},{"w":"exclaim","en":"exclaim.","m":"외치다"},{"w":"reflect","en":"reflect.","m":"반사하다, 비추다; 곰곰이 생각하다; 나타내다"},{"w":"serpent","en":"serpent.","m":"뱀"},{"w":"shelter","en":"shelter.","m":"보호소, 대피소"},{"w":"likely","en":"likely.","m":"~할 것 같은"},{"w":"pledge","en":"pledge.","m":"약속, 맹세; 기부 약속 / 약속하다, 맹세하다"},{"w":"secret","en":"secret.","m":"비밀"},{"w":"stress","en":"stress.","m":"스트레스"},{"w":"themed","en":"themed.","m":"특정 주제와 관련 있는"},{"w":"mine","en":"mine.","m":"광산"}],"3":[{"w":"participate","en":"participate.","m":"참여하다"},{"w":"aggressive","en":"aggressive.","m":"공격적인"},{"w":"carelessly","en":"carelessly.","m":"무심코, 부주의하게, 조심성 없이"},{"w":"difference","en":"difference.","m":"차이 다름"},{"w":"unpleasant","en":"unpleasant.","m":"불쾌한"},{"w":"annoyance","en":"annoyance.","m":"짜증"},{"w":"awareness","en":"awareness.","m":"인식"},{"w":"pollution","en":"pollution.","m":"오염"},{"w":"approach","en":"approach.","m":"다가가다; 접근, 방법"},{"w":"timeline","en":"timeline.","m":"시간표"},{"w":"illness","en":"illness.","m":"병"},{"w":"million","en":"million.","m":"만"},{"w":"recover","en":"recover.","m":"회복하다; 되찾다"},{"w":"surgery","en":"surgery.","m":"수술"},{"w":"lead to","en":"lead to.","m":"야기하다 초래하다"},{"w":"unwell","en":"unwell.","m":"아픈"},{"w":"dread","en":"dread.","m":"몹시 두려워하다, 걱정하다 / 두려움, 불안"},{"w":"leash","en":"leash.","m":"가죽 끈 줄"},{"w":"stock","en":"stock.","m":"채우다"},{"w":"part","en":"part.","m":"부분"}],"4":[{"w":"responsibility","en":"responsibility.","m":"책임"},{"w":"outstanding","en":"outstanding.","m":"뛰어난, 두드러진; 미지불의, 남아 있는"},{"w":"discipline","en":"discipline.","m":"규율; 훈련; 징계; 학문 분야 / 훈육하다, 단련하다"},{"w":"for exmaple","en":"for exmaple.","m":"예를 들어"},{"w":"throughout","en":"throughout.","m":"(기간) 내내"},{"w":"community","en":"community.","m":"공동체 동네"},{"w":"disinfect","en":"disinfect.","m":"소독하다"},{"w":"neighbor","en":"neighbor.","m":"이웃"},{"w":"plenty of","en":"plenty of.","m":"많은"},{"w":"right now","en":"right now.","m":"바로 지금"},{"w":"survive","en":"survive.","m":"살아남다, 생존하다; 견뎌 내다"},{"w":"bother","en":"bother.","m":"신경 쓰이게 하다 귀찮게 하다"},{"w":"collar","en":"collar.","m":"개 등의 목에 거는 목걸이 목줄"},{"w":"inside","en":"inside.","m":"안(에)"},{"w":"pillar","en":"pillar.","m":"기둥"},{"w":"return","en":"return.","m":"돌려주다"},{"w":"signal","en":"signal.","m":"신호"},{"w":"flood","en":"flood.","m":"홍수"},{"w":"obey","en":"obey.","m":"순종하다"},{"w":"tag","en":"tag.","m":"꼬리표 태그"}],"5":[{"w":"a number of","en":"a number of.","m":"많은 ~"},{"w":"be eager to","en":"be eager to.","m":"~하기를 원하다."},{"w":"hilarious","en":"hilarious.","m":"아주 웃긴"},{"w":"organized","en":"organized.","m":"정리된"},{"w":"souvenir","en":"souvenir.","m":"기념품"},{"w":"teammate","en":"teammate.","m":"팀 동료"},{"w":"certain","en":"certain.","m":"특정한"},{"w":"dustpan","en":"dustpan.","m":"쓰레받기"},{"w":"package","en":"package.","m":"포장물"},{"w":"pour out","en":"pour out.","m":"쏟아져 나오다"},{"w":"thicken","en":"thicken.","m":"걸쭉해지다 진해지다"},{"w":"wait for","en":"wait for.","m":"~를 기다리다"},{"w":"assist","en":"assist.","m":"돕다, 지원하다 / 도움, 어시스트"},{"w":"dasher","en":"dasher.","m":"교반기"},{"w":"regret","en":"regret.","m":"유감"},{"w":"churn","en":"churn.","m":"버터를 만들기 위해 휘젓다"},{"w":"force","en":"force.","m":"~을 하게 만들다"},{"w":"piece","en":"piece.","m":"조각"},{"w":"beat","en":"beat.","m":"때리다 두드리다"},{"w":"trio","en":"trio.","m":"3인조, 삼중주"}],"6":[{"w":"be in love with","en":"be in love with.","m":"~와 사랑에 빠지다"},{"w":"efficiently","en":"efficiently.","m":"효율적으로"},{"w":"experiment","en":"experiment.","m":"실험"},{"w":"screen door","en":"screen door.","m":"방충망"},{"w":"worthwhile","en":"worthwhile.","m":"가치 있는"},{"w":"available","en":"available.","m":"이용할 수 있는"},{"w":"flavoring","en":"flavoring.","m":"향료 양념"},{"w":"miniature","en":"miniature.","m":"아주 작은, 축소된"},{"w":"sparkling","en":"sparkling.","m":"탄산이 든"},{"w":"eruption","en":"eruption.","m":"폭발"},{"w":"contest","en":"contest.","m":"대회"},{"w":"instant","en":"instant.","m":"순간; 즉시의"},{"w":"joyful","en":"joyful.","m":"기쁜"},{"w":"result","en":"result.","m":"결과"},{"w":"spring","en":"spring.","m":"휙 움직이다"},{"w":"fizzy","en":"fizzy.","m":"거품이 많은"},{"w":"focus","en":"focus.","m":"초점; 중심 / 초점을 맞추다; 집중하다"},{"w":"grade","en":"grade.","m":"학년"},{"w":"tasty","en":"tasty.","m":"맛있는"},{"w":"swap","en":"swap.","m":"물물 교환하다"}],"7":[{"w":"after-school club","en":"after-school club.","m":"방과 후 클럽"},{"w":"thundercloud","en":"thundercloud.","m":"뇌운먹구름"},{"w":"according to","en":"according to.","m":"~에 따르면"},{"w":"put together","en":"put together.","m":"조립하다"},{"w":"suffer from","en":"suffer from.","m":"~로 인해 고통 받다"},{"w":"thoroughly","en":"thoroughly.","m":"철저히"},{"w":"potential","en":"potential.","m":"잠재적인"},{"w":"concern","en":"concern.","m":"걱정, 관심사; 관련되다"},{"w":"exactly","en":"exactly.","m":"정확히"},{"w":"success","en":"success.","m":"성공"},{"w":"trading","en":"trading.","m":"거래"},{"w":"damage","en":"damage.","m":"손상시키다 피해를 주다"},{"w":"escort","en":"escort.","m":"동행자, 호위; 호위하다"},{"w":"lift up","en":"lift up.","m":"들어올리다"},{"w":"repeat","en":"repeat.","m":"반복하다"},{"w":"severe","en":"severe.","m":"심각한"},{"w":"guard","en":"guard.","m":"경호원"},{"w":"guide","en":"guide.","m":"안내해주는 사람"},{"w":"stick","en":"stick.","m":"달라들러붙다"},{"w":"welt","en":"welt.","m":"부푼 자국"}],"8":[{"w":"temperature","en":"temperature.","m":"온도 기온"},{"w":"stalagmite","en":"stalagmite.","m":"석순"},{"w":"suggestion","en":"suggestion.","m":"제안"},{"w":"determine","en":"determine.","m":"결정하다"},{"w":"evaporate","en":"evaporate.","m":"증발하다"},{"w":"repellant","en":"repellant.","m":"방충제"},{"w":"role model","en":"role model.","m":"모범이 되는 사람"},{"w":"blossom","en":"blossom.","m":"꽃; 꽃피다, 발전하다"},{"w":"clatter","en":"clatter.","m":"달그락거리다, 덜컹거리다 / 덜컹거리는 소리; 소란"},{"w":"pollute","en":"pollute.","m":"오염시키다"},{"w":"prepare","en":"prepare.","m":"준비하다 대비하다"},{"w":"dry off","en":"dry off.","m":"을 말리다"},{"w":"humid","en":"humid.","m":"습한 습도가 높은"},{"w":"index","en":"index.","m":"지표"},{"w":"judge","en":"judge.","m":"심사위원"},{"w":"stain","en":"stain.","m":"얼룩"},{"w":"sweat","en":"sweat.","m":"땀을 흘리다"},{"w":"taste","en":"taste.","m":"맛보다"},{"w":"vapor","en":"vapor.","m":"증기"},{"w":"tend","en":"tend.","m":"경향이 있다"}],"9":[{"w":"electronics","en":"electronics.","m":"전자기기"},{"w":"aftershock","en":"aftershock.","m":"지진 후의 여진"},{"w":"earthquake","en":"earthquake.","m":"지진"},{"w":"be covered","en":"be covered.","m":"덮이다"},{"w":"emergency","en":"emergency.","m":"비상 응급상황"},{"w":"first-aid","en":"first-aid.","m":"응급 처치"},{"w":"magnitude","en":"magnitude.","m":"지진 규모"},{"w":"get rid of","en":"get rid of.","m":"~을 없애다"},{"w":"flatten","en":"flatten.","m":"납작하게 만들다"},{"w":"founder","en":"founder.","m":"설립자; 실패하다, 가라앉다"},{"w":"lecture","en":"lecture.","m":"강의"},{"w":"mystery","en":"mystery.","m":"수수께끼"},{"w":"protect","en":"protect.","m":"보호하다"},{"w":"reserve","en":"reserve.","m":"남겨 두다, 예약하다 / 비축, 예비; 저장품"},{"w":"typical","en":"typical.","m":"대표적인, 전형적인"},{"w":"fumes","en":"fumes.","m":"가스, 매연"},{"w":"limit","en":"limit.","m":"제한하다"},{"w":"occur","en":"occur.","m":"발생하다"},{"w":"touch","en":"touch.","m":"만지다"},{"w":"drip","en":"drip.","m":"(액체가) 방울방울 흐르다"}],"10":[{"w":"artificial","en":"artificial.","m":"인공의"},{"w":"deliberate","en":"deliberate.","m":"신중한; 숙고하다"},{"w":"attention","en":"attention.","m":"주의"},{"w":"historian","en":"historian.","m":"역사가"},{"w":"regularly","en":"regularly.","m":"규칙적으로 정기적으로"},{"w":"operator","en":"operator.","m":"전화 교환원"},{"w":"specific","en":"specific.","m":"구체적인"},{"w":"hallway","en":"hallway.","m":"현관 복도"},{"w":"escape","en":"escape.","m":"탈출하다"},{"w":"hiking","en":"hiking.","m":"하이킹"},{"w":"locate","en":"locate.","m":"의 정확한 위치를 찾아내다"},{"w":"object","en":"object.","m":"물건"},{"w":"spread","en":"spread.","m":"퍼지다 확산하다"},{"w":"album","en":"album.","m":"앨범"},{"w":"order","en":"order.","m":"주문하다"},{"w":"worth","en":"worth.","m":"~의 가치가 되는"},{"w":"fare","en":"fare.","m":"요금; 음식; 지내다"},{"w":"rush","en":"rush.","m":"서두르다"},{"w":"teen","en":"teen.","m":"청소년"},{"w":"wave","en":"wave.","m":"흔들다"}],"11":[{"w":"be concerned with","en":"be concerned with.","m":"~에 관심이 있다"},{"w":"participation","en":"participation.","m":"참여"},{"w":"entertaining","en":"entertaining.","m":"즐거움을 주는 재미있는"},{"w":"leave sth open","en":"leave sth open.","m":"~을 열어놓다"},{"w":"competitor","en":"competitor.","m":"참가자"},{"w":"audition","en":"audition.","m":"오디션; 오디션을 보다"},{"w":"disaster","en":"disaster.","m":"재난, 참사; 큰 실패"},{"w":"free time","en":"free time.","m":"자유 시간"},{"w":"open-air","en":"open-air.","m":"야외"},{"w":"count to","en":"count to.","m":"~까지 세다"},{"w":"popular","en":"popular.","m":"인기 있는"},{"w":"present","en":"present.","m":"현재"},{"w":"theater","en":"theater.","m":"극장"},{"w":"tourist","en":"tourist.","m":"관광객"},{"w":"daring","en":"daring.","m":"대담한"},{"w":"growth","en":"growth.","m":"성장"},{"w":"melody","en":"melody.","m":"멜로디 선율"},{"w":"storm","en":"storm.","m":"폭풍"},{"w":"weary","en":"weary.","m":"매우 피곤한, 지친 / 지치게 하다"},{"w":"step","en":"step.","m":"단계"}],"12":[{"w":"composer","en":"composer.","m":"작곡가"},{"w":"comprise","en":"comprise.","m":"이뤄지다"},{"w":"depend on","en":"depend on.","m":"~에 달려있다"},{"w":"epidemic","en":"epidemic.","m":"널리 퍼지는, 전염성의 / 전염병의 유행"},{"w":"fortress","en":"fortress.","m":"요새"},{"w":"graffiti","en":"graffiti.","m":"그래피티"},{"w":"lead up to","en":"lead up to.","m":"~을 향해 올라가다."},{"w":"transfer","en":"transfer.","m":"옮기다, 전학 가다"},{"w":"element","en":"element.","m":"요소"},{"w":"trapeze","en":"trapeze.","m":"공중그네"},{"w":"tremble","en":"tremble.","m":"(몸이) 떨리다"},{"w":"unclean","en":"unclean.","m":"더러운"},{"w":"aloud","en":"aloud.","m":"큰 소리로"},{"w":"basic","en":"basic.","m":"기본적인"},{"w":"trust","en":"trust.","m":"믿다"},{"w":"vocal","en":"vocal.","m":"목소리의 노래의"},{"w":"youth","en":"youth.","m":"젊음 청춘"},{"w":"form","en":"form.","m":"종류 유형"},{"w":"sway","en":"sway.","m":"(앞뒤로 혹은 좌우로 천천히) 흔들리다"},{"w":"rap","en":"rap.","m":"랩을 하다"}],"13":[{"w":"vacuum cleaner","en":"vacuum cleaner.","m":"청소기"},{"w":"weightlifting","en":"weightlifting.","m":"역도"},{"w":"appropriate","en":"appropriate.","m":"가로채다, 전용하다; 특정 목적에 배정하다 / 적절한, 알맞은"},{"w":"be surprised","en":"be surprised.","m":"놀라다"},{"w":"elliptical","en":"elliptical.","m":"타원형의"},{"w":"encourage","en":"encourage.","m":"격려하다"},{"w":"annually","en":"annually.","m":"일년에 한 번"},{"w":"trouble","en":"trouble.","m":"문제, 곤란"},{"w":"appear","en":"appear.","m":"보이기 시작하다"},{"w":"entire","en":"entire.","m":"전체의"},{"w":"happen","en":"happen.","m":"발생하다일이 일어나다"},{"w":"rarely","en":"rarely.","m":"드물게"},{"w":"recent","en":"recent.","m":"최근의"},{"w":"attic","en":"attic.","m":"다락방"},{"w":"cycle","en":"cycle.","m":"자전거를 타다"},{"w":"fit in","en":"fit in.","m":"~에 적응하다"},{"w":"orbit","en":"orbit.","m":"궤도를 돌다"},{"w":"visit","en":"visit.","m":"방문하다"},{"w":"type","en":"type.","m":"유형, 종류"},{"w":"waft","en":"waft.","m":"떠가다, 풍기다; 살랑거림"}],"14":[{"w":"announcement","en":"announcement.","m":"안내, 발표"},{"w":"get a chance to","en":"get a chance to.","m":"~할 기회가 생기다"},{"w":"stay in shape","en":"stay in shape.","m":"건강을 유지하다"},{"w":"officially","en":"officially.","m":"공식적으로"},{"w":"classify","en":"classify.","m":"분류하다"},{"w":"estimate","en":"estimate.","m":"추정하다"},{"w":"official","en":"official.","m":"공식적인"},{"w":"at least","en":"at least.","m":"최소한"},{"w":"convict","en":"convict.","m":"유죄를 선고하다 / 죄수, 수감자"},{"w":"towards","en":"towards.","m":"~을 향하여"},{"w":"advise","en":"advise.","m":"조언을 하다"},{"w":"copper","en":"copper.","m":"구리"},{"w":"prompt","en":"prompt.","m":"즉각적인; 촉구하다; 힌트"},{"w":"status","en":"status.","m":"신분 지위"},{"w":"exact","en":"exact.","m":"정확한"},{"w":"weigh","en":"weigh.","m":"무게를 재다"},{"w":"bump","en":"bump.","m":"부딪치다"},{"w":"neat","en":"neat.","m":"멋진, 훌륭한"},{"w":"vain","en":"vain.","m":"허영심 많은; 헛된"},{"w":"view","en":"view.","m":"보다"}],"15":[{"w":"regardless of","en":"regardless of.","m":"상관없이"},{"w":"dining room","en":"dining room.","m":"식당(방)"},{"w":"serviceman","en":"serviceman.","m":"군인"},{"w":"get used to","en":"get used to.","m":"~에 익숙해지다"},{"w":"represent","en":"represent.","m":"나타내다; 대표하다"},{"w":"entrance","en":"entrance.","m":"입구, 입장; 매혹시키다"},{"w":"spotless","en":"spotless.","m":"티끌 하나 없는, 매우 깨끗한"},{"w":"subtract","en":"subtract.","m":"빼다"},{"w":"numeral","en":"numeral.","m":"숫자"},{"w":"routine","en":"routine.","m":"일상적인 절차, 루틴 / 일상적인, 보통의"},{"w":"suggest","en":"suggest.","m":"제안하다"},{"w":"afraid","en":"afraid.","m":"무서워 하는, 겁내는"},{"w":"aspect","en":"aspect.","m":"측면"},{"w":"base on","en":"base on.","m":"기반을 두다 에 바탕을 두고 있다"},{"w":"symbol","en":"symbol.","m":"기호 신호"},{"w":"system","en":"system.","m":"시스템"},{"w":"value","en":"value.","m":"값 가치"},{"w":"worry","en":"worry.","m":"~을 걱정하다"},{"w":"add","en":"add.","m":"더하다"},{"w":"nod","en":"nod.","m":"고개를 끄덕이다"}],"16":[{"w":"mathematician","en":"mathematician.","m":"수학자"},{"w":"architecture","en":"architecture.","m":"건축학"},{"w":"Paralympics","en":"Paralympics.","m":"장애인 올림픽"},{"w":"distribute","en":"distribute.","m":"나누어 주다, 배포하다"},{"w":"well-known","en":"well-known.","m":"잘 알려진"},{"w":"break time","en":"break time.","m":"쉬는 시간"},{"w":"from now on","en":"from now on.","m":"이제부터"},{"w":"geometry","en":"geometry.","m":"기하학"},{"w":"lead role","en":"lead role.","m":"주인공"},{"w":"physical","en":"physical.","m":"육체적인"},{"w":"gesture","en":"gesture.","m":"몸짓, 손짓; 몸짓으로 나타내다"},{"w":"swiftly","en":"swiftly.","m":"신속하게"},{"w":"amount","en":"amount.","m":"양"},{"w":"around","en":"around.","m":"~의 주위에"},{"w":"depict","en":"depict.","m":"묘사하다"},{"w":"full of","en":"full of.","m":"~로 가득 찬"},{"w":"feud","en":"feud.","m":"불화, 오랜 다툼; 다투다"},{"w":"gaze","en":"gaze.","m":"응시하다"},{"w":"site","en":"site.","m":"장소, 위치"},{"w":"arc","en":"arc.","m":"둥근 활 모양"}],"17":[{"w":"be required to","en":"be required to.","m":"~를 하라는 요구를 받다"},{"w":"be allowed to","en":"be allowed to.","m":"~하는 것이 허용되다"},{"w":"collection","en":"collection.","m":"수집품"},{"w":"decomposer","en":"decomposer.","m":"분해자"},{"w":"regarding","en":"regarding.","m":"~에 대해"},{"w":"substance","en":"substance.","m":"물질"},{"w":"bacteria","en":"bacteria.","m":"박테리아, 세균"},{"w":"discover","en":"discover.","m":"발견하다"},{"w":"recently","en":"recently.","m":"최근에"},{"w":"extract","en":"extract.","m":"추출하다"},{"w":"sponsor","en":"sponsor.","m":"후원자, 주최자 / 후원하다, 주최하다"},{"w":"wounded","en":"wounded.","m":"부상을 입은[다친]"},{"w":"fungus","en":"fungus.","m":"균류, 곰팡이류"},{"w":"recite","en":"recite.","m":"~을 암송하다"},{"w":"united","en":"united.","m":"연합된"},{"w":"spoil","en":"spoil.","m":"상하게 하다"},{"w":"treat","en":"treat.","m":"치료하다"},{"w":"jeer","en":"jeer.","m":"야유하다, 조롱하다; 야유"},{"w":"mind","en":"mind.","m":"생각, 정신"},{"w":"sort","en":"sort.","m":"분류하다"}],"18":[{"w":"after-school","en":"after-school.","m":"방과 후"},{"w":"adventurous","en":"adventurous.","m":"모험적인"},{"w":"underground","en":"underground.","m":"지하에"},{"w":"be scared of","en":"be scared of.","m":"~을 두려워하다"},{"w":"luxurious","en":"luxurious.","m":"호화로운"},{"w":"belong to","en":"belong to.","m":"~에 속하다"},{"w":"precious","en":"precious.","m":"귀중한 값비싼"},{"w":"seem like","en":"seem like.","m":"~처럼 보이다"},{"w":"sniff out","en":"sniff out.","m":"냄새로 을 찾아내다"},{"w":"culture","en":"culture.","m":"문화"},{"w":"dig out","en":"dig out.","m":"을 파내다"},{"w":"effort","en":"effort.","m":"노력"},{"w":"flavor","en":"flavor.","m":"풍미 향미"},{"w":"ration","en":"ration.","m":"배급량, 몫; 식량 / 배급하다; 제한하다"},{"w":"until ~","en":"until ~.","m":"(때)까지"},{"w":"aroma","en":"aroma.","m":"향기 향"},{"w":"boast","en":"boast.","m":"자랑하다; 자랑"},{"w":"chief","en":"chief.","m":"주된"},{"w":"train","en":"train.","m":"훈련시키다"},{"w":"mold","en":"mold.","m":"(형태를) 만들다"}],"19":[{"w":"be excited to","en":"be excited to.","m":"~을 하기에 신난"},{"w":"performance","en":"performance.","m":"공연"},{"w":"water bottle","en":"water bottle.","m":"물병"},{"w":"bothersome","en":"bothersome.","m":"성가신"},{"w":"emotional","en":"emotional.","m":"감정적인"},{"w":"audience","en":"audience.","m":"관객"},{"w":"constant","en":"constant.","m":"끊임없는; 변함없는; 충실한 / 변하지 않는 것"},{"w":"frequent","en":"frequent.","m":"잦은; 자주 가다"},{"w":"irritant","en":"irritant.","m":"자극 자극요인"},{"w":"hormone","en":"hormone.","m":"호르몬"},{"w":"intense","en":"intense.","m":"극심한 강렬한"},{"w":"famous","en":"famous.","m":"유명한"},{"w":"land on","en":"land on.","m":"다다르다"},{"w":"reduce","en":"reduce.","m":"줄이다 축소하다"},{"w":"used to","en":"used to.","m":"~하곤 했다"},{"w":"fly by","en":"fly by.","m":"빠르게 지나가다"},{"w":"gland","en":"gland.","m":"(분비)선, 샘"},{"w":"issue","en":"issue.","m":"사안, 쟁점"},{"w":"sting","en":"sting.","m":"따끔거리다 따갑다"},{"w":"rule","en":"rule.","m":"규칙"}],"20":[{"w":"furthermore","en":"furthermore.","m":"뿐만 아니라"},{"w":"gymnastics","en":"gymnastics.","m":"체조"},{"w":"existence","en":"existence.","m":"존재"},{"w":"provision","en":"provision.","m":"공급; 식량, 준비물; 조항 / 식량이나 물품을 공급하다"},{"w":"stay awake","en":"stay awake.","m":"깨어 있다"},{"w":"conclude","en":"conclude.","m":"마치다"},{"w":"security","en":"security.","m":"보안, 경비"},{"w":"discuss","en":"discuss.","m":"토론하다"},{"w":"distant","en":"distant.","m":"먼; 냉담한"},{"w":"affect","en":"affect.","m":"영향을 미치다 영향을 주다"},{"w":"greasy","en":"greasy.","m":"기름 투성이의"},{"w":"motion","en":"motion.","m":"움직임 동작"},{"w":"wonder","en":"wonder.","m":"~을 궁금해 하다"},{"w":"dizzy","en":"dizzy.","m":"어지러운"},{"w":"mix up","en":"mix up.","m":"뒤섞다"},{"w":"sense","en":"sense.","m":"감지하다 느끼다"},{"w":"vomit","en":"vomit.","m":"토하다"},{"w":"ease","en":"ease.","m":"편안함; 덜어 주다"},{"w":"ruin","en":"ruin.","m":"망치다"},{"w":"spot","en":"spot.","m":"(특정) 장소"}],"21":[{"w":"international","en":"international.","m":"국제적인"},{"w":"embarrassed","en":"embarrassed.","m":"당황스러운"},{"w":"exhibition","en":"exhibition.","m":"전시"},{"w":"make the bed","en":"make the bed.","m":"침대를 정리하다"},{"w":"originally","en":"originally.","m":"원래 본래"},{"w":"be excited","en":"be excited.","m":"들뜨다"},{"w":"confusing","en":"confusing.","m":"혼란스러운"},{"w":"dispose of","en":"dispose of.","m":"~을 없애다, 처리하다"},{"w":"fascinate","en":"fascinate.","m":"매혹시키다"},{"w":"homophone","en":"homophone.","m":"동음이의어"},{"w":"pronounce","en":"pronounce.","m":"발음하다"},{"w":"despite","en":"despite.","m":"~에도 불구하고"},{"w":"initial","en":"initial.","m":"처음의"},{"w":"warrant","en":"warrant.","m":"영장; 보증, 정당한 이유 / 정당화하다; 보증하다"},{"w":"easily","en":"easily.","m":"쉽게"},{"w":"forget","en":"forget.","m":"잊다"},{"w":"in case","en":"in case.","m":"~를 대비하여"},{"w":"remain","en":"remain.","m":"남다"},{"w":"share","en":"share.","m":"(함께) 나누다"},{"w":"trim","en":"trim.","m":"다듬다"}],"22":[{"w":"revolution","en":"revolution.","m":"혁명"},{"w":"technology","en":"technology.","m":"기술"},{"w":"upper class","en":"upper class.","m":"상류층"},{"w":"be known as","en":"be known as.","m":"~로 알려지다"},{"w":"dangerous","en":"dangerous.","m":"위험한"},{"w":"gathering","en":"gathering.","m":"모임"},{"w":"incorrect","en":"incorrect.","m":"맞지 않은 틀린"},{"w":"recognize","en":"recognize.","m":"알아보다; 인정하다"},{"w":"tightrope","en":"tightrope.","m":"줄"},{"w":"volunteer","en":"volunteer.","m":"자진하다, 자원봉사를 하다"},{"w":"continue","en":"continue.","m":"계속하다"},{"w":"detailed","en":"detailed.","m":"구체적인"},{"w":"grocery","en":"grocery.","m":"식료품"},{"w":"accent","en":"accent.","m":"말투 악센트"},{"w":"arrest","en":"arrest.","m":"체포하다; 멈추다; 체포"},{"w":"member","en":"member.","m":"구성원"},{"w":"prefer","en":"prefer.","m":"다른 것보다 을 더 선호하다"},{"w":"faith","en":"faith.","m":"신뢰, 믿음"},{"w":"sound","en":"sound.","m":"인 것 같다 들리다"},{"w":"posh","en":"posh.","m":"값 비싸고 우아한 호화로운"}],"23":[{"w":"exploration","en":"exploration.","m":"탐사 탐험"},{"w":"laboratory","en":"laboratory.","m":"실험실"},{"w":"radiation","en":"radiation.","m":"방사선 방사열"},{"w":"detector","en":"detector.","m":"탐지기"},{"w":"analyze","en":"analyze.","m":"분석하다"},{"w":"capture","en":"capture.","m":"담아내다"},{"w":"collect","en":"collect.","m":"모으다 수집하다"},{"w":"finally","en":"finally.","m":"마침내"},{"w":"focused","en":"focused.","m":"집중한"},{"w":"heard of","en":"heard of.","m":"~에 대해 들어보다"},{"w":"measure","en":"measure.","m":"측정하다"},{"w":"active","en":"active.","m":"활발한 활동적인"},{"w":"hunger","en":"hunger.","m":"굶주림"},{"w":"launch","en":"launch.","m":"발사하다"},{"w":"permit","en":"permit.","m":"허락하다; 허가증"},{"w":"take on","en":"take on.","m":"일을 맡다"},{"w":"washer","en":"washer.","m":"세탁기"},{"w":"array","en":"array.","m":"집합체"},{"w":"stern","en":"stern.","m":"엄격한, 단호한 / 배의 뒤쪽"},{"w":"list","en":"list.","m":"목록"}],"24":[{"w":"exhilarating","en":"exhilarating.","m":"아주 신나는"},{"w":"magnificent","en":"magnificent.","m":"웅장하게 아름다운."},{"w":"astronaut","en":"astronaut.","m":"우주 비행사"},{"w":"challenge","en":"challenge.","m":"과제 난제"},{"w":"godparent","en":"godparent.","m":"대부(모)"},{"w":"in order to","en":"in order to.","m":"~을 하기 위해"},{"w":"play music","en":"play music.","m":"음악을 틀다"},{"w":"mosquito","en":"mosquito.","m":"모기"},{"w":"oriented","en":"oriented.","m":"~를 지향하는, 위주의"},{"w":"republic","en":"republic.","m":"공화국"},{"w":"supplies","en":"supplies.","m":"필수품 보급품"},{"w":"average","en":"average.","m":"평균의"},{"w":"grumble","en":"grumble.","m":"투덜거리다; 으르렁거리다 / 투덜거림"},{"w":"shorten","en":"shorten.","m":"단축하다"},{"w":"budget","en":"budget.","m":"예산"},{"w":"gather","en":"gather.","m":"모이다"},{"w":"made up","en":"made up.","m":"지어낸 가짜의"},{"w":"due to","en":"due to.","m":"~ 때문에"},{"w":"dusk","en":"dusk.","m":"황혼, 해질녘"},{"w":"lack","en":"lack.","m":"부족하다; 부족"}],"25":[{"w":"celebrate","en":"celebrate.","m":"축하하다 기념하다"},{"w":"food waste","en":"food waste.","m":"음식물 쓰레기"},{"w":"practical","en":"practical.","m":"실제적인, 실질적인"},{"w":"tradition","en":"tradition.","m":"전통"},{"w":"godchild","en":"godchild.","m":"대자(녀)"},{"w":"ancient","en":"ancient.","m":"고대의 아주 오래된"},{"w":"believe","en":"believe.","m":"믿다"},{"w":"blow out","en":"blow out.","m":"바람에 꺼지다 불어서 끄다"},{"w":"dispute","en":"dispute.","m":"논쟁; 논쟁하다"},{"w":"goddess","en":"goddess.","m":"여신"},{"w":"imagine","en":"imagine.","m":"상상하다"},{"w":"inform","en":"inform.","m":"정보를 주다"},{"w":"insert","en":"insert.","m":"삽입하다, 끼우다"},{"w":"prayer","en":"prayer.","m":"기도내용"},{"w":"extra","en":"extra.","m":"여분의 추가의"},{"w":"honor","en":"honor.","m":"존경을 표하다 공경하다"},{"w":"nerve","en":"nerve.","m":"신경"},{"w":"glow","en":"glow.","m":"빛나다"},{"w":"hall","en":"hall.","m":"복도"},{"w":"tour","en":"tour.","m":"여행, 순회; 둘러보다"}],"26":[{"w":"approximate","en":"approximate.","m":"거의 정확한, 대략적인 / 가까워지다, 비슷해지다"},{"w":"nationality","en":"nationality.","m":"국적"},{"w":"permission","en":"permission.","m":"허락 승인"},{"w":"important","en":"important.","m":"중요한"},{"w":"reluctant","en":"reluctant.","m":"꺼리는, 주저하는"},{"w":"signature","en":"signature.","m":"사인 서명"},{"w":"document","en":"document.","m":"서류 문서"},{"w":"forecast","en":"forecast.","m":"예보, 예측; 예보하다"},{"w":"make sure","en":"make sure.","m":"~임을 확인하다"},{"w":"religion","en":"religion.","m":"종교"},{"w":"foreign","en":"foreign.","m":"외국의"},{"w":"history","en":"history.","m":"역사"},{"w":"officer","en":"officer.","m":"담당자"},{"w":"promise","en":"promise.","m":"약속"},{"w":"abroad","en":"abroad.","m":"해외로"},{"w":"assure","en":"assure.","m":"장담하다"},{"w":"except","en":"except.","m":"제외하고"},{"w":"holder","en":"holder.","m":"잡아두는 것, 거는 것"},{"w":"dove","en":"dove.","m":"비둘기"},{"w":"port","en":"port.","m":"항구"}],"27":[{"w":"vocational","en":"vocational.","m":"직업과 관련된 직업교육의"},{"w":"emphasize","en":"emphasize.","m":"강조하다"},{"w":"make a list","en":"make a list.","m":"목록을 작성하다"},{"w":"offensive","en":"offensive.","m":"공격하는"},{"w":"secondary","en":"secondary.","m":"중등 교육의"},{"w":"specialty","en":"specialty.","m":"전문 특수"},{"w":"academic","en":"academic.","m":"학업의 정규과목의"},{"w":"interest","en":"interest.","m":"관심사"},{"w":"progress","en":"progress.","m":"진전, 발전; 나아가다"},{"w":"ability","en":"ability.","m":"능력 할 수 있음"},{"w":"general","en":"general.","m":"일반적인"},{"w":"respect","en":"respect.","m":"존경하다, 존중하다"},{"w":"subject","en":"subject.","m":"과목"},{"w":"various","en":"various.","m":"여러 가지의"},{"w":"attend","en":"attend.","m":"참석하다; 돌보다; 주의를 기울이다"},{"w":"circus","en":"circus.","m":"서커스"},{"w":"huddle","en":"huddle.","m":"모여들다; 가까이 모여 의논하다 / 밀집된 모임; 작전 회의"},{"w":"pastry","en":"pastry.","m":"반죽"},{"w":"throat","en":"throat.","m":"목(구멍)"},{"w":"fixed","en":"fixed.","m":"고정된"}],"28":[{"w":"be related to","en":"be related to.","m":"관련되다"},{"w":"instruction","en":"instruction.","m":"지시 명령"},{"w":"millions of","en":"millions of.","m":"수많은 ~"},{"w":"passionate","en":"passionate.","m":"열정적인"},{"w":"be against","en":"be against.","m":"~에 반대하다"},{"w":"character","en":"character.","m":"글자 숫자 기호"},{"w":"desperate","en":"desperate.","m":"절망적인"},{"w":"worldwide","en":"worldwide.","m":"전 세계적인"},{"w":"throw out","en":"throw out.","m":"버리다"},{"w":"bristle","en":"bristle.","m":"뻣뻣한 털 / 털이 곤두서다; 발끈하다"},{"w":"control","en":"control.","m":"조정하다"},{"w":"improve","en":"improve.","m":"개선하다 향상시키다"},{"w":"include","en":"include.","m":"포함하다"},{"w":"outrage","en":"outrage.","m":"격분; 잔혹 행위; 격분하게 하다"},{"w":"detest","en":"detest.","m":"몹시 싫어하다"},{"w":"ground","en":"ground.","m":"땅"},{"w":"hamlet","en":"hamlet.","m":"작은 마을"},{"w":"juggle","en":"juggle.","m":"저글링하다"},{"w":"knead","en":"knead.","m":"주무르다, 반죽하다"},{"w":"reply","en":"reply.","m":"대답하다"}],"29":[{"w":"challenging","en":"challenging.","m":"도전적인"},{"w":"every inch of","en":"every inch of.","m":"구석구석"},{"w":"confidence","en":"confidence.","m":"자신(감)"},{"w":"experience","en":"experience.","m":"경험"},{"w":"thrilling","en":"thrilling.","m":"아주 신나는 스릴있는"},{"w":"actively","en":"actively.","m":"적극적으로"},{"w":"boundary","en":"boundary.","m":"경계 한계"},{"w":"creative","en":"creative.","m":"창의적인"},{"w":"cultural","en":"cultural.","m":"문화와 관련된 문화의"},{"w":"nervous","en":"nervous.","m":"긴장하다"},{"w":"burden","en":"burden.","m":"짐, 부담; 어려움 / 부담을 지우다"},{"w":"direct","en":"direct.","m":"직접적인"},{"w":"legend","en":"legend.","m":"전설"},{"w":"master","en":"master.","m":"달인; 숙달하다; 주된"},{"w":"smoked","en":"smoked.","m":"훈제한"},{"w":"taster","en":"taster.","m":"맛 감식가"},{"w":"shape","en":"shape.","m":"모양으로 만들다"},{"w":"trick","en":"trick.","m":"묘기 기술"},{"w":"ramp","en":"ramp.","m":"경사로 램프"},{"w":"sore","en":"sore.","m":"아픈"}],"30":[{"w":"passionately","en":"passionately.","m":"열렬히"},{"w":"competition","en":"competition.","m":"경쟁 시합"},{"w":"ingredient","en":"ingredient.","m":"(음식) 재료"},{"w":"consider","en":"consider.","m":"고려하다; ~라고 여기다"},{"w":"majority","en":"majority.","m":"가장 많은 수 대다수"},{"w":"motivate","en":"motivate.","m":"동기를 부여하다"},{"w":"persuade","en":"persuade.","m":"설득하다"},{"w":"shifting","en":"shifting.","m":"모양이 바뀌는"},{"w":"suitable","en":"suitable.","m":"적절한"},{"w":"colored","en":"colored.","m":"색이 칠해진"},{"w":"gallant","en":"gallant.","m":"용감한; 화려한; 정중한 / 멋쟁이 신사, 구혼자"},{"w":"pretend","en":"pretend.","m":"~인 척 하다"},{"w":"support","en":"support.","m":"지원하다 지지하다"},{"w":"victory","en":"victory.","m":"승리"},{"w":"sign up","en":"sign up.","m":"등록하다, 참가하다"},{"w":"anti-","en":"anti-.","m":"~에 반대되는"},{"w":"cheer","en":"cheer.","m":"응원하다"},{"w":"grasp","en":"grasp.","m":"붙잡다; 이해하다 / 이해력, 파악"},{"w":"duty","en":"duty.","m":"직무, 의무"},{"w":"vary","en":"vary.","m":"서로 다르다"}],"31":[{"w":"cyberbullying","en":"cyberbullying.","m":"사이버 폭력"},{"w":"application","en":"application.","m":"응용 프로그램 앱"},{"w":"distraction","en":"distraction.","m":"집중을 방해하는 것"},{"w":"addiction","en":"addiction.","m":"중독"},{"w":"brand new","en":"brand new.","m":"완전히 새로운"},{"w":"circular","en":"circular.","m":"원형의; 빙 둘러 가는 / 전단지, 회람"},{"w":"negative","en":"negative.","m":"부정적인"},{"w":"personal","en":"personal.","m":"개인적인 사적인"},{"w":"positive","en":"positive.","m":"긍정적인"},{"w":"comment","en":"comment.","m":"댓글"},{"w":"conduct","en":"conduct.","m":"(특정한 활동을) 하다"},{"w":"connect","en":"connect.","m":"연결하다"},{"w":"limited","en":"limited.","m":"제한된"},{"w":"offline","en":"offline.","m":"오프라인의 인터넷으로 연결되지 않은"},{"w":"resolve","en":"resolve.","m":"해결하다"},{"w":"violent","en":"violent.","m":"난폭한 폭력적인"},{"w":"quiver","en":"quiver.","m":"떨다; 떨림; 화살통"},{"w":"upload","en":"upload.","m":"올리다 업로드하다"},{"w":"sheet","en":"sheet.","m":"넓고 큰 덩어리처럼 움직이는 것(물, 불, 빛 등)"},{"w":"peg","en":"peg.","m":"말뚝"}],"32":[{"w":"advertisement","en":"advertisement.","m":"광고"},{"w":"deliberately","en":"deliberately.","m":"의도적으로 고의로"},{"w":"researcher","en":"researcher.","m":"연구원"},{"w":"unfamiliar","en":"unfamiliar.","m":"익숙하지 않은"},{"w":"fly around","en":"fly around.","m":"~의 주변을 날아다니다"},{"w":"influence","en":"influence.","m":"영향을 주다"},{"w":"contents","en":"contents.","m":"내용물"},{"w":"credible","en":"credible.","m":"믿을 수 있는"},{"w":"fabulous","en":"fabulous.","m":"멋진"},{"w":"headline","en":"headline.","m":"표제 제목"},{"w":"latitude","en":"latitude.","m":"위도"},{"w":"creator","en":"creator.","m":"창조자"},{"w":"go viral","en":"go viral.","m":"입소문 나다, 급속히 퍼지다"},{"w":"opinion","en":"opinion.","m":"의견"},{"w":"publish","en":"publish.","m":"발행하다 출간하다"},{"w":"aspire","en":"aspire.","m":"매우 원하다"},{"w":"format","en":"format.","m":"구성 방식"},{"w":"impact","en":"impact.","m":"영향; 충돌; 영향을 주다"},{"w":"manual","en":"manual.","m":"설명서, 안내서 / 손으로 하는, 수작업의"},{"w":"regard","en":"regard.","m":"~으로 여기다"}],"33":[{"w":"pay attention to","en":"pay attention to.","m":"~에 집중하다, 주의를 기울이다"},{"w":"be faced with","en":"be faced with.","m":"~에 직면하다"},{"w":"hemisphere","en":"hemisphere.","m":"반구"},{"w":"university","en":"university.","m":"대학교"},{"w":"multiple","en":"multiple.","m":"많은"},{"w":"address","en":"address.","m":"주소; 연설; 다루다/말하다"},{"w":"amazing","en":"amazing.","m":"놀라운"},{"w":"barrier","en":"barrier.","m":"장벽, 장애물"},{"w":"breathe","en":"breathe.","m":"호흡하다"},{"w":"deprive","en":"deprive.","m":"빼앗다"},{"w":"problem","en":"problem.","m":"문제"},{"w":"surface","en":"surface.","m":"표면"},{"w":"effect","en":"effect.","m":"효과"},{"w":"listen","en":"listen.","m":"(말이나 충고에) 귀를 기울이다"},{"w":"marine","en":"marine.","m":"바다의, 해양의; 해군의 / 해병대원"},{"w":"adorn","en":"adorn.","m":"장식하다, 꾸미다"},{"w":"gross","en":"gross.","m":"역겨운"},{"w":"scout","en":"scout.","m":"(운동선수를) 스카우트하다, 발굴하다"},{"w":"troop","en":"troop.","m":"분대, 무리"},{"w":"ail","en":"ail.","m":"아프게 하다, 괴롭히다"}],"34":[{"w":"direction","en":"direction.","m":"지시"},{"w":"disappear","en":"disappear.","m":"사라지다"},{"w":"migration","en":"migration.","m":"(사람·철새·동물의 대규모) 이주"},{"w":"as long as","en":"as long as.","m":"~하는 한"},{"w":"get ahead","en":"get ahead.","m":"~를 앞서다, 성공하다"},{"w":"thankful","en":"thankful.","m":"고맙게 생각하는"},{"w":"decline","en":"decline.","m":"감소하다"},{"w":"develop","en":"develop.","m":"발전하다"},{"w":"drought","en":"drought.","m":"가뭄; 부족"},{"w":"lab coat","en":"lab coat.","m":"실험실 가운"},{"w":"science","en":"science.","m":"과학"},{"w":"decide","en":"decide.","m":"결정하다"},{"w":"moment","en":"moment.","m":"순간"},{"w":"native","en":"native.","m":"토착민의"},{"w":"pollen","en":"pollen.","m":"꽃가루"},{"w":"shrink","en":"shrink.","m":"줄어들다"},{"w":"victim","en":"victim.","m":"피해자"},{"w":"adapt","en":"adapt.","m":"상황에 적응하다"},{"w":"batch","en":"batch.","m":"한 회분"},{"w":"thaw","en":"thaw.","m":"녹다, 녹이다; 따뜻해지다 / 해빙, 날씨가 풀림"}],"35":[{"w":"eco-friendly","en":"eco-friendly.","m":"친환경적인"},{"w":"convenient","en":"convenient.","m":"편리한"},{"w":"e-commerce","en":"e-commerce.","m":"전자 상거래"},{"w":"government","en":"government.","m":"정부"},{"w":"hospitable","en":"hospitable.","m":"환대하는"},{"w":"unexpected","en":"unexpected.","m":"예상 밖의"},{"w":"packaging","en":"packaging.","m":"포장재"},{"w":"treatment","en":"treatment.","m":"처리"},{"w":"consumer","en":"consumer.","m":"소비자"},{"w":"distress","en":"distress.","m":"고통, 괴로움; 위험한 상태 / 괴롭히다, 걱정하게 하다"},{"w":"material","en":"material.","m":"재료"},{"w":"regulate","en":"regulate.","m":"규제하다"},{"w":"climate","en":"climate.","m":"기후"},{"w":"teenage","en":"teenage.","m":"십대의"},{"w":"column","en":"column.","m":"기둥; 세로줄"},{"w":"parcel","en":"parcel.","m":"소포"},{"w":"favor","en":"favor.","m":"은혜, 친절한 행위"},{"w":"merit","en":"merit.","m":"장점, 가치; 받을 만하다"},{"w":"plant","en":"plant.","m":"~을 심다"},{"w":"wrap","en":"wrap.","m":"포장하다"}],"36":[{"w":"automatically","en":"automatically.","m":"자동적으로"},{"w":"role-playing","en":"role-playing.","m":"역할극"},{"w":"dimensional","en":"dimensional.","m":"입체적인"},{"w":"interactive","en":"interactive.","m":"대화형의상호적인"},{"w":"compliment","en":"compliment.","m":"칭찬; 축하 인사 / 칭찬하다"},{"w":"frequently","en":"frequently.","m":"자주"},{"w":"be stuck in","en":"be stuck in.","m":"~에 박히다, ~에 남다"},{"w":"downside","en":"downside.","m":"불리한 면"},{"w":"industry","en":"industry.","m":"산업"},{"w":"shut down","en":"shut down.","m":"문을 닫다"},{"w":"advance","en":"advance.","m":"발전"},{"w":"display","en":"display.","m":"보여주다"},{"w":"process","en":"process.","m":"과정"},{"w":"respond","en":"respond.","m":"대답하다, 반응하다"},{"w":"virtual","en":"virtual.","m":"가상의"},{"w":"estate","en":"estate.","m":"사유지"},{"w":"humble","en":"humble.","m":"겸손한; 소박한; 낮추다"},{"w":"debut","en":"debut.","m":"첫 출전(출연)"},{"w":"track","en":"track.","m":"추적하다"},{"w":"scan","en":"scan.","m":"스캔하다"}],"37":[{"w":"recognition","en":"recognition.","m":"인정, 표창; 알아봄, 인식"},{"w":"biometrics","en":"biometrics.","m":"생체 인증 방식"},{"w":"conflict","en":"conflict.","m":"갈등"},{"w":"identify","en":"identify.","m":"신원 등을 확인하다"},{"w":"template","en":"template.","m":"견본"},{"w":"attempt","en":"attempt.","m":"시도; 시도하다"},{"w":"be alike","en":"be alike.","m":"똑같다"},{"w":"compare","en":"compare.","m":"비교하다"},{"w":"convert","en":"convert.","m":"전환하다"},{"w":"counsel","en":"counsel.","m":"조언, 상담; 변호인 / 조언하다, 상담하다"},{"w":"miracle","en":"miracle.","m":"기적"},{"w":"act out","en":"act out.","m":"실행하다"},{"w":"priest","en":"priest.","m":"성직자"},{"w":"record","en":"record.","m":"기록하다"},{"w":"unique","en":"unique.","m":"유일무이한 독특한"},{"w":"store","en":"store.","m":"저장하다"},{"w":"trait","en":"trait.","m":"특성"},{"w":"copy","en":"copy.","m":"복사하다"},{"w":"iris","en":"iris.","m":"안구의 홍채"},{"w":"odor","en":"odor.","m":"냄새"}],"38":[{"w":"rechargeable","en":"rechargeable.","m":"재충전되는"},{"w":"transmission","en":"transmission.","m":"변속기"},{"w":"melancholy","en":"melancholy.","m":"우울한; 우울"},{"w":"introduce","en":"introduce.","m":"소개하다"},{"w":"nightfall","en":"nightfall.","m":"해질녘"},{"w":"talk about","en":"talk about.","m":"~에 대해 말하다"},{"w":"viewpoint","en":"viewpoint.","m":"(어떤 주제에 대한) 관점"},{"w":"by chance","en":"by chance.","m":"우연히"},{"w":"distinct","en":"distinct.","m":"뚜렷한, 구별되는; 독특한"},{"w":"electric","en":"electric.","m":"전기의"},{"w":"run out of","en":"run out of.","m":"다 떨어지다"},{"w":"benefit","en":"benefit.","m":"도움을 주다; 혜택, 이점"},{"w":"produce","en":"produce.","m":"생산하다"},{"w":"breath","en":"breath.","m":"숨"},{"w":"notice","en":"notice.","m":"을 의식하다"},{"w":"plug in","en":"plug in.","m":"의 플러그를 꽂다"},{"w":"topic","en":"topic.","m":"주제"},{"w":"toxic","en":"toxic.","m":"유독성의"},{"w":"waste","en":"waste.","m":"낭비하다"},{"w":"emit","en":"emit.","m":"내뿜다"}],"39":[{"w":"restriction","en":"restriction.","m":"제한"},{"w":"completely","en":"completely.","m":"완전히"},{"w":"candidate","en":"candidate.","m":"후보자"},{"w":"spiritual","en":"spiritual.","m":"정신적인"},{"w":"election","en":"election.","m":"선거"},{"w":"politics","en":"politics.","m":"정치"},{"w":"angrily","en":"angrily.","m":"화내어"},{"w":"consent","en":"consent.","m":"동의하다, 허락하다 / 동의, 허락"},{"w":"heavily","en":"heavily.","m":"매우 많이"},{"w":"minimum","en":"minimum.","m":"최소한의"},{"w":"realize","en":"realize.","m":"깨닫다"},{"w":"change","en":"change.","m":"~을 바꾸다"},{"w":"debate","en":"debate.","m":"토론"},{"w":"gender","en":"gender.","m":"성별"},{"w":"leader","en":"leader.","m":"대표"},{"w":"mature","en":"mature.","m":"성숙한; 성숙해지다"},{"w":"frank","en":"frank.","m":"솔직한"},{"w":"swish","en":"swish.","m":"(앞뒤로 빠르게) 흔들다"},{"w":"total","en":"total.","m":"총 전체의"},{"w":"vote","en":"vote.","m":"투표하다"}],"40":[{"w":"fertility rate","en":"fertility rate.","m":"출생률"},{"w":"astonishing","en":"astonishing.","m":"매우 놀라운"},{"w":"immigration","en":"immigration.","m":"이민"},{"w":"population","en":"population.","m":"인구"},{"w":"cardboard","en":"cardboard.","m":"판지"},{"w":"education","en":"education.","m":"교육"},{"w":"accurate","en":"accurate.","m":"정확한"},{"w":"decrease","en":"decrease.","m":"줄다"},{"w":"prospect","en":"prospect.","m":"전망, 가능성; 경치"},{"w":"shortage","en":"shortage.","m":"부족"},{"w":"slowdown","en":"slowdown.","m":"둔화"},{"w":"economy","en":"economy.","m":"경기"},{"w":"married","en":"married.","m":"기혼의"},{"w":"expect","en":"expect.","m":"예상하다"},{"w":"unsure","en":"unsure.","m":"불확실하다"},{"w":"let go","en":"let go.","m":"놓아주다"},{"w":"offer","en":"offer.","m":"제공하다"},{"w":"ally","en":"ally.","m":"동맹을 맺다, 협력하다 / 동맹자, 협력자; 동맹국"},{"w":"bore","en":"bore.","m":"구멍을 뚫다; 지루하게 하다; 따분한"},{"w":"wage","en":"wage.","m":"임금"}],"41":[{"w":"geographic","en":"geographic.","m":"지리학의 지리적인"},{"w":"principal","en":"principal.","m":"교장"},{"w":"heritage","en":"heritage.","m":"유산"},{"w":"possible","en":"possible.","m":"가능한"},{"w":"step back","en":"step back.","m":"물러나다"},{"w":"pioneer","en":"pioneer.","m":"개척자"},{"w":"barely","en":"barely.","m":"가까스로"},{"w":"forest","en":"forest.","m":"숲"},{"w":"gation","en":"gation.","m":"배를 이용한 일주"},{"w":"indeed","en":"indeed.","m":"정말"},{"w":"search","en":"search.","m":"찾아보다"},{"w":"set out","en":"set out.","m":"(여행을) 출발하다"},{"w":"strait","en":"strait.","m":"해협"},{"w":"stroll","en":"stroll.","m":"산책하다"},{"w":"arena","en":"arena.","m":"경기장; 활동 무대, 분야"},{"w":"reach","en":"reach.","m":"에 이르다"},{"w":"surge","en":"surge.","m":"(재빨리) 움직이다, 밀려들다"},{"w":"flow","en":"flow.","m":"흐르다"},{"w":"lash","en":"lash.","m":"후려치다; 묶다; 심하게 비난하다 / 채찍질; 속눈썹"},{"w":"quit","en":"quit.","m":"그만두다"}],"42":[{"w":"geographical","en":"geographical.","m":"지리적인"},{"w":"reflection","en":"reflection.","m":"반영"},{"w":"similarity","en":"similarity.","m":"유사점"},{"w":"supportive","en":"supportive.","m":"지지하는"},{"w":"criterion","en":"criterion.","m":"기준"},{"w":"jewellery","en":"jewellery.","m":"보석"},{"w":"marvelous","en":"marvelous.","m":"굉장한, 훌륭한"},{"w":"accident","en":"accident.","m":"우연"},{"w":"contrast","en":"contrast.","m":"대조, 차이; 대조하다"},{"w":"landform","en":"landform.","m":"지형"},{"w":"based on","en":"based on.","m":"~에 근거하여"},{"w":"explain","en":"explain.","m":"~을 설명하다"},{"w":"natural","en":"natural.","m":"자연의"},{"w":"rebuild","en":"rebuild.","m":"다시 세우다, 다시 짓다"},{"w":"ensure","en":"ensure.","m":"보장하다, 반드시 ~하게 하다"},{"w":"intend","en":"intend.","m":"의도하다, ~하려고 하다"},{"w":"remove","en":"remove.","m":"제거하다"},{"w":"cease","en":"cease.","m":"그치다, 중단하다"},{"w":"eager","en":"eager.","m":"열망하는, 간절한"},{"w":"host","en":"host.","m":"주인, 진행자; 주최하다"}],"43":[{"w":"enthusiastic","en":"enthusiastic.","m":"열정적인"},{"w":"fascinating","en":"fascinating.","m":"매력적인"},{"w":"manufacture","en":"manufacture.","m":"제조하다; 지어내다 / 제조, 생산"},{"w":"leave alone","en":"leave alone.","m":"혼자 내버려 두다"},{"w":"walk around","en":"walk around.","m":"돌아다니다"},{"w":"coastland","en":"coastland.","m":"연안 지대"},{"w":"cooperate","en":"cooperate.","m":"협력하다"},{"w":"creature","en":"creature.","m":"생물"},{"w":"medicine","en":"medicine.","m":"약"},{"w":"schedule","en":"schedule.","m":"일정"},{"w":"already","en":"already.","m":"벌써, 이미"},{"w":"carving","en":"carving.","m":"조각품"},{"w":"movable","en":"movable.","m":"움직이는"},{"w":"outside","en":"outside.","m":"바깥(쪽), 겉"},{"w":"annual","en":"annual.","m":"매년의, 연례의; 연감/1년생 식물"},{"w":"design","en":"design.","m":"설계하다"},{"w":"evolve","en":"evolve.","m":"발달하다"},{"w":"teepee","en":"teepee.","m":"원뿔 천막"},{"w":"alive","en":"alive.","m":"살아 있는"},{"w":"dune","en":"dune.","m":"모래 언덕"}],"44":[{"w":"eventually","en":"eventually.","m":"결국"},{"w":"tremendous","en":"tremendous.","m":"엄청난"},{"w":"alongside","en":"alongside.","m":"나란히"},{"w":"dreamlike","en":"dreamlike.","m":"마치 꿈 같은"},{"w":"treachery","en":"treachery.","m":"배반"},{"w":"unrelated","en":"unrelated.","m":"관련 없는"},{"w":"confused","en":"confused.","m":"혼란스러운"},{"w":"familiar","en":"familiar.","m":"익숙한 친숙한"},{"w":"practice","en":"practice.","m":"연습; 관습; 연습하다"},{"w":"probably","en":"probably.","m":"아마도"},{"w":"treasure","en":"treasure.","m":"보물"},{"w":"enlarge","en":"enlarge.","m":"확대하다"},{"w":"scenery","en":"scenery.","m":"경치"},{"w":"create","en":"create.","m":"창작하다"},{"w":"lesson","en":"lesson.","m":"교훈"},{"w":"make it","en":"make it.","m":"참석하다"},{"w":"travel","en":"travel.","m":"여행하다"},{"w":"spare","en":"spare.","m":"여분의"},{"w":"maid","en":"maid.","m":"가정부"},{"w":"mock","en":"mock.","m":"놀리다, 조롱하다; 가짜의"}],"45":[{"w":"consumption","en":"consumption.","m":"소비"},{"w":"continually","en":"continually.","m":"계속"},{"w":"discourage","en":"discourage.","m":"막다"},{"w":"horizontal","en":"horizontal.","m":"가로의"},{"w":"tooth decay","en":"tooth decay.","m":"충치"},{"w":"implement","en":"implement.","m":"시행하다"},{"w":"firework","en":"firework.","m":"불꽃놀이"},{"w":"walk away","en":"walk away.","m":"떠나버리다"},{"w":"whatever","en":"whatever.","m":"어떤 ~이든지"},{"w":"citizen","en":"citizen.","m":"시민"},{"w":"obesity","en":"obesity.","m":"비만"},{"w":"digest","en":"digest.","m":"요약본, 요약 잡지 / 소화하다; 이해하다"},{"w":"garden","en":"garden.","m":"정원"},{"w":"impose","en":"impose.","m":"강요하다; 부과하다"},{"w":"income","en":"income.","m":"소득"},{"w":"limp","en":"limp.","m":"절뚝거리다; 축 처진"},{"w":"myth","en":"myth.","m":"신화"},{"w":"vast","en":"vast.","m":"어마어마한"},{"w":"hue","en":"hue.","m":"색조, 빛깔"},{"w":"sin","en":"sin.","m":"죄"}],"46":[{"w":"occasionally","en":"occasionally.","m":"때때로"},{"w":"century 100","en":"century 100.","m":"년, 세기"},{"w":"especially","en":"especially.","m":"특히"},{"w":"phenomenon","en":"phenomenon.","m":"현상"},{"w":"brightly","en":"brightly.","m":"환하게"},{"w":"mistrust","en":"mistrust.","m":"불신, 의심 / 불신하다, 의심하다"},{"w":"purchase","en":"purchase.","m":"구매하다"},{"w":"remember","en":"remember.","m":"기억하다"},{"w":"bring in","en":"bring in.","m":"들여오다"},{"w":"feature","en":"feature.","m":"특징"},{"w":"inflate","en":"inflate.","m":"부풀리다"},{"w":"demand","en":"demand.","m":"수요"},{"w":"desire","en":"desire.","m":"욕망, 바람; 바라다"},{"w":"expose","en":"expose.","m":"드러내다, 노출시키다"},{"w":"geyser","en":"geyser.","m":"간헐 온천"},{"w":"pick on","en":"pick on.","m":"~를 괴롭히다"},{"w":"reveal","en":"reveal.","m":"드러내다, 밝히다"},{"w":"supply","en":"supply.","m":"공급"},{"w":"avoid","en":"avoid.","m":"피하다"},{"w":"slit","en":"slit.","m":"길고 좁은 틈"}],"47":[{"w":"illustration","en":"illustration.","m":"삽화"},{"w":"organization","en":"organization.","m":"단체"},{"w":"accommodate","en":"accommodate.","m":"수용하다"},{"w":"transporter","en":"transporter.","m":"수송 장비"},{"w":"canned food","en":"canned food.","m":"통조림"},{"w":"fight over","en":"fight over.","m":"~갖고 싸우다"},{"w":"decorate","en":"decorate.","m":"~을 장식하다"},{"w":"sunlight","en":"sunlight.","m":"햇빛"},{"w":"wearable","en":"wearable.","m":"착용할 수 있는"},{"w":"allergy","en":"allergy.","m":"알레르기"},{"w":"content","en":"content.","m":"만족한; 내용물, 목차"},{"w":"medical","en":"medical.","m":"의학의"},{"w":"robotic","en":"robotic.","m":"로봇식의"},{"w":"genius","en":"genius.","m":"천재"},{"w":"global","en":"global.","m":"세계적인"},{"w":"kidney","en":"kidney.","m":"인체의 신장 콩팥"},{"w":"unless","en":"unless.","m":"~하지 않는 한"},{"w":"liver","en":"liver.","m":"인체의 간"},{"w":"phase","en":"phase.","m":"(주기적으로 변하는) 달의 형상"},{"w":"sole","en":"sole.","m":"유일한; 발바닥/신발 밑창"}],"48":[{"w":"conventional","en":"conventional.","m":"극히 평범한"},{"w":"futuristic","en":"futuristic.","m":"초현대적인"},{"w":"innovative","en":"innovative.","m":"획기적인"},{"w":"remaining","en":"remaining.","m":"남아있는"},{"w":"renowned","en":"renowned.","m":"세계적으로 유명한"},{"w":"struggle","en":"struggle.","m":"힘겹게 나아가다"},{"w":"concept","en":"concept.","m":"개념"},{"w":"inspire","en":"inspire.","m":"영감을 주다; 격려하다; 일으키다"},{"w":"located","en":"located.","m":"위치한"},{"w":"accept","en":"accept.","m":"받아들이다"},{"w":"be hurt","en":"be hurt.","m":"다치다"},{"w":"burrow","en":"burrow.","m":"굴; 굴을 파다"},{"w":"chapel","en":"chapel.","m":"예배당"},{"w":"angle","en":"angle.","m":"각도"},{"w":"curvy","en":"curvy.","m":"굴곡이 많은"},{"w":"lance","en":"lance.","m":"창; 뾰족한 기구 / 찌르다, 절개하다"},{"w":"swirl","en":"swirl.","m":"소용돌이 무늬"},{"w":"title","en":"title.","m":"제목"},{"w":"mass","en":"mass.","m":"덩어리"},{"w":"rear","en":"rear.","m":"뒤"}]};
+    const MAX_UNITS = 48;
+    const ITEMS_PER_UNIT = 20;
+    let currentUnit = 1;
+    let mode = "study";
+    let testList = [];
+    let revealAnswers = false;
+    let isPlaying = false;
+    let playSession = 0;
+    let activeIdx = -1;
+    let preferredVoice = null;
+
+    function englishOnlyText(str) {
+      return String(str || "").replace(/[가-힣ㄱ-ㅎㅏ-ㅣ]+/g, "").replace(/\(\s*\)/g, "").replace(/\s+/g, " ").trim();
+    }
+
+    function pickEnglishVoice() {
+      if (!("speechSynthesis" in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const enVoices = voices.filter(v => /^en(-|_)(US|GB|CA|AU)/i.test(v.lang) || /^en/i.test(v.lang));
+      const ranked = enVoices.sort((a, b) => {
+        const score = v => (
+          (/en(-|_)US/i.test(v.lang) ? 40 : 0) +
+          (/(Natural|Neural|Online|Siri|Samantha|Ava|Allison|Jenny|Aria|Google US English)/i.test(v.name) ? 30 : 0) +
+          (v.localService ? 5 : 10)
+        );
+        return score(b) - score(a);
+      });
+      preferredVoice = ranked[0] || null;
+      return preferredVoice;
+    }
+
+    if ("speechSynthesis" in window) {
+      pickEnglishVoice();
+      window.speechSynthesis.onvoiceschanged = pickEnglishVoice;
+    }
+
+    function speakUtterance(text, rate, session) {
+      return new Promise(resolve => {
+        const clean = englishOnlyText(text);
+        if (!clean || !("speechSynthesis" in window) || session !== playSession) {
+          resolve();
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(clean);
+        u.lang = "en-US";
+        if (!preferredVoice) pickEnglishVoice();
+        if (preferredVoice) u.voice = preferredVoice;
+        u.rate = rate;
+        u.onend = () => resolve();
+        u.onerror = () => resolve();
+        window.speechSynthesis.speak(u);
+      });
+    }
+
+    function waitMs(ms, session) {
+      return new Promise(resolve => {
+        const id = setTimeout(() => resolve(), ms);
+        const check = setInterval(() => {
+          if (session !== playSession) {
+            clearTimeout(id);
+            clearInterval(check);
+            resolve();
+          }
+        }, 120);
+        setTimeout(() => clearInterval(check), ms + 50);
+      });
+    }
+
+    function stopPlayback(msg) {
+      playSession += 1;
+      isPlaying = false;
+      activeIdx = -1;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      const btn = document.getElementById("playAllBtn");
+      btn.classList.remove("playing");
+      btn.innerHTML = mode === "study"
+        ? `&#9654; Play All (1–${ITEMS_PER_UNIT})`
+        : `&#9654; Start Dictation Test (1–${ITEMS_PER_UNIT})`;
+      document.getElementById("statusText").textContent = msg || "Ready.";
+      renderList();
+    }
+
+    function getUnitEntries(uNum) {
+      const key = String(uNum);
+      return BOOK_DATA[key] || BOOK_DATA["1"] || [];
+    }
+
+    function prepareTestList() {
+      const base = getUnitEntries(currentUnit).map((item, i) => ({ ...item, origNum: i + 1 }));
+      if (document.getElementById("testOrder").value === "shuffled") {
+        for (let i = base.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [base[i], base[j]] = [base[j], base[i]];
+        }
+      }
+      testList = base;
+    }
+
+    function renderList() {
+      const container = document.getElementById("wordList");
+      container.innerHTML = "";
+      const items = mode === "study"
+        ? getUnitEntries(currentUnit).map((it, idx) => ({ ...it, dispNum: idx + 1 }))
+        : testList.map((it, idx) => ({ ...it, dispNum: idx + 1 }));
+
+      items.forEach((it, idx) => {
+        const card = document.createElement("div");
+        card.className = "word-card" + (idx === activeIdx ? " active" : "");
+
+        const num = document.createElement("div");
+        num.className = "num-pill";
+        num.textContent = it.dispNum;
+
+        const body = document.createElement("div");
+        if (mode === "study" || revealAnswers) {
+          const hwLine = document.createElement("div");
+          hwLine.className = "hw";
+          hwLine.textContent = it.w;
+          if (it.base) {
+            const bh = document.createElement("span");
+            bh.className = "base-hint";
+            bh.textContent = `(past of ${it.base})`;
+            hwLine.appendChild(bh);
+          }
+          const exLine = document.createElement("div");
+          exLine.className = "ex-en";
+          exLine.textContent = it.en;
+          const koLine = document.createElement("div");
+          koLine.className = "ko-gloss";
+          koLine.textContent = it.m;
+          body.appendChild(hwLine);
+          body.appendChild(exLine);
+          body.appendChild(koLine);
+        } else {
+          const mask = document.createElement("div");
+          mask.className = "masked-box";
+          mask.textContent = "••••••  (Listen & Write in Self-Test)";
+          body.appendChild(mask);
+        }
+
+        const actions = document.createElement("div");
+        actions.className = "play-actions";
+
+        const bWord = document.createElement("button");
+        bWord.className = "mini-btn";
+        bWord.type = "button";
+        bWord.textContent = "🔊 Word";
+        bWord.onclick = () => playSingle(idx, "word");
+
+        const bSent = document.createElement("button");
+        bSent.className = "mini-btn";
+        bSent.type = "button";
+        bSent.textContent = "🔊 Sentence";
+        bSent.onclick = () => playSingle(idx, "sentence");
+
+        actions.appendChild(bWord);
+        actions.appendChild(bSent);
+
+        card.appendChild(num);
+        card.appendChild(body);
+        card.appendChild(actions);
+        container.appendChild(card);
+      });
+    }
+
+    async function playSingle(idx, kind) {
+      stopPlayback();
+      const session = ++playSession;
+      isPlaying = true;
+      activeIdx = idx;
+      renderList();
+      const items = mode === "study" ? getUnitEntries(currentUnit) : testList;
+      const it = items[idx];
+      const rate = parseFloat(document.getElementById("speedSelect").value || "0.95");
+      document.getElementById("statusText").textContent =
+        kind === "word" ? `Playing #${idx + 1} Word (English Only)...` : `Playing #${idx + 1} Sentence (English Only)...`;
+      await speakUtterance(kind === "word" ? it.w : it.en, rate, session);
+      if (session === playSession) {
+        activeIdx = -1;
+        isPlaying = false;
+        document.getElementById("statusText").textContent = "Ready.";
+        renderList();
+      }
+    }
+
+    async function playAllSequence() {
+      if (isPlaying) {
+        stopPlayback("Paused.");
+        return;
+      }
+      const session = ++playSession;
+      isPlaying = true;
+      const btn = document.getElementById("playAllBtn");
+      btn.classList.add("playing");
+      btn.textContent = "⏸ Pause";
+
+      const rate = parseFloat(document.getElementById("speedSelect").value || "0.95");
+      const items = mode === "study" ? getUnitEntries(currentUnit) : testList;
+
+      for (let i = 0; i < items.length; i++) {
+        if (session !== playSession) return;
+        activeIdx = i;
+        renderList();
+        const cards = document.querySelectorAll(".word-card");
+        if (cards[i]) cards[i].scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        const it = items[i];
+        if (mode === "study") {
+          const pat = document.getElementById("studyPattern").value;
+          document.getElementById("statusText").textContent = `Unit ${String(currentUnit).padStart(2, "0")} · #${i + 1}/${items.length}: ${it.w}`;
+          await speakUtterance(it.w, rate, session);
+          if (pat === "w2s1") {
+            await waitMs(480, session);
+            await speakUtterance(it.w, rate, session);
+          }
+          if (pat !== "w1") {
+            await waitMs(520, session);
+            await speakUtterance(it.en, rate, session);
+          }
+          await waitMs(800, session);
+        } else {
+          const pat = document.getElementById("testPattern").value;
+          const pauseMs = parseInt(document.getElementById("pauseSec").value || "5000", 10);
+          document.getElementById("statusText").textContent = `Dictation #${i + 1} of ${items.length} — Listen & Write!`;
+          await speakUtterance(`Number ${i + 1}.`, 1.0, session);
+          await waitMs(350, session);
+          await speakUtterance(it.w, rate, session);
+          await waitMs(650, session);
+          if (pat === "wsw") {
+            await speakUtterance(it.en, rate, session);
+            await waitMs(650, session);
+          }
+          await speakUtterance(it.w, rate, session);
+          document.getElementById("statusText").textContent = `Dictation #${i + 1}/${items.length} — Write the English word now...`;
+          await waitMs(pauseMs, session);
+        }
+      }
+
+      if (session === playSession) {
+        stopPlayback(mode === "study" ? `Finished Unit Audio (1–${items.length})!` : "Dictation Complete! Tap '정답 보기' to check your spelling.");
+      }
+    }
+
+    function setUnit(uNum, pushUrl = true) {
+      const n = Math.max(1, Math.min(MAX_UNITS, parseInt(uNum, 10) || 1));
+      currentUnit = n;
+      document.getElementById("unitSelect").value = String(n);
+      if (pushUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("u", String(n).padStart(2, "0"));
+        window.history.replaceState({}, "", url.toString());
+      }
+      revealAnswers = false;
+      document.getElementById("revealBtn").textContent = "정답 보기 (Show Answers)";
+      prepareTestList();
+      stopPlayback(`Loaded Unit ${String(n).padStart(2, "0")} (${ITEMS_PER_UNIT} words).`);
+    }
+
+    function init() {
+      const sel = document.getElementById("unitSelect");
+      for (let u = 1; u <= MAX_UNITS; u++) {
+        const opt = document.createElement("option");
+        opt.value = String(u);
+        const entries = getUnitEntries(u);
+        const tag = (entries[0] && entries[0].base) ? `Unit ${String(u).padStart(2, "0")} (Irregular Past)` : `Unit ${String(u).padStart(2, "0")}`;
+        opt.textContent = tag;
+        sel.appendChild(opt);
+      }
+      sel.onchange = () => setUnit(sel.value);
+      document.getElementById("prevUnitBtn").onclick = () => setUnit(currentUnit > 1 ? currentUnit - 1 : MAX_UNITS);
+      document.getElementById("nextUnitBtn").onclick = () => setUnit(currentUnit < MAX_UNITS ? currentUnit + 1 : 1);
+
+      document.getElementById("tabStudy").onclick = () => {
+        mode = "study";
+        document.getElementById("tabStudy").classList.add("active");
+        document.getElementById("tabTest").classList.remove("active");
+        document.getElementById("studyOpts").style.display = "flex";
+        document.getElementById("testOpts").style.display = "none";
+        document.getElementById("revealBtn").style.display = "none";
+        stopPlayback("Listen Mode — Plays English words & example sentences.");
+      };
+
+      document.getElementById("tabTest").onclick = () => {
+        mode = "test";
+        revealAnswers = false;
+        document.getElementById("tabTest").classList.add("active");
+        document.getElementById("tabStudy").classList.remove("active");
+        document.getElementById("studyOpts").style.display = "none";
+        document.getElementById("testOpts").style.display = "flex";
+        document.getElementById("revealBtn").style.display = "inline-block";
+        document.getElementById("revealBtn").textContent = "정답 보기 (Show Answers)";
+        prepareTestList();
+        stopPlayback("Self-Test Dictation Mode — English spelling hidden. Listen & write!");
+      };
+
+      document.getElementById("testOrder").onchange = () => {
+        prepareTestList();
+        stopPlayback("Updated dictation order.");
+      };
+
+      document.getElementById("revealBtn").onclick = () => {
+        revealAnswers = !revealAnswers;
+        document.getElementById("revealBtn").textContent = revealAnswers ? "철자 가리기 (Hide Answers)" : "정답 보기 (Show Answers)";
+        renderList();
+      };
+
+      document.getElementById("playAllBtn").onclick = playAllSequence;
+      document.getElementById("stopBtn").onclick = () => stopPlayback("Stopped.");
+
+      const params = new URLSearchParams(window.location.search);
+      const uParam = parseInt(params.get("u") || "1", 10);
+      setUnit(isNaN(uParam) ? 1 : uParam, false);
+    }
+
+    init();
+  </script>
+</body>
+</html>
