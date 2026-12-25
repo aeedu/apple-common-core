@@ -4,240 +4,6 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
-      "folios": [
-        6,
-        7
-      ],
-      "strand": "literature",
-      "title": "True Royalty in the Classroom",
-      "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
-      "rate": "+0%",
-      "duration": 133.38,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "At Miss Minchin's school in London, kind Sara Crewe told warm stories that cheered up sad younger girls.",
-          "t0": 0.0,
-          "t1": 6.84
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "When cold rain tapped the high glass windows, Sara shared picture books and hugged shy little Lottie.",
-          "t0": 6.84,
-          "t1": 13.3
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "She also helped slow readers practice hard words without making them feel small.",
-          "t0": 13.3,
-          "t1": 18.24
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Older, jealous Lavinia did not like how everyone loved Sara.",
-          "t0": 18.24,
-          "t1": 22.04
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "For weeks Lavinia watched from her back bench.",
-          "t0": 22.04,
-          "t1": 25.08
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "She waited for a chance to embarrass Sara in front of the room.",
-          "t0": 25.08,
-          "t1": 30.02
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "One gray afternoon Miss Minchin stepped out to meet a guest.",
-          "t0": 30.02,
-          "t1": 34.2
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Right away, Lavinia stood up with a mean grin.",
-          "t0": 34.2,
-          "t1": 37.62
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "\"Good day, Your Royal Highness!\"",
-          "t0": 37.62,
-          "t1": 39.52
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Lavinia called in a loud, mocking voice so every girl looked up.",
-          "t0": 39.52,
-          "t1": 44.08
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "\"Lottie says you pretend to wear a gold crown!",
-          "t0": 44.08,
-          "t1": 47.5
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Our school must be so fancy now that we sit beside a real live princess!\"",
-          "t0": 47.5,
-          "t1": 53.2
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Two older girls giggled behind their hands.",
-          "t0": 53.2,
-          "t1": 55.86
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "They waited to see if Sara would cry.",
-          "t0": 55.86,
-          "t1": 58.9
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Sara felt her cheeks burn hot and red.",
-          "t0": 58.9,
-          "t1": 61.94
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Pretending to be a brave, fair princess on hard days was a secret game near her sensitive heart!",
-          "t0": 61.94,
-          "t1": 68.78
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Since her father had sailed far away, that quiet thought helped her stay strong.",
-          "t0": 68.78,
-          "t1": 74.1
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "For one quick second, Sara stepped up, ready to shout right back at Lavinia.",
-          "t0": 74.1,
-          "t1": 79.42
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Then she took a slow breath and stopped herself.",
-          "t0": 79.42,
-          "t1": 82.84
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "A real queen or princess would never yell or lose her temper just because someone teased her!",
-          "t0": 82.84,
-          "t1": 89.3
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Sara dropped her hands.",
-          "t0": 89.3,
-          "t1": 90.82
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "She lifted her chin with quiet dignity and looked straight at Lavinia.",
-          "t0": 90.82,
-          "t1": 95.38
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "\"It is quite true,\"",
-          "t0": 95.38,
-          "t1": 96.9
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Sara said in a calm, clear voice.",
-          "t0": 96.9,
-          "t1": 99.56
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "\"Sometimes I do pretend I am a princess.",
-          "t0": 99.56,
-          "t1": 102.6
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "I pretend so I can practice acting as kind, generous, and polite as a royal leader should, even when others act rudely.",
-          "t0": 102.6,
-          "t1": 110.96
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Fine silk never makes anyone royal inside, yet steady kindness can.\"",
-          "t0": 110.96,
-          "t1": 115.14
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "Lavinia opened her mouth and shut it fast!",
-          "t0": 115.14,
-          "t1": 118.18
-        },
-        {
-          "idx": 29,
-          "kind": "sentence",
-          "text": "She could not think of one sharp reply.",
-          "t0": 118.18,
-          "t1": 121.22
-        },
-        {
-          "idx": 30,
-          "kind": "sentence",
-          "text": "Her mean joke had lost all its power in the quiet room.",
-          "t0": 121.22,
-          "t1": 125.78
-        },
-        {
-          "idx": 31,
-          "kind": "sentence",
-          "text": "Across the study hall, the younger girls smiled warmly and moved closer to Sara's bench, proud of their brave friend.",
-          "t0": 125.78,
-          "t1": 133.38
-        }
-      ]
-    },
     "p10": {
       "audio": "p10.mp3",
       "folio": 10,
@@ -248,398 +14,419 @@
       "strand": "literature",
       "title": "A Secret Behind the Ivy Wall",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 126.92,
+      "duration": 98.42,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Sent to live at her uncle's huge stone house in England, lonely Mary Lennox met her sick cousin Colin.",
-          "t0": 0.0,
-          "t1": 7.22
+          "t0": 2.06,
+          "t1": 8.66
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Pale Colin stayed in his dim room all year with heavy drapes shut tight.",
-          "t0": 7.22,
-          "t1": 12.54
+          "t0": 8.66,
+          "t1": 13.34
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Everyone feared he might catch a cold, so he almost never breathed fresh air!",
-          "t0": 12.54,
-          "t1": 17.86
+          "t0": 13.34,
+          "t1": 18.2
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "Sitting by his bed one windy March day, Mary hinted about a walled rose garden locked up for ten long years.",
-          "t0": 17.86,
-          "t1": 25.84
+          "t0": 18.2,
+          "t1": 25.6
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "At once Colin sat up on one thin arm.",
-          "t0": 25.84,
-          "t1": 29.26
+          "t0": 25.6,
+          "t1": 26.7
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "\"A locked garden secret?",
-          "t0": 29.26,
-          "t1": 30.78
+          "t0": 26.7,
+          "t1": 28.9
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Tell me all you mean right now!\"",
-          "t0": 30.78,
-          "t1": 33.44
+          "t0": 28.9,
+          "t1": 30.58
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Mary's eyes shone, and her words rushed out in a happy tumble.",
-          "t0": 33.44,
-          "t1": 38.0
+          "t0": 30.58,
+          "t1": 36.3
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "\"Just think if nobody in this house knew the door except us!",
-          "t0": 38.0,
-          "t1": 42.56
+          "t0": 36.3,
+          "t1": 39.96
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Suppose an old wood door hid under thick green ivy, and a friendly red robin showed where the rusty key lay!",
-          "t0": 42.56,
-          "t1": 50.54
+          "t0": 39.96,
+          "t1": 46.4
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Once we slipped in and shut the door, we could pretend we were two brown thrush birds safe inside a bush nest.",
-          "t0": 50.54,
-          "t1": 58.9
+          "t0": 46.4,
+          "t1": 52.99
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "We could pull weeds, dig soft paths, and plant seeds each day until the whole quiet place began to come alive!\"",
-          "t0": 58.9,
-          "t1": 66.88
+          "t0": 53.29,
+          "t1": 57.43
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "\"Do you think anything inside could still live after ten cold winters?\"",
-          "t0": 66.88,
-          "t1": 71.44
+          "t0": 57.43,
+          "t1": 60.53
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Colin asked fast, forgetting his sore back.",
-          "t0": 71.44,
-          "t1": 74.1
+          "t0": 60.53,
+          "t1": 64.45
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "\"Isn't every old branch dry and dead now?\"",
-          "t0": 74.1,
-          "t1": 77.14
+          "t0": 64.45,
+          "t1": 65.91
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "\"The gray rose vines need care, yet hundreds of round flower bulbs are working under the dark earth right now!\"",
-          "t0": 77.14,
-          "t1": 84.74
+          "t0": 65.91,
+          "t1": 70.25
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Mary whispered.",
-          "t0": 84.74,
-          "t1": 85.5
+          "t0": 70.25,
+          "t1": 70.67
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "\"Gold daffodils, purple crocuses, white lilies, and tiny snowdrops are pushing pale green tips up to the March sun!",
-          "t0": 85.5,
-          "t1": 92.72
+          "t0": 70.67,
+          "t1": 76.67
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Even the bare plum trees hold tight green buds.\"",
-          "t0": 92.72,
-          "t1": 96.14
+          "t0": 76.67,
+          "t1": 77.65
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "\"What is real spring like outdoors on the hill?\" asked Colin softly.",
-          "t0": 96.14,
-          "t1": 100.7
+          "t0": 77.65,
+          "t1": 79.19
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "\"You never feel it shut inside four walls.\"",
-          "t0": 100.7,
-          "t1": 103.74
+          "t0": 79.19,
+          "t1": 80.49
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "\"Spring is warm golden sun drying rain off the grass and soft wind on your cheeks!\" cried Mary.",
-          "t0": 103.74,
-          "t1": 110.58
+          "t0": 80.49,
+          "t1": 85.03
         },
         {
           "idx": 23,
           "kind": "sentence",
           "text": "\"The damp soil smells sweet, sky larks sing high above white clouds, and green shoots grow taller every morning!\"",
-          "t0": 110.58,
-          "t1": 117.8
+          "t0": 85.03,
+          "t1": 88.73
         },
         {
           "idx": 24,
           "kind": "sentence",
           "text": "Colin leaned back on his pillow with bright, hopeful wonder.",
-          "t0": 117.8,
-          "t1": 121.6
+          "t0": 88.73,
+          "t1": 92.67
         },
         {
           "idx": 25,
           "kind": "sentence",
           "text": "He pictured fresh breezes and promised himself he would soon see that hidden garden.",
-          "t0": 121.6,
-          "t1": 126.92
+          "t0": 92.97,
+          "t1": 98.42
         }
       ]
     },
-    "p24": {
-      "audio": "p24.mp3",
-      "folio": 24,
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
       "folios": [
-        24,
-        25
+        6,
+        7
       ],
-      "strand": "informational",
-      "title": "V-Flocks in the Sky: How Wild Birds Migrate",
+      "strand": "literature",
+      "title": "True Royalty in the Classroom",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 128.06,
+      "duration": 122.12,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Step outside on a cool fall morning and look up toward the clouds.",
-          "t0": 0.0,
-          "t1": 4.94
+          "text": "At Miss Minchin's school in London, kind Sara Crewe told warm stories that cheered up sad younger girls.",
+          "t0": 1.96,
+          "t1": 8.58
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "You may spot a V-shaped flock of geese honking high overhead!",
-          "t0": 4.94,
-          "t1": 9.12
+          "text": "When cold rain tapped the high glass windows, Sara shared picture books and hugged shy little Lottie.",
+          "t0": 8.58,
+          "t1": 14.68
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Those big birds are not just flying in circles for fun.",
-          "t0": 9.12,
-          "t1": 13.3
+          "text": "She also helped slow readers practice hard words without making them feel small.",
+          "t0": 14.68,
+          "t1": 19.58
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "They are migrating, or moving along sky paths from one seasonal home to another so they can survive.",
-          "t0": 13.3,
-          "t1": 20.14
+          "text": "Older, jealous Lavinia did not like how everyone loved Sara.",
+          "t0": 19.58,
+          "t1": 23.76
         },
         {
           "idx": 5,
-          "kind": "subhead",
-          "text": "Why Birds Move Short, Medium, and Far",
-          "t0": 20.14,
-          "t1": 22.8
+          "kind": "sentence",
+          "text": "For weeks Lavinia watched from her back bench.",
+          "t0": 23.76,
+          "t1": 24.26
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Why flap for hundreds of miles twice each year?",
-          "t0": 22.8,
-          "t1": 26.22
+          "text": "She waited for a chance to embarrass Sara in front of the room.",
+          "t0": 24.26,
+          "t1": 29.94
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Icy northern winters freeze ponds solid and hide the seeds, berries, bugs, and worms birds eat.",
-          "t0": 26.22,
-          "t1": 32.3
+          "text": "One gray afternoon Miss Minchin stepped out to meet a guest.",
+          "t0": 29.94,
+          "t1": 31.78
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "To find food, flocks must fly south to open lakes and warm marshes!",
-          "t0": 32.3,
-          "t1": 37.24
+          "text": "Right away, Lavinia stood up with a mean grin.",
+          "t0": 31.78,
+          "t1": 36.56
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Before leaving, many birds eat extra seeds to store body fuel.",
-          "t0": 37.24,
-          "t1": 41.42
+          "text": "\"Good day, Your Royal Highness!\"",
+          "t0": 36.56,
+          "t1": 37.0
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "In April, long sunny days call parent birds back north.",
-          "t0": 41.42,
-          "t1": 45.22
+          "text": "Lavinia called in a loud, mocking voice so every girl looked up.",
+          "t0": 37.0,
+          "t1": 42.4
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Fresh spring plants and bugs help them feed nests of hungry chicks!",
-          "t0": 45.22,
-          "t1": 49.78
+          "text": "\"Lottie says you pretend to wear a gold crown!",
+          "t0": 42.4,
+          "t1": 44.96
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "Scientists group bird trips into three sizes.",
-          "t0": 49.78,
-          "t1": 52.44
+          "text": "Our school must be so fancy now that we sit beside a real live princess!\"",
+          "t0": 44.96,
+          "t1": 49.06
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Short trips drop a few miles from a snowy peak down to a green valley.",
-          "t0": 52.44,
-          "t1": 58.14
+          "text": "Two older girls giggled behind their hands.",
+          "t0": 49.06,
+          "t1": 51.62
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "Medium trips cross two or three states.",
-          "t0": 58.14,
-          "t1": 60.8
+          "text": "They waited to see if Sara would cry.",
+          "t0": 51.62,
+          "t1": 53.72
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "Long trips cover more than three thousand miles from Canada all the way to South America!",
-          "t0": 60.8,
-          "t1": 66.88
+          "text": "Sara felt her cheeks burn hot and red.",
+          "t0": 54.02,
+          "t1": 56.5
         },
         {
           "idx": 16,
-          "kind": "subhead",
-          "text": "Nature's Built-In Compasses",
-          "t0": 66.88,
-          "t1": 68.02
+          "kind": "sentence",
+          "text": "Pretending to be a brave, fair princess on hard days was a secret game near her sensitive heart!",
+          "t0": 56.5,
+          "t1": 62.42
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "Chilly air and shorter fall days tell flocks when to take to the sky.",
-          "t0": 68.02,
-          "t1": 73.34
+          "text": "Since her father had sailed far away, that quiet thought helped her stay strong.",
+          "t0": 62.42,
+          "t1": 67.4
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "Daytime flyers like hawks, cranes, and swallows watch the sun.",
-          "t0": 73.34,
-          "t1": 77.14
+          "text": "For one quick second, Sara stepped up, ready to shout right back at Lavinia.",
+          "t0": 67.4,
+          "t1": 72.18
         },
         {
           "idx": 19,
           "kind": "sentence",
-          "text": "They also follow ground landmarks like wide rivers, coasts, and hills!",
-          "t0": 77.14,
-          "t1": 81.32
+          "text": "Then she took a slow breath and stopped herself.",
+          "t0": 72.18,
+          "t1": 75.46
         },
         {
           "idx": 20,
           "kind": "sentence",
-          "text": "Night songbirds steer by bright stars near the North Star.",
-          "t0": 81.32,
-          "t1": 85.12
+          "text": "A real queen or princess would never yell or lose her temper just because someone teased her!",
+          "t0": 75.46,
+          "t1": 80.54
         },
         {
           "idx": 21,
           "kind": "sentence",
-          "text": "Tiny bits inside a bird's beak even feel Earth's magnetic pull like a pocket compass!",
-          "t0": 85.12,
-          "t1": 90.82
+          "text": "Sara dropped her hands.",
+          "t0": 80.54,
+          "t1": 82.22
         },
         {
           "idx": 22,
           "kind": "sentence",
-          "text": "Flying in a V-shape lets each goose glide on air lifted by the bird ahead.",
-          "t0": 90.82,
-          "t1": 96.52
+          "text": "She lifted her chin with quiet dignity and looked straight at Lavinia.",
+          "t0": 82.22,
+          "t1": 86.56
         },
         {
           "idx": 23,
           "kind": "sentence",
-          "text": "When the front leader tires, it drops back so a rested bird takes a turn!",
-          "t0": 96.52,
-          "t1": 102.22
+          "text": "\"It is quite true,\"",
+          "t0": 86.56,
+          "t1": 87.8
         },
         {
           "idx": 24,
-          "kind": "subhead",
-          "text": "Dangers Along the Way",
-          "t0": 102.22,
-          "t1": 103.74
+          "kind": "sentence",
+          "text": "Sara said in a calm, clear voice.",
+          "t0": 87.8,
+          "t1": 90.3
         },
         {
           "idx": 25,
           "kind": "sentence",
-          "text": "Migrating flocks must stay on guard against sudden coastal storms, hungry aerial predators, and bright glass skyscraper lights on misty nights.",
-          "t0": 103.74,
-          "t1": 111.72
+          "text": "\"Sometimes I do pretend I am a princess.",
+          "t0": 90.3,
+          "t1": 93.4
         },
         {
           "idx": 26,
           "kind": "sentence",
-          "text": "Tall illuminated towers can confuse tired nighttime songbirds steering by starlight.",
-          "t0": 111.72,
-          "t1": 115.9
+          "text": "I pretend so I can practice acting as kind, generous, and polite as a royal leader should, even when others act rudely.",
+          "t0": 93.4,
+          "t1": 100.74
         },
         {
           "idx": 27,
           "kind": "sentence",
-          "text": "Fortunately, many American cities now dim skyscraper office lights during peak spring and autumn migration weeks.",
-          "t0": 115.9,
-          "t1": 121.98
+          "text": "Fine silk never makes anyone royal inside, yet steady kindness can.\"",
+          "t0": 100.74,
+          "t1": 105.56
         },
         {
           "idx": 28,
           "kind": "sentence",
-          "text": "That thoughtful conservation step helps millions of exhausted winged travelers complete their remarkable seasonal journeys safely!",
-          "t0": 121.98,
-          "t1": 128.06
+          "text": "Lavinia opened her mouth and shut it fast!",
+          "t0": 105.56,
+          "t1": 108.36
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "She could not think of one sharp reply.",
+          "t0": 108.36,
+          "t1": 110.95
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "Her mean joke had lost all its power in the quiet room.",
+          "t0": 111.25,
+          "t1": 114.63
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "Across the study hall, the younger girls smiled warmly and moved closer to Sara's bench, proud of their brave friend.",
+          "t0": 114.63,
+          "t1": 122.12
         }
       ]
     },
@@ -653,185 +440,398 @@
       "strand": "informational",
       "title": "Two Thousand Miles on Thin Wings: Monarch Migration",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 117.42,
+      "duration": 124.39,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Picture a thin bug lighter than a paperclip with a brain as tiny as a pinhead!",
-          "t0": 0.0,
-          "t1": 6.08
+          "t0": 3.6,
+          "t1": 8.42
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Every fall, millions of these orange-and-black flyers travel more than two thousand miles from northern fields to cool fir woods in Mexico!",
-          "t0": 6.08,
-          "t1": 14.44
+          "t0": 8.42,
+          "t1": 17.02
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Weighing far less than one ounce, the monarch butterfly makes the longest bug trip on Earth.",
-          "t0": 14.44,
-          "t1": 20.52
+          "t0": 17.02,
+          "t1": 22.78
         },
         {
           "idx": 4,
           "kind": "subhead",
           "text": "Milkweed Leaves and Four Life Stages",
-          "t0": 20.52,
-          "t1": 22.8
+          "t0": 22.78,
+          "t1": 25.28
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Cold weather and new babies send monarchs across North America.",
-          "t0": 22.8,
-          "t1": 26.6
+          "t0": 25.28,
+          "t1": 29.36
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Thin wings cannot live through icy northern snow!",
-          "t0": 26.6,
-          "t1": 29.64
+          "t0": 29.36,
+          "t1": 32.72
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "All winter, monarchs rest close together like warm orange blankets on Mexican fir trees.",
-          "t0": 29.64,
-          "t1": 34.96
+          "t0": 32.72,
+          "t1": 38.36
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "In March they wake up, sip flower nectar, and fly north.",
-          "t0": 34.96,
-          "t1": 39.14
+          "t0": 38.36,
+          "t1": 42.34
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Along sunny fields, female monarchs search for green milkweed plants!",
-          "t0": 39.14,
-          "t1": 42.94
+          "t0": 42.34,
+          "t1": 46.78
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Mother monarchs lay tiny white eggs only under milkweed leaves.",
-          "t0": 42.94,
-          "t1": 46.74
+          "t0": 46.78,
+          "t1": 50.66
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Why pick just one plant?",
-          "t0": 46.74,
-          "t1": 48.64
+          "t0": 50.66,
+          "t1": 52.72
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Bitter juice inside milkweed enters the striped hatching larvae as they chew.",
-          "t0": 48.64,
-          "t1": 53.2
+          "t0": 52.72,
+          "t1": 57.1
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "That bitter taste stays inside grown monarchs.",
-          "t0": 53.2,
-          "t1": 55.86
+          "t0": 57.1,
+          "t1": 60.22
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "It helps them keep safe from hungry birds that learn to leave orange wings alone!",
-          "t0": 55.86,
-          "t1": 61.56
+          "t0": 60.52,
+          "t1": 65.04
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "After two weeks of eating, each plump caterpillar hangs inside a smooth green shell for its quiet pupa stage.",
-          "t0": 61.56,
-          "t1": 68.78
+          "t0": 65.04,
+          "t1": 72.18
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "Ten days later, a butterfly steps out and dries its bright wings!",
-          "t0": 68.78,
-          "t1": 73.34
+          "t0": 72.18,
+          "t1": 76.4
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Unlike geese that fly south and back north themselves, spring monarchs live only a few weeks.",
-          "t0": 73.34,
-          "t1": 79.42
+          "t0": 76.4,
+          "t1": 82.16
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Three summer generations hatch across northern states first.",
-          "t0": 79.42,
-          "t1": 82.46
+          "t0": 82.16,
+          "t1": 85.86
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Then a special fall generation is born that lives eight full months!",
-          "t0": 82.46,
-          "t1": 87.02
+          "t0": 85.86,
+          "t1": 90.08
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "Because weed sprays hurt wild milkweed, many schools now plant safe milkweed beds.",
-          "t0": 87.02,
-          "t1": 91.96
+          "t0": 90.08,
+          "t1": 95.3
         },
         {
           "idx": 21,
           "kind": "subhead",
           "text": "Mountain Paths and Riding Warm Air",
-          "t0": 91.96,
-          "t1": 94.24
+          "t0": 95.3,
+          "t1": 97.8
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "Remarkably, autumn monarchs have never visited Mexico before!",
-          "t0": 94.24,
-          "t1": 97.28
+          "t0": 97.8,
+          "t1": 101.82
         },
         {
           "idx": 23,
           "kind": "sentence",
           "text": "Even so, great-grandchildren still locate the exact same mountain sanctuaries along ancient sky routes.",
-          "t0": 97.28,
-          "t1": 102.6
+          "t0": 101.82,
+          "t1": 108.1
         },
         {
           "idx": 24,
           "kind": "sentence",
           "text": "Flapping continuously across two thousand miles would tear fragile wings and exhaust tiny insects.",
-          "t0": 102.6,
-          "t1": 107.92
+          "t0": 108.1,
+          "t1": 114.28
         },
         {
           "idx": 25,
           "kind": "sentence",
           "text": "Instead, intelligent monarchs steer down sheltered valleys and spread wide orange wings to ride warm winds rising above sunlit meadows for effortless miles every afternoon!",
-          "t0": 107.92,
-          "t1": 117.42
+          "t0": 114.28,
+          "t1": 124.39
+        }
+      ]
+    },
+    "p24": {
+      "audio": "p24.mp3",
+      "folio": 24,
+      "folios": [
+        24,
+        25
+      ],
+      "strand": "informational",
+      "title": "V-Flocks in the Sky: How Wild Birds Migrate",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 145.07,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Step outside on a cool fall morning and look up toward the clouds.",
+          "t0": 3.12,
+          "t1": 7.3
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "You may spot a V-shaped flock of geese honking high overhead!",
+          "t0": 7.3,
+          "t1": 11.16
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Those big birds are not just flying in circles for fun.",
+          "t0": 11.16,
+          "t1": 14.68
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "They are migrating, or moving along sky paths from one seasonal home to another so they can survive.",
+          "t0": 14.68,
+          "t1": 21.02
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "Why Birds Move Short, Medium, and Far",
+          "t0": 21.02,
+          "t1": 24.28
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Why flap for hundreds of miles twice each year?",
+          "t0": 24.28,
+          "t1": 27.9
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Icy northern winters freeze ponds solid and hide the seeds, berries, bugs, and worms birds eat.",
+          "t0": 27.9,
+          "t1": 34.04
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "To find food, flocks must fly south to open lakes and warm marshes!",
+          "t0": 34.04,
+          "t1": 38.62
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Before leaving, many birds eat extra seeds to store body fuel.",
+          "t0": 38.62,
+          "t1": 42.76
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "In April, long sunny days call parent birds back north.",
+          "t0": 42.76,
+          "t1": 46.56
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Fresh spring plants and bugs help them feed nests of hungry chicks!",
+          "t0": 46.56,
+          "t1": 50.34
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Scientists group bird trips into three sizes.",
+          "t0": 50.34,
+          "t1": 53.44
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Short trips drop a few miles from a snowy peak down to a green valley.",
+          "t0": 53.44,
+          "t1": 57.84
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Medium trips cross two or three states.",
+          "t0": 58.14,
+          "t1": 60.7
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Long trips cover more than three thousand miles from Canada all the way to South America!",
+          "t0": 60.7,
+          "t1": 67.84
+        },
+        {
+          "idx": 16,
+          "kind": "subhead",
+          "text": "Nature's Built-In Compasses",
+          "t0": 67.84,
+          "t1": 71.42
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Chilly air and shorter fall days tell flocks when to take to the sky.",
+          "t0": 71.42,
+          "t1": 76.04
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Daytime flyers like hawks, cranes, and swallows watch the sun.",
+          "t0": 76.04,
+          "t1": 80.3
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "They also follow ground landmarks like wide rivers, coasts, and hills!",
+          "t0": 80.3,
+          "t1": 87.18
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Night songbirds steer by bright stars near the North Star.",
+          "t0": 87.18,
+          "t1": 92.8
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Tiny bits inside a bird's beak even feel Earth's magnetic pull like a pocket compass!",
+          "t0": 92.8,
+          "t1": 98.96
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Flying in a V-shape lets each goose glide on air lifted by the bird ahead.",
+          "t0": 98.96,
+          "t1": 104.56
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "When the front leader tires, it drops back so a rested bird takes a turn!",
+          "t0": 104.56,
+          "t1": 110.26
+        },
+        {
+          "idx": 24,
+          "kind": "subhead",
+          "text": "Dangers Along the Way",
+          "t0": 110.26,
+          "t1": 112.86
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Migrating flocks must stay on guard against sudden coastal storms, hungry aerial predators, and bright glass skyscraper lights on misty nights.",
+          "t0": 112.86,
+          "t1": 123.82
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Tall illuminated towers can confuse tired nighttime songbirds steering by starlight.",
+          "t0": 123.82,
+          "t1": 130.64
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Fortunately, many American cities now dim skyscraper office lights during peak spring and autumn migration weeks.",
+          "t0": 130.94,
+          "t1": 137.52
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "That thoughtful conservation step helps millions of exhausted winged travelers complete their remarkable seasonal journeys safely!",
+          "t0": 137.52,
+          "t1": 145.07
         }
       ]
     },
@@ -845,171 +845,171 @@
       "strand": "literature",
       "title": "Meeting the Cowardly Lion on the Yellow Brick Road",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 136.42,
+      "duration": 119.3,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Walking down the yellow brick road under tall dark trees, Dorothy, the Scarecrow, and the Tin Woodman heard a deep roar!",
-          "t0": 0.0,
-          "t1": 7.98
+          "t0": 2.86,
+          "t1": 10.14
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Out from the bushes jumped a golden lion nearly as big as a small horse!",
-          "t0": 7.98,
-          "t1": 13.68
+          "t0": 10.14,
+          "t1": 14.68
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Little black dog Toto barked bravely, and the huge lion raised one heavy paw.",
-          "t0": 13.68,
-          "t1": 19.0
+          "t0": 14.68,
+          "t1": 19.56
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "Forgetting her fear to protect her pet, Dorothy ran forward.",
-          "t0": 19.0,
-          "t1": 22.8
+          "t0": 19.56,
+          "t1": 23.38
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "She cried shame on such a big beast for trying to scare a tiny dog!",
-          "t0": 22.8,
-          "t1": 28.5
+          "t0": 23.38,
+          "t1": 27.68
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Hanging his shaggy head low, the lion whispered softly that he was just a coward.",
-          "t0": 28.5,
-          "t1": 34.2
+          "t0": 27.68,
+          "t1": 32.54
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Staring up in wonder, Dorothy asked kindly, \"Why do you call yourself a coward?\"",
-          "t0": 34.2,
-          "t1": 39.52
+          "t0": 32.54,
+          "t1": 37.58
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "\"It is a sad mystery to me,\" sighed the Lion, sitting on the warm bricks.",
-          "t0": 39.52,
-          "t1": 45.22
+          "t0": 37.58,
+          "t1": 42.2
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "He wiped two big tears from his nose with the tip of his tail.",
-          "t0": 45.22,
-          "t1": 50.54
+          "t0": 42.2,
+          "t1": 45.88
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "\"Every animal in these woods thinks I am brave because folks call me the King of Beasts!\"",
-          "t0": 50.54,
-          "t1": 57.0
+          "t0": 45.88,
+          "t1": 51.25
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "\"Long ago, I learned one lucky trick,\" the Lion went on quietly.",
-          "t0": 57.0,
-          "t1": 61.56
+          "t0": 51.55,
+          "t1": 55.97
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "\"Whenever I opened my jaws and gave a loud roar, bears, wolves, and people ran away fast!",
-          "t0": 61.56,
-          "t1": 68.02
+          "t0": 55.97,
+          "t1": 61.87
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Yet if one brave elephant had ever stood still to fight back, I would have run away myself!",
-          "t0": 68.02,
-          "t1": 74.86
+          "t0": 61.87,
+          "t1": 67.45
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Hiding that secret all alone is my biggest sorrow.",
-          "t0": 74.86,
-          "t1": 78.28
+          "t0": 67.45,
+          "t1": 70.81
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Whenever real danger steps near on the trail, my knees shake and my poor heart thumps like a drum.\"",
-          "t0": 78.28,
-          "t1": 85.5
+          "t0": 70.81,
+          "t1": 76.59
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "\"A fast heartbeat just proves you have a warm heart inside!\" said the Tin Woodman gently.",
-          "t0": 85.5,
-          "t1": 91.58
+          "t0": 76.59,
+          "t1": 81.81
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "He tapped his hollow silver chest.",
-          "t0": 91.58,
-          "t1": 93.86
+          "t0": 81.81,
+          "t1": 84.01
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "\"My tin chest holds no heart at all, so I am walking to the Emerald City to ask the Great Oz for one.\"",
-          "t0": 93.86,
-          "t1": 102.6
+          "t0": 84.01,
+          "t1": 89.99
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "\"I am asking Oz for sharp brains instead of dry straw,\" added the Scarecrow, \"and Dorothy hopes to go home to Kansas.\"",
-          "t0": 102.6,
-          "t1": 110.96
+          "t0": 89.99,
+          "t1": 97.33
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "Sitting up tall with fresh hope in his golden eyes, the Lion asked, \"Do you truly think the Great Oz could give me real courage too?\"",
-          "t0": 110.96,
-          "t1": 120.84
+          "t0": 97.63,
+          "t1": 105.37
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "\"Just as easily as he gives brains or a kind heart!\" smiled Dorothy, patting his soft mane.",
-          "t0": 120.84,
-          "t1": 127.3
+          "t0": 105.37,
+          "t1": 110.97
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "\"Please come along with us right now!",
-          "t0": 127.3,
-          "t1": 129.96
+          "t0": 110.97,
+          "t1": 113.27
         },
         {
           "idx": 23,
           "kind": "sentence",
           "text": "Four loyal companions helping each other down a strange road walk far more bravely than anyone alone.\"",
-          "t0": 129.96,
-          "t1": 136.42
+          "t0": 113.27,
+          "t1": 119.3
         }
       ]
     },
@@ -1023,157 +1023,229 @@
       "strand": "informational",
       "title": "Raising Butterflies in Our Backyard Garden",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 118.94,
+      "duration": 108.94,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Early in June, Mom and I watched a nature show about helping monarch butterflies in town yards.",
-          "t0": 0.0,
-          "t1": 6.46
+          "t0": 2.86,
+          "t1": 8.74
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Next morning we drove to Oak Creek Plant Nursery with my notebook!",
-          "t0": 6.46,
-          "t1": 11.02
+          "t0": 8.74,
+          "t1": 12.82
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "A kind worker in muddy gloves led us down a sunny stone path.",
-          "t0": 11.02,
-          "t1": 15.96
+          "t0": 12.82,
+          "t1": 16.78
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "She showed us five green pots of milkweed and two purple cone-flowers for adult nectar.",
-          "t0": 15.96,
-          "t1": 21.66
+          "t0": 16.78,
+          "t1": 22.12
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Milkweed leaves are the only food monarch caterpillars chew!",
-          "t0": 21.66,
-          "t1": 25.08
+          "t0": 22.12,
+          "t1": 25.78
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "At home, we dug soft holes, watered the roots, and planted all seven pots beside our sunny back fence.",
-          "t0": 25.08,
-          "t1": 32.3
+          "t0": 25.78,
+          "t1": 32.42
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Three weeks later, I turned over a wide leaf and saw four tiny white eggs!",
-          "t0": 32.3,
-          "t1": 38.0
+          "t0": 32.42,
+          "t1": 37.22
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "By mid-July, plump striped caterpillars chewed fresh leaves day and night!",
-          "t0": 38.0,
-          "t1": 42.18
+          "t0": 37.22,
+          "t1": 42.3
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Following the worker's tip, we zipped a tall white mesh net over two stems.",
-          "t0": 42.18,
-          "t1": 47.5
+          "t0": 42.3,
+          "t1": 46.8
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Now hungry wasps and blue jays could not bother our bugs!",
-          "t0": 47.5,
-          "t1": 51.68
+          "t0": 46.8,
+          "t1": 50.34
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Each afternoon I drew their stripes in my pad.",
-          "t0": 51.68,
-          "t1": 55.1
+          "t0": 50.34,
+          "t1": 53.28
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "I also misted the leaves with clean water on hot days.",
-          "t0": 55.1,
-          "t1": 59.28
+          "t0": 53.28,
+          "t1": 56.91
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "One by one, three big caterpillars climbed to the top screen and hung in a neat J-shape for a whole day.",
-          "t0": 59.28,
-          "t1": 67.26
+          "t0": 57.21,
+          "t1": 63.29
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Soon each one shed its skin and formed a smooth green chrysalis trimmed with tiny gold dots!",
-          "t0": 67.26,
-          "t1": 73.72
+          "t0": 63.29,
+          "t1": 68.97
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Our library guide said monarchs rest inside for ten to fourteen warm days while wings form before they emerge.",
-          "t0": 73.72,
-          "t1": 80.94
+          "t0": 68.97,
+          "t1": 73.57
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "On morning twelve, the green shells turned clear like thin glass!",
-          "t0": 80.94,
-          "t1": 85.12
+          "t0": 73.57,
+          "t1": 78.51
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Everyone could see bright orange-and-black wings folded neatly inside.",
-          "t0": 85.12,
-          "t1": 88.54
+          "t0": 78.51,
+          "t1": 81.75
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Within an hour, the bottom seams split open, and three brand-new butterflies hung upside down beneath their empty cases!",
-          "t0": 88.54,
-          "t1": 95.76
+          "t0": 81.75,
+          "t1": 89.83
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Sitting quietly on garden chairs, Mom and I watched them pump fluid into their crumpled wings.",
-          "t0": 95.76,
-          "t1": 101.84
+          "t0": 89.83,
+          "t1": 95.23
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "They dried those delicate orange wings in the warm breeze for two full hours so the veins could harden.",
-          "t0": 101.84,
-          "t1": 109.06
+          "t0": 95.23,
+          "t1": 100.51
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "When we unzipped the tall mesh net together, all three monarchs glided over the purple flowers, and we cheered their bright first flight across our backyard!",
-          "t0": 109.06,
-          "t1": 118.94
+          "t0": 100.51,
+          "t1": 108.94
+        }
+      ]
+    },
+    "p78": {
+      "audio": "p78.mp3",
+      "folio": 78,
+      "folios": [
+        78
+      ],
+      "strand": "literature",
+      "title": "Autumn",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 17.79,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "The morns are meeker than they were,",
+          "t0": 0.78,
+          "t1": 3.46
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "The nuts are getting brown;",
+          "t0": 3.46,
+          "t1": 5.58
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "The berry's cheek is plumper,",
+          "t0": 5.58,
+          "t1": 7.84
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "The rose is out of town.",
+          "t0": 7.84,
+          "t1": 9.56
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "The maple wears a gayer scarf,",
+          "t0": 9.56,
+          "t1": 11.9
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "The field a scarlet gown.",
+          "t0": 11.9,
+          "t1": 13.94
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Lest I should be old-fashioned,",
+          "t0": 13.94,
+          "t1": 16.12
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "I'll put a trinket on.",
+          "t0": 16.12,
+          "t1": 17.79
         }
       ]
     },
@@ -1187,164 +1259,264 @@
       "strand": "informational",
       "title": "Fuel for Growing Bodies: Vitamins, Minerals, and Smart Plates",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 121.98,
+      "duration": 120.47,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Even while you sit reading at a desk, your body works hard all day long!",
-          "t0": 0.0,
-          "t1": 5.7
+          "t0": 4.06,
+          "t1": 8.16
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Your heart pumps blood, your lungs trade fresh air, new bone cells grow, and fast signals flash through your brain.",
-          "t0": 5.7,
-          "t1": 13.3
+          "t0": 8.16,
+          "t1": 15.1
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Even at night while you dream, busy cells mend muscles for the next morning.",
-          "t0": 13.3,
-          "t1": 18.62
+          "t0": 15.1,
+          "t1": 19.36
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "A car cannot climb hills on dirty gas.",
-          "t0": 18.62,
-          "t1": 21.66
+          "t0": 19.36,
+          "t1": 22.76
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "In the same way, your body needs smart fuel from all five food groups: fruits, vegetables, whole grains, lean protein, and dairy!",
-          "t0": 21.66,
-          "t1": 30.02
+          "t0": 22.76,
+          "t1": 30.28
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Drinking plain cool water between meals helps every cell work well too.",
-          "t0": 30.02,
-          "t1": 34.58
+          "t0": 30.28,
+          "t1": 34.66
         },
         {
           "idx": 7,
           "kind": "subhead",
           "text": "What Vitamins and Minerals Build Inside You",
-          "t0": 34.58,
-          "t1": 37.24
+          "t0": 34.66,
+          "t1": 37.3
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Sweet sodas, frosted candy bars, and fried chips pack lots of sugar and fat.",
-          "t0": 37.24,
-          "t1": 42.56
+          "t0": 37.3,
+          "t1": 42.12
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Yet they hold almost zero helpful nutrients!",
-          "t0": 42.56,
-          "t1": 45.22
+          "t0": 42.12,
+          "t1": 45.06
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Fresh whole foods bring key vitamins and minerals that each do a special job.",
-          "t0": 45.22,
-          "t1": 50.54
+          "t0": 45.06,
+          "t1": 49.46
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Crunchy carrots, spinach, and sweet yams give Vitamin A for sharp eyes and smooth skin.",
-          "t0": 50.54,
-          "t1": 56.24
+          "t0": 49.46,
+          "t1": 55.02
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Juicy oranges, berries, peppers, and green broccoli pack Vitamin C!",
-          "t0": 56.24,
-          "t1": 60.04
+          "t0": 55.32,
+          "t1": 59.22
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "It keeps gums strong and helps your immune shield fight off winter colds.",
-          "t0": 60.04,
-          "t1": 64.98
+          "t0": 59.22,
+          "t1": 63.96
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Whole oats, brown rice, eggs, and beans bring B and E vitamins for steady afternoon energy and red blood cells!",
-          "t0": 64.98,
-          "t1": 72.58
+          "t0": 63.96,
+          "t1": 70.64
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Warm sun, fish, and milk give Vitamin D so growing bones and teeth can absorb calcium.",
-          "t0": 72.58,
-          "t1": 78.66
+          "t0": 70.64,
+          "t1": 75.04
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "Dark kale and green cabbage add Vitamin K so a scraped knee stops bleeding fast!",
-          "t0": 78.66,
-          "t1": 84.36
+          "t0": 75.04,
+          "t1": 79.92
         },
         {
           "idx": 17,
           "kind": "subhead",
           "text": "Checking Two Nutrition Facts Labels",
-          "t0": 84.36,
-          "t1": 86.26
+          "t0": 79.92,
+          "t1": 84.06
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Before placing a colorful snack carton into a family grocery cart, flip the package over to examine its printed Nutrition Facts chart!",
-          "t0": 86.26,
-          "t1": 94.62
+          "t0": 84.06,
+          "t1": 90.08
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Read the single serving size at the top first.",
-          "t0": 94.62,
-          "t1": 98.04
+          "t0": 90.08,
+          "t1": 93.74
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "Next, compare total calories, grams of added sugar, building protein, and daily percentages of calcium and essential vitamins.",
-          "t0": 98.04,
-          "t1": 104.88
+          "t0": 93.74,
+          "t1": 103.3
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "Study the printed ingredients list carefully too, because ingredients always appear in order from heaviest to lightest!",
-          "t0": 104.88,
-          "t1": 111.34
+          "t0": 103.3,
+          "t1": 109.63
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "Whenever refined sugar or corn syrup sits first on the list, save that sweet treat for special occasions and choose nourishing whole foods that energize your growing body.",
-          "t0": 111.34,
-          "t1": 121.98
+          "t0": 109.93,
+          "t1": 120.47
+        }
+      ]
+    },
+    "p80": {
+      "audio": "p80.mp3",
+      "folio": 80,
+      "folios": [
+        80
+      ],
+      "strand": "literature",
+      "title": "Afternoon on a Hill",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 22.28,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "I will be the gladdest thing",
+          "t0": 1.46,
+          "t1": 3.74
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Under the sun!",
+          "t0": 3.74,
+          "t1": 4.8
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "I will touch a hundred flowers",
+          "t0": 4.8,
+          "t1": 7.48
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "And not pick one.",
+          "t0": 7.48,
+          "t1": 8.14
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "I will look at cliffs and clouds",
+          "t0": 8.14,
+          "t1": 8.58
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "With quiet eyes,",
+          "t0": 8.58,
+          "t1": 11.68
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Watch the wind bow down the grass,",
+          "t0": 11.68,
+          "t1": 14.06
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "And the grass rise.",
+          "t0": 14.06,
+          "t1": 15.3
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "And when lights begin to show",
+          "t0": 15.3,
+          "t1": 15.74
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Up from the town,",
+          "t0": 15.74,
+          "t1": 18.32
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "I will mark which must be mine,",
+          "t0": 18.32,
+          "t1": 20.58
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "And then start down!",
+          "t0": 20.58,
+          "t1": 22.28
         }
       ]
     },
@@ -1358,315 +1530,143 @@
       "strand": "informational",
       "title": "Sixty Minutes of Motion: Keeping Bones, Heart, and Brain Strong",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 112.1,
+      "duration": 111.35,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Doctors and school coaches across America share one clear goal for growing kids: aim for sixty minutes of active play every day!",
-          "t0": 0.0,
-          "t1": 8.36
+          "t0": 4.5,
+          "t1": 12.26
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Paired with good meals and cool water, daily motion builds strong bones.",
-          "t0": 8.36,
-          "t1": 12.92
+          "t0": 12.26,
+          "t1": 16.74
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Better yet, active play lifts your mood, melts away worry, helps you sleep deep at night, and wakes up your focus for reading and math!",
-          "t0": 12.92,
-          "t1": 22.42
+          "t0": 16.74,
+          "t1": 25.04
         },
         {
           "idx": 4,
           "kind": "subhead",
           "text": "Easy Ways Everyday Play Counts",
-          "t0": 22.42,
-          "t1": 24.32
+          "t0": 25.04,
+          "t1": 27.36
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "You never need an adult gym or heavy weights to reach one full hour.",
-          "t0": 24.32,
-          "t1": 29.64
+          "t0": 27.36,
+          "t1": 31.44
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "You do not even have to do all sixty minutes at once!",
-          "t0": 29.64,
-          "t1": 34.2
+          "t0": 31.44,
+          "t1": 34.44
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Three twenty-minute play breaks work just as well.",
-          "t0": 34.2,
-          "t1": 37.24
+          "t0": 34.44,
+          "t1": 37.44
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Riding your bike, walking the family dog after homework, climbing stairs instead of taking an elevator, jumping rope, shooting hoops, or playing twenty minutes of recess tag all adds up across the day!",
-          "t0": 37.24,
-          "t1": 49.78
+          "t0": 37.44,
+          "t1": 49.76
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Raking fall leaves or kicking a ball in the yard counts too.",
-          "t0": 49.78,
-          "t1": 54.34
+          "t0": 49.76,
+          "t1": 53.3
         },
         {
           "idx": 10,
           "kind": "subhead",
           "text": "Three Kinds of Fitness",
-          "t0": 54.34,
-          "t1": 55.86
+          "t0": 53.3,
+          "t1": 55.16
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Active games train three key powers inside your body.",
-          "t0": 55.86,
-          "t1": 59.28
+          "t0": 55.46,
+          "t1": 58.58
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Nonstop games like soccer, swimming laps, dancing, or relay races build heart and lung endurance!",
-          "t0": 59.28,
-          "t1": 64.98
+          "t0": 58.58,
+          "t1": 64.74
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Beating strong, your heart muscle learns to circulate fresh blood and air from your toes up to your thinking brain.",
-          "t0": 64.98,
-          "t1": 72.58
+          "t0": 64.74,
+          "t1": 71.3
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Crossing playground monkey bars or climbing rope nets builds arm and leg strength!",
-          "t0": 72.58,
-          "t1": 77.52
+          "t0": 71.3,
+          "t1": 76.44
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Meanwhile, bending down to tie sneakers, doing cartwheels, or stretching warm legs after a run builds smooth joint flexibility that helps stop sprains.",
-          "t0": 77.52,
-          "t1": 86.26
+          "t0": 76.44,
+          "t1": 84.88
         },
         {
           "idx": 16,
           "kind": "subhead",
           "text": "Beating the Indoor Screen Trap",
-          "t0": 86.26,
-          "t1": 88.16
+          "t0": 84.88,
+          "t1": 87.46
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Watch out for one modern habit that quietly steals energetic outdoor recreation: the indoor screen trap!",
-          "t0": 88.16,
-          "t1": 94.24
+          "t0": 87.46,
+          "t1": 92.6
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Sitting motionless for hours beside tablets, computer games, or television leaves growing muscles stiff and afternoon energy sluggish.",
-          "t0": 94.24,
-          "t1": 101.08
+          "t0": 92.6,
+          "t1": 101.4
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Choosing a sensible daily balance by trading one extra cartoon show for thirty lively minutes at the neighborhood playground rewards your heart, bones, and focused mind for a lifetime!",
-          "t0": 101.08,
-          "t1": 112.1
-        }
-      ]
-    },
-    "p78": {
-      "audio": "p78.mp3",
-      "folio": 78,
-      "folios": [
-        78
-      ],
-      "strand": "literature",
-      "title": "Autumn",
-      "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
-      "rate": "+0%",
-      "duration": 16.72,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "The morns are meeker than they were,",
-          "t0": 0.0,
-          "t1": 2.66
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "The nuts are getting brown;",
-          "t0": 2.66,
-          "t1": 4.56
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "The berry's cheek is plumper,",
-          "t0": 4.56,
-          "t1": 6.46
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "The rose is out of town.",
-          "t0": 6.46,
-          "t1": 8.74
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "The maple wears a gayer scarf,",
-          "t0": 8.74,
-          "t1": 11.02
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "The field a scarlet gown.",
-          "t0": 11.02,
-          "t1": 12.92
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Lest I should be old-fashioned,",
-          "t0": 12.92,
-          "t1": 14.82
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "I'll put a trinket on.",
-          "t0": 14.82,
-          "t1": 16.72
-        }
-      ]
-    },
-    "p80": {
-      "audio": "p80.mp3",
-      "folio": 80,
-      "folios": [
-        80
-      ],
-      "strand": "literature",
-      "title": "Afternoon on a Hill",
-      "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
-      "rate": "+0%",
-      "duration": 23.18,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "I will be the gladdest thing",
-          "t0": 0.0,
-          "t1": 2.28
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Under the sun!",
-          "t0": 2.28,
-          "t1": 3.42
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "I will touch a hundred flowers",
-          "t0": 3.42,
-          "t1": 5.7
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "And not pick one.",
-          "t0": 5.7,
-          "t1": 7.22
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "I will look at cliffs and clouds",
-          "t0": 7.22,
-          "t1": 9.88
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "With quiet eyes,",
-          "t0": 9.88,
-          "t1": 11.02
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Watch the wind bow down the grass,",
-          "t0": 11.02,
-          "t1": 13.68
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "And the grass rise.",
-          "t0": 13.68,
-          "t1": 15.2
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "And when lights begin to show",
-          "t0": 15.2,
-          "t1": 17.48
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Up from the town,",
-          "t0": 17.48,
-          "t1": 19.0
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "I will mark which must be mine,",
-          "t0": 19.0,
-          "t1": 21.66
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "And then start down!",
-          "t0": 21.66,
-          "t1": 23.18
+          "t0": 101.4,
+          "t1": 111.35
         }
       ]
     },
@@ -1679,286 +1679,115 @@
       "strand": "literature",
       "title": "The Stonecutter Who Wished to Be the Mountain",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 68.02,
+      "duration": 71.95,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Beside a rocky quarry lived a skilled stonecutter named Felix.",
-          "t0": 0.0,
-          "t1": 3.8
+          "t0": 3.08,
+          "t1": 7.08
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Every morning he chipped neat stone blocks with steady hands.",
-          "t0": 3.8,
-          "t1": 7.6
+          "t0": 7.08,
+          "t1": 10.96
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "One day a rich prince's parade rode past under a gold silk umbrella.",
-          "t0": 7.6,
-          "t1": 12.54
+          "t0": 10.96,
+          "t1": 15.4
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "\"How fine life would be as a prince!\" sighed Felix.",
-          "t0": 12.54,
-          "t1": 16.34
+          "t0": 15.4,
+          "t1": 18.34
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Hearing him, a quiet mountain spirit granted his wish at once!",
-          "t0": 16.34,
-          "t1": 20.52
+          "t0": 18.34,
+          "t1": 23.34
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Yet at noon the hot sun scorched Felix's royal face right past his silk umbrella.",
-          "t0": 20.52,
-          "t1": 26.22
+          "t0": 23.34,
+          "t1": 28.72
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "\"The sun is mightier than any prince!\" cried Felix.",
-          "t0": 26.22,
-          "t1": 29.64
+          "t0": 28.72,
+          "t1": 31.46
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Instantly he became the bright sun, until thick storm clouds slid over the sky and hid his light!",
-          "t0": 29.64,
-          "t1": 36.48
+          "t0": 31.46,
+          "t1": 38.3
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Becoming a rain cloud next, he poured floods across green fields.",
-          "t0": 36.48,
-          "t1": 40.66
+          "t0": 38.3,
+          "t1": 42.58
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Still, one giant stone mountain stood firm against wind and rain.",
-          "t0": 40.66,
-          "t1": 44.84
+          "t0": 42.58,
+          "t1": 46.88
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "\"Make me that mountain, stronger than all!\"",
-          "t0": 44.84,
-          "t1": 47.5
+          "t0": 46.88,
+          "t1": 49.92
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Felix shouted.",
-          "t0": 47.5,
-          "t1": 48.26
+          "t0": 49.92,
+          "t1": 50.98
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Standing tall in stone silence, the mountain suddenly felt a sharp tap-tap-tap chipping rock from its foot!",
-          "t0": 48.26,
-          "t1": 54.72
+          "t0": 50.98,
+          "t1": 57.84
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Peering far down, Felix saw a cheerful stonecutter shaping neat blocks with an iron hammer.",
-          "t0": 54.72,
-          "t1": 60.42
+          "t0": 58.14,
+          "t1": 64.1
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Having come full circle, Felix wished simply to be himself again, and he worked content and proud every day after.",
-          "t0": 60.42,
-          "t1": 68.02
-        }
-      ]
-    },
-    "p94": {
-      "audio": "p94.mp3",
-      "folio": 94,
-      "folios": [
-        94,
-        95
-      ],
-      "strand": "informational",
-      "title": "Lanterns, Drums, and New Beginnings: Celebrating Lunar New Year",
-      "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
-      "rate": "+0%",
-      "duration": 116.66,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Each winter in late January or February, millions of families welcome the Lunar New Year!",
-          "t0": 0.0,
-          "t1": 5.7
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "People celebrate across China, Korea, Vietnam, and in busy American cities from New York to San Francisco.",
-          "t0": 5.7,
-          "t1": 12.16
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Unlike January 1 on a wall calendar, this holiday follows the lunar calendar's first new moon.",
-          "t0": 12.16,
-          "t1": 18.24
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Lasting fifteen happy days until the full-moon Lantern Festival, it marks spring's return and a joyful fresh start.",
-          "t0": 18.24,
-          "t1": 25.08
-        },
-        {
-          "idx": 5,
-          "kind": "subhead",
-          "text": "Cleaning Home and Sharing a Feast",
-          "t0": 25.08,
-          "t1": 27.36
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Days before New Year's Eve, families work together to sweep every room and corner clean!",
-          "t0": 27.36,
-          "t1": 33.06
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "That custom brushes out old bad luck from the past year.",
-          "t0": 33.06,
-          "t1": 37.24
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Families put brooms away on New Year's Day so new luck stays inside.",
-          "t0": 37.24,
-          "t1": 42.18
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Next, they hang bright red paper lanterns and gold banners beside the front door for warmth and joy!",
-          "t0": 42.18,
-          "t1": 49.02
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "New Year's Eve dinner is the biggest family meal of the whole year!",
-          "t0": 49.02,
-          "t1": 53.96
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Relatives travel home by train and plane so nobody eats alone.",
-          "t0": 53.96,
-          "t1": 58.14
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Gathered around wide tables, young and old fold plump dumplings shaped like silver coins.",
-          "t0": 58.14,
-          "t1": 63.46
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Kids press the dough edges tight with their thumbs and laugh together.",
-          "t0": 63.46,
-          "t1": 68.02
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Families steam whole fish and share long uncut noodles for health and good fortune!",
-          "t0": 68.02,
-          "t1": 73.34
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Sweet tangerines sit in bowls to bring bright luck.",
-          "t0": 73.34,
-          "t1": 76.76
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "In Korean homes, families eat warm white rice-cake soup and play cheerful wood-stick games.",
-          "t0": 76.76,
-          "t1": 82.08
-        },
-        {
-          "idx": 17,
-          "kind": "subhead",
-          "text": "Lion Dances, Red Envelopes, and Glowing Lanterns",
-          "t0": 82.08,
-          "t1": 84.74
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Next morning, booming drums and clashing brass cymbals echo down decorated city avenues!",
-          "t0": 84.74,
-          "t1": 89.68
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Athletic dancers leap high inside colorful silk lion and dragon costumes to chase winter gloom away.",
-          "t0": 89.68,
-          "t1": 95.76
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Wearing crisp holiday jackets, children bow politely to grandparents and receive bright red envelopes filled with crisp bills and blessings for wisdom in school.",
-          "t0": 95.76,
-          "t1": 104.88
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "On night fifteen, families stroll beneath starry skies carrying painted riddles on glowing paper lanterns.",
-          "t0": 104.88,
-          "t1": 110.58
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Generation after generation, these cherished cultural traditions bring relatives and neighbors close across oceans and years!",
-          "t0": 110.58,
-          "t1": 116.66
+          "t0": 64.1,
+          "t1": 71.95
         }
       ]
     },
@@ -1972,136 +1801,307 @@
       "strand": "informational",
       "title": "Planting Our School Vegetable Garden",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 111.34,
+      "duration": 103.57,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "April 24, 2026",
-          "t0": 0.0,
-          "t1": 1.14
+          "t0": 2.22,
+          "t1": 3.34
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Last month our guest teacher, Miss Allison, brought wood food models to Room 12.",
-          "t0": 1.14,
-          "t1": 6.46
+          "t0": 3.34,
+          "t1": 9.54
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "She showed our class how to build a balanced lunch plate!",
-          "t0": 6.46,
-          "t1": 10.64
+          "t0": 9.54,
+          "t1": 12.88
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "Crisp vegetables and fruits should fill half of every dish.",
-          "t0": 10.64,
-          "t1": 14.44
+          "t0": 12.88,
+          "t1": 16.72
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Eating a bright variety, like dark greens, orange carrots, red tomatoes, and sweet peas, feeds our eyes and bones key vitamins!",
-          "t0": 14.44,
-          "t1": 22.42
+          "t0": 16.72,
+          "t1": 25.42
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Reading a seed guide with Mom that night gave me an idea.",
-          "t0": 22.42,
-          "t1": 26.98
+          "t0": 25.42,
+          "t1": 27.88
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Could our class turn the sunny dirt strip beside the school fence into a real vegetable garden?",
-          "t0": 26.98,
-          "t1": 33.44
+          "t0": 27.88,
+          "t1": 33.94
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Next morning I wrote a polite letter sharing our plan and watering list, and Principal Brooks said yes!",
-          "t0": 33.44,
-          "t1": 40.28
+          "t0": 33.94,
+          "t1": 39.96
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "That Friday our teacher taped a work chart by the class door so every kid had a fair job.",
-          "t0": 40.28,
-          "t1": 47.5
+          "t0": 39.96,
+          "t1": 44.94
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "On the first Saturday of April, four parents helped twelve kids build two wide cedar-wood beds.",
-          "t0": 47.5,
-          "t1": 53.58
+          "t0": 44.94,
+          "t1": 50.52
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "We set the boards straight in full morning sun near the yard tap.",
-          "t0": 53.58,
-          "t1": 58.52
+          "t0": 50.52,
+          "t1": 54.32
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Wearing cotton gloves, our class mixed rich dark leaf compost into the soft dirt by hand until it smelled fresh!",
-          "t0": 58.52,
-          "t1": 66.12
+          "t0": 54.62,
+          "t1": 61.54
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Using rulers, we poked straight rows for carrot, spinach, radish, and climbing snap-pea seeds.",
-          "t0": 66.12,
-          "t1": 71.44
+          "t0": 61.54,
+          "t1": 67.74
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "We also painted wood row signs so nobody stepped on hidden sprouts.",
-          "t0": 71.44,
-          "t1": 76.0
+          "t0": 67.74,
+          "t1": 71.82
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Every morning before the first bell rings, two helpers touch the soil and water the tiny green seedlings with small cans.",
-          "t0": 76.0,
-          "t1": 83.98
+          "t0": 71.82,
+          "t1": 78.96
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "Today my wooden ruler showed our tallest snap-pea vines have climbed four inches up their string frame!",
-          "t0": 83.98,
-          "t1": 90.44
+          "t0": 78.96,
+          "t1": 84.84
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Recording weekly stem heights and sketching fresh leaves in our notebooks as sprouts push through dark soil makes classroom plant science feel real and exciting.",
-          "t0": 90.44,
-          "t1": 99.94
+          "t0": 84.84,
+          "t1": 93.78
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Delicate white blossoms are already opening along the upper pea vines this week, and nobody in Room 12 can wait to rinse, weigh, and taste our crisp June harvest together!",
-          "t0": 99.94,
-          "t1": 111.34
+          "t0": 93.78,
+          "t1": 103.57
+        }
+      ]
+    },
+    "p94": {
+      "audio": "p94.mp3",
+      "folio": 94,
+      "folios": [
+        94,
+        95
+      ],
+      "strand": "informational",
+      "title": "Lanterns, Drums, and New Beginnings: Celebrating Lunar New Year",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 119.29,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Each winter in late January or February, millions of families welcome the Lunar New Year!",
+          "t0": 4.5,
+          "t1": 10.16
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "People celebrate across China, Korea, Vietnam, and in busy American cities from New York to San Francisco.",
+          "t0": 10.16,
+          "t1": 17.08
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Unlike January 1 on a wall calendar, this holiday follows the lunar calendar's first new moon.",
+          "t0": 17.08,
+          "t1": 23.04
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Lasting fifteen happy days until the full-moon Lantern Festival, it marks spring's return and a joyful fresh start.",
+          "t0": 23.04,
+          "t1": 30.06
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "Cleaning Home and Sharing a Feast",
+          "t0": 30.06,
+          "t1": 32.72
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Days before New Year's Eve, families work together to sweep every room and corner clean!",
+          "t0": 32.72,
+          "t1": 38.14
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "That custom brushes out old bad luck from the past year.",
+          "t0": 38.14,
+          "t1": 41.34
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Families put brooms away on New Year's Day so new luck stays inside.",
+          "t0": 41.34,
+          "t1": 45.34
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Next, they hang bright red paper lanterns and gold banners beside the front door for warmth and joy!",
+          "t0": 45.34,
+          "t1": 51.34
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "New Year's Eve dinner is the biggest family meal of the whole year!",
+          "t0": 51.34,
+          "t1": 55.2
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Relatives travel home by train and plane so nobody eats alone.",
+          "t0": 55.2,
+          "t1": 59.17
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Gathered around wide tables, young and old fold plump dumplings shaped like silver coins.",
+          "t0": 59.47,
+          "t1": 65.17
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Kids press the dough edges tight with their thumbs and laugh together.",
+          "t0": 65.17,
+          "t1": 69.03
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Families steam whole fish and share long uncut noodles for health and good fortune!",
+          "t0": 69.03,
+          "t1": 74.17
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Sweet tangerines sit in bowls to bring bright luck.",
+          "t0": 74.17,
+          "t1": 77.37
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "In Korean homes, families eat warm white rice-cake soup and play cheerful wood-stick games.",
+          "t0": 77.37,
+          "t1": 82.67
+        },
+        {
+          "idx": 17,
+          "kind": "subhead",
+          "text": "Lion Dances, Red Envelopes, and Glowing Lanterns",
+          "t0": 82.67,
+          "t1": 86.17
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Next morning, booming drums and clashing brass cymbals echo down decorated city avenues!",
+          "t0": 86.17,
+          "t1": 91.63
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Athletic dancers leap high inside colorful silk lion and dragon costumes to chase winter gloom away.",
+          "t0": 91.63,
+          "t1": 97.69
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Wearing crisp holiday jackets, children bow politely to grandparents and receive bright red envelopes filled with crisp bills and blessings for wisdom in school.",
+          "t0": 97.69,
+          "t1": 106.13
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "On night fifteen, families stroll beneath starry skies carrying painted riddles on glowing paper lanterns.",
+          "t0": 106.13,
+          "t1": 111.91
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Generation after generation, these cherished cultural traditions bring relatives and neighbors close across oceans and years!",
+          "t0": 111.91,
+          "t1": 119.29
         }
       ]
     },
@@ -2115,150 +2115,150 @@
       "strand": "literature",
       "title": "Androcles and the Grateful Lion",
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 124.64,
+      "duration": 122.38,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Long ago in ancient Rome, a kind young servant named Androcles fled into the wooded hills to escape a cruel master.",
-          "t0": 0.0,
-          "t1": 7.98
+          "t0": 2.3,
+          "t1": 9.68
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Walking under the stars so road guards would not spot him, tired Androcles crept into a dry rock cave at dawn.",
-          "t0": 7.98,
-          "t1": 15.96
+          "t0": 9.68,
+          "t1": 16.8
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Minutes later, heavy steps blocked the bright cave mouth!",
-          "t0": 15.96,
-          "t1": 19.38
+          "t0": 16.8,
+          "t1": 20.44
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "In limped a huge golden lion!",
-          "t0": 19.38,
-          "t1": 21.66
+          "t0": 20.44,
+          "t1": 22.8
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Androcles backed flat against the cold stone wall.",
-          "t0": 21.66,
-          "t1": 24.7
+          "t0": 22.8,
+          "t1": 26.04
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Yet instead of roaring to attack, the big cat sank down with a low, sore groan.",
-          "t0": 24.7,
-          "t1": 30.78
+          "t0": 26.04,
+          "t1": 31.8
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Seeing tears rather than anger in its eyes, Androcles stood brave as the lion held up one swollen front paw.",
-          "t0": 30.78,
-          "t1": 38.38
+          "t0": 31.8,
+          "t1": 38.94
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Stepping close and speaking in a soft voice, Androcles spotted a long black thorn stuck deep in the soft paw pad.",
-          "t0": 38.38,
-          "t1": 46.36
+          "t0": 38.94,
+          "t1": 46.24
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Each breath made the hurt beast shiver on the stone floor.",
-          "t0": 46.36,
-          "t1": 50.54
+          "t0": 46.24,
+          "t1": 49.66
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Androcles forgot his own fear and knelt right down beside the lion.",
-          "t0": 50.54,
-          "t1": 55.1
+          "t0": 49.66,
+          "t1": 53.9
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "With steady hands, Androcles gripped the sharp thorn and pulled it cleanly free!",
-          "t0": 55.1,
-          "t1": 60.04
+          "t0": 53.9,
+          "t1": 59.16
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Then he washed the cut with cool brook water from his cup and wrapped clean cloth around the paw.",
-          "t0": 60.04,
-          "t1": 67.26
+          "t0": 59.46,
+          "t1": 65.14
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Purring like a gentle house cat, the glad lion rested its heavy chin on Androcles's knee!",
-          "t0": 67.26,
-          "t1": 73.34
+          "t0": 65.14,
+          "t1": 71.06
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "For three quiet weeks the two friends shared that cave, until patrol guards caught Androcles picking berries and marched him back to Rome in chains.",
-          "t0": 73.34,
-          "t1": 82.84
+          "t0": 71.06,
+          "t1": 79.74
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "As stern Roman punishment, Androcles was led onto the bright sand of Rome's crowded stone arena to face a hungry wild beast!",
-          "t0": 82.84,
-          "t1": 91.2
+          "t0": 79.74,
+          "t1": 87.66
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "Ten thousand spectators gasped aloud when a heavy iron gate rattled upward.",
-          "t0": 91.2,
-          "t1": 95.76
+          "t0": 87.66,
+          "t1": 92.26
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Out charged a roaring golden lion at tremendous speed, then skidded to a sudden halt ten paces away!",
-          "t0": 95.76,
-          "t1": 102.6
+          "t0": 92.26,
+          "t1": 98.56
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Recognizing his gentle cave healer immediately, the mighty lion bounded forward softly, purred aloud, and licked Androcles's trembling hands before the amazed emperor!",
-          "t0": 102.6,
-          "t1": 111.34
+          "t0": 98.56,
+          "t1": 109.2
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Cheering citizens stood up across every stone tier and pleaded for mercy.",
-          "t0": 111.34,
-          "t1": 115.9
+          "t0": 109.2,
+          "t1": 113.92
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "Pardoned and freed side by side that afternoon, man and grateful lion proved to all Rome that a compassionate deed is never forgotten.",
-          "t0": 115.9,
-          "t1": 124.64
+          "t0": 114.22,
+          "t1": 122.38
         }
       ]
     }
@@ -2268,9 +2268,9 @@
       "audio": "u1_opener.mp3",
       "unit_num": 1,
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 20.52,
+      "duration": 24.52,
       "text": "Unit 1. Quiet Dignity & Hidden Gardens · Author Study. Apply suffix spelling rules when dropping silent e, doubling consonants, and changing y to i. Compare character dignity, mood, and themes across two Frances Hodgson Burnett novels. Describe one quiet place outdoors or indoors that helps you feel calm, hopeful, and ready to grow.",
       "source_mode": "gemini_aoede_natural_v32"
     },
@@ -2278,39 +2278,39 @@
       "audio": "u2_opener.mp3",
       "unit_num": 2,
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 17.86,
+      "duration": 20.66,
       "text": "Unit 2. Wings Across Continents · Animal Migration Science. Use science context clues to master migration and ecology domain vocabulary. Analyze flyway diagrams, cause-and-effect structures, and paired bird and butterfly migrations. Name one seasonal change you notice outdoors in autumn that signals winter is on the way.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
-    "u3_opener": {
-      "audio": "u3_opener.mp3",
-      "unit_num": 3,
-      "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
-      "rate": "+0%",
-      "duration": 20.14,
-      "text": "Unit 3. Heart, Brains & True Courage · Classic Fantasy Quest. Decode and build multi-syllable words with suffixes -ist, -ment, -ous, and -ful. Analyze character irony, quest goals, and S.W.B.S.T. scene progression in The Wonderful Wizard of Oz. Write about one moment when encouraging words from a friend helped you try something difficult.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u4_opener": {
       "audio": "u4_opener.mp3",
       "unit_num": 4,
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 21.66,
+      "duration": 22.94,
       "text": "Unit 4. Smart Fuel & Daily Motion · Health, Charts & Persuasion. Decode science and health words built from Greek roots bio, scope, therm, and hydr. Compare Nutrition Facts labels, map main ideas, and evaluate an author's persuasive point of view. Name one healthy meal you enjoy AND one active outdoor game that gets your heart pumping.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "unit_num": 3,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 25.15,
+      "text": "Unit 3. Heart, Brains & True Courage · Classic Fantasy Quest. Decode and build multi-syllable words with suffixes -ist, -ment, -ous, and -ful. Analyze character irony, quest goals, and S.W.B.S.T. scene progression in The Wonderful Wizard of Oz. Write about one moment when encouraging words from a friend helped you try something difficult.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u5_opener": {
       "audio": "u5_opener.mp3",
       "unit_num": 5,
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 21.28,
+      "duration": 28.56,
       "text": "Unit 5. Scarlet Hills & Quiet Eyes · Classic American Lyric Poetry. Distinguish shades of poetic meaning among related sensory verbs and describing words. Analyze XAXA rhyme schemes, personification, and stanza-by-stanza progression in Dickinson and Millay. Write two vivid sensory details (colors, sounds, or breezes) you notice on a hillside or in a park during autumn.",
       "source_mode": "gemini_aoede_natural_v32"
     },
@@ -2318,246 +2318,12 @@
       "audio": "u6_opener.mp3",
       "unit_num": 6,
       "voice": "Aoede",
-      "model": "pending_spend_cap_aoede",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 22.04,
+      "duration": 24.14,
       "text": "Unit 6. Contentment & Cultural Lanterns · Folktale & Heritage. Choose accurately between print/digital dictionaries and thesauruses for word meaning and synonyms. Trace circular plot and contentment in a world folktale and cultural symbols in Lunar New Year nonfiction. Write about one family or community celebration you look forward to and one food or symbol from that day.",
       "source_mode": "gemini_aoede_natural_v32"
     }
-  },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
-    "folios": [
-      6,
-      7
-    ],
-    "strand": "literature",
-    "title": "True Royalty in the Classroom",
-    "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
-    "rate": "+0%",
-    "duration": 133.38,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "At Miss Minchin's school in London, kind Sara Crewe told warm stories that cheered up sad younger girls.",
-        "t0": 0.0,
-        "t1": 6.84
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "When cold rain tapped the high glass windows, Sara shared picture books and hugged shy little Lottie.",
-        "t0": 6.84,
-        "t1": 13.3
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "She also helped slow readers practice hard words without making them feel small.",
-        "t0": 13.3,
-        "t1": 18.24
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Older, jealous Lavinia did not like how everyone loved Sara.",
-        "t0": 18.24,
-        "t1": 22.04
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "For weeks Lavinia watched from her back bench.",
-        "t0": 22.04,
-        "t1": 25.08
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "She waited for a chance to embarrass Sara in front of the room.",
-        "t0": 25.08,
-        "t1": 30.02
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "One gray afternoon Miss Minchin stepped out to meet a guest.",
-        "t0": 30.02,
-        "t1": 34.2
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Right away, Lavinia stood up with a mean grin.",
-        "t0": 34.2,
-        "t1": 37.62
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "\"Good day, Your Royal Highness!\"",
-        "t0": 37.62,
-        "t1": 39.52
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Lavinia called in a loud, mocking voice so every girl looked up.",
-        "t0": 39.52,
-        "t1": 44.08
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "\"Lottie says you pretend to wear a gold crown!",
-        "t0": 44.08,
-        "t1": 47.5
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Our school must be so fancy now that we sit beside a real live princess!\"",
-        "t0": 47.5,
-        "t1": 53.2
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Two older girls giggled behind their hands.",
-        "t0": 53.2,
-        "t1": 55.86
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "They waited to see if Sara would cry.",
-        "t0": 55.86,
-        "t1": 58.9
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Sara felt her cheeks burn hot and red.",
-        "t0": 58.9,
-        "t1": 61.94
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Pretending to be a brave, fair princess on hard days was a secret game near her sensitive heart!",
-        "t0": 61.94,
-        "t1": 68.78
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Since her father had sailed far away, that quiet thought helped her stay strong.",
-        "t0": 68.78,
-        "t1": 74.1
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "For one quick second, Sara stepped up, ready to shout right back at Lavinia.",
-        "t0": 74.1,
-        "t1": 79.42
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Then she took a slow breath and stopped herself.",
-        "t0": 79.42,
-        "t1": 82.84
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "A real queen or princess would never yell or lose her temper just because someone teased her!",
-        "t0": 82.84,
-        "t1": 89.3
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Sara dropped her hands.",
-        "t0": 89.3,
-        "t1": 90.82
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "She lifted her chin with quiet dignity and looked straight at Lavinia.",
-        "t0": 90.82,
-        "t1": 95.38
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "\"It is quite true,\"",
-        "t0": 95.38,
-        "t1": 96.9
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Sara said in a calm, clear voice.",
-        "t0": 96.9,
-        "t1": 99.56
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "\"Sometimes I do pretend I am a princess.",
-        "t0": 99.56,
-        "t1": 102.6
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "I pretend so I can practice acting as kind, generous, and polite as a royal leader should, even when others act rudely.",
-        "t0": 102.6,
-        "t1": 110.96
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Fine silk never makes anyone royal inside, yet steady kindness can.\"",
-        "t0": 110.96,
-        "t1": 115.14
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "Lavinia opened her mouth and shut it fast!",
-        "t0": 115.14,
-        "t1": 118.18
-      },
-      {
-        "idx": 29,
-        "kind": "sentence",
-        "text": "She could not think of one sharp reply.",
-        "t0": 118.18,
-        "t1": 121.22
-      },
-      {
-        "idx": 30,
-        "kind": "sentence",
-        "text": "Her mean joke had lost all its power in the quiet room.",
-        "t0": 121.22,
-        "t1": 125.78
-      },
-      {
-        "idx": 31,
-        "kind": "sentence",
-        "text": "Across the study hall, the younger girls smiled warmly and moved closer to Sara's bench, proud of their brave friend.",
-        "t0": 125.78,
-        "t1": 133.38
-      }
-    ]
   },
   "p10": {
     "audio": "p10.mp3",
@@ -2569,398 +2335,419 @@
     "strand": "literature",
     "title": "A Secret Behind the Ivy Wall",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 126.92,
+    "duration": 98.42,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Sent to live at her uncle's huge stone house in England, lonely Mary Lennox met her sick cousin Colin.",
-        "t0": 0.0,
-        "t1": 7.22
+        "t0": 2.06,
+        "t1": 8.66
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Pale Colin stayed in his dim room all year with heavy drapes shut tight.",
-        "t0": 7.22,
-        "t1": 12.54
+        "t0": 8.66,
+        "t1": 13.34
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Everyone feared he might catch a cold, so he almost never breathed fresh air!",
-        "t0": 12.54,
-        "t1": 17.86
+        "t0": 13.34,
+        "t1": 18.2
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "Sitting by his bed one windy March day, Mary hinted about a walled rose garden locked up for ten long years.",
-        "t0": 17.86,
-        "t1": 25.84
+        "t0": 18.2,
+        "t1": 25.6
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "At once Colin sat up on one thin arm.",
-        "t0": 25.84,
-        "t1": 29.26
+        "t0": 25.6,
+        "t1": 26.7
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "\"A locked garden secret?",
-        "t0": 29.26,
-        "t1": 30.78
+        "t0": 26.7,
+        "t1": 28.9
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Tell me all you mean right now!\"",
-        "t0": 30.78,
-        "t1": 33.44
+        "t0": 28.9,
+        "t1": 30.58
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Mary's eyes shone, and her words rushed out in a happy tumble.",
-        "t0": 33.44,
-        "t1": 38.0
+        "t0": 30.58,
+        "t1": 36.3
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "\"Just think if nobody in this house knew the door except us!",
-        "t0": 38.0,
-        "t1": 42.56
+        "t0": 36.3,
+        "t1": 39.96
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Suppose an old wood door hid under thick green ivy, and a friendly red robin showed where the rusty key lay!",
-        "t0": 42.56,
-        "t1": 50.54
+        "t0": 39.96,
+        "t1": 46.4
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Once we slipped in and shut the door, we could pretend we were two brown thrush birds safe inside a bush nest.",
-        "t0": 50.54,
-        "t1": 58.9
+        "t0": 46.4,
+        "t1": 52.99
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "We could pull weeds, dig soft paths, and plant seeds each day until the whole quiet place began to come alive!\"",
-        "t0": 58.9,
-        "t1": 66.88
+        "t0": 53.29,
+        "t1": 57.43
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "\"Do you think anything inside could still live after ten cold winters?\"",
-        "t0": 66.88,
-        "t1": 71.44
+        "t0": 57.43,
+        "t1": 60.53
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Colin asked fast, forgetting his sore back.",
-        "t0": 71.44,
-        "t1": 74.1
+        "t0": 60.53,
+        "t1": 64.45
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "\"Isn't every old branch dry and dead now?\"",
-        "t0": 74.1,
-        "t1": 77.14
+        "t0": 64.45,
+        "t1": 65.91
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "\"The gray rose vines need care, yet hundreds of round flower bulbs are working under the dark earth right now!\"",
-        "t0": 77.14,
-        "t1": 84.74
+        "t0": 65.91,
+        "t1": 70.25
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Mary whispered.",
-        "t0": 84.74,
-        "t1": 85.5
+        "t0": 70.25,
+        "t1": 70.67
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "\"Gold daffodils, purple crocuses, white lilies, and tiny snowdrops are pushing pale green tips up to the March sun!",
-        "t0": 85.5,
-        "t1": 92.72
+        "t0": 70.67,
+        "t1": 76.67
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Even the bare plum trees hold tight green buds.\"",
-        "t0": 92.72,
-        "t1": 96.14
+        "t0": 76.67,
+        "t1": 77.65
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "\"What is real spring like outdoors on the hill?\" asked Colin softly.",
-        "t0": 96.14,
-        "t1": 100.7
+        "t0": 77.65,
+        "t1": 79.19
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "\"You never feel it shut inside four walls.\"",
-        "t0": 100.7,
-        "t1": 103.74
+        "t0": 79.19,
+        "t1": 80.49
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "\"Spring is warm golden sun drying rain off the grass and soft wind on your cheeks!\" cried Mary.",
-        "t0": 103.74,
-        "t1": 110.58
+        "t0": 80.49,
+        "t1": 85.03
       },
       {
         "idx": 23,
         "kind": "sentence",
         "text": "\"The damp soil smells sweet, sky larks sing high above white clouds, and green shoots grow taller every morning!\"",
-        "t0": 110.58,
-        "t1": 117.8
+        "t0": 85.03,
+        "t1": 88.73
       },
       {
         "idx": 24,
         "kind": "sentence",
         "text": "Colin leaned back on his pillow with bright, hopeful wonder.",
-        "t0": 117.8,
-        "t1": 121.6
+        "t0": 88.73,
+        "t1": 92.67
       },
       {
         "idx": 25,
         "kind": "sentence",
         "text": "He pictured fresh breezes and promised himself he would soon see that hidden garden.",
-        "t0": 121.6,
-        "t1": 126.92
+        "t0": 92.97,
+        "t1": 98.42
       }
     ]
   },
-  "p24": {
-    "audio": "p24.mp3",
-    "folio": 24,
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
     "folios": [
-      24,
-      25
+      6,
+      7
     ],
-    "strand": "informational",
-    "title": "V-Flocks in the Sky: How Wild Birds Migrate",
+    "strand": "literature",
+    "title": "True Royalty in the Classroom",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 128.06,
+    "duration": 122.12,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Step outside on a cool fall morning and look up toward the clouds.",
-        "t0": 0.0,
-        "t1": 4.94
+        "text": "At Miss Minchin's school in London, kind Sara Crewe told warm stories that cheered up sad younger girls.",
+        "t0": 1.96,
+        "t1": 8.58
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "You may spot a V-shaped flock of geese honking high overhead!",
-        "t0": 4.94,
-        "t1": 9.12
+        "text": "When cold rain tapped the high glass windows, Sara shared picture books and hugged shy little Lottie.",
+        "t0": 8.58,
+        "t1": 14.68
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Those big birds are not just flying in circles for fun.",
-        "t0": 9.12,
-        "t1": 13.3
+        "text": "She also helped slow readers practice hard words without making them feel small.",
+        "t0": 14.68,
+        "t1": 19.58
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "They are migrating, or moving along sky paths from one seasonal home to another so they can survive.",
-        "t0": 13.3,
-        "t1": 20.14
+        "text": "Older, jealous Lavinia did not like how everyone loved Sara.",
+        "t0": 19.58,
+        "t1": 23.76
       },
       {
         "idx": 5,
-        "kind": "subhead",
-        "text": "Why Birds Move Short, Medium, and Far",
-        "t0": 20.14,
-        "t1": 22.8
+        "kind": "sentence",
+        "text": "For weeks Lavinia watched from her back bench.",
+        "t0": 23.76,
+        "t1": 24.26
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Why flap for hundreds of miles twice each year?",
-        "t0": 22.8,
-        "t1": 26.22
+        "text": "She waited for a chance to embarrass Sara in front of the room.",
+        "t0": 24.26,
+        "t1": 29.94
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Icy northern winters freeze ponds solid and hide the seeds, berries, bugs, and worms birds eat.",
-        "t0": 26.22,
-        "t1": 32.3
+        "text": "One gray afternoon Miss Minchin stepped out to meet a guest.",
+        "t0": 29.94,
+        "t1": 31.78
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "To find food, flocks must fly south to open lakes and warm marshes!",
-        "t0": 32.3,
-        "t1": 37.24
+        "text": "Right away, Lavinia stood up with a mean grin.",
+        "t0": 31.78,
+        "t1": 36.56
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Before leaving, many birds eat extra seeds to store body fuel.",
-        "t0": 37.24,
-        "t1": 41.42
+        "text": "\"Good day, Your Royal Highness!\"",
+        "t0": 36.56,
+        "t1": 37.0
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "In April, long sunny days call parent birds back north.",
-        "t0": 41.42,
-        "t1": 45.22
+        "text": "Lavinia called in a loud, mocking voice so every girl looked up.",
+        "t0": 37.0,
+        "t1": 42.4
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Fresh spring plants and bugs help them feed nests of hungry chicks!",
-        "t0": 45.22,
-        "t1": 49.78
+        "text": "\"Lottie says you pretend to wear a gold crown!",
+        "t0": 42.4,
+        "t1": 44.96
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "Scientists group bird trips into three sizes.",
-        "t0": 49.78,
-        "t1": 52.44
+        "text": "Our school must be so fancy now that we sit beside a real live princess!\"",
+        "t0": 44.96,
+        "t1": 49.06
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Short trips drop a few miles from a snowy peak down to a green valley.",
-        "t0": 52.44,
-        "t1": 58.14
+        "text": "Two older girls giggled behind their hands.",
+        "t0": 49.06,
+        "t1": 51.62
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "Medium trips cross two or three states.",
-        "t0": 58.14,
-        "t1": 60.8
+        "text": "They waited to see if Sara would cry.",
+        "t0": 51.62,
+        "t1": 53.72
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "Long trips cover more than three thousand miles from Canada all the way to South America!",
-        "t0": 60.8,
-        "t1": 66.88
+        "text": "Sara felt her cheeks burn hot and red.",
+        "t0": 54.02,
+        "t1": 56.5
       },
       {
         "idx": 16,
-        "kind": "subhead",
-        "text": "Nature's Built-In Compasses",
-        "t0": 66.88,
-        "t1": 68.02
+        "kind": "sentence",
+        "text": "Pretending to be a brave, fair princess on hard days was a secret game near her sensitive heart!",
+        "t0": 56.5,
+        "t1": 62.42
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "Chilly air and shorter fall days tell flocks when to take to the sky.",
-        "t0": 68.02,
-        "t1": 73.34
+        "text": "Since her father had sailed far away, that quiet thought helped her stay strong.",
+        "t0": 62.42,
+        "t1": 67.4
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "Daytime flyers like hawks, cranes, and swallows watch the sun.",
-        "t0": 73.34,
-        "t1": 77.14
+        "text": "For one quick second, Sara stepped up, ready to shout right back at Lavinia.",
+        "t0": 67.4,
+        "t1": 72.18
       },
       {
         "idx": 19,
         "kind": "sentence",
-        "text": "They also follow ground landmarks like wide rivers, coasts, and hills!",
-        "t0": 77.14,
-        "t1": 81.32
+        "text": "Then she took a slow breath and stopped herself.",
+        "t0": 72.18,
+        "t1": 75.46
       },
       {
         "idx": 20,
         "kind": "sentence",
-        "text": "Night songbirds steer by bright stars near the North Star.",
-        "t0": 81.32,
-        "t1": 85.12
+        "text": "A real queen or princess would never yell or lose her temper just because someone teased her!",
+        "t0": 75.46,
+        "t1": 80.54
       },
       {
         "idx": 21,
         "kind": "sentence",
-        "text": "Tiny bits inside a bird's beak even feel Earth's magnetic pull like a pocket compass!",
-        "t0": 85.12,
-        "t1": 90.82
+        "text": "Sara dropped her hands.",
+        "t0": 80.54,
+        "t1": 82.22
       },
       {
         "idx": 22,
         "kind": "sentence",
-        "text": "Flying in a V-shape lets each goose glide on air lifted by the bird ahead.",
-        "t0": 90.82,
-        "t1": 96.52
+        "text": "She lifted her chin with quiet dignity and looked straight at Lavinia.",
+        "t0": 82.22,
+        "t1": 86.56
       },
       {
         "idx": 23,
         "kind": "sentence",
-        "text": "When the front leader tires, it drops back so a rested bird takes a turn!",
-        "t0": 96.52,
-        "t1": 102.22
+        "text": "\"It is quite true,\"",
+        "t0": 86.56,
+        "t1": 87.8
       },
       {
         "idx": 24,
-        "kind": "subhead",
-        "text": "Dangers Along the Way",
-        "t0": 102.22,
-        "t1": 103.74
+        "kind": "sentence",
+        "text": "Sara said in a calm, clear voice.",
+        "t0": 87.8,
+        "t1": 90.3
       },
       {
         "idx": 25,
         "kind": "sentence",
-        "text": "Migrating flocks must stay on guard against sudden coastal storms, hungry aerial predators, and bright glass skyscraper lights on misty nights.",
-        "t0": 103.74,
-        "t1": 111.72
+        "text": "\"Sometimes I do pretend I am a princess.",
+        "t0": 90.3,
+        "t1": 93.4
       },
       {
         "idx": 26,
         "kind": "sentence",
-        "text": "Tall illuminated towers can confuse tired nighttime songbirds steering by starlight.",
-        "t0": 111.72,
-        "t1": 115.9
+        "text": "I pretend so I can practice acting as kind, generous, and polite as a royal leader should, even when others act rudely.",
+        "t0": 93.4,
+        "t1": 100.74
       },
       {
         "idx": 27,
         "kind": "sentence",
-        "text": "Fortunately, many American cities now dim skyscraper office lights during peak spring and autumn migration weeks.",
-        "t0": 115.9,
-        "t1": 121.98
+        "text": "Fine silk never makes anyone royal inside, yet steady kindness can.\"",
+        "t0": 100.74,
+        "t1": 105.56
       },
       {
         "idx": 28,
         "kind": "sentence",
-        "text": "That thoughtful conservation step helps millions of exhausted winged travelers complete their remarkable seasonal journeys safely!",
-        "t0": 121.98,
-        "t1": 128.06
+        "text": "Lavinia opened her mouth and shut it fast!",
+        "t0": 105.56,
+        "t1": 108.36
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "She could not think of one sharp reply.",
+        "t0": 108.36,
+        "t1": 110.95
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "Her mean joke had lost all its power in the quiet room.",
+        "t0": 111.25,
+        "t1": 114.63
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "Across the study hall, the younger girls smiled warmly and moved closer to Sara's bench, proud of their brave friend.",
+        "t0": 114.63,
+        "t1": 122.12
       }
     ]
   },
@@ -2974,185 +2761,398 @@
     "strand": "informational",
     "title": "Two Thousand Miles on Thin Wings: Monarch Migration",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 117.42,
+    "duration": 124.39,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Picture a thin bug lighter than a paperclip with a brain as tiny as a pinhead!",
-        "t0": 0.0,
-        "t1": 6.08
+        "t0": 3.6,
+        "t1": 8.42
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Every fall, millions of these orange-and-black flyers travel more than two thousand miles from northern fields to cool fir woods in Mexico!",
-        "t0": 6.08,
-        "t1": 14.44
+        "t0": 8.42,
+        "t1": 17.02
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Weighing far less than one ounce, the monarch butterfly makes the longest bug trip on Earth.",
-        "t0": 14.44,
-        "t1": 20.52
+        "t0": 17.02,
+        "t1": 22.78
       },
       {
         "idx": 4,
         "kind": "subhead",
         "text": "Milkweed Leaves and Four Life Stages",
-        "t0": 20.52,
-        "t1": 22.8
+        "t0": 22.78,
+        "t1": 25.28
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Cold weather and new babies send monarchs across North America.",
-        "t0": 22.8,
-        "t1": 26.6
+        "t0": 25.28,
+        "t1": 29.36
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Thin wings cannot live through icy northern snow!",
-        "t0": 26.6,
-        "t1": 29.64
+        "t0": 29.36,
+        "t1": 32.72
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "All winter, monarchs rest close together like warm orange blankets on Mexican fir trees.",
-        "t0": 29.64,
-        "t1": 34.96
+        "t0": 32.72,
+        "t1": 38.36
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "In March they wake up, sip flower nectar, and fly north.",
-        "t0": 34.96,
-        "t1": 39.14
+        "t0": 38.36,
+        "t1": 42.34
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Along sunny fields, female monarchs search for green milkweed plants!",
-        "t0": 39.14,
-        "t1": 42.94
+        "t0": 42.34,
+        "t1": 46.78
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Mother monarchs lay tiny white eggs only under milkweed leaves.",
-        "t0": 42.94,
-        "t1": 46.74
+        "t0": 46.78,
+        "t1": 50.66
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Why pick just one plant?",
-        "t0": 46.74,
-        "t1": 48.64
+        "t0": 50.66,
+        "t1": 52.72
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Bitter juice inside milkweed enters the striped hatching larvae as they chew.",
-        "t0": 48.64,
-        "t1": 53.2
+        "t0": 52.72,
+        "t1": 57.1
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "That bitter taste stays inside grown monarchs.",
-        "t0": 53.2,
-        "t1": 55.86
+        "t0": 57.1,
+        "t1": 60.22
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "It helps them keep safe from hungry birds that learn to leave orange wings alone!",
-        "t0": 55.86,
-        "t1": 61.56
+        "t0": 60.52,
+        "t1": 65.04
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "After two weeks of eating, each plump caterpillar hangs inside a smooth green shell for its quiet pupa stage.",
-        "t0": 61.56,
-        "t1": 68.78
+        "t0": 65.04,
+        "t1": 72.18
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "Ten days later, a butterfly steps out and dries its bright wings!",
-        "t0": 68.78,
-        "t1": 73.34
+        "t0": 72.18,
+        "t1": 76.4
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Unlike geese that fly south and back north themselves, spring monarchs live only a few weeks.",
-        "t0": 73.34,
-        "t1": 79.42
+        "t0": 76.4,
+        "t1": 82.16
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Three summer generations hatch across northern states first.",
-        "t0": 79.42,
-        "t1": 82.46
+        "t0": 82.16,
+        "t1": 85.86
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Then a special fall generation is born that lives eight full months!",
-        "t0": 82.46,
-        "t1": 87.02
+        "t0": 85.86,
+        "t1": 90.08
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "Because weed sprays hurt wild milkweed, many schools now plant safe milkweed beds.",
-        "t0": 87.02,
-        "t1": 91.96
+        "t0": 90.08,
+        "t1": 95.3
       },
       {
         "idx": 21,
         "kind": "subhead",
         "text": "Mountain Paths and Riding Warm Air",
-        "t0": 91.96,
-        "t1": 94.24
+        "t0": 95.3,
+        "t1": 97.8
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "Remarkably, autumn monarchs have never visited Mexico before!",
-        "t0": 94.24,
-        "t1": 97.28
+        "t0": 97.8,
+        "t1": 101.82
       },
       {
         "idx": 23,
         "kind": "sentence",
         "text": "Even so, great-grandchildren still locate the exact same mountain sanctuaries along ancient sky routes.",
-        "t0": 97.28,
-        "t1": 102.6
+        "t0": 101.82,
+        "t1": 108.1
       },
       {
         "idx": 24,
         "kind": "sentence",
         "text": "Flapping continuously across two thousand miles would tear fragile wings and exhaust tiny insects.",
-        "t0": 102.6,
-        "t1": 107.92
+        "t0": 108.1,
+        "t1": 114.28
       },
       {
         "idx": 25,
         "kind": "sentence",
         "text": "Instead, intelligent monarchs steer down sheltered valleys and spread wide orange wings to ride warm winds rising above sunlit meadows for effortless miles every afternoon!",
-        "t0": 107.92,
-        "t1": 117.42
+        "t0": 114.28,
+        "t1": 124.39
+      }
+    ]
+  },
+  "p24": {
+    "audio": "p24.mp3",
+    "folio": 24,
+    "folios": [
+      24,
+      25
+    ],
+    "strand": "informational",
+    "title": "V-Flocks in the Sky: How Wild Birds Migrate",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 145.07,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Step outside on a cool fall morning and look up toward the clouds.",
+        "t0": 3.12,
+        "t1": 7.3
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "You may spot a V-shaped flock of geese honking high overhead!",
+        "t0": 7.3,
+        "t1": 11.16
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Those big birds are not just flying in circles for fun.",
+        "t0": 11.16,
+        "t1": 14.68
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "They are migrating, or moving along sky paths from one seasonal home to another so they can survive.",
+        "t0": 14.68,
+        "t1": 21.02
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "Why Birds Move Short, Medium, and Far",
+        "t0": 21.02,
+        "t1": 24.28
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Why flap for hundreds of miles twice each year?",
+        "t0": 24.28,
+        "t1": 27.9
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Icy northern winters freeze ponds solid and hide the seeds, berries, bugs, and worms birds eat.",
+        "t0": 27.9,
+        "t1": 34.04
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "To find food, flocks must fly south to open lakes and warm marshes!",
+        "t0": 34.04,
+        "t1": 38.62
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Before leaving, many birds eat extra seeds to store body fuel.",
+        "t0": 38.62,
+        "t1": 42.76
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "In April, long sunny days call parent birds back north.",
+        "t0": 42.76,
+        "t1": 46.56
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Fresh spring plants and bugs help them feed nests of hungry chicks!",
+        "t0": 46.56,
+        "t1": 50.34
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Scientists group bird trips into three sizes.",
+        "t0": 50.34,
+        "t1": 53.44
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Short trips drop a few miles from a snowy peak down to a green valley.",
+        "t0": 53.44,
+        "t1": 57.84
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Medium trips cross two or three states.",
+        "t0": 58.14,
+        "t1": 60.7
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Long trips cover more than three thousand miles from Canada all the way to South America!",
+        "t0": 60.7,
+        "t1": 67.84
+      },
+      {
+        "idx": 16,
+        "kind": "subhead",
+        "text": "Nature's Built-In Compasses",
+        "t0": 67.84,
+        "t1": 71.42
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Chilly air and shorter fall days tell flocks when to take to the sky.",
+        "t0": 71.42,
+        "t1": 76.04
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Daytime flyers like hawks, cranes, and swallows watch the sun.",
+        "t0": 76.04,
+        "t1": 80.3
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "They also follow ground landmarks like wide rivers, coasts, and hills!",
+        "t0": 80.3,
+        "t1": 87.18
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Night songbirds steer by bright stars near the North Star.",
+        "t0": 87.18,
+        "t1": 92.8
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Tiny bits inside a bird's beak even feel Earth's magnetic pull like a pocket compass!",
+        "t0": 92.8,
+        "t1": 98.96
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Flying in a V-shape lets each goose glide on air lifted by the bird ahead.",
+        "t0": 98.96,
+        "t1": 104.56
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "When the front leader tires, it drops back so a rested bird takes a turn!",
+        "t0": 104.56,
+        "t1": 110.26
+      },
+      {
+        "idx": 24,
+        "kind": "subhead",
+        "text": "Dangers Along the Way",
+        "t0": 110.26,
+        "t1": 112.86
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Migrating flocks must stay on guard against sudden coastal storms, hungry aerial predators, and bright glass skyscraper lights on misty nights.",
+        "t0": 112.86,
+        "t1": 123.82
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Tall illuminated towers can confuse tired nighttime songbirds steering by starlight.",
+        "t0": 123.82,
+        "t1": 130.64
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Fortunately, many American cities now dim skyscraper office lights during peak spring and autumn migration weeks.",
+        "t0": 130.94,
+        "t1": 137.52
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "That thoughtful conservation step helps millions of exhausted winged travelers complete their remarkable seasonal journeys safely!",
+        "t0": 137.52,
+        "t1": 145.07
       }
     ]
   },
@@ -3166,171 +3166,171 @@
     "strand": "literature",
     "title": "Meeting the Cowardly Lion on the Yellow Brick Road",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 136.42,
+    "duration": 119.3,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Walking down the yellow brick road under tall dark trees, Dorothy, the Scarecrow, and the Tin Woodman heard a deep roar!",
-        "t0": 0.0,
-        "t1": 7.98
+        "t0": 2.86,
+        "t1": 10.14
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Out from the bushes jumped a golden lion nearly as big as a small horse!",
-        "t0": 7.98,
-        "t1": 13.68
+        "t0": 10.14,
+        "t1": 14.68
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Little black dog Toto barked bravely, and the huge lion raised one heavy paw.",
-        "t0": 13.68,
-        "t1": 19.0
+        "t0": 14.68,
+        "t1": 19.56
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "Forgetting her fear to protect her pet, Dorothy ran forward.",
-        "t0": 19.0,
-        "t1": 22.8
+        "t0": 19.56,
+        "t1": 23.38
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "She cried shame on such a big beast for trying to scare a tiny dog!",
-        "t0": 22.8,
-        "t1": 28.5
+        "t0": 23.38,
+        "t1": 27.68
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Hanging his shaggy head low, the lion whispered softly that he was just a coward.",
-        "t0": 28.5,
-        "t1": 34.2
+        "t0": 27.68,
+        "t1": 32.54
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Staring up in wonder, Dorothy asked kindly, \"Why do you call yourself a coward?\"",
-        "t0": 34.2,
-        "t1": 39.52
+        "t0": 32.54,
+        "t1": 37.58
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "\"It is a sad mystery to me,\" sighed the Lion, sitting on the warm bricks.",
-        "t0": 39.52,
-        "t1": 45.22
+        "t0": 37.58,
+        "t1": 42.2
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "He wiped two big tears from his nose with the tip of his tail.",
-        "t0": 45.22,
-        "t1": 50.54
+        "t0": 42.2,
+        "t1": 45.88
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "\"Every animal in these woods thinks I am brave because folks call me the King of Beasts!\"",
-        "t0": 50.54,
-        "t1": 57.0
+        "t0": 45.88,
+        "t1": 51.25
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "\"Long ago, I learned one lucky trick,\" the Lion went on quietly.",
-        "t0": 57.0,
-        "t1": 61.56
+        "t0": 51.55,
+        "t1": 55.97
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "\"Whenever I opened my jaws and gave a loud roar, bears, wolves, and people ran away fast!",
-        "t0": 61.56,
-        "t1": 68.02
+        "t0": 55.97,
+        "t1": 61.87
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Yet if one brave elephant had ever stood still to fight back, I would have run away myself!",
-        "t0": 68.02,
-        "t1": 74.86
+        "t0": 61.87,
+        "t1": 67.45
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Hiding that secret all alone is my biggest sorrow.",
-        "t0": 74.86,
-        "t1": 78.28
+        "t0": 67.45,
+        "t1": 70.81
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Whenever real danger steps near on the trail, my knees shake and my poor heart thumps like a drum.\"",
-        "t0": 78.28,
-        "t1": 85.5
+        "t0": 70.81,
+        "t1": 76.59
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "\"A fast heartbeat just proves you have a warm heart inside!\" said the Tin Woodman gently.",
-        "t0": 85.5,
-        "t1": 91.58
+        "t0": 76.59,
+        "t1": 81.81
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "He tapped his hollow silver chest.",
-        "t0": 91.58,
-        "t1": 93.86
+        "t0": 81.81,
+        "t1": 84.01
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "\"My tin chest holds no heart at all, so I am walking to the Emerald City to ask the Great Oz for one.\"",
-        "t0": 93.86,
-        "t1": 102.6
+        "t0": 84.01,
+        "t1": 89.99
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "\"I am asking Oz for sharp brains instead of dry straw,\" added the Scarecrow, \"and Dorothy hopes to go home to Kansas.\"",
-        "t0": 102.6,
-        "t1": 110.96
+        "t0": 89.99,
+        "t1": 97.33
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "Sitting up tall with fresh hope in his golden eyes, the Lion asked, \"Do you truly think the Great Oz could give me real courage too?\"",
-        "t0": 110.96,
-        "t1": 120.84
+        "t0": 97.63,
+        "t1": 105.37
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "\"Just as easily as he gives brains or a kind heart!\" smiled Dorothy, patting his soft mane.",
-        "t0": 120.84,
-        "t1": 127.3
+        "t0": 105.37,
+        "t1": 110.97
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "\"Please come along with us right now!",
-        "t0": 127.3,
-        "t1": 129.96
+        "t0": 110.97,
+        "t1": 113.27
       },
       {
         "idx": 23,
         "kind": "sentence",
         "text": "Four loyal companions helping each other down a strange road walk far more bravely than anyone alone.\"",
-        "t0": 129.96,
-        "t1": 136.42
+        "t0": 113.27,
+        "t1": 119.3
       }
     ]
   },
@@ -3344,157 +3344,229 @@
     "strand": "informational",
     "title": "Raising Butterflies in Our Backyard Garden",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 118.94,
+    "duration": 108.94,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Early in June, Mom and I watched a nature show about helping monarch butterflies in town yards.",
-        "t0": 0.0,
-        "t1": 6.46
+        "t0": 2.86,
+        "t1": 8.74
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Next morning we drove to Oak Creek Plant Nursery with my notebook!",
-        "t0": 6.46,
-        "t1": 11.02
+        "t0": 8.74,
+        "t1": 12.82
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "A kind worker in muddy gloves led us down a sunny stone path.",
-        "t0": 11.02,
-        "t1": 15.96
+        "t0": 12.82,
+        "t1": 16.78
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "She showed us five green pots of milkweed and two purple cone-flowers for adult nectar.",
-        "t0": 15.96,
-        "t1": 21.66
+        "t0": 16.78,
+        "t1": 22.12
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Milkweed leaves are the only food monarch caterpillars chew!",
-        "t0": 21.66,
-        "t1": 25.08
+        "t0": 22.12,
+        "t1": 25.78
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "At home, we dug soft holes, watered the roots, and planted all seven pots beside our sunny back fence.",
-        "t0": 25.08,
-        "t1": 32.3
+        "t0": 25.78,
+        "t1": 32.42
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Three weeks later, I turned over a wide leaf and saw four tiny white eggs!",
-        "t0": 32.3,
-        "t1": 38.0
+        "t0": 32.42,
+        "t1": 37.22
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "By mid-July, plump striped caterpillars chewed fresh leaves day and night!",
-        "t0": 38.0,
-        "t1": 42.18
+        "t0": 37.22,
+        "t1": 42.3
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Following the worker's tip, we zipped a tall white mesh net over two stems.",
-        "t0": 42.18,
-        "t1": 47.5
+        "t0": 42.3,
+        "t1": 46.8
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Now hungry wasps and blue jays could not bother our bugs!",
-        "t0": 47.5,
-        "t1": 51.68
+        "t0": 46.8,
+        "t1": 50.34
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Each afternoon I drew their stripes in my pad.",
-        "t0": 51.68,
-        "t1": 55.1
+        "t0": 50.34,
+        "t1": 53.28
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "I also misted the leaves with clean water on hot days.",
-        "t0": 55.1,
-        "t1": 59.28
+        "t0": 53.28,
+        "t1": 56.91
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "One by one, three big caterpillars climbed to the top screen and hung in a neat J-shape for a whole day.",
-        "t0": 59.28,
-        "t1": 67.26
+        "t0": 57.21,
+        "t1": 63.29
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Soon each one shed its skin and formed a smooth green chrysalis trimmed with tiny gold dots!",
-        "t0": 67.26,
-        "t1": 73.72
+        "t0": 63.29,
+        "t1": 68.97
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Our library guide said monarchs rest inside for ten to fourteen warm days while wings form before they emerge.",
-        "t0": 73.72,
-        "t1": 80.94
+        "t0": 68.97,
+        "t1": 73.57
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "On morning twelve, the green shells turned clear like thin glass!",
-        "t0": 80.94,
-        "t1": 85.12
+        "t0": 73.57,
+        "t1": 78.51
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Everyone could see bright orange-and-black wings folded neatly inside.",
-        "t0": 85.12,
-        "t1": 88.54
+        "t0": 78.51,
+        "t1": 81.75
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Within an hour, the bottom seams split open, and three brand-new butterflies hung upside down beneath their empty cases!",
-        "t0": 88.54,
-        "t1": 95.76
+        "t0": 81.75,
+        "t1": 89.83
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Sitting quietly on garden chairs, Mom and I watched them pump fluid into their crumpled wings.",
-        "t0": 95.76,
-        "t1": 101.84
+        "t0": 89.83,
+        "t1": 95.23
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "They dried those delicate orange wings in the warm breeze for two full hours so the veins could harden.",
-        "t0": 101.84,
-        "t1": 109.06
+        "t0": 95.23,
+        "t1": 100.51
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "When we unzipped the tall mesh net together, all three monarchs glided over the purple flowers, and we cheered their bright first flight across our backyard!",
-        "t0": 109.06,
-        "t1": 118.94
+        "t0": 100.51,
+        "t1": 108.94
+      }
+    ]
+  },
+  "p78": {
+    "audio": "p78.mp3",
+    "folio": 78,
+    "folios": [
+      78
+    ],
+    "strand": "literature",
+    "title": "Autumn",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 17.79,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "The morns are meeker than they were,",
+        "t0": 0.78,
+        "t1": 3.46
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "The nuts are getting brown;",
+        "t0": 3.46,
+        "t1": 5.58
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "The berry's cheek is plumper,",
+        "t0": 5.58,
+        "t1": 7.84
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "The rose is out of town.",
+        "t0": 7.84,
+        "t1": 9.56
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "The maple wears a gayer scarf,",
+        "t0": 9.56,
+        "t1": 11.9
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "The field a scarlet gown.",
+        "t0": 11.9,
+        "t1": 13.94
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Lest I should be old-fashioned,",
+        "t0": 13.94,
+        "t1": 16.12
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "I'll put a trinket on.",
+        "t0": 16.12,
+        "t1": 17.79
       }
     ]
   },
@@ -3508,164 +3580,264 @@
     "strand": "informational",
     "title": "Fuel for Growing Bodies: Vitamins, Minerals, and Smart Plates",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 121.98,
+    "duration": 120.47,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Even while you sit reading at a desk, your body works hard all day long!",
-        "t0": 0.0,
-        "t1": 5.7
+        "t0": 4.06,
+        "t1": 8.16
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Your heart pumps blood, your lungs trade fresh air, new bone cells grow, and fast signals flash through your brain.",
-        "t0": 5.7,
-        "t1": 13.3
+        "t0": 8.16,
+        "t1": 15.1
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Even at night while you dream, busy cells mend muscles for the next morning.",
-        "t0": 13.3,
-        "t1": 18.62
+        "t0": 15.1,
+        "t1": 19.36
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "A car cannot climb hills on dirty gas.",
-        "t0": 18.62,
-        "t1": 21.66
+        "t0": 19.36,
+        "t1": 22.76
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "In the same way, your body needs smart fuel from all five food groups: fruits, vegetables, whole grains, lean protein, and dairy!",
-        "t0": 21.66,
-        "t1": 30.02
+        "t0": 22.76,
+        "t1": 30.28
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Drinking plain cool water between meals helps every cell work well too.",
-        "t0": 30.02,
-        "t1": 34.58
+        "t0": 30.28,
+        "t1": 34.66
       },
       {
         "idx": 7,
         "kind": "subhead",
         "text": "What Vitamins and Minerals Build Inside You",
-        "t0": 34.58,
-        "t1": 37.24
+        "t0": 34.66,
+        "t1": 37.3
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Sweet sodas, frosted candy bars, and fried chips pack lots of sugar and fat.",
-        "t0": 37.24,
-        "t1": 42.56
+        "t0": 37.3,
+        "t1": 42.12
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Yet they hold almost zero helpful nutrients!",
-        "t0": 42.56,
-        "t1": 45.22
+        "t0": 42.12,
+        "t1": 45.06
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Fresh whole foods bring key vitamins and minerals that each do a special job.",
-        "t0": 45.22,
-        "t1": 50.54
+        "t0": 45.06,
+        "t1": 49.46
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Crunchy carrots, spinach, and sweet yams give Vitamin A for sharp eyes and smooth skin.",
-        "t0": 50.54,
-        "t1": 56.24
+        "t0": 49.46,
+        "t1": 55.02
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Juicy oranges, berries, peppers, and green broccoli pack Vitamin C!",
-        "t0": 56.24,
-        "t1": 60.04
+        "t0": 55.32,
+        "t1": 59.22
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "It keeps gums strong and helps your immune shield fight off winter colds.",
-        "t0": 60.04,
-        "t1": 64.98
+        "t0": 59.22,
+        "t1": 63.96
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Whole oats, brown rice, eggs, and beans bring B and E vitamins for steady afternoon energy and red blood cells!",
-        "t0": 64.98,
-        "t1": 72.58
+        "t0": 63.96,
+        "t1": 70.64
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Warm sun, fish, and milk give Vitamin D so growing bones and teeth can absorb calcium.",
-        "t0": 72.58,
-        "t1": 78.66
+        "t0": 70.64,
+        "t1": 75.04
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "Dark kale and green cabbage add Vitamin K so a scraped knee stops bleeding fast!",
-        "t0": 78.66,
-        "t1": 84.36
+        "t0": 75.04,
+        "t1": 79.92
       },
       {
         "idx": 17,
         "kind": "subhead",
         "text": "Checking Two Nutrition Facts Labels",
-        "t0": 84.36,
-        "t1": 86.26
+        "t0": 79.92,
+        "t1": 84.06
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Before placing a colorful snack carton into a family grocery cart, flip the package over to examine its printed Nutrition Facts chart!",
-        "t0": 86.26,
-        "t1": 94.62
+        "t0": 84.06,
+        "t1": 90.08
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Read the single serving size at the top first.",
-        "t0": 94.62,
-        "t1": 98.04
+        "t0": 90.08,
+        "t1": 93.74
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "Next, compare total calories, grams of added sugar, building protein, and daily percentages of calcium and essential vitamins.",
-        "t0": 98.04,
-        "t1": 104.88
+        "t0": 93.74,
+        "t1": 103.3
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "Study the printed ingredients list carefully too, because ingredients always appear in order from heaviest to lightest!",
-        "t0": 104.88,
-        "t1": 111.34
+        "t0": 103.3,
+        "t1": 109.63
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "Whenever refined sugar or corn syrup sits first on the list, save that sweet treat for special occasions and choose nourishing whole foods that energize your growing body.",
-        "t0": 111.34,
-        "t1": 121.98
+        "t0": 109.93,
+        "t1": 120.47
+      }
+    ]
+  },
+  "p80": {
+    "audio": "p80.mp3",
+    "folio": 80,
+    "folios": [
+      80
+    ],
+    "strand": "literature",
+    "title": "Afternoon on a Hill",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 22.28,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "I will be the gladdest thing",
+        "t0": 1.46,
+        "t1": 3.74
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Under the sun!",
+        "t0": 3.74,
+        "t1": 4.8
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "I will touch a hundred flowers",
+        "t0": 4.8,
+        "t1": 7.48
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "And not pick one.",
+        "t0": 7.48,
+        "t1": 8.14
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "I will look at cliffs and clouds",
+        "t0": 8.14,
+        "t1": 8.58
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "With quiet eyes,",
+        "t0": 8.58,
+        "t1": 11.68
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Watch the wind bow down the grass,",
+        "t0": 11.68,
+        "t1": 14.06
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "And the grass rise.",
+        "t0": 14.06,
+        "t1": 15.3
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "And when lights begin to show",
+        "t0": 15.3,
+        "t1": 15.74
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Up from the town,",
+        "t0": 15.74,
+        "t1": 18.32
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "I will mark which must be mine,",
+        "t0": 18.32,
+        "t1": 20.58
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "And then start down!",
+        "t0": 20.58,
+        "t1": 22.28
       }
     ]
   },
@@ -3679,315 +3851,143 @@
     "strand": "informational",
     "title": "Sixty Minutes of Motion: Keeping Bones, Heart, and Brain Strong",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 112.1,
+    "duration": 111.35,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Doctors and school coaches across America share one clear goal for growing kids: aim for sixty minutes of active play every day!",
-        "t0": 0.0,
-        "t1": 8.36
+        "t0": 4.5,
+        "t1": 12.26
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Paired with good meals and cool water, daily motion builds strong bones.",
-        "t0": 8.36,
-        "t1": 12.92
+        "t0": 12.26,
+        "t1": 16.74
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Better yet, active play lifts your mood, melts away worry, helps you sleep deep at night, and wakes up your focus for reading and math!",
-        "t0": 12.92,
-        "t1": 22.42
+        "t0": 16.74,
+        "t1": 25.04
       },
       {
         "idx": 4,
         "kind": "subhead",
         "text": "Easy Ways Everyday Play Counts",
-        "t0": 22.42,
-        "t1": 24.32
+        "t0": 25.04,
+        "t1": 27.36
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "You never need an adult gym or heavy weights to reach one full hour.",
-        "t0": 24.32,
-        "t1": 29.64
+        "t0": 27.36,
+        "t1": 31.44
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "You do not even have to do all sixty minutes at once!",
-        "t0": 29.64,
-        "t1": 34.2
+        "t0": 31.44,
+        "t1": 34.44
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Three twenty-minute play breaks work just as well.",
-        "t0": 34.2,
-        "t1": 37.24
+        "t0": 34.44,
+        "t1": 37.44
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Riding your bike, walking the family dog after homework, climbing stairs instead of taking an elevator, jumping rope, shooting hoops, or playing twenty minutes of recess tag all adds up across the day!",
-        "t0": 37.24,
-        "t1": 49.78
+        "t0": 37.44,
+        "t1": 49.76
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Raking fall leaves or kicking a ball in the yard counts too.",
-        "t0": 49.78,
-        "t1": 54.34
+        "t0": 49.76,
+        "t1": 53.3
       },
       {
         "idx": 10,
         "kind": "subhead",
         "text": "Three Kinds of Fitness",
-        "t0": 54.34,
-        "t1": 55.86
+        "t0": 53.3,
+        "t1": 55.16
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Active games train three key powers inside your body.",
-        "t0": 55.86,
-        "t1": 59.28
+        "t0": 55.46,
+        "t1": 58.58
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Nonstop games like soccer, swimming laps, dancing, or relay races build heart and lung endurance!",
-        "t0": 59.28,
-        "t1": 64.98
+        "t0": 58.58,
+        "t1": 64.74
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Beating strong, your heart muscle learns to circulate fresh blood and air from your toes up to your thinking brain.",
-        "t0": 64.98,
-        "t1": 72.58
+        "t0": 64.74,
+        "t1": 71.3
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Crossing playground monkey bars or climbing rope nets builds arm and leg strength!",
-        "t0": 72.58,
-        "t1": 77.52
+        "t0": 71.3,
+        "t1": 76.44
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Meanwhile, bending down to tie sneakers, doing cartwheels, or stretching warm legs after a run builds smooth joint flexibility that helps stop sprains.",
-        "t0": 77.52,
-        "t1": 86.26
+        "t0": 76.44,
+        "t1": 84.88
       },
       {
         "idx": 16,
         "kind": "subhead",
         "text": "Beating the Indoor Screen Trap",
-        "t0": 86.26,
-        "t1": 88.16
+        "t0": 84.88,
+        "t1": 87.46
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Watch out for one modern habit that quietly steals energetic outdoor recreation: the indoor screen trap!",
-        "t0": 88.16,
-        "t1": 94.24
+        "t0": 87.46,
+        "t1": 92.6
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Sitting motionless for hours beside tablets, computer games, or television leaves growing muscles stiff and afternoon energy sluggish.",
-        "t0": 94.24,
-        "t1": 101.08
+        "t0": 92.6,
+        "t1": 101.4
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Choosing a sensible daily balance by trading one extra cartoon show for thirty lively minutes at the neighborhood playground rewards your heart, bones, and focused mind for a lifetime!",
-        "t0": 101.08,
-        "t1": 112.1
-      }
-    ]
-  },
-  "p78": {
-    "audio": "p78.mp3",
-    "folio": 78,
-    "folios": [
-      78
-    ],
-    "strand": "literature",
-    "title": "Autumn",
-    "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
-    "rate": "+0%",
-    "duration": 16.72,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "The morns are meeker than they were,",
-        "t0": 0.0,
-        "t1": 2.66
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "The nuts are getting brown;",
-        "t0": 2.66,
-        "t1": 4.56
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "The berry's cheek is plumper,",
-        "t0": 4.56,
-        "t1": 6.46
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "The rose is out of town.",
-        "t0": 6.46,
-        "t1": 8.74
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "The maple wears a gayer scarf,",
-        "t0": 8.74,
-        "t1": 11.02
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "The field a scarlet gown.",
-        "t0": 11.02,
-        "t1": 12.92
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Lest I should be old-fashioned,",
-        "t0": 12.92,
-        "t1": 14.82
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "I'll put a trinket on.",
-        "t0": 14.82,
-        "t1": 16.72
-      }
-    ]
-  },
-  "p80": {
-    "audio": "p80.mp3",
-    "folio": 80,
-    "folios": [
-      80
-    ],
-    "strand": "literature",
-    "title": "Afternoon on a Hill",
-    "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
-    "rate": "+0%",
-    "duration": 23.18,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "I will be the gladdest thing",
-        "t0": 0.0,
-        "t1": 2.28
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Under the sun!",
-        "t0": 2.28,
-        "t1": 3.42
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "I will touch a hundred flowers",
-        "t0": 3.42,
-        "t1": 5.7
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "And not pick one.",
-        "t0": 5.7,
-        "t1": 7.22
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "I will look at cliffs and clouds",
-        "t0": 7.22,
-        "t1": 9.88
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "With quiet eyes,",
-        "t0": 9.88,
-        "t1": 11.02
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Watch the wind bow down the grass,",
-        "t0": 11.02,
-        "t1": 13.68
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "And the grass rise.",
-        "t0": 13.68,
-        "t1": 15.2
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "And when lights begin to show",
-        "t0": 15.2,
-        "t1": 17.48
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Up from the town,",
-        "t0": 17.48,
-        "t1": 19.0
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "I will mark which must be mine,",
-        "t0": 19.0,
-        "t1": 21.66
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "And then start down!",
-        "t0": 21.66,
-        "t1": 23.18
+        "t0": 101.4,
+        "t1": 111.35
       }
     ]
   },
@@ -4000,286 +4000,115 @@
     "strand": "literature",
     "title": "The Stonecutter Who Wished to Be the Mountain",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 68.02,
+    "duration": 71.95,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Beside a rocky quarry lived a skilled stonecutter named Felix.",
-        "t0": 0.0,
-        "t1": 3.8
+        "t0": 3.08,
+        "t1": 7.08
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Every morning he chipped neat stone blocks with steady hands.",
-        "t0": 3.8,
-        "t1": 7.6
+        "t0": 7.08,
+        "t1": 10.96
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "One day a rich prince's parade rode past under a gold silk umbrella.",
-        "t0": 7.6,
-        "t1": 12.54
+        "t0": 10.96,
+        "t1": 15.4
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "\"How fine life would be as a prince!\" sighed Felix.",
-        "t0": 12.54,
-        "t1": 16.34
+        "t0": 15.4,
+        "t1": 18.34
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Hearing him, a quiet mountain spirit granted his wish at once!",
-        "t0": 16.34,
-        "t1": 20.52
+        "t0": 18.34,
+        "t1": 23.34
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Yet at noon the hot sun scorched Felix's royal face right past his silk umbrella.",
-        "t0": 20.52,
-        "t1": 26.22
+        "t0": 23.34,
+        "t1": 28.72
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "\"The sun is mightier than any prince!\" cried Felix.",
-        "t0": 26.22,
-        "t1": 29.64
+        "t0": 28.72,
+        "t1": 31.46
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Instantly he became the bright sun, until thick storm clouds slid over the sky and hid his light!",
-        "t0": 29.64,
-        "t1": 36.48
+        "t0": 31.46,
+        "t1": 38.3
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Becoming a rain cloud next, he poured floods across green fields.",
-        "t0": 36.48,
-        "t1": 40.66
+        "t0": 38.3,
+        "t1": 42.58
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Still, one giant stone mountain stood firm against wind and rain.",
-        "t0": 40.66,
-        "t1": 44.84
+        "t0": 42.58,
+        "t1": 46.88
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "\"Make me that mountain, stronger than all!\"",
-        "t0": 44.84,
-        "t1": 47.5
+        "t0": 46.88,
+        "t1": 49.92
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Felix shouted.",
-        "t0": 47.5,
-        "t1": 48.26
+        "t0": 49.92,
+        "t1": 50.98
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Standing tall in stone silence, the mountain suddenly felt a sharp tap-tap-tap chipping rock from its foot!",
-        "t0": 48.26,
-        "t1": 54.72
+        "t0": 50.98,
+        "t1": 57.84
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Peering far down, Felix saw a cheerful stonecutter shaping neat blocks with an iron hammer.",
-        "t0": 54.72,
-        "t1": 60.42
+        "t0": 58.14,
+        "t1": 64.1
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Having come full circle, Felix wished simply to be himself again, and he worked content and proud every day after.",
-        "t0": 60.42,
-        "t1": 68.02
-      }
-    ]
-  },
-  "p94": {
-    "audio": "p94.mp3",
-    "folio": 94,
-    "folios": [
-      94,
-      95
-    ],
-    "strand": "informational",
-    "title": "Lanterns, Drums, and New Beginnings: Celebrating Lunar New Year",
-    "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
-    "rate": "+0%",
-    "duration": 116.66,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Each winter in late January or February, millions of families welcome the Lunar New Year!",
-        "t0": 0.0,
-        "t1": 5.7
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "People celebrate across China, Korea, Vietnam, and in busy American cities from New York to San Francisco.",
-        "t0": 5.7,
-        "t1": 12.16
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Unlike January 1 on a wall calendar, this holiday follows the lunar calendar's first new moon.",
-        "t0": 12.16,
-        "t1": 18.24
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Lasting fifteen happy days until the full-moon Lantern Festival, it marks spring's return and a joyful fresh start.",
-        "t0": 18.24,
-        "t1": 25.08
-      },
-      {
-        "idx": 5,
-        "kind": "subhead",
-        "text": "Cleaning Home and Sharing a Feast",
-        "t0": 25.08,
-        "t1": 27.36
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Days before New Year's Eve, families work together to sweep every room and corner clean!",
-        "t0": 27.36,
-        "t1": 33.06
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "That custom brushes out old bad luck from the past year.",
-        "t0": 33.06,
-        "t1": 37.24
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Families put brooms away on New Year's Day so new luck stays inside.",
-        "t0": 37.24,
-        "t1": 42.18
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Next, they hang bright red paper lanterns and gold banners beside the front door for warmth and joy!",
-        "t0": 42.18,
-        "t1": 49.02
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "New Year's Eve dinner is the biggest family meal of the whole year!",
-        "t0": 49.02,
-        "t1": 53.96
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Relatives travel home by train and plane so nobody eats alone.",
-        "t0": 53.96,
-        "t1": 58.14
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Gathered around wide tables, young and old fold plump dumplings shaped like silver coins.",
-        "t0": 58.14,
-        "t1": 63.46
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Kids press the dough edges tight with their thumbs and laugh together.",
-        "t0": 63.46,
-        "t1": 68.02
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Families steam whole fish and share long uncut noodles for health and good fortune!",
-        "t0": 68.02,
-        "t1": 73.34
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Sweet tangerines sit in bowls to bring bright luck.",
-        "t0": 73.34,
-        "t1": 76.76
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "In Korean homes, families eat warm white rice-cake soup and play cheerful wood-stick games.",
-        "t0": 76.76,
-        "t1": 82.08
-      },
-      {
-        "idx": 17,
-        "kind": "subhead",
-        "text": "Lion Dances, Red Envelopes, and Glowing Lanterns",
-        "t0": 82.08,
-        "t1": 84.74
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Next morning, booming drums and clashing brass cymbals echo down decorated city avenues!",
-        "t0": 84.74,
-        "t1": 89.68
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Athletic dancers leap high inside colorful silk lion and dragon costumes to chase winter gloom away.",
-        "t0": 89.68,
-        "t1": 95.76
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Wearing crisp holiday jackets, children bow politely to grandparents and receive bright red envelopes filled with crisp bills and blessings for wisdom in school.",
-        "t0": 95.76,
-        "t1": 104.88
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "On night fifteen, families stroll beneath starry skies carrying painted riddles on glowing paper lanterns.",
-        "t0": 104.88,
-        "t1": 110.58
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Generation after generation, these cherished cultural traditions bring relatives and neighbors close across oceans and years!",
-        "t0": 110.58,
-        "t1": 116.66
+        "t0": 64.1,
+        "t1": 71.95
       }
     ]
   },
@@ -4293,136 +4122,307 @@
     "strand": "informational",
     "title": "Planting Our School Vegetable Garden",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 111.34,
+    "duration": 103.57,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "April 24, 2026",
-        "t0": 0.0,
-        "t1": 1.14
+        "t0": 2.22,
+        "t1": 3.34
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Last month our guest teacher, Miss Allison, brought wood food models to Room 12.",
-        "t0": 1.14,
-        "t1": 6.46
+        "t0": 3.34,
+        "t1": 9.54
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "She showed our class how to build a balanced lunch plate!",
-        "t0": 6.46,
-        "t1": 10.64
+        "t0": 9.54,
+        "t1": 12.88
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "Crisp vegetables and fruits should fill half of every dish.",
-        "t0": 10.64,
-        "t1": 14.44
+        "t0": 12.88,
+        "t1": 16.72
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Eating a bright variety, like dark greens, orange carrots, red tomatoes, and sweet peas, feeds our eyes and bones key vitamins!",
-        "t0": 14.44,
-        "t1": 22.42
+        "t0": 16.72,
+        "t1": 25.42
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Reading a seed guide with Mom that night gave me an idea.",
-        "t0": 22.42,
-        "t1": 26.98
+        "t0": 25.42,
+        "t1": 27.88
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Could our class turn the sunny dirt strip beside the school fence into a real vegetable garden?",
-        "t0": 26.98,
-        "t1": 33.44
+        "t0": 27.88,
+        "t1": 33.94
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Next morning I wrote a polite letter sharing our plan and watering list, and Principal Brooks said yes!",
-        "t0": 33.44,
-        "t1": 40.28
+        "t0": 33.94,
+        "t1": 39.96
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "That Friday our teacher taped a work chart by the class door so every kid had a fair job.",
-        "t0": 40.28,
-        "t1": 47.5
+        "t0": 39.96,
+        "t1": 44.94
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "On the first Saturday of April, four parents helped twelve kids build two wide cedar-wood beds.",
-        "t0": 47.5,
-        "t1": 53.58
+        "t0": 44.94,
+        "t1": 50.52
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "We set the boards straight in full morning sun near the yard tap.",
-        "t0": 53.58,
-        "t1": 58.52
+        "t0": 50.52,
+        "t1": 54.32
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Wearing cotton gloves, our class mixed rich dark leaf compost into the soft dirt by hand until it smelled fresh!",
-        "t0": 58.52,
-        "t1": 66.12
+        "t0": 54.62,
+        "t1": 61.54
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Using rulers, we poked straight rows for carrot, spinach, radish, and climbing snap-pea seeds.",
-        "t0": 66.12,
-        "t1": 71.44
+        "t0": 61.54,
+        "t1": 67.74
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "We also painted wood row signs so nobody stepped on hidden sprouts.",
-        "t0": 71.44,
-        "t1": 76.0
+        "t0": 67.74,
+        "t1": 71.82
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Every morning before the first bell rings, two helpers touch the soil and water the tiny green seedlings with small cans.",
-        "t0": 76.0,
-        "t1": 83.98
+        "t0": 71.82,
+        "t1": 78.96
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "Today my wooden ruler showed our tallest snap-pea vines have climbed four inches up their string frame!",
-        "t0": 83.98,
-        "t1": 90.44
+        "t0": 78.96,
+        "t1": 84.84
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Recording weekly stem heights and sketching fresh leaves in our notebooks as sprouts push through dark soil makes classroom plant science feel real and exciting.",
-        "t0": 90.44,
-        "t1": 99.94
+        "t0": 84.84,
+        "t1": 93.78
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Delicate white blossoms are already opening along the upper pea vines this week, and nobody in Room 12 can wait to rinse, weigh, and taste our crisp June harvest together!",
-        "t0": 99.94,
-        "t1": 111.34
+        "t0": 93.78,
+        "t1": 103.57
+      }
+    ]
+  },
+  "p94": {
+    "audio": "p94.mp3",
+    "folio": 94,
+    "folios": [
+      94,
+      95
+    ],
+    "strand": "informational",
+    "title": "Lanterns, Drums, and New Beginnings: Celebrating Lunar New Year",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 119.29,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Each winter in late January or February, millions of families welcome the Lunar New Year!",
+        "t0": 4.5,
+        "t1": 10.16
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "People celebrate across China, Korea, Vietnam, and in busy American cities from New York to San Francisco.",
+        "t0": 10.16,
+        "t1": 17.08
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Unlike January 1 on a wall calendar, this holiday follows the lunar calendar's first new moon.",
+        "t0": 17.08,
+        "t1": 23.04
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Lasting fifteen happy days until the full-moon Lantern Festival, it marks spring's return and a joyful fresh start.",
+        "t0": 23.04,
+        "t1": 30.06
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "Cleaning Home and Sharing a Feast",
+        "t0": 30.06,
+        "t1": 32.72
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Days before New Year's Eve, families work together to sweep every room and corner clean!",
+        "t0": 32.72,
+        "t1": 38.14
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "That custom brushes out old bad luck from the past year.",
+        "t0": 38.14,
+        "t1": 41.34
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Families put brooms away on New Year's Day so new luck stays inside.",
+        "t0": 41.34,
+        "t1": 45.34
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Next, they hang bright red paper lanterns and gold banners beside the front door for warmth and joy!",
+        "t0": 45.34,
+        "t1": 51.34
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "New Year's Eve dinner is the biggest family meal of the whole year!",
+        "t0": 51.34,
+        "t1": 55.2
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Relatives travel home by train and plane so nobody eats alone.",
+        "t0": 55.2,
+        "t1": 59.17
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Gathered around wide tables, young and old fold plump dumplings shaped like silver coins.",
+        "t0": 59.47,
+        "t1": 65.17
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Kids press the dough edges tight with their thumbs and laugh together.",
+        "t0": 65.17,
+        "t1": 69.03
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Families steam whole fish and share long uncut noodles for health and good fortune!",
+        "t0": 69.03,
+        "t1": 74.17
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Sweet tangerines sit in bowls to bring bright luck.",
+        "t0": 74.17,
+        "t1": 77.37
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "In Korean homes, families eat warm white rice-cake soup and play cheerful wood-stick games.",
+        "t0": 77.37,
+        "t1": 82.67
+      },
+      {
+        "idx": 17,
+        "kind": "subhead",
+        "text": "Lion Dances, Red Envelopes, and Glowing Lanterns",
+        "t0": 82.67,
+        "t1": 86.17
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Next morning, booming drums and clashing brass cymbals echo down decorated city avenues!",
+        "t0": 86.17,
+        "t1": 91.63
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Athletic dancers leap high inside colorful silk lion and dragon costumes to chase winter gloom away.",
+        "t0": 91.63,
+        "t1": 97.69
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Wearing crisp holiday jackets, children bow politely to grandparents and receive bright red envelopes filled with crisp bills and blessings for wisdom in school.",
+        "t0": 97.69,
+        "t1": 106.13
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "On night fifteen, families stroll beneath starry skies carrying painted riddles on glowing paper lanterns.",
+        "t0": 106.13,
+        "t1": 111.91
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Generation after generation, these cherished cultural traditions bring relatives and neighbors close across oceans and years!",
+        "t0": 111.91,
+        "t1": 119.29
       }
     ]
   },
@@ -4436,150 +4436,150 @@
     "strand": "literature",
     "title": "Androcles and the Grateful Lion",
     "voice": "Aoede",
-    "model": "pending_spend_cap_aoede",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 124.64,
+    "duration": 122.38,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Long ago in ancient Rome, a kind young servant named Androcles fled into the wooded hills to escape a cruel master.",
-        "t0": 0.0,
-        "t1": 7.98
+        "t0": 2.3,
+        "t1": 9.68
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Walking under the stars so road guards would not spot him, tired Androcles crept into a dry rock cave at dawn.",
-        "t0": 7.98,
-        "t1": 15.96
+        "t0": 9.68,
+        "t1": 16.8
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Minutes later, heavy steps blocked the bright cave mouth!",
-        "t0": 15.96,
-        "t1": 19.38
+        "t0": 16.8,
+        "t1": 20.44
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "In limped a huge golden lion!",
-        "t0": 19.38,
-        "t1": 21.66
+        "t0": 20.44,
+        "t1": 22.8
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Androcles backed flat against the cold stone wall.",
-        "t0": 21.66,
-        "t1": 24.7
+        "t0": 22.8,
+        "t1": 26.04
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Yet instead of roaring to attack, the big cat sank down with a low, sore groan.",
-        "t0": 24.7,
-        "t1": 30.78
+        "t0": 26.04,
+        "t1": 31.8
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Seeing tears rather than anger in its eyes, Androcles stood brave as the lion held up one swollen front paw.",
-        "t0": 30.78,
-        "t1": 38.38
+        "t0": 31.8,
+        "t1": 38.94
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Stepping close and speaking in a soft voice, Androcles spotted a long black thorn stuck deep in the soft paw pad.",
-        "t0": 38.38,
-        "t1": 46.36
+        "t0": 38.94,
+        "t1": 46.24
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Each breath made the hurt beast shiver on the stone floor.",
-        "t0": 46.36,
-        "t1": 50.54
+        "t0": 46.24,
+        "t1": 49.66
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Androcles forgot his own fear and knelt right down beside the lion.",
-        "t0": 50.54,
-        "t1": 55.1
+        "t0": 49.66,
+        "t1": 53.9
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "With steady hands, Androcles gripped the sharp thorn and pulled it cleanly free!",
-        "t0": 55.1,
-        "t1": 60.04
+        "t0": 53.9,
+        "t1": 59.16
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Then he washed the cut with cool brook water from his cup and wrapped clean cloth around the paw.",
-        "t0": 60.04,
-        "t1": 67.26
+        "t0": 59.46,
+        "t1": 65.14
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Purring like a gentle house cat, the glad lion rested its heavy chin on Androcles's knee!",
-        "t0": 67.26,
-        "t1": 73.34
+        "t0": 65.14,
+        "t1": 71.06
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "For three quiet weeks the two friends shared that cave, until patrol guards caught Androcles picking berries and marched him back to Rome in chains.",
-        "t0": 73.34,
-        "t1": 82.84
+        "t0": 71.06,
+        "t1": 79.74
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "As stern Roman punishment, Androcles was led onto the bright sand of Rome's crowded stone arena to face a hungry wild beast!",
-        "t0": 82.84,
-        "t1": 91.2
+        "t0": 79.74,
+        "t1": 87.66
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "Ten thousand spectators gasped aloud when a heavy iron gate rattled upward.",
-        "t0": 91.2,
-        "t1": 95.76
+        "t0": 87.66,
+        "t1": 92.26
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Out charged a roaring golden lion at tremendous speed, then skidded to a sudden halt ten paces away!",
-        "t0": 95.76,
-        "t1": 102.6
+        "t0": 92.26,
+        "t1": 98.56
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Recognizing his gentle cave healer immediately, the mighty lion bounded forward softly, purred aloud, and licked Androcles's trembling hands before the amazed emperor!",
-        "t0": 102.6,
-        "t1": 111.34
+        "t0": 98.56,
+        "t1": 109.2
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Cheering citizens stood up across every stone tier and pleaded for mercy.",
-        "t0": 111.34,
-        "t1": 115.9
+        "t0": 109.2,
+        "t1": 113.92
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "Pardoned and freed side by side that afternoon, man and grateful lion proved to all Rome that a compassionate deed is never forgotten.",
-        "t0": 115.9,
-        "t1": 124.64
+        "t0": 114.22,
+        "t1": 122.38
       }
     ]
   }
