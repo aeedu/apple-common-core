@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"/>
+  <title>APPLE Core Words 5A — English Audio &amp; Self-Test Hub</title>
+  <style>
+    :root {
+      --navy: #142947;
+      --accent-bar: #1E50A2;
+      --accent-soft: #EFF6FF;
+      --bg: #F7F8FA;
+      --card: #FFFFFF;
+      --muted: #5C6B80;
+      --line: #E2E7EE;
+      --green: #15803D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.45;
+      padding-bottom: 48px;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 16px 16px 14px;
+      border-bottom: 4px solid var(--accent-bar);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: 0 2px 10px rgba(20,41,71,0.14);
+    }
+    .hdr-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FFE082;
+      font-weight: 700;
+    }
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 2px 0 0;
+    }
+    .unit-picker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    select.unit-select {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      background: #fff;
+      border: 2px solid var(--accent-bar);
+      border-radius: 8px;
+      padding: 7px 10px;
+      cursor: pointer;
+    }
+    .nav-btn {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,0.24); }
+    main {
+      max-width: 780px;
+      margin: 16px auto 0;
+      padding: 0 14px;
+    }
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mode-tab {
+      padding: 12px 10px;
+      border-radius: 10px;
+      border: 2px solid var(--line);
+      background: #fff;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 14.5px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+    .mode-tab span.sub {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .mode-tab.active {
+      border-color: var(--navy);
+      background: var(--accent-soft);
+      box-shadow: 0 2px 6px rgba(20,41,71,0.08);
+    }
+    .controls-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 4px rgba(15,23,42,0.04);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .primary-btn {
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 16px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .primary-btn.playing { background: #B91C1C; }
+    .sec-btn {
+      background: #F1F5F9;
+      color: var(--navy);
+      border: 1px solid #CBD5E1;
+      border-radius: 9px;
+      padding: 9px 13px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .opt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      align-items: center;
+    }
+    .opt-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .opt-row select {
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid #CBD5E1;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .status-banner {
+      margin-top: 10px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      background: #F8FAFC;
+      border: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .en-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      background: #DCFCE7;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .word-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .word-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 13px;
+      display: grid;
+      grid-template-columns: 30px 1fr auto;
+      gap: 10px;
+      align-items: center;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .word-card.active {
+      border: 2px solid var(--navy);
+      background: var(--accent-soft);
+    }
+    .num-pill {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #EEF2F6;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 12.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .word-card.active .num-pill {
+      background: var(--navy);
+      color: #fff;
+    }
+    .hw {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .base-hint {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+    .ex-en {
+      font-size: 14px;
+      color: #1E293B;
+      margin-top: 2px;
+    }
+    .ko-gloss {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .masked-box {
+      font-size: 15px;
+      font-weight: 700;
+      color: #64748B;
+      letter-spacing: 0.08em;
+      background: #F1F5F9;
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+    .play-actions {
+      display: flex;
+      gap: 6px;
+    }
+    .mini-btn {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      color: var(--navy);
+      border-radius: 7px;
+      padding: 6px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mini-btn:hover { background: #E2E8F0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hdr-inner">
+      <div>
+        <div class="brand-eyebrow">APPLE English Vocabulary Series · English-Only Audio</div>
+        <div class="brand-title">APPLE Core Words 5A</div>
+      </div>
+      <div class="unit-picker">
+        <button class="nav-btn" id="prevUnitBtn" title="Previous Unit">&larr;</button>
+        <select class="unit-select" id="unitSelect" aria-label="Select Unit"></select>
+        <button class="nav-btn" id="nextUnitBtn" title="Next Unit">&rarr;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="mode-tabs">
+      <button class="mode-tab active" id="tabStudy" type="button">
+        1. Listen: Word &amp; Sentence
+        <span class="sub">단어 · 영어 예문 듣기 (English Only)</span>
+      </button>
+      <button class="mode-tab" id="tabTest" type="button">
+        2. Self-Test Dictation
+        <span class="sub">스스로 받아쓰기 시험 (철자 가림)</span>
+      </button>
+    </div>
+
+    <div class="controls-card">
+      <div class="btn-row">
+        <button class="primary-btn" id="playAllBtn" type="button">&#9654; Play All (1–20)</button>
+        <button class="sec-btn" id="stopBtn" type="button">&#9632; Stop</button>
+        <button class="sec-btn" id="revealBtn" type="button" style="display:none;">정답 보기 (Show Answers)</button>
+      </div>
+
+      <div class="opt-row" id="studyOpts">
+        <label>Speed
+          <select id="speedSelect">
+            <option value="0.82">0.82x (Clear &amp; Steady)</option>
+            <option value="0.95" selected>0.95x (Natural)</option>
+            <option value="1.05">1.05x (Fluent)</option>
+          </select>
+        </label>
+        <label>Pattern
+          <select id="studyPattern">
+            <option value="w1s1" selected>Word &rarr; Sentence</option>
+            <option value="w2s1">Word &times;2 &rarr; Sentence</option>
+            <option value="w1">Word Only</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="opt-row" id="testOpts" style="display:none;">
+        <label>Order
+          <select id="testOrder">
+            <option value="ordered" selected>1 &rarr; 20 (책 순서대로)</option>
+            <option value="shuffled">Shuffle (무작위 순서)</option>
+          </select>
+        </label>
+        <label>Dictation Audio
+          <select id="testPattern">
+            <option value="w2" selected>Word &times;2 (단어만 2번)</option>
+            <option value="wsw">Word &rarr; Sentence &rarr; Word</option>
+          </select>
+        </label>
+        <label>Writing Pause
+          <select id="pauseSec">
+            <option value="3500">3.5 sec</option>
+            <option value="5000" selected>5.0 sec</option>
+            <option value="7000">7.0 sec</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="status-banner">
+        <span id="statusText">Ready — Tap Play All or any word below.</span>
+        <span class="en-badge">English Audio Only</span>
+      </div>
+    </div>
+
+    <div class="word-list" id="wordList"></div>
+  </main>
+
+  <script>
+    const BOOK_DATA = {"1":[{"w":"underestimate","en":"Wise coaches never underestimate a rival team.","m":"과소평가하다, 얕보다"},{"w":"appropriate","en":"Thick boots are appropriate gear for snow.  The council appropriated funds for a park.","m":"adj. 적절한, 알맞은 · v. 배정하다, 충당하다"},{"w":"brainteaser","en":"This math brainteaser stumped our whole club.","m":"두뇌 퍼즐"},{"w":"countermove","en":"That chess player planned a bold countermove.","m":"대응수, 반격"},{"w":"destination","en":"Our ferry reached its destination at noon.","m":"목적지"},{"w":"boisterous","en":"The boisterous crowd cheered after the goal.","m":"소란스러운, 활기찬"},{"w":"nationwide","en":"A nationwide contest drew young inventors.  This science show airs nationwide on Friday.","m":"adj. 전국적인 · adv. 전국적으로"},{"w":"authority","en":"Only the captain has authority on this deck.","m":"권위, 권한"},{"w":"accustom","en":"Hikers accustom their lungs to thin mountain air.","m":"익숙하게 하다"},{"w":"blessing","en":"Cool rain was a blessing for those dry farms.","m":"축복, 다행한 일"},{"w":"entirely","en":"This wooden bridge is entirely safe to cross.","m":"완전히, 전적으로"},{"w":"vigilant","en":"A vigilant lifeguard watched the deep pool.","m":"경계하는, 주의 깊은"},{"w":"proceed","en":"Passengers may proceed to that boarding gate.","m":"계속 진행하다, 나아가다"},{"w":"placid","en":"Swans glided across the placid lake at dawn.","m":"평온한, 잔잔한"},{"w":"racial","en":"New laws helped end unfair racial barriers.","m":"인종과 관련된"},{"w":"simply","en":"The teacher explained these rules very simply.","m":"그저, 단순히"},{"w":"brook","en":"Cold snowmelt flowed down a rocky brook.","m":"개울, 시내"},{"w":"deft","en":"With deft fingers, the potter shaped a bowl.","m":"솜씨 좋은, 능숙한"},{"w":"good","en":"Volunteers worked for the good of our town.  That gardener gave us good advice on soil.","m":"n. 이익, 선 · adj. 좋은, 훌륭한"},{"w":"jolt","en":"Deep ruts jolted our wagon on the dirt road.  Riders felt a sharp jolt when the train stopped.","m":"v. 세차게 흔들다 · n. 갑작스러운 흔들림"}],"2":[{"w":"jump to conclusions","en":"Wise detectives do not jump to conclusions.","m":"성급히 결론을 내리다"},{"w":"identification","en":"Visitors showed identification at the desk.","m":"신분증, 신분 확인"},{"w":"individuality","en":"Each student expressed individuality in art.","m":"개성, 고유한 특성"},{"w":"about to do","en":"That gymnast was about to do a backflip.","m":"막 무엇을 하려는"},{"w":"fundraising","en":"Steady fundraising paid for a clean village well.  Our choir held a fundraising concert in May.","m":"n. 모금 활동 · adj. 기금을 모으는"},{"w":"convenient","en":"This subway stop is convenient for commuters.","m":"편리한"},{"w":"incredible","en":"From the cliff, hikers saw an incredible view.","m":"믿기 힘든, 놀라운"},{"w":"unforeseen","en":"An unforeseen storm delayed our boat trip.","m":"예상치 못한"},{"w":"cleverly","en":"The carpenter cleverly hid those hinge pins.","m":"영리하게, 재치 있게"},{"w":"combined","en":"Their combined effort cleaned the whole park.","m":"결합된, 합쳐진"},{"w":"graphite","en":"Pencil leads are made of clay and graphite.","m":"흑연"},{"w":"priority","en":"Passenger safety is our pilot's top priority.","m":"우선순위, 최우선 과제"},{"w":"drought","en":"Wells ran low during that severe drought.","m":"가뭄"},{"w":"eclipse","en":"Students watched a lunar eclipse on Friday.  Her new record eclipsed the old club mark.","m":"n. 일식, 월식 · v. 능가하다, 가리다"},{"w":"refugee","en":"Aid workers gave blankets to each refugee.","m":"난민, 망명자"},{"w":"spatial","en":"Architects use strong spatial skills daily.","m":"공간 지각에 관한"},{"w":"assign","en":"The coach will assign a role to each player.","m":"배정하다, 맡기다"},{"w":"decade","en":"This town grew rapidly over a single decade.","m":"10년"},{"w":"loot","en":"Raiders tried to loot grain from those barns.  Detectives found the hidden loot in a cave.","m":"v. 약탈하다 · n. 약탈품, 훔친 물건"},{"w":"prow","en":"Cold spray splashed over the prow of our ship.","m":"뱃머리"}],"3":[{"w":"encyclopedia","en":"He checked an encyclopedia for whale facts.","m":"백과사전"},{"w":"exaggerate","en":"Tall tales often exaggerate a hero's strength.","m":"과장하다"},{"w":"linguistic","en":"Reading daily builds strong linguistic skills.","m":"언어에 관한"},{"w":"wilderness","en":"Two rangers camped in that vast wilderness.","m":"황야, 야생 지역"},{"w":"diversity","en":"Coral reefs hold amazing plant diversity.","m":"다양성"},{"w":"intuition","en":"Her sharp intuition helped solve this riddle.","m":"직관, 직감"},{"w":"ironsmith","en":"The ironsmith shaped a plow on his anvil.","m":"대장장이"},{"w":"nonprofit","en":"These doctors run a nonprofit health clinic.  That local nonprofit planted trees in our park.","m":"adj. 비영리적인 · n. 비영리 단체"},{"w":"reinforce","en":"Workers used steel beams to reinforce the wall.","m":"강화하다, 보강하다"},{"w":"reliable","en":"A reliable compass guides hikers in thick fog.","m":"믿을 수 있는, 든든한"},{"w":"threaten","en":"Dark storm clouds threaten those coastal boats.","m":"위협하다"},{"w":"amplify","en":"Hall speakers amplify the singer's soft voice.","m":"증폭시키다, 키우다"},{"w":"splotch","en":"Blue ink left a dark splotch on this apron.","m":"큰 얼룩점"},{"w":"feeble","en":"A feeble lamp flickered inside the stone hut.","m":"약한, 힘없는"},{"w":"innate","en":"Sea turtles have an innate sense of direction.","m":"타고난, 선천적인"},{"w":"rename","en":"Town leaders voted to rename this main street.","m":"이름을 바꾸다"},{"w":"budge","en":"That heavy boulder did not budge an inch.","m":"조금 움직이다"},{"w":"idle","en":"Farm tractors sat idle during heavy snow.  The tour bus idled beside the museum steps.","m":"adj. 가동되지 않는, 한가한 · v. 공회전하다, 빈둥거리다"},{"w":"mime","en":"Actors mimed pulling a rope across the stage.  A street mime made those children laugh aloud.","m":"v. 몸짓으로 표현하다 · n. 무언극 배우"},{"w":"user","en":"Every library user needs a valid card number.","m":"사용자, 이용자"}],"4":[{"w":"institutional","en":"The museum updated its institutional rules.","m":"제도적인, 기관에 속한"},{"w":"lexicographer","en":"A careful lexicographer tracks new word uses.","m":"사전 편찬자"},{"w":"agricultural","en":"Rich river valleys form prime agricultural land.","m":"농업과 관련된"},{"w":"instinctive","en":"Ducklings have an instinctive skill for swimming.","m":"본능적인, 직감적인"},{"w":"treacherous","en":"Black ice made that steep road treacherous.","m":"매우 위험한, 믿기 힘든"},{"w":"dedication","en":"Her dedication to violin practice won praise.","m":"헌신, 전념"},{"w":"journalist","en":"This journalist interviewed our town mayor.","m":"기자, 언론인"},{"w":"unfriendly","en":"The shopkeeper seemed unfriendly to strangers.","m":"불친절한, 쌀쌀맞은"},{"w":"inclusion","en":"Our school values kindness and full inclusion.","m":"포용, 포함"},{"w":"last name","en":"Guests wrote their last name on these forms.","m":"성, 성씨"},{"w":"life-like","en":"The sculptor carved a life-like wooden owl.","m":"실물과 똑같은"},{"w":"realistic","en":"Our team set a realistic goal for Saturday.","m":"현실적인, 사실적인"},{"w":"senseless","en":"Wasting clean water is a senseless habit.","m":"무의미한, 분별없는"},{"w":"versatile","en":"Bamboo is a versatile plant for building huts.","m":"다재다능한, 다용도인"},{"w":"gasoline","en":"Electric buses run without burning gasoline.","m":"휘발유"},{"w":"inscribe","en":"Artisans inscribed those names on the stone.","m":"새기다, 적다"},{"w":"heroic","en":"Firefighters made a heroic rescue at dawn.","m":"영웅적인, 매우 용감한"},{"w":"burly","en":"Two burly movers lifted this heavy piano.","m":"건장한, 체격이 큰"},{"w":"taunt","en":"Good athletes never taunt a losing rival.  The calm goalie ignored that rude taunt.","m":"v. 놀리다, 조롱하다 · n. 조롱, 비아냥"},{"w":"whine","en":"That puppy gave a soft whine near the door.  Tired hikers did not whine about the heat.","m":"n. 칭얼거림, 낑낑대는 소리 · v. 칭얼거리다, 불평하다"}],"5":[{"w":"superintendent","en":"The superintendent visited our science fair.","m":"교육감, 감독관"},{"w":"crystal-clear","en":"Trout swam in that crystal-clear stream.","m":"수정처럼 맑은"},{"w":"give birth to","en":"Printing presses helped give birth to news.","m":"낳다, 탄생시키다"},{"w":"a third of","en":"Nearly a third of a farm here grows wheat.","m":"삼분의 일에 해당하는"},{"w":"belonging","en":"Teamwork gave new students true belonging.","m":"소속감"},{"w":"companion","en":"A loyal dog was the hiker's sole companion.","m":"동료, 동반자"},{"w":"construct","en":"Crews will construct a steel bridge nearby.  This calendar system is a human construct.","m":"v. 건설하다, 조립하다 · n. 구성 개념, 구조물"},{"w":"elevation","en":"Air grows thin at that high ridge elevation.","m":"해발 고도, 높이"},{"w":"etymology","en":"Our class traced the etymology of these words.","m":"어원, 어원학"},{"w":"fantastic","en":"The choir gave a fantastic spring concert.","m":"환상적인, 굉장한"},{"w":"aptitude","en":"This student shows real aptitude for coding.","m":"소질, 적성"},{"w":"striking","en":"Zebras have a striking black-and-white coat.","m":"눈에 띄는, 두드러진"},{"w":"tolerant","en":"A tolerant leader listens to every neighbor.","m":"관용적인, 너그러운"},{"w":"cholera","en":"Clean wells protect villagers from cholera.","m":"콜레라"},{"w":"corrode","en":"Salty sea spray can corrode those iron chains.","m":"부식시키다, 녹슬게 하다"},{"w":"dioxide","en":"Green leaves absorb carbon dioxide in sunlight.","m":"이산화물"},{"w":"enforce","en":"Park rangers enforce safety rules near cliffs.","m":"시행하다, 집행하다"},{"w":"employ","en":"Orchards employ extra pickers every autumn.","m":"고용하다, 사용하다"},{"w":"shroud","en":"A shroud of gray mist hid the harbor boats.  Low clouds shrouded that snowy mountain peak.","m":"n. 덮개, 장막 · v. 덮다, 가리다"},{"w":"legal","en":"The lawyer offered free legal help to families.","m":"법률적인, 합법적인"}],"6":[{"w":"native tongue","en":"Spanish is that diplomat's native tongue.","m":"모국어"},{"w":"implication","en":"Scientists studied the implication of this test.","m":"파장, 함축된 의미"},{"w":"inspiration","en":"Ocean waves gave the painter fresh inspiration.","m":"영감, 귀감"},{"w":"marketplace","en":"Farmers sold ripe figs in a busy marketplace.","m":"장터, 시장"},{"w":"appreciate","en":"Hikers appreciate cool shade on hot trails.","m":"고마워하다, 진가를 알다"},{"w":"compatible","en":"These two apps are compatible with our tablet.","m":"잘 맞는, 호환되는"},{"w":"definition","en":"He read the first definition in this book.","m":"정의, 단어의 뜻"},{"w":"liveliness","en":"Bright colors added liveliness to that mural.","m":"생기, 활기참"},{"w":"homeowner","en":"Each homeowner planted trees along the lane.","m":"주택 소유자"},{"w":"intellect","en":"Chess puzzles sharpen a player's intellect.","m":"지성, 사고력"},{"w":"political","en":"Voters watched a live political debate on TV.","m":"정치적인"},{"w":"economic","en":"Busy ports bring steady economic growth.","m":"경제와 관련된"},{"w":"fracture","en":"The X-ray showed a small fracture in his wrist.  Thick lake ice can fracture under a truck.","m":"n. 골절, 균열 · v. 부러지다, 갈라지다"},{"w":"transfer","en":"She will transfer these files to my laptop.  This rail ticket includes one free bus transfer.","m":"v. 옮기다, 이동하다 · n. 이동, 환승"},{"w":"clinic","en":"Nurses greeted patients at that village clinic.","m":"진료소, 의원"},{"w":"debris","en":"Volunteers cleared storm debris off the road.","m":"잔해, 파편"},{"w":"perish","en":"Tender sprouts perish quickly in bitter frost.","m":"죽다, 소멸하다"},{"w":"stifle","en":"He tried to stifle a yawn during the lecture.","m":"억누르다, 참다"},{"w":"anger","en":"Deep breaths helped calm her sudden anger.  Broken promises angered those loyal fans.","m":"n. 화, 분노 · v. 화나게 하다"},{"w":"feat","en":"Crossing the icy strait was a daring feat.","m":"위업, 대단한 업적"}],"7":[{"w":"reconciliation","en":"Honest talks led to peaceful reconciliation.","m":"화해"},{"w":"wholehearted","en":"We gave the plan our wholehearted support.","m":"진심 어린, 전력을 다한"},{"w":"capability","en":"This rover has the capability to drill rock.","m":"역량, 능력"},{"w":"conformity","en":"Strict school uniforms encouraged conformity.","m":"순응, 일치"},{"w":"obligation","en":"Drivers have an obligation to yield at signs.","m":"의무, 책임"},{"w":"theologian","en":"That medieval theologian wrote books in Latin.","m":"신학자"},{"w":"amazingly","en":"Desert seeds sprout amazingly fast after rain.","m":"놀랍게도"},{"w":"energetic","en":"These energetic puppies chased a red ball.","m":"활기찬, 활동적인"},{"w":"observant","en":"An observant ranger spotted fresh bear tracks.","m":"관찰력이 뛰어난"},{"w":"tentative","en":"We set a tentative date for the camp trip.","m":"잠정적인, 머뭇거리는"},{"w":"fragrant","en":"Soft fragrant needles covered those pine paths.","m":"향기로운"},{"w":"absence","en":"The coach noted his absence from practice.","m":"부재, 결석"},{"w":"charity","en":"This food charity delivers meals every Sunday.","m":"자선, 자선 단체"},{"w":"come in","en":"Printed dictionaries began to come in widely.","m":"도입되다, 들어오다"},{"w":"immense","en":"An immense glacier filled the mountain valley.","m":"거대한, 어마어마한"},{"w":"elated","en":"Our choir felt elated after winning first prize.","m":"매우 기쁜, 들뜬"},{"w":"jostle","en":"Eager shoppers jostled near the market stall.  A sudden jostle spilled water from his cup.","m":"v. 떠밀다, 부딪치다 · n. 떠밂, 밀침"},{"w":"outage","en":"Candles lit our kitchen during that outage.","m":"정전, 공급 중단"},{"w":"aroma","en":"A warm aroma of roasted corn filled the street.","m":"향기, 좋은 냄새"},{"w":"cramp","en":"A sharp leg cramp slowed the tired runner.  Icy river water cramped the swimmer's calf.","m":"n. 경련, 복통 · v. 경련이 나게 하다"}],"8":[{"w":"encroachment","en":"Park rules stopped encroachment on wetlands.","m":"침범, 잠식"},{"w":"for instance","en":"Root crops, for instance carrots, store well.","m":"예를 들어"},{"w":"difficulty","en":"Climbers faced great difficulty on icy cliffs.","m":"어려움, 난관"},{"w":"perceptive","en":"That perceptive reader noticed a subtle clue.","m":"통찰력 있는, 예리한"},{"w":"boundless","en":"Young inventors bring boundless curiosity.","m":"무한한, 끝없는"},{"w":"primitive","en":"Early settlers built primitive log shelters.","m":"원시적인, 초기 형태의"},{"w":"transport","en":"Barges transport grain down the wide river.  Rail transport links these mountain towns.","m":"v. 운반하다, 수송하다 · n. 운송, 수송 수단"},{"w":"diarrhea","en":"Boiled water prevents diarrhea at camp.","m":"설사"},{"w":"emphasis","en":"Our coach puts strong emphasis on fair play.","m":"강조, 중점"},{"w":"flourish","en":"Ferns flourish in this shady forest glen.  The conductor bowed with a grand flourish.","m":"v. 번영하다, 잘 자라다 · n. 과시하는 큰 몸짓"},{"w":"obedient","en":"An obedient guide dog waited by the curb.","m":"순종하는, 말 잘 듣는"},{"w":"apparel","en":"This shop sells warm winter hiking apparel.","m":"의류, 복장"},{"w":"coexist","en":"Herds and wild birds coexist on those plains.","m":"공존하다"},{"w":"exploit","en":"Strict labor laws forbid firms to exploit kids.  Readers loved that explorer's polar exploit.","m":"v. 착취하다, 부당 이용하다 · n. 용감한 업적, 모험"},{"w":"pollute","en":"Chemical leaks can pollute a clean river.","m":"오염시키다"},{"w":"tourism","en":"Coastal tourism supports many island inns.","m":"관광업, 관광"},{"w":"resign","en":"The treasurer chose to resign in December.","m":"사임하다, 물러나다"},{"w":"dense","en":"Mist hung low inside the dense pine woods.","m":"빽빽한, 짙은"},{"w":"lurch","en":"Our ferry lurched when a huge wave struck.  With a sharp lurch, the old tram started up.","m":"v. 갑자기 휘청하다 · n. 휘청거림, 덜컥임"},{"w":"fray","en":"Three new debaters entered the lively fray.","m":"논쟁, 치열한 경쟁"}],"9":[{"w":"experienced","en":"An experienced guide led our canyon hike.","m":"경험이 풍부한, 숙련된"},{"w":"sustainable","en":"Solar panels provide sustainable clean power.","m":"지속 가능한"},{"w":"analytical","en":"Her analytical mind solved that code fast.","m":"분석적인"},{"w":"continuous","en":"Three days of continuous rain swelled creeks.","m":"계속되는, 끊임없는"},{"w":"pedestrian","en":"The driver stopped for a careful pedestrian.  Trees shade this quiet pedestrian walkway.","m":"n. 보행자 · adj. 보행자 전용인"},{"w":"cherished","en":"Grandma shared her cherished family recipe.","m":"소중히 여기는"},{"w":"evergreen","en":"Snow rested on a tall evergreen by our gate.  Deer sheltered inside those evergreen woods.","m":"n. 상록수 · adj. 사철 푸른"},{"w":"publicity","en":"Radio interviews gave our play wide publicity.","m":"대중의 관심, 홍보"},{"w":"linguist","en":"The linguist recorded songs in a rare dialect.","m":"언어학자"},{"w":"navigate","en":"Sailors used bright stars to navigate at sea.","m":"항해하다, 길을 찾다"},{"w":"portrait","en":"An oil portrait of the founder hung upstairs.","m":"초상화, 인물 사진"},{"w":"consent","en":"Parents must consent before this camp trip.  Builders began work with the owner's consent.","m":"v. 동의하다, 허락하다 · n. 동의, 허락"},{"w":"petrify","en":"Minerals slowly petrify buried ancient logs.","m":"겁먹게 하다, 석화시키다"},{"w":"poverty","en":"Job training helped families escape poverty.","m":"가난, 빈곤"},{"w":"several","en":"We spotted several herons along that marsh.","m":"몇몇의, 여럿인"},{"w":"leeway","en":"Leaving early gave us leeway for traffic.","m":"여유, 재량권"},{"w":"strive","en":"Rowers strive to keep a smooth, even pace.","m":"애쓰다, 노력하다"},{"w":"suffer","en":"Crops suffer whenever summer rain fails.","m":"고통받다, 시달리다"},{"w":"canoe","en":"Two scouts paddled a cedar canoe downstream.  Campers canoed across the calm bay at dawn.","m":"n. 카누, 좁은 배 · v. 카누를 타고 가다"},{"w":"gale","en":"A fierce autumn gale rattled these shutters.","m":"강풍"}],"10":[{"w":"recognizable","en":"The lighthouse tower is recognizable in fog.","m":"알아볼 수 있는"},{"w":"domesticate","en":"Ancient herders learned to domesticate sheep.","m":"길들이다, 재배하다"},{"w":"predicament","en":"Missing the last ferry put us in a predicament.","m":"곤경, 난처한 상황"},{"w":"better-off","en":"Villagers felt better-off after the harvest.","m":"형편이 더 나은"},{"w":"diagonally","en":"She folded this square sheet diagonally.","m":"대각선으로, 비스듬히"},{"w":"unorthodox","en":"That coach used an unorthodox passing play.","m":"독창적인, 관례를 깬"},{"w":"deviation","en":"Storm winds caused a deviation in our route.","m":"일탈, 벗어남"},{"w":"editorial","en":"Today's paper printed an editorial on parks.  These reporters met the editorial board.","m":"n. 신문 사설 · adj. 편집과 관련된"},{"w":"prominent","en":"A prominent astronomer spoke at our hall.","m":"저명한, 두드러진"},{"w":"strenuous","en":"Climbing that steep ridge was strenuous work.","m":"몹시 힘든, 격렬한"},{"w":"directly","en":"Sunlight shone directly into the greenhouse.","m":"곧장, 직접적으로"},{"w":"displace","en":"Rising floodwaters can displace river towns.","m":"이주시키다, 밀어내다"},{"w":"sympathy","en":"Neighbors offered warm sympathy after his loss.","m":"동정, 위로, 공감"},{"w":"freedom","en":"Citizens celebrated freedom with music.","m":"자유"},{"w":"horizon","en":"White sails appeared on the distant horizon.","m":"지평선, 수평선"},{"w":"motion","en":"Gentle wave motion rocked our anchored boat.  The crossing guard motioned for cars to halt.","m":"n. 움직임, 동작 · v. 몸짓으로 신호하다"},{"w":"rotate","en":"Windmill blades rotate briskly in sea breezes.","m":"회전하다, 교대로 하다"},{"w":"bland","en":"Fresh herbs improved this bland potato soup.","m":"싱거운, 특징 없는"},{"w":"onset","en":"Geese fly south before the onset of winter.","m":"시작, 발발"},{"w":"prone","en":"Low riverbanks are prone to spring flooding.","m":"겪기 쉬운, 엎드린"}],"11":[{"w":"pros and cons","en":"Our council weighed the pros and cons fairly.","m":"장단점, 찬반양론"},{"w":"disciplined","en":"A disciplined swimmer trains early each day.","m":"규율 있는, 성실한"},{"w":"condolence","en":"Friends sent a card of condolence to his home.","m":"애도, 조의"},{"w":"respectful","en":"Visitors stayed quiet and respectful indoors.","m":"공손한, 존중하는"},{"w":"revelation","en":"That diary page brought a startling revelation.","m":"뜻밖의 깨달음, 새 발견"},{"w":"pollutant","en":"New filters trap each toxic pollutant in smoke.","m":"오염 물질"},{"w":"sanctuary","en":"Migrating cranes rest in this marsh sanctuary.","m":"보호 구역, 안식처"},{"w":"biblical","en":"Scholars translated those ancient biblical scrolls.","m":"성서와 관련된"},{"w":"coverage","en":"Live news coverage tracked the lunar landing.","m":"언론 보도, 취재"},{"w":"downfall","en":"Greed and waste caused the empire's downfall.","m":"몰락, 파멸"},{"w":"brittle","en":"Dry autumn twigs turned brittle under our boots.","m":"깨지기 쉬운, 바삭한"},{"w":"obvious","en":"Muddy prints left an obvious clue indoors.","m":"분명한, 명백한"},{"w":"toolkit","en":"The mechanic carried a steel toolkit outside.","m":"연장통, 도구 모음"},{"w":"visible","en":"Bright Mars was visible above those pine hills.","m":"눈에 보이는"},{"w":"effect","en":"Warm spring sun had a quick effect on buds.  The new principal effected helpful rule changes.","m":"n. 효과, 영향 · v. 초래하다, 이루다"},{"w":"sparse","en":"Only sparse bushes grow on this rocky slope.","m":"드문드문한, 희박한"},{"w":"drape","en":"She draped a shawl over that wooden chair.  Thick velvet drapes blocked the afternoon glare.","m":"v. 느슨하게 걸치다 · n. 휘장, 두꺼운 커튼"},{"w":"fiber","en":"Oats and apples give our diet rich plant fiber.","m":"섬유, 식이 섬유"},{"w":"harsh","en":"Caribou survive harsh winters on arctic plains.","m":"혹독한, 거친"},{"w":"ooze","en":"Golden sap oozed from these cut pine branches.  Tiny crabs burrowed into the soft tidal ooze.","m":"v. 스며 나오다 · n. 진흙, 개펄"}],"12":[{"w":"conservation","en":"Soil conservation keeps farm fields fertile.","m":"자연 보호, 보존"},{"w":"misinterpret","en":"Readers should not misinterpret this short joke.","m":"오해하다, 잘못 해석하다"},{"w":"affirmation","en":"Kind affirmation from a tutor built her pride.","m":"긍정, 격려의 확언"},{"w":"frustration","en":"He hid his frustration when the kite tangled.","m":"좌절감, 답답함"},{"w":"overflowing","en":"Baskets sat overflowing with ripe autumn pears.","m":"넘쳐흐르는"},{"w":"subscriber","en":"Every magazine subscriber got a bonus map.","m":"구독자"},{"w":"attribute","en":"Coaches attribute our win to daily teamwork.  Calm patience is a key attribute of a surgeon.","m":"v. 원인을 돌리다 · n. 특성, 자질"},{"w":"overpower","en":"Swift rapids can overpower a small wooden raft.","m":"제압하다, 압도하다"},{"w":"anti-war","en":"Students painted an anti-war poster for peace.","m":"전쟁에 반대하는"},{"w":"equal to","en":"Four quarts are equal to one full gallon.","m":"동등한, 맞먹는"},{"w":"improper","en":"Shouting in the hall is improper behavior.","m":"부적절한, 그릇된"},{"w":"pathetic","en":"That soaked stray kitten gave a pathetic mew.","m":"처량한, 불쌍한"},{"w":"richness","en":"Compost added richness to these garden beds.","m":"풍부함, 풍요로움"},{"w":"cluster","en":"Vines bore a heavy cluster of purple grapes.  Moths clustered around the warm porch lantern.","m":"n. 무리, 송이 · v. 모이다, 무리 짓다"},{"w":"exhibit","en":"Young painters exhibit canvases at town hall.  Our class toured that dinosaur bone exhibit.","m":"v. 전시하다, 드러내다 · n. 전시품, 전시회"},{"w":"in need","en":"Winter coat drives aid families in need.","m":"어려움에 처한"},{"w":"inhibit","en":"Lack of sunlight can inhibit seedling growth.","m":"억제하다, 방해하다"},{"w":"topple","en":"Fierce gusts toppled a dead elm in the yard.","m":"넘어지다, 쓰러뜨리다"},{"w":"humid","en":"Jungle air feels warm and humid all afternoon.","m":"습한, 눅눅한"},{"w":"task","en":"Sorting those seed packets was a simple task.","m":"일, 과업"}],"13":[{"w":"circulation","en":"The city paper doubled its circulation.","m":"발행 부수, 유통, 순환"},{"w":"cooperation","en":"Full cooperation helped our team win.","m":"협력, 협동"},{"w":"philosopher","en":"That Greek philosopher taught in Athens.","m":"철학자"},{"w":"preliminary","en":"We reviewed these preliminary test scores.  Our sprinter won the first preliminary.","m":"adj. 예비 단계인, 사전에 하는 · n. 예선, 사전 준비"},{"w":"deal with","en":"Calm leaders deal with trouble wisely.","m":"~을 다루다, 처리하다"},{"w":"ingrained","en":"Polite manners became ingrained in us.","m":"몸에 밴, 뿌리 깊은"},{"w":"commonly","en":"Clams are commonly found along mudflats.","m":"흔히, 보통"},{"w":"distinct","en":"This bird has a distinct yellow crest.","m":"뚜렷한, 분명히 다른"},{"w":"obstacle","en":"Deep mud became an obstacle for hikers.","m":"장애물, 난관"},{"w":"reassure","en":"The pilot spoke to reassure passengers.","m":"안심시키다"},{"w":"bouquet","en":"My sister bought a bouquet of tulips.","m":"꽃다발"},{"w":"quality","en":"Patience is a helpful quality in chess.","m":"품질, 자질"},{"w":"sheathe","en":"Guards sheathe those swords after drills.","m":"칼집에 넣다, 감싸다"},{"w":"mentor","en":"That chess coach became my kind mentor.  Senior nurses mentor new hospital staff.","m":"n. 멘토, 지도자 · v. 조언하며 지도하다"},{"w":"crave","en":"Tired runners crave cold water afterward.","m":"갈망하다, 몹시 원하다"},{"w":"gripe","en":"Some fans gripe whenever tickets sell out.  His main gripe was the slow bus schedule.","m":"v. 불평하다, 투덜거리다 · n. 불만, 불평"},{"w":"urban","en":"Pocket parks brighten many urban streets.","m":"도시에 속한, 도시적인"},{"w":"poll","en":"This class poll chose Friday for art day.  Reporters will poll voters before Tuesday.","m":"n. 여론 조사, 투표 · v. 여론을 조사하다"},{"w":"swat","en":"Campers swat mosquitoes near the river.","m":"찰싹 때려잡다"},{"w":"unit","en":"A meter is a basic unit of length.","m":"단위, 단일체"}],"14":[{"w":"southeastern","en":"Warm winds blew across southeastern hills.","m":"남동쪽에 위치한"},{"w":"opportunity","en":"This trip gave us a rare opportunity.","m":"기회"},{"w":"cultivate","en":"Villagers cultivate rice in those valleys.","m":"경작하다, 기르다"},{"w":"abdicate","en":"The aging king decided to abdicate.","m":"퇴위하다, 왕위를 버리다"},{"w":"mischief","en":"That puppy got into mischief indoors.","m":"장난, 말썽"},{"w":"owing to","en":"Flights paused owing to thick coastal fog.","m":"~ 때문에"},{"w":"pay back","en":"I will pay back the loan on Friday.","m":"돈을 갚다, 돌려주다"},{"w":"ravenous","en":"Our rowers felt ravenous after practice.","m":"몹시 배고픈, 굶주린"},{"w":"scribble","en":"Doctors sometimes scribble brief notes.  Nobody could read this messy scribble.","m":"v. 휘갈겨 쓰다 · n. 휘갈겨 쓴 글씨, 낙서"},{"w":"taxpayer","en":"Every taxpayer helps fund public schools.","m":"납세자"},{"w":"condemn","en":"Judges condemn cheating in every contest.","m":"규탄하다, 강하게 비난하다"},{"w":"endemic","en":"This lizard is endemic to one dry island.","m":"특정 지역에 고유한"},{"w":"grapple","en":"Scientists grapple with climate puzzles.","m":"씨름하다, 고심하다"},{"w":"rapport","en":"The tutor built rapport with her students.","m":"신뢰 관계, 유대감"},{"w":"tricky","en":"That final riddle proved quite tricky.","m":"까다로운, 다루기 힘든"},{"w":"adapt","en":"Desert foxes adapt to hot dry summers.","m":"적응하다, 맞추어 바꾸다"},{"w":"brawl","en":"Guards stopped a brawl outside the gate.  Rival gulls brawl over scraps on docks.","m":"n. 시끄러운 싸움, 난투 · v. 시끄럽게 싸우다"},{"w":"quest","en":"The brave knight began a quest for peace.","m":"탐색, 긴 여정"},{"w":"wedge","en":"Workers wedge this block under that door.  The carpenter drove an iron wedge into oak.","m":"v. 단단히 끼워 넣다 · n. 쐐기, 쐐기 모양 조각"},{"w":"mark","en":"Rangers mark safe trails with blue paint.  Wet boots left a dark mark on those tiles.","m":"v. 표시하다, 기록하다 · n. 자국, 표시"}],"15":[{"w":"mathematics","en":"Astronomers rely on mathematics daily.","m":"수학"},{"w":"equivalent","en":"Four quarters are equivalent to one dollar.  Honey served as an equivalent to sugar.","m":"adj. 동등한, 같은 가치를 지닌 · n. 동등한 것, 상응하는 양"},{"w":"waterborne","en":"Clean wells prevent waterborne illness.","m":"물을 통해 옮는, 수인성인"},{"w":"northward","en":"Wild geese migrated northward in April.","m":"북쪽으로"},{"w":"recipient","en":"The medal recipient thanked her family.","m":"수령인, 받는 사람"},{"w":"spotlight","en":"The young violinist stood in the spotlight.  These articles spotlight local inventors.","m":"n. 집중 조명, 대중의 주목 · v. 집중 조명하다, 부각하다"},{"w":"constant","en":"That room keeps a constant temperature.  Change remained one constant in history.","m":"adj. 끊임없는, 일정한 · n. 변하지 않는 것, 상수"},{"w":"dictator","en":"Citizens opposed the cruel dictator.","m":"독재자"},{"w":"diminish","en":"Thick curtains diminish street noise.","m":"줄어들다, 감소시키다"},{"w":"restrain","en":"A strong leash helped restrain that hound.","m":"제지하다, 억누르다"},{"w":"confide","en":"Close friends confide honest worries.","m":"비밀을 털어놓다"},{"w":"deflect","en":"The goalie dove to deflect the puck.","m":"비껴가게 하다, 돌리다"},{"w":"erosion","en":"Grass roots slow erosion along steep banks.","m":"침식, 풍화 작용"},{"w":"mundane","en":"Folding socks felt like a mundane chore.","m":"평범한, 일상적이고 지루한"},{"w":"notable","en":"This bridge was a notable feat of design.  Town notables gathered at that banquet.","m":"adj. 주목할 만한, 두드러진 · n. 저명인사, 유명 인사"},{"w":"repaint","en":"Workers will repaint the library doors.","m":"페인트를 다시 칠하다"},{"w":"bungle","en":"Nervous actors may bungle opening lines.","m":"서투르게 망치다"},{"w":"casual","en":"Guests wore casual clothes to our picnic.","m":"격식 없는, 편안한"},{"w":"donate","en":"Families donate winter coats every autumn.","m":"기부하다, 기증하다"},{"w":"dwell","en":"Mountain goats dwell on those rocky cliffs.","m":"살다, 거주하다"}],"16":[{"w":"censorship","en":"Editors spoke out against press censorship.","m":"검열, 표현 통제"},{"w":"disruptive","en":"Loud chatter grew disruptive in class.","m":"방해가 되는, 소란스러운"},{"w":"intriguing","en":"This mystery novel has an intriguing plot.","m":"매우 흥미로운, 호기심을 끄는"},{"w":"sanitation","en":"Good sanitation protects public health.","m":"공중위생, 위생 설비"},{"w":"vulnerable","en":"Sea turtle nests remain vulnerable on sand.","m":"취약한, 상처받기 쉬운"},{"w":"duplicate","en":"The clerk can duplicate that brass key.  She kept a duplicate ticket in her bag.","m":"v. 똑같이 복제하다 · adj. 완전히 똑같은, 사본인"},{"w":"colossal","en":"A colossal iceberg drifted past our ship.","m":"거대한, 엄청나게 큰"},{"w":"dominate","en":"Pine forests dominate those northern hills.","m":"지배하다, 우뚝 솟아 압도하다"},{"w":"donation","en":"The shelter thanked us for our donation.","m":"기부금, 기증품"},{"w":"eastward","en":"Dark rain clouds drifted eastward at noon.  Our crew began its eastward voyage early.","m":"adv. 동쪽으로 · adj. 동쪽으로 향하는"},{"w":"portable","en":"We packed a portable stove for camping.","m":"휴대하기 쉬운, 이동식인"},{"w":"consist","en":"These salads consist of greens and nuts.","m":"이루어져 있다, 구성되다"},{"w":"diverse","en":"Coral reefs shelter diverse sea creatures.","m":"다양한, 여러 가지인"},{"w":"salvage","en":"Divers worked to salvage the sunken bell.  Barges carried metal salvage into port.","m":"v. 구조하다, 건져 내다 · n. 인양된 물품, 회수물"},{"w":"author","en":"That famous author visited our book fair.","m":"저자, 작가"},{"w":"export","en":"Local orchards export apples every fall.  Coffee remains a major export of Brazil.","m":"v. 수출하다 · n. 수출품, 수출"},{"w":"pursue","en":"My cousin plans to pursue marine science.","m":"추구하다, 뒤쫓다"},{"w":"unique","en":"Each snowflake forms a unique crystal.","m":"유일한, 아주 독특한"},{"w":"excel","en":"Focused students excel in music and math.","m":"뛰어나다, 탁월하다"},{"w":"handy","en":"This small flashlight proved very handy.","m":"유용한, 가까이 있어 편리한"}],"17":[{"w":"unparalleled","en":"The canyon offered unparalleled views.","m":"비할 데 없는, 독보적인"},{"w":"comprehend","en":"Diagrams help readers comprehend science.","m":"이해하다, 파악하다"},{"w":"intercept","en":"Our defender leaped to intercept the pass.","m":"가로채다, 도중에 막다"},{"w":"luxurious","en":"Travelers rested in a luxurious cabin.","m":"호화로운, 고급스러운"},{"w":"trademark","en":"This red leaf is our bakery's trademark.  The inventor chose to trademark that name.","m":"n. 등록 상표, 고유한 특징 · v. 상표로 등록하다"},{"w":"visualize","en":"Skaters visualize each jump before events.","m":"마음속에 그리다, 시각화하다"},{"w":"dyslexia","en":"Audio books help students with dyslexia.","m":"난독증"},{"w":"westward","en":"Covered wagons rolled westward for weeks.","m":"서쪽으로"},{"w":"acclaim","en":"Critics acclaim the conductor's skill.  That pianist earned international acclaim.","m":"v. 칭송하다, 극찬하다 · n. 찬사, 큰 호평"},{"w":"cassava","en":"Farmers harvest cassava in dry seasons.","m":"카사바"},{"w":"defense","en":"Thick bark gives oaks a strong defense.","m":"방어, 수비"},{"w":"educate","en":"Museums educate visitors about history.","m":"교육하다, 가르치다"},{"w":"inflate","en":"Guides inflate these rafts before noon.","m":"부풀리다, 공기를 채우다"},{"w":"mammoth","en":"Scientists found a mammoth frozen in ice.  Cleaning the stadium was a mammoth job.","m":"n. 매머드 · adj. 매머드처럼 거대한"},{"w":"thrifty","en":"That thrifty shopper compares every price.","m":"검소한, 알뜰한"},{"w":"import","en":"Many bakeries import vanilla from abroad.  Bananas are a popular import in winter.","m":"v. 수입하다 · n. 수입품, 수입"},{"w":"ripple","en":"Gentle breezes made the pond ripple.  One pebble sent a ripple across that pool.","m":"v. 잔물결이 일다 · n. 잔물결, 파장"},{"w":"hardy","en":"These hardy shrubs bloom even in frost.","m":"강인한, 추위에 잘 견디는"},{"w":"logic","en":"Clear logic helped our debaters succeed.","m":"논리, 타당한 추론"},{"w":"scour","en":"Cooks scour the iron pans after dinner.","m":"박박 문질러 닦다, 샅샅이 뒤지다"}],"18":[{"w":"break the record","en":"Our swimmer trained to break the record.","m":"최고 기록을 깨다"},{"w":"comparison","en":"This chart makes price comparison simple.","m":"비교, 대조"},{"w":"diagnostic","en":"The clinic ran a diagnostic reading quiz.  That software diagnostic spotted one bug.","m":"adj. 원인을 진단하는 · n. 진단 검사, 진단 도구"},{"w":"trust fund","en":"Grandpa set up a trust fund for college.","m":"신탁 기금"},{"w":"turbulence","en":"Sudden turbulence shook the cabin slightly.","m":"난기류, 격동"},{"w":"mechanism","en":"This lock has a clever brass mechanism.","m":"작동 장치, 방어 기제"},{"w":"ancestor","en":"One ancestor of ours built wooden ships.","m":"조상, 선조"},{"w":"duration","en":"Phones stayed off for the exam's duration.","m":"지속 기간"},{"w":"mediocre","en":"Cold fries made that lunch feel mediocre.","m":"그저 그런, 평범한"},{"w":"migraine","en":"Bright glare triggered a sudden migraine.","m":"편두통"},{"w":"anguish","en":"The lost hiker's family waited in anguish.  Players need not anguish over one loss.","m":"n. 극심한 고통, 고뇌 · v. 몹시 괴로워하다, 고뇌하다"},{"w":"beloved","en":"Students cheered for their beloved coach.","m":"많은 사랑을 받는, 소중한"},{"w":"earnest","en":"Her earnest apology calmed the teammates.","m":"진지한, 성실한"},{"w":"jubilee","en":"Our town held a parade for its jubilee.","m":"기념 축제, 50주년 기념일"},{"w":"ongoing","en":"These ongoing repairs will end next month.","m":"계속 진행 중인"},{"w":"embody","en":"Rescue dogs embody loyalty and courage.","m":"구현하다, 상징하다"},{"w":"scorch","en":"Dry summer winds can scorch young crops.  A hot pan left a scorch on that counter.","m":"v. 표면을 그을리다, 태우다 · n. 그을린 자국"},{"w":"choke","en":"Thick dust made the riders choke briefly.","m":"숨이 막히다, 목이 메다"},{"w":"major","en":"This port plays a major role in trade.  My sister plans to major in biology.","m":"adj. 주요한, 중대한 · v. 대학에서 전공하다"},{"w":"plea","en":"The mayor heard their plea for clean parks.","m":"간청, 탄원"}],"19":[{"w":"unintentionally","en":"He unintentionally deleted that photo.","m":"의도치 않게, 실수로"},{"w":"global warming","en":"Melting glaciers reflect global warming.","m":"지구 온난화"},{"w":"in an instant","en":"The frog caught a fly in an instant.","m":"순식간에, 즉시"},{"w":"continental","en":"Railways linked those continental cities.","m":"대륙에 속한, 대륙적인"},{"w":"evaluation","en":"This reading evaluation took one hour.","m":"평가, 정밀 검사"},{"w":"investment","en":"Solar panels proved a wise investment.","m":"투자, 투자금"},{"w":"monotonous","en":"Counting bolts felt monotonous by noon.","m":"단조로운, 변화 없이 지루한"},{"w":"relentless","en":"The desert heat stayed relentless all day.","m":"끊임없는, 가차 없는"},{"w":"principle","en":"Fair play is our club's core principle.","m":"기본 원리, 도덕적 신념"},{"w":"procedure","en":"Every lab follows this safety procedure.","m":"절차, 진행 방식"},{"w":"commence","en":"The spring concert will commence at six.","m":"시작되다, 개시하다"},{"w":"estimate","en":"Guides estimate that oak's age at 300.  The roofer wrote a clear repair estimate.","m":"v. 추정하다, 어림잡다 · n. 추정치, 견적"},{"w":"heavenly","en":"Warm cinnamon rolls smelled heavenly.","m":"더없이 황홀한, 하늘에 속한"},{"w":"horrible","en":"Skunk spray leaves a horrible odor behind.","m":"끔찍한, 지독한"},{"w":"obscure","en":"Thick clouds obscure those mountain peaks.  She quoted an obscure poet from Scotland.","m":"v. 가리다, 흐릿하게 하다 · adj. 모호한, 잘 알려지지 않은"},{"w":"extend","en":"The museum will extend Friday hours.","m":"연장하다, 길게 뻗다"},{"w":"squint","en":"Bright snow made these skiers squint.","m":"눈을 가늘게 뜨고 보다"},{"w":"moral","en":"Telling truth is a moral duty for all.  This old fable teaches a clear moral.","m":"adj. 도덕적인, 옳고 그름에 관한 · n. 이야기가 주는 교훈"},{"w":"fare","en":"Subway fare rose by twenty cents in May.  Prepared students fare well on finals.","m":"n. 교통 요금, 운임 · v. 일을 해 나가다, 지내다"},{"w":"kin","en":"Distant kin gathered for Grandma's dinner.","m":"친척, 혈족"}],"20":[{"w":"throughout the ages","en":"The folk songs lasted throughout the ages.","m":"여러 시대에 걸쳐"},{"w":"controversial","en":"That new highway plan grew controversial.","m":"논란이 많은"},{"w":"reluctantly","en":"The tired boy reluctantly closed his book.","m":"마지못해, 내키지 않게"},{"w":"specialist","en":"An eye specialist checked her vision.  Divers carried specialist rescue gear.","m":"n. 전문가, 전문의 · adj. 전문적인, 특수 분야를 다루는"},{"w":"unlawfully","en":"Poachers unlawfully trapped wild turtles.","m":"불법으로, 위법하게"},{"w":"basically","en":"These two maps are basically identical.","m":"기본적으로, 근본적으로"},{"w":"selective","en":"That orchestra is selective at tryouts.","m":"까다롭게 고르는, 선택적인"},{"w":"disagree","en":"Polite debaters can disagree calmly.","m":"의견이 다르다, 동의하지 않다"},{"w":"eloquent","en":"Her eloquent speech inspired the seniors.","m":"설득력 있는, 달변인"},{"w":"marooned","en":"Storm waves kept those sailors marooned.","m":"고립된, 오도 가도 못하는"},{"w":"proclaim","en":"The governor will proclaim June Parks Day.","m":"공식 선언하다, 선포하다"},{"w":"commend","en":"Principals commend helpful peer tutors.","m":"칭찬하다, 표창하다"},{"w":"conceal","en":"Tall reeds conceal a duck nest nearby.","m":"감추다, 숨기다"},{"w":"confirm","en":"Lab tests confirm that the water is pure.","m":"사실임을 확인하다, 확정하다"},{"w":"abroad","en":"My uncle taught science abroad for years.","m":"해외에, 외국으로"},{"w":"blurry","en":"Camera shake made this snapshot blurry.","m":"흐릿한, 초점이 안 맞는"},{"w":"option","en":"Taking the ferry was our fastest option.  A film studio chose to option her novel.","m":"n. 선택권, 선택지 · v. 판권을 계약하다"},{"w":"soothe","en":"Warm honey tea helped soothe my throat.","m":"달래다, 통증을 완화하다"},{"w":"quite","en":"The autumn breeze felt quite brisk today.","m":"꽤, 상당히"},{"w":"steel","en":"Cables of thick steel support that span.  Climbers steel themselves before steep ice.","m":"n. 강철 · v. 마음을 단단히 먹다"}],"21":[{"w":"approximately","en":"The flight took approximately four hours.","m":"대략, 약"},{"w":"neurological","en":"Doctors ran a neurological checkup today.","m":"신경학적인, 신경계와 관련된"},{"w":"controversy","en":"This stadium fee sparked controversy.","m":"논란, 거센 논쟁"},{"w":"humiliation","en":"Kind words spared him from humiliation.","m":"굴욕감, 심한 창피함"},{"w":"anchorman","en":"That anchorman reported storm updates.","m":"뉴스 앵커, 주 진행자"},{"w":"premature","en":"Cheering before the whistle was premature.","m":"시기상조인, 너무 이른"},{"w":"purposely","en":"She purposely left space for diagrams.","m":"일부러, 고의로"},{"w":"arrogant","en":"An arrogant boast annoyed those players.","m":"거만한, 오만한"},{"w":"ceremony","en":"Parents clapped at the award ceremony.","m":"기념식, 의식"},{"w":"fragile","en":"Movers wrapped these fragile bowls well.","m":"깨지기 쉬운, 연약한"},{"w":"harmony","en":"Three singers blended in sweet harmony.","m":"화음, 조화"},{"w":"provoke","en":"Rude remarks often provoke arguments.","m":"화나게 하다, 유발하다"},{"w":"sustain","en":"Clean rivers sustain farms and wildlife.","m":"유지하다, 지탱하다"},{"w":"veteran","en":"The navy veteran shared rescue stories.  A veteran pilot landed safely in fog.","m":"n. 참전 용사, 베테랑 · adj. 경험이 풍부한, 노련한"},{"w":"delist","en":"Officials voted to delist bald eagles.","m":"목록에서 제외하다"},{"w":"primly","en":"She sat primly with folded hands.","m":"단정하게, 새침하게"},{"w":"stench","en":"Rotten seaweed gave off a foul stench.","m":"악취, 지독한 냄새"},{"w":"stub","en":"Watch out or you may stub your toe.  He saved this ticket stub in his coat.","m":"v. 발가락을 부딪치다 · n. 토막, 표 절취 조각"},{"w":"tart","en":"Green apples taste crisp and tart.  That bakery sells a fresh berry tart.","m":"adj. 시큼한, 새콤한 · n. 과일 타르트"},{"w":"age","en":"Oak barrels help fine cheeses age slowly.  Bronze tools marked a new age of craft.","m":"v. 나이가 들다, 숙성되다 · n. 나이, 시대"}],"22":[{"w":"multisensory","en":"Sand letters make a multisensory lesson.","m":"여러 감각을 활용하는"},{"w":"imaginative","en":"This imaginative poster won first prize.","m":"상상력이 풍부한, 창의적인"},{"w":"beneficial","en":"Ladybugs are beneficial to rose gardens.","m":"유익한, 이로운"},{"w":"sarcastic","en":"His sarcastic tone hurt the new player.","m":"비꼬는, 빈정대는"},{"w":"campaign","en":"Our recycling campaign cut school waste.  Students campaign for safer bike lanes.","m":"n. 캠페인, 조직적 운동 · v. 캠페인을 벌이다"},{"w":"creation","en":"That clay dragon was her best creation.","m":"창작물, 창조"},{"w":"slightly","en":"Dad opened the window slightly for air.","m":"약간, 조금"},{"w":"coastal","en":"Lighthouses warn ships near coastal rocks.","m":"연안에 있는, 해안에 위치한"},{"w":"cordial","en":"The host gave visitors a cordial welcome.","m":"다정한, 진심 어린"},{"w":"delight","en":"Puppies watched snow fall with delight.  Puppet shows always delight young guests.","m":"n. 큰 기쁨, 즐거움 · v. 크게 기쁘게 하다"},{"w":"parched","en":"Summer rain soaked those parched fields.","m":"바싹 마른, 몹시 목마른"},{"w":"terrain","en":"Mules crossed the rocky mountain terrain.","m":"지형, 지세"},{"w":"assume","en":"We never assume an unmarked jar is safe.","m":"추정하다, 책임을 떠맡다"},{"w":"glower","en":"The cranky owl seemed to glower at us.","m":"잔뜩 찌푸리고 노려보다"},{"w":"ruckus","en":"Raccoons caused a ruckus near our shed.","m":"소동, 시끄러운 법석"},{"w":"saliva","en":"Sticky saliva helps frogs catch insects.","m":"침, 타액"},{"w":"abuse","en":"Strict laws guard against power abuse.  Drivers must not abuse parking passes.","m":"n. 남용, 부당한 학대 · v. 남용하다, 함부로 다루다"},{"w":"reign","en":"Trade flourished during that queen's reign.  Silence seemed to reign inside this cave.","m":"n. 통치 기간, 치세 · v. 통치하다, 널리 지배하다"},{"w":"vital","en":"Fresh water is vital on desert hikes.","m":"필수적인, 매우 중요한"},{"w":"puny","en":"The puny sprout grew into a tall oak.","m":"작고 약한, 보잘것없는"}],"23":[{"w":"considerable","en":"Carving the canoe took considerable skill.","m":"상당한, 꽤 많은"},{"w":"deteriorate","en":"Unpainted fences deteriorate in wet snow.","m":"악화되다, 나빠지다"},{"w":"exasperated","en":"Delays left those travelers exasperated.","m":"몹시 짜증 난, 기가 막힌"},{"w":"poke around","en":"We like to poke around antique shops.","m":"이리저리 뒤지다, 살피다"},{"w":"undeniable","en":"Her violin talent was undeniable.","m":"부인할 수 없는, 명백한"},{"w":"adulthood","en":"Few sea turtles survive to adulthood.","m":"성인기, 다 자란 시기"},{"w":"appliance","en":"This kitchen appliance saves hot water.","m":"가전제품, 가정용 기기"},{"w":"abundant","en":"Wild berries grew abundant along creeks.","m":"풍부한, 아주 많은"},{"w":"literary","en":"Our school prints a literary magazine.","m":"문학적인, 문학과 관련된"},{"w":"watching","en":"Eagle watching draws visitors every winter.  The watching crowd cheered that skater.","m":"n. 관찰, 지켜보기 · adj. 지켜보는, 주시하는"},{"w":"dissent","en":"Two council members chose to dissent.  The judge explained her written dissent.","m":"v. 반대하다, 이견을 내다 · n. 반대 의견, 이견"},{"w":"ecstasy","en":"Fans leaped in ecstasy after the goal.","m":"황홀감, 벅찬 기쁨"},{"w":"habitat","en":"Wetlands form a rich habitat for herons.","m":"서식지"},{"w":"tactile","en":"Raised dots give readers tactile clues.","m":"촉각을 이용하는"},{"w":"absurd","en":"That excuse sounded absurd to everyone.","m":"터무니없는, 어리석은"},{"w":"ingest","en":"Seabirds sometimes ingest floating plastic.","m":"섭취하다, 삼키다"},{"w":"mirage","en":"Desert heat created a shimmering mirage.","m":"신기루"},{"w":"savvy","en":"These savvy buyers check unit prices first.  The young founder showed business savvy.","m":"adj. 요령 있는, 실무에 밝은 · n. 실무 감각, 수완"},{"w":"mist","en":"Cool mist drifted above the waterfall.  Gardeners mist fern leaves every morning.","m":"n. 엷은 안개, 물안개 · v. 분무기로 물을 뿌리다"},{"w":"riot","en":"Soldiers guarded streets after that riot.  Angry crowds began to riot at night.","m":"n. 폭동, 격렬한 소동 · v. 폭동을 일으키다"}],"24":[{"w":"interfere with","en":"Loud engines interfere with radio calls.","m":"~을 방해하다, 지장을 주다"},{"w":"comprehension","en":"Rereading paragraphs boosts comprehension.","m":"이해력, 독해력"},{"w":"irresistible","en":"Fresh peach pie smelled irresistible.","m":"참을 수 없이 매력적인"},{"w":"fluorescent","en":"Bright fluorescent tubes lit that hallway.","m":"형광빛을 내는, 형광등인"},{"w":"investigate","en":"Inspectors will investigate the gas leak.","m":"조사하다, 수사하다"},{"w":"inadequate","en":"Thin gloves proved inadequate in blizzards.","m":"불충분한, 부족한"},{"w":"jubilation","en":"Cheers of jubilation filled the gym.","m":"환희, 큰 기쁨"},{"w":"broadcast","en":"Stations broadcast weather alerts hourly.  This evening broadcast covered science.","m":"v. 방송하다, 방영하다 · n. 방송 프로그램, 방송"},{"w":"breeding","en":"Spring marks the breeding season for owls.","m":"번식, 사육"},{"w":"unstable","en":"Hikers avoid those unstable cliff rocks.","m":"불안정한, 흔들리기 쉬운"},{"w":"afflict","en":"Severe droughts afflict dry farm regions.","m":"괴롭히다, 고통을 주다"},{"w":"expanse","en":"Camels crossed a vast expanse of sand.","m":"광활한 공간, 드넓은 지역"},{"w":"greatly","en":"New bridges greatly reduced travel time.","m":"크게, 대단히"},{"w":"nesting","en":"Rangers fenced off these nesting beaches.","m":"둥지를 트는, 번식 중인"},{"w":"rub off","en":"Wet cloths rub off chalk marks quickly.","m":"문질러 지우다, 벗겨지다"},{"w":"triumph","en":"Landing the rover was a team triumph.  Patience helped our chess club triumph.","m":"n. 큰 승리, 대성공 · v. 승리를 거두다, 이겨 내다"},{"w":"acacia","en":"Giraffes nibbled leaves on that acacia.","m":"아카시아 나무"},{"w":"course","en":"My brother enrolled in a pottery course.  Snowmelt streams course down steep valleys.","m":"n. 강좌, 경로 · v. 빠르게 흐르다"},{"w":"elicit","en":"Clever riddles elicit smiles from kids.","m":"이끌어 내다, 유도하다"},{"w":"daze","en":"Sudden camera flashes can daze owls.  The sleepy camper walked out in a daze.","m":"v. 멍하게 만들다 · n. 멍한 상태, 어리둥절함"}],"25":[{"w":"on everyone's lips","en":"That new song was on everyone's lips.","m":"모두의 입에 오르내리는"},{"w":"accommodation","en":"Audio books offer fair accommodation.","m":"학습 지원 조치, 편의 제공"},{"w":"extraordinary","en":"This pianist showed extraordinary skill.","m":"비범한, 매우 뛰어난"},{"w":"exhilaration","en":"Pure exhilaration filled the winners.","m":"매우 신나는 기분, 들뜸"},{"w":"dehydration","en":"Clean water prevents dehydration.","m":"탈수, 탈수증"},{"w":"avalanche","en":"An avalanche blocked the mountain road.","m":"눈사태; 한꺼번에 쏟아짐"},{"w":"defensive","en":"Porcupines use sharp defensive quills.  Early goals put our team on the defensive.","m":"adj. 방어적인, 수비의 · n. 방어 태세, 수세"},{"w":"discourse","en":"Civic clubs welcome polite discourse.  The professor discoursed on star maps.","m":"n. 담론, 진지한 논의 · v. 진지하게 논하다"},{"w":"formation","en":"Geese flew north in a neat formation.","m":"형성; 대형, 구조물"},{"w":"nostalgia","en":"Old albums brought gentle nostalgia.","m":"향수, 지난날의 그리움"},{"w":"temporary","en":"Workers built a temporary wooden ramp.","m":"일시적인, 임시의"},{"w":"heirloom","en":"Grandma kept that silver heirloom safe.","m":"가보, 대대로 물려받는 물건"},{"w":"invasive","en":"Rangers removed invasive water weeds.","m":"외래 침입종의, 침입성의"},{"w":"linoleum","en":"The janitor mopped the clean linoleum.","m":"리놀륨 바닥재"},{"w":"maintain","en":"Mechanics maintain these rescue boats.","m":"유지하다, 관리하다"},{"w":"exhaust","en":"Steep trails can exhaust young hikers.  Dark exhaust poured from that old truck.","m":"v. 지치게 하다; 다 써 버리다 · n. 배기가스"},{"w":"migrant","en":"Each autumn migrant rested by the marsh.  Many migrant birds cross wide oceans.","m":"n. 이주자; 철새, 이동 동물 · adj. 이주하는, 계절 이동성의"},{"w":"rely on","en":"Sailors rely on beacons at night.","m":"~에 의존하다, 의지하다"},{"w":"erode","en":"Ocean waves slowly erode coastal cliffs.","m":"침식시키다, 깎아내다"},{"w":"inept","en":"His first attempt at pottery felt inept.","m":"서투른, 솜씨 없는"}],"26":[{"w":"be surprised at","en":"Guests were surprised at her calm poise.","m":"~에 놀라다"},{"w":"in return for","en":"He baked bread in return for fresh milk.","m":"~의 답례로, ~의 대가로"},{"w":"remediation","en":"Steady reading remediation built fluency.","m":"기초 보충 지도, 교정 학습"},{"w":"distribute","en":"Volunteers distribute warm soup at noon.","m":"나누어 주다, 배포하다"},{"w":"invaluable","en":"Her mentor gave invaluable advice.","m":"매우 귀중한, 값을 매길 수 없는"},{"w":"humiliate","en":"Good leaders never humiliate teammates.","m":"창피를 주다, 굴욕감을 주다"},{"w":"impulsive","en":"An impulsive buyer regrets hasty choices.","m":"충동적인"},{"w":"attorney","en":"The attorney reviewed every contract.","m":"변호사"},{"w":"decision","en":"Our captain made a wise decision.","m":"결정, 판단"},{"w":"tamarind","en":"Travelers chewed sour tamarind on trails.","m":"타마린드 열매"},{"w":"tropical","en":"Bright orchids bloom in tropical forests.","m":"열대의, 열대 지방의"},{"w":"deceive","en":"False ads never deceive careful buyers.","m":"속이다, 기만하다"},{"w":"neutral","en":"The referee stayed fair and neutral.  Dad shifted the parked van into neutral.","m":"adj. 중립의; 무채색의 · n. (기어의) 중립; 중립국"},{"w":"expand","en":"Metals expand slightly in summer heat.","m":"확장하다, 넓히다, 커지다"},{"w":"lyrics","en":"This songwriter wrote poetic lyrics.","m":"(노래의) 가사"},{"w":"soften","en":"Warm steam helped soften dry clay.","m":"부드럽게 하다, 부드러워지다"},{"w":"upward","en":"Sparks drifted upward from the campfire.  Sales showed a steady upward trend.","m":"adv. 위쪽으로 · adj. 위로 향하는, 상승하는"},{"w":"sever","en":"Sharp rocks can sever a climbing rope.","m":"절단하다, 끊다"},{"w":"waver","en":"Her courage did not waver during storms.","m":"흔들리다, 주저하다"},{"w":"hoax","en":"Reporters exposed that monster photo hoax.  Pranksters hoaxed the town with footprints.","m":"n. 속임수, 날조 · v. 감쪽같이 속이다"}],"27":[{"w":"misconception","en":"Science class cleared up a misconception.","m":"잘못된 생각, 오해"},{"w":"entrepreneur","en":"A young entrepreneur opened this bakery.","m":"사업가, 기업가"},{"w":"exhaustive","en":"The detective led an exhaustive search.","m":"철저한, 빠짐없는"},{"w":"manipulate","en":"Puppeteers manipulate strings with care.","m":"능숙하게 다루다; 조종하다"},{"w":"character","en":"That novel features a brave character.","m":"등장인물; 성격; 글자"},{"w":"digestion","en":"Slow chewing aids healthy digestion.","m":"소화"},{"w":"eliminate","en":"Proofreading helps eliminate typos.","m":"제거하다, 없애다"},{"w":"escaping","en":"Quick escaping saved the cornered hare.  Sensors warned us of escaping helium.","m":"n. 탈출, 빠져나감 · adj. 새어 나오는, 빠져나가는"},{"w":"gigantic","en":"A gigantic whale surfaced near our boat.","m":"거대한"},{"w":"paternal","en":"Male penguins show strong paternal care.","m":"아버지의, 부계의"},{"w":"pitiless","en":"Desert travelers faced pitiless noon heat.","m":"무자비한, 인정 없는"},{"w":"recovery","en":"Rest sped up the injured owl's recovery.","m":"회복, 되찾음"},{"w":"crevice","en":"A tiny fern sprouted inside the crevice.","m":"(바위 등의) 갈라진 틈"},{"w":"fertile","en":"River valleys contain fertile dark soil.","m":"비옥한, 기름진; 창의적인"},{"w":"restore","en":"Artisans restore faded frescoes by hand.","m":"복원하다, 회복시키다"},{"w":"shimmer","en":"Calm lake waters shimmer at twilight.  Moonlight cast a silver shimmer on snow.","m":"v. 일렁이며 빛나다, 반짝이다 · n. 은은한 반짝임, 일렁임"},{"w":"linger","en":"Guests lingered in the warm courtyard.","m":"오래 머물다, 꾸물거리다"},{"w":"poetic","en":"Her speech ended with a poetic image.","m":"시의, 시적인"},{"w":"stigma","en":"Open talks erase stigma around dyslexia.","m":"낙인, 부당한 편견"},{"w":"poach","en":"Strict patrols stop gangs who poach deer.","m":"밀렵하다"}],"28":[{"w":"singer-songwriter","en":"That folk singer-songwriter plays guitar.","m":"가수 겸 작곡가"},{"w":"forbidden fruit","en":"The locked attic felt like forbidden fruit.","m":"금단의 열매"},{"w":"presentable","en":"He brushed his coat to look presentable.","m":"단정한, 남에게 보일 만한"},{"w":"meticulous","en":"This watchmaker does meticulous work.","m":"꼼꼼한, 세심한"},{"w":"threatened","en":"Laws protect threatened sea turtles.","m":"멸종 위기의, 위협받는"},{"w":"calculate","en":"Engineers calculate bridge loads carefully.","m":"계산하다, 산출하다"},{"w":"exception","en":"Every rule has an occasional exception.","m":"예외"},{"w":"foolhardy","en":"Crossing thin river ice is foolhardy.","m":"무모한, 분별없이 대담한"},{"w":"condense","en":"Cool windowpanes make steam condense.","m":"응결되다; 압축하다, 요약하다"},{"w":"flexible","en":"Bamboo stems stay strong yet flexible.","m":"유연한; 융통성 있는"},{"w":"resemble","en":"These twin colts resemble their mother.","m":"닮다, 비슷하다"},{"w":"retrieve","en":"Divers helped retrieve the sunken anchor.","m":"되찾아오다, 회수하다"},{"w":"at risk","en":"Dry forests are at risk during droughts.","m":"위험에 처한"},{"w":"blister","en":"Stiff boots left a blister on his heel.  Fierce sun made the cabin paint blister.","m":"n. 물집 · v. 물집이 생기다, 부풀어 오르다"},{"w":"griddle","en":"Pancakes sizzled on the hot griddle.","m":"(요리용) 넓은 철판"},{"w":"recount","en":"Explorers recounted their polar voyage.  Close scores required a ballot recount.","m":"v. 자세히 이야기하다 · n. 재검표, 다시 셈"},{"w":"detect","en":"Trained hounds detect faint scent trails.","m":"감지하다, 발견하다"},{"w":"refuge","en":"Hikers sought refuge inside a stone hut.","m":"피난처, 은신처"},{"w":"swarm","en":"A swarm of bees circled the apple tree.  Fans swarmed around the stadium gate.","m":"n. (곤충 등의) 떼, 무리 · v. 떼 지어 몰려들다"},{"w":"grit","en":"True grit helped her finish the marathon.","m":"투지, 끝까지 해내는 끈기"}],"29":[{"w":"abbreviation","en":"Students learned each state abbreviation.","m":"약어, 축약형"},{"w":"subspecies","en":"Grizzlies are a brown bear subspecies.","m":"아종(생물 분류 단위)"},{"w":"forbidden","en":"Glass bottles are forbidden near pools.","m":"금지된"},{"w":"interpret","en":"Curators interpret ancient seal carvings.","m":"해석하다; 통역하다"},{"w":"offspring","en":"Seahorse fathers carry their offspring.","m":"(동물의) 새끼, 자손"},{"w":"scorching","en":"Camels marched across scorching sand.","m":"타는 듯이 뜨거운"},{"w":"apparent","en":"His relief was apparent to everyone.","m":"분명한, 뚜렷한"},{"w":"convince","en":"Solid evidence convinced the skeptical jury.","m":"설득하다, 납득시키다"},{"w":"skirmish","en":"A border skirmish broke out at dawn.  Outposts skirmished near that river ford.","m":"n. 소규모 전투, 작은 충돌 · v. 소규모 충돌을 벌이다"},{"w":"tenacity","en":"Climbers admire her quiet tenacity.","m":"집념, 끈질김"},{"w":"cooling","en":"Rapid cooling turned melted wax solid.","m":"냉각, 식힘"},{"w":"skeptic","en":"Clear photos turned that skeptic around.","m":"회의론자, 의심 많은 사람"},{"w":"spatula","en":"The baker scraped bowls with a spatula.","m":"뒤집개, 주걱"},{"w":"poetry","en":"Our class recited nature poetry aloud.","m":"시, 운문 문학"},{"w":"revert","en":"Untended fields soon revert to forest.","m":"(이전 상태로) 되돌아가다"},{"w":"breed","en":"Keepers breed rare cranes at the park.  This sheepdog breed learns signals fast.","m":"v. 사육하다, 번식시키다 · n. (동물의) 품종"},{"w":"gauge","en":"The rain gauge recorded two inches.  Cats gauge distance before each leap.","m":"n. 측정 계기, 게이지 · v. 측정하다, 가늠하다"},{"w":"lapse","en":"One brief lapse cost our chess lead.","m":"일시적 실수, 깜빡함"},{"w":"shred","en":"Thorns tore his sleeve into shreds.  Clerks shred old records before recycling.","m":"n. 가늘게 찢어진 조각; 한 줌 · v. 갈기갈기 찢다, 파쇄하다"},{"w":"lure","en":"Sweet nectar lures moths at dusk.","m":"유인하다, 꾀다"}],"30":[{"w":"inexperienced","en":"Coaches guide inexperienced paddlers.","m":"경험이 부족한, 미숙한"},{"w":"spill over","en":"Festival crowds spilled over onto lawns.","m":"넘쳐흐르다, 경계를 넘어 번지다"},{"w":"supplement","en":"Iron pills serve as a diet supplement.  Charts supplement the history chapter.","m":"n. 보충물, 보충제 · v. 보충하다, 추가하다"},{"w":"watch over","en":"Shepherds watch over flocks at night.","m":"지켜보다, 보호하다, 돌보다"},{"w":"carnivore","en":"The snowy owl is a skilled carnivore.","m":"육식 동물"},{"w":"ingenuity","en":"Beavers build dams with real ingenuity.","m":"기발함, 독창성"},{"w":"makeshift","en":"Campers rigged a makeshift tarp tent.  That crate served as a handy makeshift.","m":"adj. 임시의, 급조한 · n. 임시변통, 임시 대용품"},{"w":"resilient","en":"Desert shrubs stay remarkably resilient.","m":"회복력이 강한, 굴하지 않는"},{"w":"result in","en":"Heavy rains can result in mudslides.","m":"~을 낳다, 초래하다"},{"w":"conclude","en":"Judges concluded the debate at four.","m":"마무리하다; 결론을 내리다"},{"w":"nitrogen","en":"Clover roots add nitrogen to farm soil.","m":"질소"},{"w":"waitress","en":"The waitress brought warm lemon tea.","m":"여성 종업원, 웨이트리스"},{"w":"withdraw","en":"Troops began to withdraw before winter.","m":"물러나다, 철회하다; 인출하다"},{"w":"acquire","en":"Toddlers acquire new words every week.","m":"얻다, 습득하다"},{"w":"clammy","en":"Cave air felt clammy against our skin.","m":"축축하고 차가운"},{"w":"corpse","en":"Archaeologists found a frozen corpse.","m":"시체, 주검"},{"w":"revive","en":"Cool water helped revive wilted mint.","m":"되살아나다, 활기를 되찾게 하다"},{"w":"stitch","en":"Tailors keep every stitch neat and even.  Grandma stitched a patch onto my jeans.","m":"n. (바느질의) 한 땀, 한 바늘 · v. 꿰매다, 바느질하다"},{"w":"dull","en":"Rainy afternoons never felt dull indoors.  Ice packs helped dull the ankle pain.","m":"adj. 지루한; (날이) 무딘; 흐릿한 · v. 무디게 하다, 누그러뜨리다"},{"w":"teem","en":"Coral reefs teem with colorful fish.","m":"가득 차다, 바글거리다"}],"31":[{"w":"in charge of","en":"She is in charge of the school garden.","m":"~을 담당하는, ~을 책임지는"},{"w":"persistence","en":"Steady persistence unlocked the riddle.","m":"끈기, 집요한 노력"},{"w":"accumulate","en":"Fallen leaves accumulate along fences.","m":"쌓이다, 모으다"},{"w":"delicately","en":"The jeweler delicately set a ruby.","m":"섬세하게, 조심스럽게"},{"w":"ultimately","en":"Teamwork ultimately won the tournament.","m":"궁극적으로, 마침내"},{"w":"unwavering","en":"Her coach gave unwavering support.","m":"흔들림 없는, 확고한"},{"w":"elaborate","en":"Carvers shaped an elaborate oak gate.  The author elaborated on that chapter.","m":"adj. 정교한, 공들인 · v. 자세히 설명하다"},{"w":"ferocious","en":"A ferocious blizzard swept the plains.","m":"사나운, 맹렬한"},{"w":"classify","en":"Biologists classify insects by wing type.","m":"분류하다, 구분하다"},{"w":"lifeless","en":"Moon craters look dry and lifeless.","m":"생명이 없는, 생기 없는"},{"w":"optimist","en":"An optimist spots hope in hard times.","m":"낙관주의자"},{"w":"previous","en":"We reviewed notes from the previous lab.","m":"이전의, 앞선"},{"w":"reminder","en":"Dad taped a reminder onto the fridge.","m":"일깨워 주는 메모, 알림"},{"w":"pottery","en":"Museums display glazed Joseon pottery.","m":"도자기, 토기"},{"w":"fervor","en":"Crowds cheered with patriotic fervor.","m":"열기, 뜨거운 열정"},{"w":"ravage","en":"Locusts can ravage ripened grain fields.  Stone walls endured winter ravages.","m":"v. 참혹하게 파괴하다, 휩쓸다 · n. 참혹한 피해, 파괴의 흔적"},{"w":"remote","en":"Scientists camped on a remote island.  Grandpa misplaced the television remote.","m":"adj. 외딴, 멀리 떨어진 · n. 원격 조종기, 리모컨"},{"w":"wither","en":"Unwatered seedlings wither in July sun.","m":"시들다, 말라 죽다"},{"w":"booth","en":"Friends shared waffles in a corner booth.","m":"(식당의) 칸막이 좌석; 부스"},{"w":"foe","en":"The knight saluted a worthy foe.","m":"적, 원수, 상대"}],"32":[{"w":"step away from","en":"Guards asked visitors to step away from exhibits.","m":"~에서 물러나다, 벗어나다"},{"w":"explanation","en":"Her diagram gave a clear explanation.","m":"설명, 해명"},{"w":"aggravate","en":"Cold dust can aggravate a sore throat.","m":"악화시키다; 짜증 나게 하다"},{"w":"confident","en":"Extra rehearsal made the cast confident.","m":"자신감 있는, 확신하는"},{"w":"diligence","en":"Quiet diligence earned top honors.","m":"근면, 성실함"},{"w":"literally","en":"Idioms should not be read literally.","m":"문자 그대로, 말 그대로"},{"w":"animated","en":"Debaters held an animated discussion.","m":"활기찬; 만화 영화의"},{"w":"maneuver","en":"Tugboats maneuver ships into the dock.  That rescue pilot flew a daring maneuver.","m":"v. 교묘히 조종하다, 유도하다 · n. 교묘한 움직임, 고도의 기술"},{"w":"security","en":"Badges improved building security.","m":"보안, 안전, 경비"},{"w":"furnish","en":"Neighbors helped furnish the cabin.","m":"가구를 비치하다; 제공하다"},{"w":"novelty","en":"Snowfall holds real novelty on islands.","m":"참신함, 신기한 것"},{"w":"purpose","en":"Every tool in this kit has a purpose.","m":"목적, 의도"},{"w":"terrify","en":"Sudden thunderclaps terrify young pups.","m":"겁에 질리게 하다"},{"w":"barren","en":"Lava left barren slopes around the peak.","m":"척박한, 불모의"},{"w":"latter","en":"Rain fell during the latter half of May.  Offered tea or milk, he chose the latter.","m":"adj. 후반의; (둘 중) 후자의 · n. (앞서 말한 둘 중) 후자"},{"w":"recede","en":"Floodwaters began to recede at sunrise.","m":"물러나다, 서서히 멀어지다"},{"w":"summit","en":"Climbers planted a flag at the summit.","m":"산꼭대기, 정상; 정상 회담"},{"w":"diner","en":"Truckers stopped at a roadside diner.","m":"간이식당; 식사 손님"},{"w":"labor","en":"Bridge building took months of labor.  Crews labored all night to clear snow.","m":"n. 노동, 수고; 분만 · v. 열심히 일하다, 애쓰다"},{"w":"myth","en":"Science disproved that old weather myth.","m":"신화; 근거 없는 통념"}],"33":[{"w":"inadvertently","en":"He inadvertently locked his keys inside.","m":"무심코, 의도치 않게"},{"w":"commercial","en":"Busy ships crowded the commercial port.  That funny cereal commercial aired twice.","m":"adj. 상업의, 영리 목적의 · n. (텔레비전·라디오) 상업 광고"},{"w":"diversify","en":"Farms diversify crops to protect soil.","m":"다양화하다, 다각화하다"},{"w":"sensation","en":"Mint leaves left a cool sensation.","m":"감각, 느낌; 대소동"},{"w":"conserve","en":"Drip hoses conserve water on dry farms.","m":"아껴 쓰다, 보존하다"},{"w":"judgment","en":"Captains rely on calm judgment in fog.","m":"판단력, 판결, 심판"},{"w":"massacre","en":"A stone plaque recalls that massacre.","m":"대량 학살, 참사"},{"w":"shooting","en":"Campers wished upon a shooting star.  Rain delayed outdoor movie shooting.","m":"adj. 유성의, 빠르게 스치는 · n. 촬영; 사격, 발사"},{"w":"despise","en":"Fair players despise dishonest tricks.","m":"경멸하다, 몹시 싫어하다"},{"w":"patient","en":"A patient tutor explained every step.  The nurse greeted each clinic patient.","m":"adj. 참을성 있는, 끈기 있는 · n. (병원의) 환자"},{"w":"rapidly","en":"Snow melted rapidly in warm sunshine.","m":"빠르게, 급속히"},{"w":"stamina","en":"Rowers build stamina through long drills.","m":"지구력, 버티는 체력"},{"w":"tarnish","en":"Damp air can tarnish silver spoons.  Lemon polish wiped away dark tarnish.","m":"v. 변색되다; 명예를 훼손하다 · n. 변색, 흐릿한 얼룩"},{"w":"vulture","en":"A vulture circled high above the plain.","m":"독수리, 콘도르류 새"},{"w":"betray","en":"Loyal friends never betray a secret.","m":"배신하다; 비밀을 드러내다"},{"w":"asset","en":"Fluency in two tongues is a huge asset.","m":"자산, 귀중한 보탬"},{"w":"haven","en":"This quiet cove is a haven for swans.","m":"안식처, 안전한 피난처"},{"w":"oasis","en":"Date palms shaded the desert oasis.","m":"오아시스; 위안이 되는 곳"},{"w":"terse","en":"The captain sent a terse radio reply.","m":"간결한, 짤막한"},{"w":"sum","en":"Clerks sum daily sales every evening.  Donors raised a generous sum for books.","m":"v. 합산하다, 총합을 내다 · n. 합계, 액수"}],"34":[{"w":"breakthrough","en":"Researchers cheered a vaccine breakthrough.","m":"돌파구, 획기적 발전"},{"w":"calculation","en":"One small slip spoiled his calculation.","m":"계산, 산출"},{"w":"contaminate","en":"Leaking fuel can contaminate well water.","m":"오염시키다, 더럽히다"},{"w":"merchandise","en":"Clerks arranged fresh holiday merchandise.  Stores merchandise winter gear in fall.","m":"n. 상품, 판매 물품 · v. 상품을 판매·판촉하다"},{"w":"literature","en":"Classic folk literature inspires readers.","m":"문학, 문학 작품"},{"w":"lifestyle","en":"Walking daily supports an active lifestyle.","m":"생활 방식"},{"w":"likeness","en":"The portrait captured a striking likeness.","m":"닮음, 유사성; 초상"},{"w":"marriage","en":"Relatives celebrated their happy marriage.","m":"결혼, 혼인 생활"},{"w":"sanitary","en":"Hospitals enforce strict sanitary rules.","m":"위생적인, 청결한"},{"w":"anxious","en":"Travelers grew anxious as fog thickened.","m":"불안해하는; 간절히 바라는"},{"w":"barrier","en":"Workers placed a barrier near wet cement.","m":"장벽, 장애물, 울타리"},{"w":"install","en":"Technicians install solar panels on roofs.","m":"설치하다; 취임시키다"},{"w":"lead to","en":"Good habits lead to steady progress.","m":"~로 이어지다, 초래하다"},{"w":"machete","en":"The guide cleared vines with a machete.","m":"마체테(넓고 긴 벌채용 칼)"},{"w":"surplus","en":"Farms donated their grain surplus.  Bakers shared surplus loaves at dusk.","m":"n. 잉여분, 남는 양 · adj. 잉여의, 남는"},{"w":"grader","en":"Each young grader carried a blue binder.","m":"(특정 학년의) 학생"},{"w":"thwart","en":"High winds thwarted the summit climb.","m":"좌절시키다, 가로막다"},{"w":"flaw","en":"Inspectors spotted a flaw in that lens.  Careless math flawed the final report.","m":"n. 흠, 결점 · v. 흠집을 내다, 손상시키다"},{"w":"flee","en":"Villagers had to flee rising floodwaters.","m":"달아나다, 피신하다"},{"w":"oath","en":"Witnesses took an oath before speaking.","m":"맹세, 선서"}],"35":[{"w":"imperfection","en":"Handmade bowls show tiny imperfections.","m":"불완전함, 작은 흠"},{"w":"consequence","en":"Every choice brings a real consequence.","m":"결과; 중요성"},{"w":"altogether","en":"Twelve choirs sang altogether on stage.","m":"모두 합쳐, 총; 완전히"},{"w":"abundance","en":"Orchards yielded an abundance of pears.","m":"풍부함, 다량"},{"w":"merciless","en":"Sailors battled merciless winter gales.","m":"무자비한, 가차 없는"},{"w":"choosing","en":"Careful choosing leads to lasting tools.","m":"선택, 고르기"},{"w":"concrete","en":"Writers back claims with concrete facts.  Workers poured wet concrete for steps.","m":"adj. 구체적인; 콘크리트로 된 · n. 콘크리트"},{"w":"normalcy","en":"Town life returned to quiet normalcy.","m":"평상시 상태, 일상"},{"w":"vertical","en":"Geckos climb smooth vertical walls.  That leaning tower tilts off the vertical.","m":"adj. 수직의, 세로의 · n. 수직선, 수직 위치"},{"w":"volcanic","en":"Black sand beaches hold volcanic rock.","m":"화산의, 화산 작용에 의한"},{"w":"current","en":"Students checked the current schedule.  Swimmers respected the strong current.","m":"adj. 현재의, 지금의 · n. 해류, 물살; 전류"},{"w":"drastic","en":"Droughts required drastic water cuts.","m":"과감한, 급격한"},{"w":"mindset","en":"A growth mindset welcomes tough puzzles.","m":"마음가짐, 사고방식"},{"w":"shrivel","en":"Fallen plums shrivel in hot dry wind.","m":"쪼그라들다, 시들다"},{"w":"depart","en":"Ferries depart from Pier Six at dawn.","m":"출발하다, 떠나다"},{"w":"meager","en":"Pioneers shared meager winter rations.","m":"빈약한, 불충분한"},{"w":"sprawl","en":"Tired hounds sprawl across cool tiles.  Greenbelts limit noisy urban sprawl.","m":"v. 팔다리를 뻗고 눕다; 번지다 · n. (도시의) 무질서한 확산"},{"w":"comet","en":"Astronomers tracked a bright comet.","m":"혜성"},{"w":"repel","en":"Cedar oils naturally repel hungry moths.","m":"물리치다, 쫓아내다; 밀어내다"},{"w":"pun","en":"His witty pun made the audience grin.","m":"말장난, 다의어 농담"}],"36":[{"w":"manufacturer","en":"That toy manufacturer uses safe paint.","m":"제조업자, 생산 회사"},{"w":"extravagant","en":"Wise savers skip extravagant purchases.","m":"사치스러운, 낭비하는"},{"w":"expedition","en":"Biologists joined a polar expedition.","m":"탐험(대), 원정"},{"w":"prosperity","en":"Fair trade brought lasting prosperity.","m":"번영, 번창"},{"w":"retaliate","en":"Calm players never retaliate after fouls.","m":"보복하다, 앙갚음하다"},{"w":"absorbed","en":"Readers sat absorbed in that mystery.","m":"몰두한, 푹 빠진"},{"w":"busywork","en":"Meaningful labs beat dull busywork.","m":"시간만 끄는 허드렛일"},{"w":"emaciate","en":"Harsh winters emaciate stray deer.","m":"수척하게 만들다, 여위게 하다"},{"w":"obsolete","en":"Smartphones made pagers obsolete.","m":"구식의, 더는 안 쓰이는"},{"w":"optimism","en":"Bright optimism lifted our tired crew.","m":"낙관주의, 희망적 태도"},{"w":"abolish","en":"Reformers worked to abolish unfair taxes.","m":"(제도·법률을) 폐지하다"},{"w":"descend","en":"Hikers descend the ridge before sunset.","m":"내려가다, 하강하다; 유래하다"},{"w":"foreman","en":"The foreman checked every steel beam.","m":"작업 반장, 현장 감독"},{"w":"on foot","en":"Pilgrims crossed the valley on foot.","m":"걸어서, 도보로"},{"w":"double","en":"Cabins use double windows against cold.  Club membership doubled since autumn.","m":"adj. 이중의, 두 배의 · v. 두 배로 늘다, 두 배로 만들다"},{"w":"waddle","en":"Ducklings waddle behind their mother.  Penguins crossed ice with a cute waddle.","m":"v. 뒤뚱뒤뚱 걷다 · n. 뒤뚱거리는 걸음걸이"},{"w":"alibi","en":"Train tickets confirmed his solid alibi.","m":"알리바이, 현장 부재 증명"},{"w":"panic","en":"Calm exits prevented crowd panic.  Trained divers never panic underwater.","m":"n. 극심한 공포, 공황 · v. 공황에 빠지다, 허둥대다"},{"w":"trial","en":"Witnesses spoke clearly during the trial.","m":"재판; 시험, 시도"},{"w":"mint","en":"Governments mint coins from copper alloys.  Collectors prize stamps in mint condition.","m":"v. 화폐를 주조하다 · adj. 새것 같은, 흠집 없는"}],"37":[{"w":"confederate","en":"That nation became a loyal confederate.  The confederate towns signed peace rules.","m":"n. 동맹자, 연합국 · adj. 연합한, 동맹한"},{"w":"grudgingly","en":"The rival player grudgingly shook hands.","m":"마지못해, 억지로"},{"w":"tirelessly","en":"This nurse worked tirelessly all night.","m":"지칠 줄 모르고, 줄곧"},{"w":"pessimism","en":"His coach rejected fear and pessimism.","m":"비관주의, 부정적 시각"},{"w":"territory","en":"Wolves patrol this snowy territory daily.","m":"영토, 세력권"},{"w":"appraise","en":"An expert came to appraise the old vase.","m":"감정하다, 가치를 평가하다"},{"w":"habitual","en":"Early reading became her habitual joy.","m":"습관적인, 늘 하는"},{"w":"matching","en":"Two twins wore matching blue sweaters.","m":"짝이 맞는, 어울리는"},{"w":"frugal","en":"A frugal shopper compares every price.","m":"검소한, 절약하는"},{"w":"pardon","en":"Kind hosts pardon noisy boots indoors.  The governor signed a full pardon.","m":"v. 용서하다, 사면하다 · n. 용서, 공식 사면"},{"w":"retain","en":"Thick clay pots retain heat very well.","m":"보유하다, 간직하다"},{"w":"shrewd","en":"This shrewd merchant spotted fake coins.","m":"영리한, 판단이 예리한"},{"w":"timing","en":"Good comedy depends on sharp timing.","m":"시기 선택, 타이밍"},{"w":"agony","en":"The injured runner groaned in agony.","m":"극심한 고통"},{"w":"stoop","en":"Tall guests must stoop under that beam.  A cat slept on the sunny stone stoop.","m":"v. 몸을 굽히다 · n. 현관 계단"},{"w":"strew","en":"Autumn winds strew leaves across lawns.","m":"흩뿌리다, 흩어 놓다"},{"w":"bent","en":"That mechanic straightened a bent rim.","m":"구부러진, 휜"},{"w":"honk","en":"Wild geese honk loudly above the marsh.  One sharp honk warned the sleepy driver.","m":"v. 경적을 울리다, 끼루룩 울다 · n. 경적 소리, 기러기 울음소리"},{"w":"ruby","en":"The jeweler polished a bright red ruby.","m":"루비, 붉은 보석"},{"w":"ash","en":"Pale gray ash covered those camp logs.","m":"재, 화산재"}],"38":[{"w":"achievement","en":"Climbing that peak was a big achievement.","m":"성취, 업적"},{"w":"advancement","en":"Solar cars show rapid tech advancement.","m":"발전, 진보"},{"w":"economical","en":"This small train is safe and economical.","m":"경제적인, 절약하는"},{"w":"defeatist","en":"Our captain banned defeatist excuses.  True athletes never act like a defeatist.","m":"adj. 패배주의적인, 쉽게 포기하는 · n. 패배주의자"},{"w":"catapult","en":"Students built a small wooden catapult.  Hit songs can catapult bands to fame.","m":"n. 투석기 · v. 내던지다, 단숨에 쏘아 올리다"},{"w":"impurity","en":"The filter removes every tiny impurity.","m":"불순물"},{"w":"salesman","en":"That polite salesman showed three bikes.","m":"판매원, 영업 사원"},{"w":"vicinity","en":"No shops stood in the castle vicinity.","m":"부근, 인근 지역"},{"w":"whirling","en":"Dancers leaped in whirling gold skirts.","m":"소용돌이치는, 빙글빙글 도는"},{"w":"central","en":"Trust plays a central role in this play.","m":"중심이 되는, 핵심적인"},{"w":"mission","en":"The crew completed a rescue mission.","m":"임무, 사명"},{"w":"royalty","en":"Guards bowed as foreign royalty arrived.","m":"왕족, 저작권 사용료"},{"w":"vintage","en":"My uncle collects vintage brass clocks.","m":"오래되어 가치 있는"},{"w":"hearty","en":"Hikers shared a hearty bowl of soup.","m":"푸짐한, 진심 어린"},{"w":"profit","en":"Our bake sale earned a steady profit.  Wise readers profit from honest advice.","m":"n. 수익, 이익 · v. 이익을 얻다, 득을 보다"},{"w":"somber","en":"The somber crowd stood in quiet respect.","m":"침울한, 어둑한"},{"w":"aisle","en":"An usher led us down the center aisle.","m":"통로, 복도"},{"w":"honor","en":"Winning that medal was a high honor.","m":"명예, 영광"},{"w":"mimic","en":"Parrots can mimic human voices clearly.  This starling is a clever vocal mimic.","m":"v. 흉내 내다, 모방하다 · n. 흉내쟁이, 모방의 달인"},{"w":"hoe","en":"The gardener leaned a hoe by that shed.  Farmers hoe dry soil around bean rows.","m":"n. 괭이, 호미 · v. 괭이질하다"}],"39":[{"w":"unconventional","en":"This artist uses unconventional brushes.","m":"관습에 얽매이지 않는, 색다른"},{"w":"lose track of","en":"Busy painters often lose track of hours.","m":"~을 놓치다, 잊어버리다"},{"w":"intellectual","en":"This puzzle offers an intellectual test.  That famed intellectual wrote six books.","m":"adj. 지적인, 사고력을 요하는 · n. 지식인, 학자"},{"w":"symbolize","en":"White doves symbolize peace everywhere.","m":"상징하다, 나타내다"},{"w":"denounce","en":"The mayor stood to denounce vote fraud.","m":"공개적으로 비난하다, 규탄하다"},{"w":"faithful","en":"A faithful hound waited near the gate.","m":"충실한, 신의 있는"},{"w":"sediment","en":"Thick river sediment covered the stones.","m":"침전물, 퇴적물"},{"w":"bluster","en":"Bullies bluster when rules challenge them.  Calm judges ignore all angry bluster.","m":"v. 허세 부리며 호통치다 · n. 허세 섞인 호통"},{"w":"compose","en":"The pianist stayed up to compose a song.","m":"작곡하다, 구성하다"},{"w":"dignity","en":"Every worker deserves fair dignity.","m":"존엄성, 품위"},{"w":"dormant","en":"Seeds stay dormant under frozen soil.","m":"휴면 중인, 활동을 멈춘"},{"w":"pioneer","en":"This doctor was a laser surgery pioneer.  Two chemists helped pioneer clean fuels.","m":"n. 개척자, 선구자 · v. 개척하다, 선도하다"},{"w":"sailing","en":"Calm bay winds made sailing easy today.","m":"항해, 요트 타기"},{"w":"ensure","en":"Strong locks ensure safety at the bank.","m":"보장하다, 확실하게 하다"},{"w":"modify","en":"Engineers will modify these wing tips.","m":"수정하다, 일부 변경하다"},{"w":"rascal","en":"That little rascal hid Dad's slippers.","m":"개구쟁이, 장난꾸러기"},{"w":"peril","en":"Thick fog put those ships in grave peril.","m":"큰 위험, 위기"},{"w":"yearn","en":"Sailors yearn for home after long trips.","m":"갈망하다, 몹시 그리워하다"},{"w":"curb","en":"Our rider stopped beside the stone curb.  New laws curb waste in city factories.","m":"n. 도로 연석, 길가 경계석 · v. 억제하다, 줄이다"},{"w":"dye","en":"Weavers dye wool yarn with walnut shells.  A drop of blue dye stained the apron.","m":"v. 염색하다, 물들이다 · n. 염료, 물감"}],"40":[{"w":"self-confidence","en":"Stage practice built her self-confidence.","m":"자신감"},{"w":"significance","en":"Historians study the treaty's significance.","m":"중요성, 의의"},{"w":"mill around","en":"Fans milled around outside the stadium.","m":"이리저리 서성거리다"},{"w":"out of hand","en":"The campfire grew wild and out of hand.","m":"통제 불능인, 걷잡을 수 없는"},{"w":"empathetic","en":"An empathetic counselor listened calmly.","m":"공감하는, 마음을 헤아리는"},{"w":"arbitrary","en":"Players disliked that arbitrary penalty.","m":"임의적인, 제멋대로인"},{"w":"perpetual","en":"High peaks lie under perpetual snow.","m":"끊임없는, 영구적인"},{"w":"potential","en":"This violinist shows amazing potential.  Loose wires pose a potential fire risk.","m":"n. 잠재력, 가능성 · adj. 잠재적인, 가능성이 있는"},{"w":"escalate","en":"Small jokes should never escalate into war.","m":"확대되다, 격화되다"},{"w":"singular","en":"She performed with singular grace today.  Students wrote the singular of these nouns.","m":"adj. 단수의, 비범한 · n. 단수형"},{"w":"arrival","en":"Bells rang upon the ferry's safe arrival.","m":"도착"},{"w":"council","en":"The town council voted for new bike lanes.","m":"의회, 협의회"},{"w":"empower","en":"Good books empower young minds to lead.","m":"권한을 주다, 자신감을 북돋우다"},{"w":"workday","en":"Bakers begin each workday before dawn.","m":"근무일, 하루 일과"},{"w":"emerge","en":"Moths emerge from cocoons in late May.","m":"나타나다, 모습을 드러내다"},{"w":"nestle","en":"Two cabins nestle among those pine hills.","m":"포근히 자리 잡다"},{"w":"wealth","en":"Trade brought great wealth to the port.","m":"부, 재산"},{"w":"erupt","en":"Hot geysers erupt every hour in that park.","m":"분출하다, 폭발하다"},{"w":"meter","en":"A technician checked the gas meter.  Smart pumps meter water to dry orchards.","m":"n. 미터, 계량기 · v. 계량기로 측정하다"},{"w":"stall","en":"This fruit stall sells fresh figs daily.  Old engines often stall on icy mornings.","m":"n. 가판대, 마구간 칸 · v. 시동이 꺼지다, 시간을 끌다"}],"41":[{"w":"alternative","en":"Drivers took an alternative coastal road.  Trains are a clean alternative to cars.","m":"adj. 대체 가능한, 대안적인 · n. 대안, 다른 선택지"},{"w":"exterminate","en":"Crews came to exterminate barn termites.","m":"박멸하다, 완전히 없애다"},{"w":"practically","en":"The stadium was practically full by six.","m":"사실상, 거의"},{"w":"anticipate","en":"Farmers anticipate frost in late October.","m":"예상하다, 미리 대비하다"},{"w":"geological","en":"This canyon shows deep geological shifts.","m":"지질학과 관련된"},{"w":"affection","en":"The puppy showed warm affection for us.","m":"애정, 다정한 마음"},{"w":"aftermath","en":"Crews cleared mud in the flood aftermath.","m":"여파, 후속 결과"},{"w":"avoidance","en":"Fear often leads to homework avoidance.","m":"회피, 피하는 태도"},{"w":"stimulate","en":"Puzzles stimulate lively brain growth.","m":"자극하다, 활발하게 하다"},{"w":"excavate","en":"Scholars excavate pottery near that hill.","m":"발굴하다, 파내다"},{"w":"validate","en":"Lab tests will validate these results.","m":"인정하다, 입증하다"},{"w":"support","en":"Stone arches support the heavy bridge.  Neighbors offered kind support after fire.","m":"v. 지지하다, 지탱하다 · n. 지원, 지지"},{"w":"swindle","en":"Crooks tried to swindle a trusting buyer.  Detectives exposed that ticket swindle.","m":"v. 사기 쳐서 빼앗다 · n. 사기극, 사기 행각"},{"w":"severe","en":"A severe drought dried the shallow pond.","m":"심각한, 혹독한"},{"w":"graze","en":"Sheep graze peacefully on those slopes.","m":"풀을 뜯다, 살짝 스치다"},{"w":"truly","en":"Our class felt truly grateful for help.","m":"진심으로, 정말로"},{"w":"fail","en":"Flashlights fail when batteries run low.","m":"실패하다, 멈추다"},{"w":"grim","en":"His grim face worried the waiting crew.","m":"엄숙한, 암울한"},{"w":"numb","en":"Icy water left my fingers stiff and numb.  Dentists numb the gum before tooth care.","m":"adj. 감각이 없는, 얼얼한 · v. 감각을 잃게 하다, 마비시키다"},{"w":"Pope","en":"The Pope greeted pilgrims in the square.","m":"교황"}],"42":[{"w":"roll out the red carpet","en":"The mayor rolled out the red carpet.","m":"극진히 환대하다"},{"w":"reassurance","en":"Her calm voice offered warm reassurance.","m":"안심시키는 말, 안도감"},{"w":"supervision","en":"Pools require adult supervision always.","m":"감독, 관리"},{"w":"discomfort","en":"Tight boots caused sore foot discomfort.  Blunt questions may discomfort shy guests.","m":"n. 불편함, 가벼운 통증 · v. 불편하게 하다, 난처하게 하다"},{"w":"vocabulary","en":"Daily reading expands your vocabulary.","m":"어휘, 단어 목록"},{"w":"punctuate","en":"Writers punctuate sentences carefully.","m":"구두점을 찍다, 간간이 끼어들다"},{"w":"unabashed","en":"That singer gave an unabashed stage grin.","m":"주눅 들지 않는, 당당한"},{"w":"bankrupt","en":"That careless firm went bankrupt in June.  Huge repair bills can bankrupt a shop.","m":"adj. 파산한, 지불 불능인 · v. 파산시키다, 바닥내다"},{"w":"deployed","en":"Letters cheered those deployed troops.","m":"배치된, 파병된"},{"w":"embolden","en":"Early wins embolden shy chess players.","m":"대담하게 만들다, 용기를 주다"},{"w":"tornado","en":"A dark tornado swept across the plain.","m":"토네이도, 거센 회오리바람"},{"w":"harbor","en":"Fishing boats rested in the calm harbor.  Kind hearts never harbor bitter grudges.","m":"n. 항구, 피난처 · v. 마음에 품다, 숨겨 주다"},{"w":"sample","en":"This scientist froze a clean ice sample.","m":"표본, 견본"},{"w":"scythe","en":"An old scythe hung on the barn wall.  Workers scythe tall reeds near the pond.","m":"n. 큰 낫 · v. 큰 낫으로 베다"},{"w":"tragic","en":"The play tells a tragic tale of betrayal.","m":"비극적인, 매우 슬픈"},{"w":"bento","en":"Mom packed rice and fish in my bento.","m":"일본식 도시락"},{"w":"expel","en":"Whales expel misty air through blowholes.","m":"쫓아내다, 배출하다"},{"w":"arid","en":"Cacti thrive across these arid plains.","m":"건조한, 메마른"},{"w":"type","en":"Granite is a hard type of igneous rock.  Careful clerks type passwords slowly.","m":"n. 유형, 종류 · v. 타자로 입력하다"},{"w":"fee","en":"The museum charges a modest entry fee.","m":"요금, 수수료"}],"43":[{"w":"be willing to","en":"Good neighbors are willing to share tools.","m":"기꺼이 ~하다"},{"w":"development","en":"Sleep aids healthy brain development.","m":"발전, 발달"},{"w":"patriotism","en":"Songs at dawn stirred quiet patriotism.","m":"애국심"},{"w":"stereotype","en":"This novel breaks an unfair stereotype.  Fair teachers never stereotype learners.","m":"n. 고정관념 · v. 고정관념으로 단정하다"},{"w":"adversity","en":"True friends stand firm during adversity.","m":"역경, 고난"},{"w":"courteous","en":"A courteous clerk held the heavy door.","m":"예의 바른, 정중한"},{"w":"inception","en":"Our choir thrived since its inception.","m":"시작, 설립 초기"},{"w":"universal","en":"Warm smiles carry a universal meaning.  Kindness remains a human universal.","m":"adj. 보편적인, 전 세계적인 · n. 보편적 원리"},{"w":"tranquil","en":"Swans glided over that tranquil lake.","m":"평온한, 고요한"},{"w":"unlocked","en":"Someone left the garden gate unlocked.","m":"잠기지 않은, 열려 있는"},{"w":"fallout","en":"Leaders faced fallout from the scandal.","m":"부작용, 나쁜 여파"},{"w":"garment","en":"The tailor mended a torn wool garment.","m":"의복, 옷 한 벌"},{"w":"inflict","en":"Hailstorms inflict harm on young crops.","m":"고통을 가하다, 피해를 입히다"},{"w":"bronco","en":"That rider tamed a fast brown bronco.","m":"길들이지 않은 야생마"},{"w":"former","en":"Our former coach visited practice today.  Between tea and milk, I prefer the former.","m":"adj. 이전의, 전임인 · n. 전자, 앞에 말한 것"},{"w":"grieve","en":"Villagers grieve together after tragedy.","m":"몹시 슬퍼하다, 애도하다"},{"w":"molten","en":"Orange molten rock flowed down the cone.","m":"고열에 녹은"},{"w":"brisk","en":"A brisk breeze blew along the riverbank.","m":"활기찬, 상쾌하고 쌀쌀한"},{"w":"frank","en":"This editor gave frank tips on my draft.","m":"솔직한, 숨김없는"},{"w":"trek","en":"Those hikers finished a six-day trek.  Guides trek across steep mountain passes.","m":"n. 고된 도보 여행 · v. 걸어서 이동하다"}],"44":[{"w":"introspective","en":"Poets write calm, introspective journals.","m":"자기 성찰적인"},{"w":"painstaking","en":"Restoring old maps takes painstaking care.","m":"공들인, 세심한"},{"w":"complicate","en":"Extra rules may complicate the contest.","m":"복잡하게 만들다"},{"w":"emaciated","en":"Vets fed the stray, emaciated calf.","m":"앙상하게 여윈, 수척한"},{"w":"monstrous","en":"A monstrous wave slammed the stone pier.","m":"거대한, 괴물 같은"},{"w":"spectacle","en":"The fireworks created a grand spectacle.","m":"장관, 볼거리"},{"w":"bustling","en":"Merchants shouted in this bustling plaza.","m":"북적거리는, 분주한"},{"w":"cassette","en":"Grandpa played jazz on an old cassette.","m":"카세트테이프"},{"w":"generate","en":"Wind turbines generate clean electricity.","m":"발생시키다, 만들어 내다"},{"w":"keepsake","en":"She kept that seashell as a keepsake.","m":"기념품, 정표"},{"w":"declare","en":"Judges will declare the winner at noon.","m":"선언하다, 공식 발표하다"},{"w":"numeral","en":"The carver cut a Roman numeral in stone.  Ancient coins display clear numeral marks.","m":"n. 숫자 기호 · adj. 숫자를 나타내는"},{"w":"setback","en":"Heavy rain caused a brief setback there.","m":"차질, 일시적 후퇴"},{"w":"facial","en":"Actors practice clear facial expressions.  My aunt booked a soothing spa facial.","m":"adj. 얼굴에 나타나는, 안면인 · n. 얼굴 피부 관리"},{"w":"infest","en":"Weevils can infest damp sacks of grain.","m":"들끓다, 우글거리다"},{"w":"loathe","en":"Cats loathe cold baths on winter nights.","m":"몹시 싫어하다, 혐오하다"},{"w":"rodeo","en":"Crowds cheered riders at the town rodeo.","m":"로데오 경기"},{"w":"vivid","en":"This mural uses vivid shades of cobalt.","m":"생생한, 선명한"},{"w":"keen","en":"Owls hunt at night with keen hearing.","m":"예리한, 열정적인"},{"w":"luck","en":"Pure luck helped us catch that last bus.","m":"행운, 운"}],"45":[{"w":"be connected to","en":"These islands are connected to one bridge.","m":"~에 연결되다, 관련되다"},{"w":"maturation","en":"Warm sun speeds the maturation of figs.","m":"성숙 과정"},{"w":"immersion","en":"French camp teaches through immersion.","m":"몰입, 집중 언어 교육"},{"w":"translate","en":"Scholars translate ancient clay tablets.","m":"번역하다, 통역하다"},{"w":"annoying","en":"That buzzing fly made an annoying sound.","m":"짜증 나는, 성가신"},{"w":"delicacy","en":"Roasted truffle is a prized delicacy.","m":"진미, 별미"},{"w":"download","en":"Students download maps onto this tablet.  The audio download finished in ten seconds.","m":"v. 내려받다 · n. 내려받은 파일, 다운로드"},{"w":"endeavor","en":"Space flight remains a bold endeavor.  Doctors endeavor to save every patient.","m":"n. 진지한 노력, 시도 · v. 애쓰다, 노력하다"},{"w":"embrace","en":"Progressive farms embrace solar pumps.  Grandma greeted us with a warm embrace.","m":"v. 껴안다, 기꺼이 받아들이다 · n. 포옹"},{"w":"outcast","en":"Kind classmates welcomed the shy outcast.","m":"외톨이, 따돌림받는 사람"},{"w":"posture","en":"Violinists sit tall with straight posture.  Rivals sometimes posture before debates.","m":"n. 자세, 몸가짐 · v. 꾸민 태도를 취하다"},{"w":"prelude","en":"Dark clouds served as a storm prelude.","m":"서곡, 전조"},{"w":"uncanny","en":"Those twins share an uncanny resemblance.","m":"신기할 정도인, 기묘한"},{"w":"meddle","en":"Polite guests never meddle in family plans.","m":"간섭하다, 참견하다"},{"w":"paltry","en":"Three coins seemed a paltry reward.","m":"보잘것없는, 아주 적은"},{"w":"pantry","en":"Jars of jam lined the cool stone pantry.","m":"식료품 저장실"},{"w":"trifle","en":"Friends should not argue over a trifle.  Sailors never trifle with ocean storms.","m":"n. 사소한 일, 하찮은 것 · v. 경솔히 다루다, 장난삼아 대하다"},{"w":"folk","en":"Town folk gathered near that fountain.  Dancers performed a lively folk dance.","m":"n. 사람들, 서민들 · adj. 민속적인, 전통적인"},{"w":"vast","en":"Caravans crossed this vast sandy desert.","m":"광대한, 드넓은"},{"w":"err","en":"Even careful scorers err under pressure.","m":"실수하다, 잘못 판단하다"}],"46":[{"w":"overwhelming","en":"The team felt overwhelming joy after gold.","m":"압도적인, 감당하기 힘든"},{"w":"nomination","en":"Her novel earned a top prize nomination.","m":"후보 지명, 추천"},{"w":"resilience","en":"Survivors showed deep human resilience.","m":"회복력, 탄력성"},{"w":"interview","en":"This reporter taped a radio interview.  Editors will interview three writers today.","m":"n. 면접, 인터뷰 · v. 인터뷰하다, 면접을 보다"},{"w":"negotiate","en":"Envoys met to negotiate a trade pact.","m":"협상하다, 잘 헤쳐 나가다"},{"w":"willingly","en":"Volunteers willingly painted the shelter.","m":"기꺼이, 자진해서"},{"w":"abruptly","en":"That freight train halted abruptly.","m":"갑자기, 불쑥"},{"w":"playmate","en":"My childhood playmate moved to Busan.","m":"놀이 친구, 소꿉친구"},{"w":"trillion","en":"Stars number well beyond one trillion.","m":"1조, 엄청난 수"},{"w":"lottery","en":"A fair lottery picked the camp winners.","m":"추첨, 복권"},{"w":"tension","en":"Laughter eased tension inside the room.","m":"긴장감, 팽팽함"},{"w":"factor","en":"Wind speed was a key factor in the race.","m":"요인, 요소"},{"w":"minute","en":"The baker waited one minute by the oven.  Lenses revealed minute cracks in glass.","m":"n. 1분, 잠깐 · adj. 아주 작은, 미세한"},{"w":"snitch","en":"Loyal teammates never snitch for praise.","m":"고자질하다, 슬쩍 훔치다"},{"w":"wonder","en":"Astronauts wonder if Mars held oceans.  Divers stared in wonder at those reefs.","m":"v. 궁금해하다 · n. 경이로움, 경이로운 것"},{"w":"rouse","en":"Bugles rouse campers at six each dawn.","m":"깨우다, 북돋우다"},{"w":"scald","en":"Hot kettle steam can scald bare hands.","m":"뜨거운 물이나 김에 데게 하다"},{"w":"spice","en":"Cinnamon is a sweet baking spice.","m":"향신료, 양념"},{"w":"cram","en":"Hikers cram warm coats into this pack.","m":"비좁게 쑤셔 넣다, 벼락치기하다"},{"w":"rash","en":"Poison ivy left an itchy rash on his arm.  Wise leaders avoid rash promises.","m":"n. 피부 발진, 두드러기 · adj. 성급한, 경솔한"}],"47":[{"w":"be made into","en":"Ripe plums can be made into sweet jam.","m":"~로 만들어지다"},{"w":"grade school","en":"We met in third year at this grade school.","m":"초등학교"},{"w":"encampment","en":"Lanterns lit the riverside encampment.","m":"야영지, 대규모 천막촌"},{"w":"stupendous","en":"Climbers admired that stupendous glacier.","m":"엄청나게 큰, 경탄할 만한"},{"w":"steadfast","en":"Her steadfast courage inspired the crew.","m":"확고한, 변함없는"},{"w":"beverage","en":"Iced plum tea is a refreshing beverage.","m":"음료, 마실 것"},{"w":"hesitant","en":"The new puppy took hesitant steps inside.","m":"망설이는, 주저하는"},{"w":"nominate","en":"Members voted to nominate a new captain.","m":"후보로 추천하다, 지명하다"},{"w":"thinking","en":"Clear thinking solves tricky riddles fast.","m":"사고, 생각"},{"w":"chatter","en":"Squirrels chatter loudly in those oaks.  Cheerful chatter filled the lunch hall.","m":"v. 재잘거리다, 이가 딱딱 부딪치다 · n. 수다, 재잘거리는 소리"},{"w":"disrupt","en":"Heavy snow can disrupt morning flights.","m":"방해하다, 중단시키다"},{"w":"revenge","en":"Wise heroes choose justice over revenge.  Knights vowed to revenge the fallen king.","m":"n. 복수, 보복 · v. 복수하다, 앙갚음하다"},{"w":"turn on","en":"Campers turn on this lantern at dusk.","m":"전원을 켜다"},{"w":"clique","en":"That closed clique ignored new students.","m":"배타적인 패거리, 파벌"},{"w":"launch","en":"Scientists will launch a weather rocket.  Viewers watched the dawn rocket launch.","m":"v. 발사하다, 새로 시작하다 · n. 발사, 출시"},{"w":"mobile","en":"A mobile clinic visited remote villages.  Paper cranes spun on the baby's mobile.","m":"adj. 이동식인, 움직이기 쉬운 · n. 모빌, 움직이는 매달린 장식"},{"w":"wreath","en":"We hung a pine wreath on the front door.","m":"화관, 리스 화환"},{"w":"rowdy","en":"Ushers calmed that rowdy crowd quickly.","m":"소란스러운, 무질서한"},{"w":"tidal","en":"Crabs hide in these rocky tidal pools.","m":"조수가 일어나는, 밀물과 썰물인"},{"w":"fad","en":"Neon shoelaces were a brief school fad.","m":"일시적 유행"}],"48":[{"w":"take control of","en":"The calm pilot took control of the jet.","m":"~을 장악하다, 통제하다"},{"w":"be made up of","en":"This choir is made up of forty singers.","m":"~로 구성되다"},{"w":"frantically","en":"He searched frantically for his passport.","m":"허둥지둥, 필사적으로"},{"w":"compensate","en":"The airline will compensate late guests.","m":"보상하다, 보충하다"},{"w":"playwright","en":"That young playwright won first prize.","m":"극작가"},{"w":"safeguard","en":"Goggles are a key safeguard from sparks.  Rangers safeguard nests along those cliffs.","m":"n. 안전장치, 보호 대책 · v. 보호하다, 안전하게 지키다"},{"w":"suffocate","en":"Thick ash can suffocate tiny plant roots.","m":"질식시키다, 숨 막히다"},{"w":"townhouse","en":"My cousin lives in a brick townhouse.","m":"연립 주택, 타운하우스"},{"w":"blizzard","en":"A fierce blizzard closed the high pass.","m":"눈보라, 폭풍설"},{"w":"champion","en":"She became the state chess champion.  Civic leaders champion clean city parks.","m":"n. 우승자, 열렬한 옹호자 · v. 적극 옹호하다, 지지하다"},{"w":"endanger","en":"Oil spills endanger seabirds and seals.","m":"위험에 빠뜨리다"},{"w":"clangor","en":"Factory clangor echoed down the street.","m":"요란한 금속 소음"},{"w":"lexical","en":"Games build lexical skills in young kids.","m":"어휘와 관련된, 단어적인"},{"w":"mockery","en":"Kind classrooms allow zero cruel mockery.","m":"조롱, 비웃음"},{"w":"ballot","en":"Each voter dropped a folded ballot inside.","m":"투표용지, 비밀 투표"},{"w":"breach","en":"Waves poured through a breach in the dike.  Floodwaters may breach this low levee.","m":"n. 갈라진 틈, 규칙 위반 · v. 벽을 뚫다, 어기다"},{"w":"oblong","en":"Bakers shaped dough into an oblong loaf.","m":"길쭉한, 직사각형이나 타원형인"},{"w":"rodent","en":"Beavers are large river-dwelling rodents.  Owls track small rodent burrows by sound.","m":"n. 설치류 동물 · adj. 설치류에 속하는"},{"w":"knack","en":"My sister has a rare knack for puzzles.","m":"재주, 요령"},{"w":"sting","en":"Salty wind made the sailor's cheeks sting.  Ice cooled that wasp sting on her wrist.","m":"v. 침으로 쏘다, 따끔거리다 · n. 벌레에 쏘인 상처, 따가움"}]};
+    const MAX_UNITS = 48;
+    const ITEMS_PER_UNIT = 20;
+    let currentUnit = 1;
+    let mode = "study";
+    let testList = [];
+    let revealAnswers = false;
+    let isPlaying = false;
+    let playSession = 0;
+    let activeIdx = -1;
+    let preferredVoice = null;
+
+    function englishOnlyText(str) {
+      return String(str || "").replace(/[가-힣ㄱ-ㅎㅏ-ㅣ]+/g, "").replace(/\(\s*\)/g, "").replace(/\s+/g, " ").trim();
+    }
+
+    function pickEnglishVoice() {
+      if (!("speechSynthesis" in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const enVoices = voices.filter(v => /^en(-|_)(US|GB|CA|AU)/i.test(v.lang) || /^en/i.test(v.lang));
+      const ranked = enVoices.sort((a, b) => {
+        const score = v => (
+          (/en(-|_)US/i.test(v.lang) ? 40 : 0) +
+          (/(Natural|Neural|Online|Siri|Samantha|Ava|Allison|Jenny|Aria|Google US English)/i.test(v.name) ? 30 : 0) +
+          (v.localService ? 5 : 10)
+        );
+        return score(b) - score(a);
+      });
+      preferredVoice = ranked[0] || null;
+      return preferredVoice;
+    }
+
+    if ("speechSynthesis" in window) {
+      pickEnglishVoice();
+      window.speechSynthesis.onvoiceschanged = pickEnglishVoice;
+    }
+
+    function speakUtterance(text, rate, session) {
+      return new Promise(resolve => {
+        const clean = englishOnlyText(text);
+        if (!clean || !("speechSynthesis" in window) || session !== playSession) {
+          resolve();
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(clean);
+        u.lang = "en-US";
+        if (!preferredVoice) pickEnglishVoice();
+        if (preferredVoice) u.voice = preferredVoice;
+        u.rate = rate;
+        u.onend = () => resolve();
+        u.onerror = () => resolve();
+        window.speechSynthesis.speak(u);
+      });
+    }
+
+    function waitMs(ms, session) {
+      return new Promise(resolve => {
+        const id = setTimeout(() => resolve(), ms);
+        const check = setInterval(() => {
+          if (session !== playSession) {
+            clearTimeout(id);
+            clearInterval(check);
+            resolve();
+          }
+        }, 120);
+        setTimeout(() => clearInterval(check), ms + 50);
+      });
+    }
+
+    function stopPlayback(msg) {
+      playSession += 1;
+      isPlaying = false;
+      activeIdx = -1;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      const btn = document.getElementById("playAllBtn");
+      btn.classList.remove("playing");
+      btn.innerHTML = mode === "study"
+        ? `&#9654; Play All (1–${ITEMS_PER_UNIT})`
+        : `&#9654; Start Dictation Test (1–${ITEMS_PER_UNIT})`;
+      document.getElementById("statusText").textContent = msg || "Ready.";
+      renderList();
+    }
+
+    function getUnitEntries(uNum) {
+      const key = String(uNum);
+      return BOOK_DATA[key] || BOOK_DATA["1"] || [];
+    }
+
+    function prepareTestList() {
+      const base = getUnitEntries(currentUnit).map((item, i) => ({ ...item, origNum: i + 1 }));
+      if (document.getElementById("testOrder").value === "shuffled") {
+        for (let i = base.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [base[i], base[j]] = [base[j], base[i]];
+        }
+      }
+      testList = base;
+    }
+
+    function renderList() {
+      const container = document.getElementById("wordList");
+      container.innerHTML = "";
+      const items = mode === "study"
+        ? getUnitEntries(currentUnit).map((it, idx) => ({ ...it, dispNum: idx + 1 }))
+        : testList.map((it, idx) => ({ ...it, dispNum: idx + 1 }));
+
+      items.forEach((it, idx) => {
+        const card = document.createElement("div");
+        card.className = "word-card" + (idx === activeIdx ? " active" : "");
+
+        const num = document.createElement("div");
+        num.className = "num-pill";
+        num.textContent = it.dispNum;
+
+        const body = document.createElement("div");
+        if (mode === "study" || revealAnswers) {
+          const hwLine = document.createElement("div");
+          hwLine.className = "hw";
+          hwLine.textContent = it.w;
+          if (it.base) {
+            const bh = document.createElement("span");
+            bh.className = "base-hint";
+            bh.textContent = `(past of ${it.base})`;
+            hwLine.appendChild(bh);
+          }
+          const exLine = document.createElement("div");
+          exLine.className = "ex-en";
+          exLine.textContent = it.en;
+          const koLine = document.createElement("div");
+          koLine.className = "ko-gloss";
+          koLine.textContent = it.m;
+          body.appendChild(hwLine);
+          body.appendChild(exLine);
+          body.appendChild(koLine);
+        } else {
+          const mask = document.createElement("div");
+          mask.className = "masked-box";
+          mask.textContent = "••••••  (Listen & Write in Self-Test)";
+          body.appendChild(mask);
+        }
+
+        const actions = document.createElement("div");
+        actions.className = "play-actions";
+
+        const bWord = document.createElement("button");
+        bWord.className = "mini-btn";
+        bWord.type = "button";
+        bWord.textContent = "🔊 Word";
+        bWord.onclick = () => playSingle(idx, "word");
+
+        const bSent = document.createElement("button");
+        bSent.className = "mini-btn";
+        bSent.type = "button";
+        bSent.textContent = "🔊 Sentence";
+        bSent.onclick = () => playSingle(idx, "sentence");
+
+        actions.appendChild(bWord);
+        actions.appendChild(bSent);
+
+        card.appendChild(num);
+        card.appendChild(body);
+        card.appendChild(actions);
+        container.appendChild(card);
+      });
+    }
+
+    async function playSingle(idx, kind) {
+      stopPlayback();
+      const session = ++playSession;
+      isPlaying = true;
+      activeIdx = idx;
+      renderList();
+      const items = mode === "study" ? getUnitEntries(currentUnit) : testList;
+      const it = items[idx];
+      const rate = parseFloat(document.getElementById("speedSelect").value || "0.95");
+      document.getElementById("statusText").textContent =
+        kind === "word" ? `Playing #${idx + 1} Word (English Only)...` : `Playing #${idx + 1} Sentence (English Only)...`;
+      await speakUtterance(kind === "word" ? it.w : it.en, rate, session);
+      if (session === playSession) {
+        activeIdx = -1;
+        isPlaying = false;
+        document.getElementById("statusText").textContent = "Ready.";
+        renderList();
+      }
+    }
+
+    async function playAllSequence() {
+      if (isPlaying) {
+        stopPlayback("Paused.");
+        return;
+      }
+      const session = ++playSession;
+      isPlaying = true;
+      const btn = document.getElementById("playAllBtn");
+      btn.classList.add("playing");
+      btn.textContent = "⏸ Pause";
+
+      const rate = parseFloat(document.getElementById("speedSelect").value || "0.95");
+      const items = mode === "study" ? getUnitEntries(currentUnit) : testList;
+
+      for (let i = 0; i < items.length; i++) {
+        if (session !== playSession) return;
+        activeIdx = i;
+        renderList();
+        const cards = document.querySelectorAll(".word-card");
+        if (cards[i]) cards[i].scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        const it = items[i];
+        if (mode === "study") {
+          const pat = document.getElementById("studyPattern").value;
+          document.getElementById("statusText").textContent = `Unit ${String(currentUnit).padStart(2, "0")} · #${i + 1}/${items.length}: ${it.w}`;
+          await speakUtterance(it.w, rate, session);
+          if (pat === "w2s1") {
+            await waitMs(480, session);
+            await speakUtterance(it.w, rate, session);
+          }
+          if (pat !== "w1") {
+            await waitMs(520, session);
+            await speakUtterance(it.en, rate, session);
+          }
+          await waitMs(800, session);
+        } else {
+          const pat = document.getElementById("testPattern").value;
+          const pauseMs = parseInt(document.getElementById("pauseSec").value || "5000", 10);
+          document.getElementById("statusText").textContent = `Dictation #${i + 1} of ${items.length} — Listen & Write!`;
+          await speakUtterance(`Number ${i + 1}.`, 1.0, session);
+          await waitMs(350, session);
+          await speakUtterance(it.w, rate, session);
+          await waitMs(650, session);
+          if (pat === "wsw") {
+            await speakUtterance(it.en, rate, session);
+            await waitMs(650, session);
+          }
+          await speakUtterance(it.w, rate, session);
+          document.getElementById("statusText").textContent = `Dictation #${i + 1}/${items.length} — Write the English word now...`;
+          await waitMs(pauseMs, session);
+        }
+      }
+
+      if (session === playSession) {
+        stopPlayback(mode === "study" ? `Finished Unit Audio (1–${items.length})!` : "Dictation Complete! Tap '정답 보기' to check your spelling.");
+      }
+    }
+
+    function setUnit(uNum, pushUrl = true) {
+      const n = Math.max(1, Math.min(MAX_UNITS, parseInt(uNum, 10) || 1));
+      currentUnit = n;
+      document.getElementById("unitSelect").value = String(n);
+      if (pushUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("u", String(n).padStart(2, "0"));
+        window.history.replaceState({}, "", url.toString());
+      }
+      revealAnswers = false;
+      document.getElementById("revealBtn").textContent = "정답 보기 (Show Answers)";
+      prepareTestList();
+      stopPlayback(`Loaded Unit ${String(n).padStart(2, "0")} (${ITEMS_PER_UNIT} words).`);
+    }
+
+    function init() {
+      const sel = document.getElementById("unitSelect");
+      for (let u = 1; u <= MAX_UNITS; u++) {
+        const opt = document.createElement("option");
+        opt.value = String(u);
+        const entries = getUnitEntries(u);
+        const tag = (entries[0] && entries[0].base) ? `Unit ${String(u).padStart(2, "0")} (Irregular Past)` : `Unit ${String(u).padStart(2, "0")}`;
+        opt.textContent = tag;
+        sel.appendChild(opt);
+      }
+      sel.onchange = () => setUnit(sel.value);
+      document.getElementById("prevUnitBtn").onclick = () => setUnit(currentUnit > 1 ? currentUnit - 1 : MAX_UNITS);
+      document.getElementById("nextUnitBtn").onclick = () => setUnit(currentUnit < MAX_UNITS ? currentUnit + 1 : 1);
+
+      document.getElementById("tabStudy").onclick = () => {
+        mode = "study";
+        document.getElementById("tabStudy").classList.add("active");
+        document.getElementById("tabTest").classList.remove("active");
+        document.getElementById("studyOpts").style.display = "flex";
+        document.getElementById("testOpts").style.display = "none";
+        document.getElementById("revealBtn").style.display = "none";
+        stopPlayback("Listen Mode — Plays English words & example sentences.");
+      };
+
+      document.getElementById("tabTest").onclick = () => {
+        mode = "test";
+        revealAnswers = false;
+        document.getElementById("tabTest").classList.add("active");
+        document.getElementById("tabStudy").classList.remove("active");
+        document.getElementById("studyOpts").style.display = "none";
+        document.getElementById("testOpts").style.display = "flex";
+        document.getElementById("revealBtn").style.display = "inline-block";
+        document.getElementById("revealBtn").textContent = "정답 보기 (Show Answers)";
+        prepareTestList();
+        stopPlayback("Self-Test Dictation Mode — English spelling hidden. Listen & write!");
+      };
+
+      document.getElementById("testOrder").onchange = () => {
+        prepareTestList();
+        stopPlayback("Updated dictation order.");
+      };
+
+      document.getElementById("revealBtn").onclick = () => {
+        revealAnswers = !revealAnswers;
+        document.getElementById("revealBtn").textContent = revealAnswers ? "철자 가리기 (Hide Answers)" : "정답 보기 (Show Answers)";
+        renderList();
+      };
+
+      document.getElementById("playAllBtn").onclick = playAllSequence;
+      document.getElementById("stopBtn").onclick = () => stopPlayback("Stopped.");
+
+      const params = new URLSearchParams(window.location.search);
+      const uParam = parseInt(params.get("u") || "1", 10);
+      setUnit(isNaN(uParam) ? 1 : uParam, false);
+    }
+
+    init();
+  </script>
+</body>
+</html>
