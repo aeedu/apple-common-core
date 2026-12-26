@@ -1511,16 +1511,6 @@
     }
   },
   "openers": {
-    "u1_opener": {
-      "audio": "u1_opener.mp3",
-      "unit_num": 1,
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 23.611,
-      "text": "Unit 1. Neighbors & Busy Pollinators · Kind Actions. Spot root words and endings (-s, -ed, -ing). Find story details, an 'I' poem speaker, and AABB rhyme. Write one kind thing you did for a family member or neighbor.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u2_opener": {
       "audio": "u2_opener.mp3",
       "unit_num": 2,
@@ -1529,6 +1519,16 @@
       "rate": "+0%",
       "duration": 18.731,
       "text": "Unit 2. Goldilocks & the Three Bears · Classic Folktales. Use context clues and real-life connections for story words. Map characters, setting, and S.W.B.S.T. folktale events. Write one polite rule you follow when visiting a friend's house.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u1_opener": {
+      "audio": "u1_opener.mp3",
+      "unit_num": 1,
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 23.611,
+      "text": "Unit 1. Neighbors & Busy Pollinators · Kind Actions. Spot root words and endings (-s, -ed, -ing). Find story details, an 'I' poem speaker, and AABB rhyme. Write one kind thing you did for a family member or neighbor.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u3_opener": {
