@@ -273,7 +273,7 @@
               "q": "What is the weather like outside the bear's cave?",
               "options": [
                 "Cold wind blows and white snow falls",
-                "Hot sun shines on the sand",
+                "Hot summer sun shines on the dry sand",
                 "Warm rain waters the flowers"
               ]
             },
@@ -282,7 +282,7 @@
               "q": "Why does the bear change his mind and open his door?",
               "options": [
                 "A loud bell rings in town",
-                "He wants to go outside and swim",
+                "He wants to run outside and swim in the lake",
                 "He sees the little rabbit shaking in the snow"
               ]
             },
@@ -299,7 +299,7 @@
               "num": 4,
               "q": "What lesson does this fable teach?",
               "options": [
-                "Rabbits love to sleep out in the snow",
+                "Rabbits love to sleep out in the cold snow",
                 "Bears should never eat red berries",
                 "Sharing and kindness make winter days warm"
               ]
@@ -444,7 +444,7 @@
               "num": 4,
               "q": "What works like a blanket to block the winter chill?",
               "options": [
-                "A wool coat from town",
+                "A warm wool winter coat from town",
                 "The bear's fur and stored fat",
                 "Warm river water"
               ]
@@ -872,17 +872,17 @@
             {
               "stage": "1. Topic Sentence (What is your paragraph about?)",
               "starter": "Bears stay warm",
-              "lines": 1
+              "lines": 2
             },
             {
               "stage": "2. Two Winter Facts (What do bears eat, grow, or find?)",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "3. Ending Sentence (What happens in spring?)",
               "starter": "",
-              "lines": 1
+              "lines": 2
             }
           ]
         }
@@ -1030,7 +1030,7 @@
               "options": [
                 "He sees the rabbit shaking in the snow",
                 "He wants to sell berries",
-                "He is leaving for summer camp"
+                "He is packing to leave for summer camp"
               ]
             },
             {
@@ -1382,7 +1382,7 @@
               "q": "How does Roy find the buried coin?",
               "options": [
                 "The shovel hits a hard spot under the dirt",
-                "A bird drops it from an oak branch",
+                "A blue bird drops it from a tall oak branch",
                 "Joy hands it to him on the steps"
               ]
             },
@@ -1390,7 +1390,7 @@
               "num": 3,
               "q": "What kind of coin does Roy find?",
               "options": [
-                "A new silver play coin",
+                "A shiny new silver play coin from school",
                 "An old coin from when Grandpa is a young boy",
                 "A plastic coin from a game"
               ]
@@ -1537,7 +1537,7 @@
               "num": 3,
               "q": "What does Rosa check on her truck every morning?",
               "options": [
-                "Bean seeds and garden pots",
+                "Fresh bean seeds and clay garden pots",
                 "Library story books",
                 "The long hose and tall, silver ladder"
               ]
@@ -1978,17 +1978,17 @@
             {
               "stage": "1. Beginning (When, who, and where are you?)",
               "starter": "On Saturday,",
-              "lines": 1
+              "lines": 2
             },
             {
               "stage": "2. Middle (What do you search and find?)",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "3. Ending (How do you feel at the end?)",
               "starter": "",
-              "lines": 1
+              "lines": 2
             }
           ]
         }
@@ -2134,7 +2134,7 @@
               "num": 6,
               "q": "What does Roy do after the shovel hits a hard spot?",
               "options": [
-                "He runs inside to take a nap",
+                "He runs back inside the house to take a nap",
                 "He waters the tall trees",
                 "He wipes off the soil and picks up a coin"
               ]
@@ -2144,7 +2144,7 @@
               "q": "In A Busy Day for a Town Firefighter, what happens when a call comes in?",
               "options": [
                 "The team climbs in and drives right away",
-                "Rosa paints the station door",
+                "Rosa stays outside to paint the station door",
                 "The truck stays parked all week"
               ]
             },
@@ -3102,17 +3102,17 @@
             {
               "stage": "1. First & Next (Pot, soil, and seed):",
               "starter": "First, fill",
-              "lines": 1
+              "lines": 2
             },
             {
               "stage": "2. Then (Sunlight and daily water):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "3. Last (What will sprout soon?):",
               "starter": "",
-              "lines": 1
+              "lines": 2
             }
           ]
         }
@@ -4507,17 +4507,17 @@
             {
               "stage": "1. Opinion (Which place in town is best?)",
               "starter": "In my opinion,",
-              "lines": 1
+              "lines": 2
             },
             {
               "stage": "2. Reason & Example (Why is it great, and what do you do there?)",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "3. Restate Opinion (Wrap up your paragraph):",
               "starter": "",
-              "lines": 1
+              "lines": 2
             }
           ]
         }
@@ -5628,17 +5628,17 @@
             {
               "stage": "1. Opinion (Choose quiet pond or blue ocean):",
               "starter": "I think the",
-              "lines": 1
+              "lines": 2
             },
             {
               "stage": "2. Reason & Animal Detail (What lives and happens there?):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "3. Closing Sentence (Wrap up your choice):",
               "starter": "",
-              "lines": 1
+              "lines": 2
             }
           ]
         }
@@ -6724,17 +6724,17 @@
             {
               "stage": "1. Greeting (Who are you writing to? Add a comma!):",
               "starter": "Dear",
-              "lines": 1
+              "lines": 2
             },
             {
               "stage": "2. Body (What holiday or season is it, and what do you do?):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "3. Closing & Your Name (Your friend,):",
               "starter": "",
-              "lines": 1
+              "lines": 2
             }
           ]
         }

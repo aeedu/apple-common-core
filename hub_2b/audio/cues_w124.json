@@ -134,372 +134,365 @@
       "strand": "literature",
       "title": "Five Senses Along the Pine Trail",
       "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 50.1,
+      "duration": 34.48,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Come walk along the quiet trail,",
-          "t0": 2.08,
-          "t1": 6.38
+          "t0": 2.22,
+          "t1": 4.6
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Where five bright senses tell a tale!",
-          "t0": 6.38,
-          "t1": 10.04
+          "t0": 4.6,
+          "t1": 7.02
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "You see a squirrel leap so high,",
-          "t0": 10.04,
-          "t1": 13.22
+          "t0": 7.02,
+          "t1": 9.26
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "And spot an eagle in the sky.",
-          "t0": 13.22,
-          "t1": 16.1
+          "t0": 9.26,
+          "t1": 11.2
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "You hear a woodpecker tap-tap-tap,",
-          "t0": 16.1,
-          "t1": 18.76
+          "t0": 11.2,
+          "t1": 13.2
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Where sticky golden pine drops snap.",
-          "t0": 18.76,
-          "t1": 22.2
+          "t0": 13.2,
+          "t1": 15.9
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "You taste a berry, ripe and sweet,",
-          "t0": 22.2,
-          "t1": 26.3
+          "t0": 15.9,
+          "t1": 18.46
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "And feel cool moss beneath your feet!",
-          "t0": 26.3,
-          "t1": 29.64
+          "t0": 18.46,
+          "t1": 20.6
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "A chilly raindrop taps your nose,",
-          "t0": 29.64,
-          "t1": 32.8
+          "t0": 20.6,
+          "t1": 22.88
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "You smell the cedar as wind blows.",
-          "t0": 32.8,
-          "t1": 36.24
+          "t0": 22.88,
+          "t1": 25.02
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Yet watch out near that hollow trunk:",
-          "t0": 36.24,
-          "t1": 40.12
+          "t0": 25.02,
+          "t1": 27.38
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Don't sniff the scent of Mister Skunk!",
-          "t0": 40.12,
-          "t1": 43.06
+          "t0": 27.38,
+          "t1": 29.64
         },
         {
           "idx": 13,
           "kind": "sentence",
           "text": "Just wave politely, tiptoe back,",
-          "t0": 43.06,
-          "t1": 46.92
+          "t0": 29.64,
+          "t1": 32.18
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "And hike home down the sunny track!",
-          "t0": 46.92,
-          "t1": 50.1
+          "t0": 32.18,
+          "t1": 34.48
         }
       ]
     },
-    "p56": {
-      "audio": "p56.mp3",
-      "folio": 56,
+    "p36": {
+      "audio": "p36.mp3",
+      "folio": 36,
       "folios": [
-        56
-      ],
-      "strand": "informational",
-      "title": "Postcard From Yellowstone Camp",
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
-      "rate": "+0%",
-      "duration": 45.19,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "July 14, 2026",
-          "t0": 4.88,
-          "t1": 5.86
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Dear Grandpa,",
-          "t0": 5.86,
-          "t1": 6.6
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Hello from Pine Camp in the West!",
-          "t0": 6.6,
-          "t1": 9.78
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Yesterday our park ranger led us down a wood path to watch Old Faithful.",
-          "t0": 9.78,
-          "t1": 16.12
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Right on time, the hot geyser began to hiss!",
-          "t0": 16.12,
-          "t1": 18.94
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "White steam shot up past the tall pine tops while cool mist touched our cheeks.",
-          "t0": 18.94,
-          "t1": 26.74
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Today we saw brown bison eating green grass in the field.",
-          "t0": 26.74,
-          "t1": 31.82
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Tonight Mom cooked sweet treats by our warm campfire.",
-          "t0": 31.82,
-          "t1": 36.24
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "I picked a fun pine gift for your kitchen and can't wait to show you!",
-          "t0": 36.24,
-          "t1": 43.22
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Your grandson,",
-          "t0": 43.22,
-          "t1": 44.56
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Miles",
-          "t0": 44.56,
-          "t1": 45.19
-        }
-      ]
-    },
-    "p68": {
-      "audio": "p68.mp3",
-      "folio": 68,
-      "folios": [
-        68,
-        69
+        36,
+        37
       ],
       "strand": "literature",
-      "title": "Little Red Hen and the Golden Loaf",
+      "title": "The Fox and the Tall Stork",
       "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 111.921,
+      "duration": 102.851,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "On a cheerful farm lived Little Red Hen with her three fluffy chicks.",
-          "t0": 3.02,
-          "t1": 7.72
+          "text": "One sunny afternoon, a tricky red fox met a tall white stork by the river reeds.",
+          "t0": 2.3,
+          "t1": 9.22
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Sharing the barnyard were a sleepy gray cat, a noisy white goose, and a lazy brown rat.",
-          "t0": 7.72,
-          "t1": 13.06
+          "text": "Wanting to play a trick on his gentle neighbor, the fox bowed low with a grin.",
+          "t0": 9.22,
+          "t1": 14.64
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "One spring morning, Little Red Hen scratched in the dirt and found a handful of golden wheat seeds.",
-          "t0": 13.06,
-          "t1": 21.32
+          "text": "\"Please come to my den tonight for a warm soup dinner!\" invited the fox.",
+          "t0": 14.64,
+          "t1": 18.62
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "\"Who will help me plant these wheat seeds?\" asked Little Red Hen.",
-          "t0": 21.32,
-          "t1": 25.18
+          "text": "The polite stork thanked him and promised to come.",
+          "t0": 18.62,
+          "t1": 23.4
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "\"Not I,\" yawned the cat on the fence.",
-          "t0": 25.18,
-          "t1": 28.58
+          "text": "That evening, delightful smells drifted from the fox's kitchen.",
+          "t0": 23.4,
+          "t1": 28.1
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "\"Not I,\" honked the goose by the puddle.",
-          "t0": 28.58,
-          "t1": 31.34
+          "text": "Yet instead of pouring the pea soup into bowls, the sly fox served it on two flat, shallow stone plates!",
+          "t0": 28.1,
+          "t1": 34.54
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "\"Not I,\" squeaked the rat in the hay.",
-          "t0": 31.34,
-          "t1": 34.32
+          "text": "With his wide tongue, the fox lapped up his soup in seconds.",
+          "t0": 34.54,
+          "t1": 41.12
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "\"Then I will plant them myself!\" said Little Red Hen, and she tucked every seed neatly into the soil.",
-          "t0": 34.32,
-          "t1": 41.3
+          "text": "Poor Stork tapped the plate again and again with the tip of her long pointed bill, unable to get more than two tiny drops.",
+          "t0": 41.12,
+          "t1": 48.72
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "All summer she watered the green sprouts until tall, ripe stalks waved in the breeze.",
-          "t0": 41.3,
-          "t1": 47.78
+          "text": "\"I hope you enjoyed my cooking!\" chuckled the fox, licking his whiskers.",
+          "t0": 48.72,
+          "t1": 54.74
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "\"Who will help me cut the wheat and carry it to the stone mill?\" she called.",
-          "t0": 47.78,
-          "t1": 52.38
+          "text": "Rather than complain or shout, the calm stork smiled kindly.",
+          "t0": 54.74,
+          "t1": 58.32
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Again the cat, the goose, and the rat refused to lift a paw or wing.",
-          "t0": 52.38,
-          "t1": 57.771
+          "text": "\"Thank you, Fox.",
+          "t0": 58.32,
+          "t1": 60.04
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "So Little Red Hen harvested the grain and carried heavy sacks to the mill all by herself.",
-          "t0": 58.071,
-          "t1": 64.931
+          "text": "Please join me at my cottage tomorrow evening so I can cook for you!\"",
+          "t0": 60.04,
+          "t1": 65.531
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Back in her tidy kitchen, she asked, \"Who will help me mix the flour and bake the dough?\"",
-          "t0": 64.931,
-          "t1": 71.771
+          "text": "Next night, the hungry fox trotted to the river cottage, eager for baked fish stew.",
+          "t0": 65.831,
+          "t1": 71.011
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "\"Not I!\" replied all three lazy neighbors.",
-          "t0": 71.771,
-          "t1": 74.771
+          "text": "Stork welcomed him warmly and placed two tall glass jars with very narrow necks on the table!",
+          "t0": 71.011,
+          "t1": 76.391
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "Soon a delicious warm scent drifted out her kitchen window as she pulled a crusty golden loaf from the oven.",
-          "t0": 74.771,
-          "t1": 82.251
+          "text": "Stork slipped her long bill easily down into her jar and enjoyed every tasty bite.",
+          "t0": 76.391,
+          "t1": 81.391
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "\"Now, who will help me eat this fresh bread?\" asked Little Red Hen.",
-          "t0": 82.251,
-          "t1": 88.691
+          "text": "The fox could only lick the outside glass while his stomach grumbled.",
+          "t0": 81.391,
+          "t1": 85.331
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "\"I will!",
-          "t0": 88.691,
-          "t1": 89.111
+          "text": "Walking home hungry, Fox realized he had been paid back in the same coin: treat others the way you wish to be treated.",
+          "t0": 85.331,
+          "t1": 92.591
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "I will!\" shouted the cat, the goose, and the rat, rushing to her porch.",
-          "t0": 89.111,
-          "t1": 94.931
+          "text": "Walking slowly past the whispering river reeds, hungry Fox realized that a host who plays selfish dinner jokes cannot complain when a wise neighbor serves the very same lesson back.",
+          "t0": 92.591,
+          "t1": 102.851
+        }
+      ]
+    },
+    "p48": {
+      "audio": "p48.mp3",
+      "folio": 48,
+      "folios": [
+        48
+      ],
+      "strand": "literature",
+      "title": "Saving Books on a Rainy Library Day",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 48.35,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Rain beat outside Oak Street Library while Owen and Clara picked books.",
+          "t0": 2.3,
+          "t1": 6.56
         },
         {
-          "idx": 19,
+          "idx": 2,
           "kind": "sentence",
-          "text": "\"Oh, no,\" clucked Little Red Hen with a wise smile.",
-          "t0": 94.931,
-          "t1": 99.751
+          "text": "All at once, wind shook the tall side glass.",
+          "t0": 6.56,
+          "t1": 9.58
         },
         {
-          "idx": 20,
+          "idx": 3,
           "kind": "sentence",
-          "text": "\"Those who refuse to share the work do not share the feast.",
-          "t0": 99.751,
-          "t1": 104.171
+          "text": "Cold drops dripped onto the top wood shelf!",
+          "t0": 9.58,
+          "t1": 12.22
         },
         {
-          "idx": 21,
+          "idx": 4,
           "kind": "sentence",
-          "text": "Gather round, my helpful little chicks!\"",
-          "t0": 104.171,
-          "t1": 107.111
+          "text": "\"Look!",
+          "t0": 12.22,
+          "t1": 12.64
         },
         {
-          "idx": 22,
+          "idx": 5,
           "kind": "sentence",
-          "text": "Together, the hen and her chicks enjoyed every warm crumb.",
-          "t0": 107.111,
-          "t1": 111.921
+          "text": "The animal books are getting wet!\" said Clara.",
+          "t0": 12.64,
+          "t1": 15.7
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Right away, Owen ran to tell Helper Rose at the front desk.",
+          "t0": 15.7,
+          "t1": 19.08
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "She came fast with a rolling book cart and a yellow bucket.",
+          "t0": 19.08,
+          "t1": 22.54
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "\"Let us team up before the water spreads!\" said Helper Rose.",
+          "t0": 22.54,
+          "t1": 26.08
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "She set the bucket under the drip.",
+          "t0": 26.08,
+          "t1": 28.12
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Owen and Clara stacked each dry book onto the cart.",
+          "t0": 28.12,
+          "t1": 31.28
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Soon every book sat safe by the sunny rug.",
+          "t0": 31.28,
+          "t1": 33.84
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Helper Rose gave both quick kids a gold star card!",
+          "t0": 33.84,
+          "t1": 36.96
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Every spring, workers hang wooden nest boxes along quiet farm fences so bluebirds find safe homes.",
+          "t0": 36.96,
+          "t1": 42.96
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Clean water dishes and native berry bushes invite even more cheerful songbirds back to the meadow!",
+          "t0": 42.96,
+          "t1": 48.35
         }
       ]
     },
@@ -624,270 +617,6 @@
         }
       ]
     },
-    "p86": {
-      "audio": "p86.mp3",
-      "folio": 86,
-      "folios": [
-        86
-      ],
-      "strand": "informational",
-      "title": "How Crayons Get Their Bright Colors",
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-lite-tts",
-      "rate": "+0%",
-      "duration": 85.8,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Open a new box of crayons, and bright colors wait for you!",
-          "t0": 2.74,
-          "t1": 7.86
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Long ago, school kids drew only with gray chalk.",
-          "t0": 7.86,
-          "t1": 13.08
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Two makers named Edwin and Harold wanted safe art sticks that would not mark small hands.",
-          "t0": 13.08,
-          "t1": 18.58
-        },
-        {
-          "idx": 4,
-          "kind": "subhead",
-          "text": "Melting and Mixing Color",
-          "t0": 18.58,
-          "t1": 21.2
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Each crayon starts as clear wax inside a big pot.",
-          "t0": 21.2,
-          "t1": 26.68
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Heat melts the wax like warm soup!",
-          "t0": 26.68,
-          "t1": 28.88
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Workers pour dry color powder into each pot.",
-          "t0": 28.88,
-          "t1": 32.62
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "They stir red, blue, or gold until the mix looks smooth.",
-          "t0": 32.62,
-          "t1": 37.74
-        },
-        {
-          "idx": 9,
-          "kind": "subhead",
-          "text": "Shaping and Wrapping",
-          "t0": 37.74,
-          "t1": 39.78
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Next, pipes pour the hot wax into a metal mold with round holes.",
-          "t0": 39.78,
-          "t1": 44.76
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Cold water runs past the mold so the wax can cool down and turn hard!",
-          "t0": 44.76,
-          "t1": 51.22
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Last, a fast wheel wraps a paper label around each stick.",
-          "t0": 51.22,
-          "t1": 54.74
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "The paper keeps hands clean and helps the stick stay strong.",
-          "t0": 54.74,
-          "t1": 59.8
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Machines pack the bright sticks side by side into boxes for your desk!",
-          "t0": 59.8,
-          "t1": 65.94
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Before any box leaves the factory floor, helpers test bright samples on white paper to check that every stick glides smoothly without snapping.",
-          "t0": 66.24,
-          "t1": 85.8
-        }
-      ]
-    },
-    "p36": {
-      "audio": "p36.mp3",
-      "folio": 36,
-      "folios": [
-        36,
-        37
-      ],
-      "strand": "literature",
-      "title": "The Fox and the Tall Stork",
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-lite-tts",
-      "rate": "+0%",
-      "duration": 113.921,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "One sunny afternoon, a tricky red fox met a tall white stork by the river reeds.",
-          "t0": 2.3,
-          "t1": 9.22
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Wanting to play a trick on his gentle neighbor, the fox bowed low with a grin.",
-          "t0": 9.22,
-          "t1": 14.64
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "\"Please come to my den tonight for a warm soup dinner!\" invited the fox.",
-          "t0": 14.64,
-          "t1": 18.62
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "The polite stork thanked him and promised to come.",
-          "t0": 18.62,
-          "t1": 23.4
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "That evening, delightful smells drifted from the fox's kitchen.",
-          "t0": 23.4,
-          "t1": 28.1
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Yet instead of pouring the pea soup into bowls, the sly fox served it on two flat, shallow stone plates!",
-          "t0": 28.1,
-          "t1": 34.54
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "With his wide tongue, the fox lapped up his soup in seconds.",
-          "t0": 34.54,
-          "t1": 41.12
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Poor Stork tapped the plate again and again with the tip of her long pointed bill, unable to get more than two tiny drops.",
-          "t0": 41.12,
-          "t1": 48.72
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "\"I hope you enjoyed my cooking!\" chuckled the fox, licking his whiskers.",
-          "t0": 48.72,
-          "t1": 54.74
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Rather than complain or shout, the calm stork smiled kindly.",
-          "t0": 54.74,
-          "t1": 58.32
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "\"Thank you, Fox.",
-          "t0": 58.32,
-          "t1": 60.04
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Please join me at my cottage tomorrow evening so I can cook for you!\"",
-          "t0": 60.04,
-          "t1": 65.531
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Next night, the hungry fox trotted to the river cottage, eager for baked fish stew.",
-          "t0": 65.831,
-          "t1": 73.211
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Stork welcomed him warmly and placed two tall glass jars with very narrow necks on the table!",
-          "t0": 73.211,
-          "t1": 78.931
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Stork slipped her long bill easily down into her jar and enjoyed every tasty bite.",
-          "t0": 78.931,
-          "t1": 86.851
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "The fox could only lick the outside glass while his stomach grumbled.",
-          "t0": 86.851,
-          "t1": 90.831
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Walking home hungry, Fox realized he had been paid back in the same coin: treat others the way you wish to be treated.",
-          "t0": 90.831,
-          "t1": 101.171
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Walking slowly past the whispering river reeds, hungry Fox realized that a host who plays selfish dinner jokes cannot complain when a wise neighbor serves the very same lesson back.",
-          "t0": 101.171,
-          "t1": 113.921
-        }
-      ]
-    },
     "p06": {
       "audio": "p06.mp3",
       "folio": 6,
@@ -898,9 +627,9 @@
       "strand": "literature",
       "title": "Scrapefoot the Clever Fox at the Bears' Castle",
       "voice": "Aoede",
-      "model": "gemini-3.8-flash-lite-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 153.791,
+      "duration": 129.051,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
@@ -992,91 +721,184 @@
           "kind": "sentence",
           "text": "Thirsty from his walk, he tasted the big bowl, yet that milk tasted sour!",
           "t0": 67.831,
-          "t1": 73.091
+          "t1": 72.991
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "The middle bowl tasted bitter too.",
-          "t0": 73.091,
-          "t1": 77.631
+          "t0": 72.991,
+          "t1": 75.491
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Then he sipped the little bowl.",
-          "t0": 77.631,
-          "t1": 79.971
+          "t0": 75.491,
+          "t1": 77.611
         },
         {
           "idx": 16,
           "kind": "sentence",
           "text": "It tasted cool and sweet, so Scrapefoot licked up every last drop!",
-          "t0": 79.971,
-          "t1": 84.151
+          "t0": 77.611,
+          "t1": 81.331
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Yawning widely, the fox went upstairs and tested three beds.",
-          "t0": 84.151,
-          "t1": 89.051
+          "t0": 81.331,
+          "t1": 84.331
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "The big bed felt lumpy, and the middle bed felt stiff.",
-          "t0": 89.051,
-          "t1": 94.731
+          "t0": 84.331,
+          "t1": 88.971
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "The little bed felt soft as moss, and Scrapefoot fell right to sleep.",
-          "t0": 94.731,
-          "t1": 100.111
+          "t0": 88.971,
+          "t1": 93.431
         },
         {
           "idx": 20,
           "kind": "sentence",
           "text": "Soon heavy paws thumped up the stairs!",
-          "t0": 100.111,
-          "t1": 103.291
+          "t0": 93.431,
+          "t1": 95.791
         },
         {
           "idx": 21,
           "kind": "sentence",
           "text": "\"Someone broke my chair and drank my milk!\" cried Little Bear.",
-          "t0": 103.291,
-          "t1": 108.151
+          "t0": 95.791,
+          "t1": 100.871
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "\"And look, he is sleeping in my bed!\"",
-          "t0": 108.151,
-          "t1": 111.531
+          "t0": 100.871,
+          "t1": 102.391
         },
         {
           "idx": 23,
           "kind": "sentence",
           "text": "Before the bears could catch him, Scrapefoot leaped through the low window, raced into the trees, and learned his lesson never to sneak into a neighbor's home again.",
-          "t0": 111.531,
-          "t1": 124.651
+          "t0": 102.391,
+          "t1": 113.131
         },
         {
           "idx": 24,
           "kind": "sentence",
           "text": "Rubbing his sore paws in the tall ferns, Scrapefoot promised never to sneak through an unlocked door without knocking politely first.",
-          "t0": 124.651,
-          "t1": 134.711
+          "t0": 113.131,
+          "t1": 120.961
         },
         {
           "idx": 25,
           "kind": "sentence",
           "text": "Upstairs in the stone castle, the three friendly bears fixed the little chair together and enjoyed fresh berry porridge in peace.",
-          "t0": 135.011,
-          "t1": 153.791
+          "t0": 121.261,
+          "t1": 129.051
+        }
+      ]
+    },
+    "p56": {
+      "audio": "p56.mp3",
+      "folio": 56,
+      "folios": [
+        56
+      ],
+      "strand": "informational",
+      "title": "Postcard From Yellowstone Camp",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 37.08,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "July 14, 2026",
+          "t0": 2.12,
+          "t1": 4.34
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Dear Grandpa,",
+          "t0": 4.34,
+          "t1": 5.44
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Hello from Pine Camp in the West!",
+          "t0": 5.44,
+          "t1": 7.3
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Yesterday our park ranger led us down a wood path to watch Old Faithful.",
+          "t0": 7.3,
+          "t1": 14.08
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Right on time, the hot geyser began to hiss!",
+          "t0": 14.08,
+          "t1": 17.56
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "White steam shot up past the tall pine tops while cool mist touched our cheeks.",
+          "t0": 17.56,
+          "t1": 22.56
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Today we saw brown bison eating green grass in the field.",
+          "t0": 22.56,
+          "t1": 26.52
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Tonight Mom cooked sweet treats by our warm campfire.",
+          "t0": 26.52,
+          "t1": 30.26
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "I picked a fun pine gift for your kitchen and can't wait to show you!",
+          "t0": 30.26,
+          "t1": 34.46
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Your grandson,",
+          "t0": 34.46,
+          "t1": 36.0
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Miles",
+          "t0": 36.0,
+          "t1": 37.08
         }
       ]
     },
@@ -1089,9 +911,9 @@
       "strand": "literature",
       "title": "The Shepherd Boy Who Cried Wolf",
       "voice": "Aoede",
-      "model": "gemini-3.1-flash-tts-preview",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 86.071,
+      "duration": 80.021,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
@@ -1183,128 +1005,306 @@
           "kind": "sentence",
           "text": "The quiet boy walked slowly down the lantern-lit lane and promised the village elders he would guard every lamb with honest words from that day forward.",
           "t0": 63.671,
-          "t1": 75.031
+          "t1": 71.851
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "All next month, he watched the hillside carefully from sunrise to dusk, earning back his neighbors' trust one truthful report at a time.",
-          "t0": 75.031,
-          "t1": 86.071
+          "t0": 71.851,
+          "t1": 80.021
         }
       ]
     },
-    "p48": {
-      "audio": "p48.mp3",
-      "folio": 48,
+    "p68": {
+      "audio": "p68.mp3",
+      "folio": 68,
       "folios": [
-        48
+        68,
+        69
       ],
       "strand": "literature",
-      "title": "Saving Books on a Rainy Library Day",
+      "title": "Little Red Hen and the Golden Loaf",
       "voice": "Aoede",
-      "model": "gemini-3.1-flash-tts-preview",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 59.44,
+      "duration": 104.591,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Rain beat outside Oak Street Library while Owen and Clara picked books.",
-          "t0": 3.34,
-          "t1": 8.84
+          "text": "On a cheerful farm lived Little Red Hen with her three fluffy chicks.",
+          "t0": 3.02,
+          "t1": 7.72
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "All at once, wind shook the tall side glass.",
-          "t0": 8.84,
-          "t1": 12.92
+          "text": "Sharing the barnyard were a sleepy gray cat, a noisy white goose, and a lazy brown rat.",
+          "t0": 7.72,
+          "t1": 13.06
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Cold drops dripped onto the top wood shelf!",
-          "t0": 12.92,
-          "t1": 15.18
+          "text": "One spring morning, Little Red Hen scratched in the dirt and found a handful of golden wheat seeds.",
+          "t0": 13.06,
+          "t1": 21.32
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "\"Look!",
-          "t0": 15.18,
-          "t1": 16.22
+          "text": "\"Who will help me plant these wheat seeds?\" asked Little Red Hen.",
+          "t0": 21.32,
+          "t1": 25.18
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "The animal books are getting wet!\" said Clara.",
-          "t0": 16.22,
-          "t1": 19.16
+          "text": "\"Not I,\" yawned the cat on the fence.",
+          "t0": 25.18,
+          "t1": 28.58
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Right away, Owen ran to tell Helper Rose at the front desk.",
-          "t0": 19.16,
-          "t1": 23.56
+          "text": "\"Not I,\" honked the goose by the puddle.",
+          "t0": 28.58,
+          "t1": 31.34
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "She came fast with a rolling book cart and a yellow bucket.",
-          "t0": 23.56,
-          "t1": 28.16
+          "text": "\"Not I,\" squeaked the rat in the hay.",
+          "t0": 31.34,
+          "t1": 34.32
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "\"Let us team up before the water spreads!\" said Helper Rose.",
-          "t0": 28.16,
-          "t1": 32.3
+          "text": "\"Then I will plant them myself!\" said Little Red Hen, and she tucked every seed neatly into the soil.",
+          "t0": 34.32,
+          "t1": 41.3
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "She set the bucket under the drip.",
-          "t0": 32.3,
-          "t1": 34.76
+          "text": "All summer she watered the green sprouts until tall, ripe stalks waved in the breeze.",
+          "t0": 41.3,
+          "t1": 47.78
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Owen and Clara stacked each dry book onto the cart.",
-          "t0": 34.76,
-          "t1": 38.72
+          "text": "\"Who will help me cut the wheat and carry it to the stone mill?\" she called.",
+          "t0": 47.78,
+          "t1": 52.38
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Soon every book sat safe by the sunny rug.",
-          "t0": 38.72,
-          "t1": 41.64
+          "text": "Again the cat, the goose, and the rat refused to lift a paw or wing.",
+          "t0": 52.38,
+          "t1": 57.771
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "Helper Rose gave both quick kids a gold star card!",
-          "t0": 41.64,
-          "t1": 45.3
+          "text": "So Little Red Hen harvested the grain and carried heavy sacks to the mill all by herself.",
+          "t0": 58.071,
+          "t1": 63.451
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Every spring, workers hang wooden nest boxes along quiet farm fences so bluebirds find safe homes.",
-          "t0": 45.3,
-          "t1": 53.36
+          "text": "Back in her tidy kitchen, she asked, \"Who will help me mix the flour and bake the dough?\"",
+          "t0": 63.451,
+          "t1": 69.671
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "Clean water dishes and native berry bushes invite even more cheerful songbirds back to the meadow!",
-          "t0": 53.36,
-          "t1": 59.44
+          "text": "\"Not I!\" replied all three lazy neighbors.",
+          "t0": 69.671,
+          "t1": 72.031
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Soon a delicious warm scent drifted out her kitchen window as she pulled a crusty golden loaf from the oven.",
+          "t0": 72.031,
+          "t1": 80.451
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "\"Now, who will help me eat this fresh bread?\" asked Little Red Hen.",
+          "t0": 80.451,
+          "t1": 84.111
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "\"I will!",
+          "t0": 84.111,
+          "t1": 84.531
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "I will!\" shouted the cat, the goose, and the rat, rushing to her porch.",
+          "t0": 84.531,
+          "t1": 89.991
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "\"Oh, no,\" clucked Little Red Hen with a wise smile.",
+          "t0": 89.991,
+          "t1": 94.051
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "\"Those who refuse to share the work do not share the feast.",
+          "t0": 94.051,
+          "t1": 96.311
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Gather round, my helpful little chicks!\"",
+          "t0": 96.311,
+          "t1": 101.091
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Together, the hen and her chicks enjoyed every warm crumb.",
+          "t0": 101.091,
+          "t1": 104.591
+        }
+      ]
+    },
+    "p86": {
+      "audio": "p86.mp3",
+      "folio": 86,
+      "folios": [
+        86
+      ],
+      "strand": "informational",
+      "title": "How Crayons Get Their Bright Colors",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 62.26,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Open a new box of crayons, and bright colors wait for you!",
+          "t0": 2.64,
+          "t1": 6.6
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Long ago, school kids drew only with gray chalk.",
+          "t0": 6.6,
+          "t1": 10.08
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Two makers named Edwin and Harold wanted safe art sticks that would not mark small hands.",
+          "t0": 10.08,
+          "t1": 15.68
+        },
+        {
+          "idx": 4,
+          "kind": "subhead",
+          "text": "Melting and Mixing Color",
+          "t0": 15.68,
+          "t1": 17.48
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Each crayon starts as clear wax inside a big pot.",
+          "t0": 17.48,
+          "t1": 20.88
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Heat melts the wax like warm soup!",
+          "t0": 20.88,
+          "t1": 23.4
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Workers pour dry color powder into each pot.",
+          "t0": 23.4,
+          "t1": 26.56
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "They stir red, blue, or gold until the mix looks smooth.",
+          "t0": 26.56,
+          "t1": 30.82
+        },
+        {
+          "idx": 9,
+          "kind": "subhead",
+          "text": "Shaping and Wrapping",
+          "t0": 30.82,
+          "t1": 32.66
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Next, pipes pour the hot wax into a metal mold with round holes.",
+          "t0": 32.66,
+          "t1": 37.0
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Cold water runs past the mold so the wax can cool down and turn hard!",
+          "t0": 37.0,
+          "t1": 41.24
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Last, a fast wheel wraps a paper label around each stick.",
+          "t0": 41.24,
+          "t1": 45.38
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "The paper keeps hands clean and helps the stick stay strong.",
+          "t0": 45.38,
+          "t1": 48.82
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Machines pack the bright sticks side by side into boxes for your desk!",
+          "t0": 48.82,
+          "t1": 53.29
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Before any box leaves the factory floor, helpers test bright samples on white paper to check that every stick glides smoothly without snapping.",
+          "t0": 53.59,
+          "t1": 62.26
         }
       ]
     },
@@ -1317,94 +1317,94 @@
       "strand": "informational",
       "title": "Monarch Butterflies Fly South for Winter",
       "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 76.52,
+      "duration": 58.26,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "How can a bug that weighs less than a dime fly across the land?",
-          "t0": 4.88,
-          "t1": 9.42
+          "t0": 2.72,
+          "t1": 6.66
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Each fall, bright monarch butterflies make one of nature's great trips!",
-          "t0": 9.42,
-          "t1": 15.16
+          "t0": 6.66,
+          "t1": 11.32
         },
         {
           "idx": 3,
           "kind": "subhead",
           "text": "Leaving Cold Fall Winds",
-          "t0": 15.16,
-          "t1": 16.92
+          "t0": 11.32,
+          "t1": 13.18
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "Young monarchs hatch on green milkweed leaves in summer.",
-          "t0": 16.92,
-          "t1": 22.38
+          "t0": 13.18,
+          "t1": 16.62
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Unlike bears with thick fur, thin butterflies cannot live in winter snow.",
-          "t0": 22.38,
-          "t1": 26.66
+          "t0": 16.62,
+          "t1": 21.34
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "When fall days grow cool, monarchs ride sky winds south for miles and miles!",
-          "t0": 26.66,
-          "t1": 34.94
+          "t0": 21.34,
+          "t1": 26.44
         },
         {
           "idx": 7,
           "kind": "subhead",
           "text": "Resting in Hill Woods",
-          "t0": 34.94,
-          "t1": 37.38
+          "t0": 26.44,
+          "t1": 28.44
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Soon the butterflies reach sunny hill woods far to the south.",
-          "t0": 37.38,
-          "t1": 41.9
+          "t0": 28.44,
+          "t1": 32.0
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Thousands of monarchs cluster close on tall pine limbs to stay warm!",
-          "t0": 41.9,
-          "t1": 47.66
+          "t0": 32.0,
+          "t1": 36.26
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "When spring blooms open, they fly north to lay eggs on fresh milkweed and start a new trip.",
-          "t0": 47.66,
-          "t1": 54.54
+          "t0": 36.26,
+          "t1": 42.08
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Along the sunny flyway, school gardens plant extra patches of milkweed and sweet nectar blooms so tired travelers can sip food and rest their thin orange wings.",
-          "t0": 54.54,
-          "t1": 67.68
+          "t0": 42.08,
+          "t1": 51.5
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "Scientists even place tiny paper tags on a few wings to track how far each brave monarch flies before winter!",
-          "t0": 67.68,
-          "t1": 76.52
+          "t0": 51.5,
+          "t1": 58.26
         }
       ]
     }
@@ -1414,20 +1414,10 @@
       "audio": "u1_opener.mp3",
       "unit_num": 1,
       "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 18.63,
+      "duration": 19.51,
       "text": "Unit 1. Scrapefoot & the Three Bears · Folktale Choices. Break compound words like upstairs and inside into two smaller words. Map folktale plot with S.W.B.S.T. and compare two woodland visitors. Write one polite way you greet a neighbor or friend at their door.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
-    "u2_opener": {
-      "audio": "u2_opener.mp3",
-      "unit_num": 2,
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
-      "rate": "+0%",
-      "duration": 27.38,
-      "text": "Unit 2. Desert Camels · Amazing Animal Adaptations. Read words with suffixes -ful (full of) and -less (without). Use bold subheadings and a labeled camel diagram to find facts. Write one question you wonder about how animals live in a hot desert.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u3_opener": {
@@ -1440,24 +1430,14 @@
       "text": "Unit 3. The Fox & the Tall Stork · Manners & Morals. Compare shades of meaning in verbs (sip, lap, gulp) and adjectives. Connect cause and effect in character choices to find the moral. Write one kind thing a good host does for a dinner guest.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u4_opener": {
-      "audio": "u4_opener.mp3",
-      "unit_num": 4,
+    "u2_opener": {
+      "audio": "u2_opener.mp3",
+      "unit_num": 2,
       "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 28.01,
-      "text": "Unit 4. Pine Trails & National Parks · Five Senses. Match vivid sensory words to sight, hearing, smell, taste, and touch. Read a five-senses nature poem and a Yellowstone camp postcard. Write one thing you love to see, hear, or smell at a park.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
-    "u5_opener": {
-      "audio": "u5_opener.mp3",
-      "unit_num": 5,
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
-      "rate": "+0%",
-      "duration": 22.48,
-      "text": "Unit 5. Little Red Hen · Teamwork & Shared Effort. Follow time-order and season clues from spring planting to baking. Map the four stages from wheat seed to loaf and explain the moral. Write one helpful chore you do at home or in your classroom.",
+      "duration": 17.48,
+      "text": "Unit 2. Desert Camels · Amazing Animal Adaptations. Read words with suffixes -ful (full of) and -less (without). Use bold subheadings and a labeled camel diagram to find facts. Write one question you wonder about how animals live in a hot desert.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u6_opener": {
@@ -1468,6 +1448,26 @@
       "rate": "+0%",
       "duration": 21.931,
       "text": "Unit 6. Young Inventors & Everyday Tools · How It Works. Use prefixes re- (again) and un- (not) plus factory process words. Compare Chester Greenwood's earmuffs with how wax crayons are made. Write one problem you would love to solve with a new invention.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "unit_num": 4,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 17.86,
+      "text": "Unit 4. Pine Trails & National Parks · Five Senses. Match vivid sensory words to sight, hearing, smell, taste, and touch. Read a five-senses nature poem and a Yellowstone camp postcard. Write one thing you love to see, hear, or smell at a park.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "unit_num": 5,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 17.5,
+      "text": "Unit 5. Little Red Hen · Teamwork & Shared Effort. Follow time-order and season clues from spring planting to baking. Map the four stages from wheat seed to loaf and explain the moral. Write one helpful chore you do at home or in your classroom.",
       "source_mode": "gemini_aoede_natural_v32"
     }
   },
@@ -1601,372 +1601,365 @@
     "strand": "literature",
     "title": "Five Senses Along the Pine Trail",
     "voice": "Aoede",
-    "model": "gemini-3.8-flash-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 50.1,
+    "duration": 34.48,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Come walk along the quiet trail,",
-        "t0": 2.08,
-        "t1": 6.38
+        "t0": 2.22,
+        "t1": 4.6
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Where five bright senses tell a tale!",
-        "t0": 6.38,
-        "t1": 10.04
+        "t0": 4.6,
+        "t1": 7.02
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "You see a squirrel leap so high,",
-        "t0": 10.04,
-        "t1": 13.22
+        "t0": 7.02,
+        "t1": 9.26
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "And spot an eagle in the sky.",
-        "t0": 13.22,
-        "t1": 16.1
+        "t0": 9.26,
+        "t1": 11.2
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "You hear a woodpecker tap-tap-tap,",
-        "t0": 16.1,
-        "t1": 18.76
+        "t0": 11.2,
+        "t1": 13.2
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Where sticky golden pine drops snap.",
-        "t0": 18.76,
-        "t1": 22.2
+        "t0": 13.2,
+        "t1": 15.9
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "You taste a berry, ripe and sweet,",
-        "t0": 22.2,
-        "t1": 26.3
+        "t0": 15.9,
+        "t1": 18.46
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "And feel cool moss beneath your feet!",
-        "t0": 26.3,
-        "t1": 29.64
+        "t0": 18.46,
+        "t1": 20.6
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "A chilly raindrop taps your nose,",
-        "t0": 29.64,
-        "t1": 32.8
+        "t0": 20.6,
+        "t1": 22.88
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "You smell the cedar as wind blows.",
-        "t0": 32.8,
-        "t1": 36.24
+        "t0": 22.88,
+        "t1": 25.02
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Yet watch out near that hollow trunk:",
-        "t0": 36.24,
-        "t1": 40.12
+        "t0": 25.02,
+        "t1": 27.38
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Don't sniff the scent of Mister Skunk!",
-        "t0": 40.12,
-        "t1": 43.06
+        "t0": 27.38,
+        "t1": 29.64
       },
       {
         "idx": 13,
         "kind": "sentence",
         "text": "Just wave politely, tiptoe back,",
-        "t0": 43.06,
-        "t1": 46.92
+        "t0": 29.64,
+        "t1": 32.18
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "And hike home down the sunny track!",
-        "t0": 46.92,
-        "t1": 50.1
+        "t0": 32.18,
+        "t1": 34.48
       }
     ]
   },
-  "p56": {
-    "audio": "p56.mp3",
-    "folio": 56,
+  "p36": {
+    "audio": "p36.mp3",
+    "folio": 36,
     "folios": [
-      56
-    ],
-    "strand": "informational",
-    "title": "Postcard From Yellowstone Camp",
-    "voice": "Aoede",
-    "model": "gemini-3.8-flash-tts",
-    "rate": "+0%",
-    "duration": 45.19,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "July 14, 2026",
-        "t0": 4.88,
-        "t1": 5.86
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Dear Grandpa,",
-        "t0": 5.86,
-        "t1": 6.6
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Hello from Pine Camp in the West!",
-        "t0": 6.6,
-        "t1": 9.78
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Yesterday our park ranger led us down a wood path to watch Old Faithful.",
-        "t0": 9.78,
-        "t1": 16.12
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Right on time, the hot geyser began to hiss!",
-        "t0": 16.12,
-        "t1": 18.94
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "White steam shot up past the tall pine tops while cool mist touched our cheeks.",
-        "t0": 18.94,
-        "t1": 26.74
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Today we saw brown bison eating green grass in the field.",
-        "t0": 26.74,
-        "t1": 31.82
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Tonight Mom cooked sweet treats by our warm campfire.",
-        "t0": 31.82,
-        "t1": 36.24
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "I picked a fun pine gift for your kitchen and can't wait to show you!",
-        "t0": 36.24,
-        "t1": 43.22
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Your grandson,",
-        "t0": 43.22,
-        "t1": 44.56
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Miles",
-        "t0": 44.56,
-        "t1": 45.19
-      }
-    ]
-  },
-  "p68": {
-    "audio": "p68.mp3",
-    "folio": 68,
-    "folios": [
-      68,
-      69
+      36,
+      37
     ],
     "strand": "literature",
-    "title": "Little Red Hen and the Golden Loaf",
+    "title": "The Fox and the Tall Stork",
     "voice": "Aoede",
-    "model": "gemini-3.8-flash-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 111.921,
+    "duration": 102.851,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "On a cheerful farm lived Little Red Hen with her three fluffy chicks.",
-        "t0": 3.02,
-        "t1": 7.72
+        "text": "One sunny afternoon, a tricky red fox met a tall white stork by the river reeds.",
+        "t0": 2.3,
+        "t1": 9.22
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Sharing the barnyard were a sleepy gray cat, a noisy white goose, and a lazy brown rat.",
-        "t0": 7.72,
-        "t1": 13.06
+        "text": "Wanting to play a trick on his gentle neighbor, the fox bowed low with a grin.",
+        "t0": 9.22,
+        "t1": 14.64
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "One spring morning, Little Red Hen scratched in the dirt and found a handful of golden wheat seeds.",
-        "t0": 13.06,
-        "t1": 21.32
+        "text": "\"Please come to my den tonight for a warm soup dinner!\" invited the fox.",
+        "t0": 14.64,
+        "t1": 18.62
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "\"Who will help me plant these wheat seeds?\" asked Little Red Hen.",
-        "t0": 21.32,
-        "t1": 25.18
+        "text": "The polite stork thanked him and promised to come.",
+        "t0": 18.62,
+        "t1": 23.4
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "\"Not I,\" yawned the cat on the fence.",
-        "t0": 25.18,
-        "t1": 28.58
+        "text": "That evening, delightful smells drifted from the fox's kitchen.",
+        "t0": 23.4,
+        "t1": 28.1
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "\"Not I,\" honked the goose by the puddle.",
-        "t0": 28.58,
-        "t1": 31.34
+        "text": "Yet instead of pouring the pea soup into bowls, the sly fox served it on two flat, shallow stone plates!",
+        "t0": 28.1,
+        "t1": 34.54
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "\"Not I,\" squeaked the rat in the hay.",
-        "t0": 31.34,
-        "t1": 34.32
+        "text": "With his wide tongue, the fox lapped up his soup in seconds.",
+        "t0": 34.54,
+        "t1": 41.12
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "\"Then I will plant them myself!\" said Little Red Hen, and she tucked every seed neatly into the soil.",
-        "t0": 34.32,
-        "t1": 41.3
+        "text": "Poor Stork tapped the plate again and again with the tip of her long pointed bill, unable to get more than two tiny drops.",
+        "t0": 41.12,
+        "t1": 48.72
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "All summer she watered the green sprouts until tall, ripe stalks waved in the breeze.",
-        "t0": 41.3,
-        "t1": 47.78
+        "text": "\"I hope you enjoyed my cooking!\" chuckled the fox, licking his whiskers.",
+        "t0": 48.72,
+        "t1": 54.74
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "\"Who will help me cut the wheat and carry it to the stone mill?\" she called.",
-        "t0": 47.78,
-        "t1": 52.38
+        "text": "Rather than complain or shout, the calm stork smiled kindly.",
+        "t0": 54.74,
+        "t1": 58.32
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Again the cat, the goose, and the rat refused to lift a paw or wing.",
-        "t0": 52.38,
-        "t1": 57.771
+        "text": "\"Thank you, Fox.",
+        "t0": 58.32,
+        "t1": 60.04
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "So Little Red Hen harvested the grain and carried heavy sacks to the mill all by herself.",
-        "t0": 58.071,
-        "t1": 64.931
+        "text": "Please join me at my cottage tomorrow evening so I can cook for you!\"",
+        "t0": 60.04,
+        "t1": 65.531
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Back in her tidy kitchen, she asked, \"Who will help me mix the flour and bake the dough?\"",
-        "t0": 64.931,
-        "t1": 71.771
+        "text": "Next night, the hungry fox trotted to the river cottage, eager for baked fish stew.",
+        "t0": 65.831,
+        "t1": 71.011
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "\"Not I!\" replied all three lazy neighbors.",
-        "t0": 71.771,
-        "t1": 74.771
+        "text": "Stork welcomed him warmly and placed two tall glass jars with very narrow necks on the table!",
+        "t0": 71.011,
+        "t1": 76.391
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "Soon a delicious warm scent drifted out her kitchen window as she pulled a crusty golden loaf from the oven.",
-        "t0": 74.771,
-        "t1": 82.251
+        "text": "Stork slipped her long bill easily down into her jar and enjoyed every tasty bite.",
+        "t0": 76.391,
+        "t1": 81.391
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "\"Now, who will help me eat this fresh bread?\" asked Little Red Hen.",
-        "t0": 82.251,
-        "t1": 88.691
+        "text": "The fox could only lick the outside glass while his stomach grumbled.",
+        "t0": 81.391,
+        "t1": 85.331
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "\"I will!",
-        "t0": 88.691,
-        "t1": 89.111
+        "text": "Walking home hungry, Fox realized he had been paid back in the same coin: treat others the way you wish to be treated.",
+        "t0": 85.331,
+        "t1": 92.591
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "I will!\" shouted the cat, the goose, and the rat, rushing to her porch.",
-        "t0": 89.111,
-        "t1": 94.931
+        "text": "Walking slowly past the whispering river reeds, hungry Fox realized that a host who plays selfish dinner jokes cannot complain when a wise neighbor serves the very same lesson back.",
+        "t0": 92.591,
+        "t1": 102.851
+      }
+    ]
+  },
+  "p48": {
+    "audio": "p48.mp3",
+    "folio": 48,
+    "folios": [
+      48
+    ],
+    "strand": "literature",
+    "title": "Saving Books on a Rainy Library Day",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 48.35,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Rain beat outside Oak Street Library while Owen and Clara picked books.",
+        "t0": 2.3,
+        "t1": 6.56
       },
       {
-        "idx": 19,
+        "idx": 2,
         "kind": "sentence",
-        "text": "\"Oh, no,\" clucked Little Red Hen with a wise smile.",
-        "t0": 94.931,
-        "t1": 99.751
+        "text": "All at once, wind shook the tall side glass.",
+        "t0": 6.56,
+        "t1": 9.58
       },
       {
-        "idx": 20,
+        "idx": 3,
         "kind": "sentence",
-        "text": "\"Those who refuse to share the work do not share the feast.",
-        "t0": 99.751,
-        "t1": 104.171
+        "text": "Cold drops dripped onto the top wood shelf!",
+        "t0": 9.58,
+        "t1": 12.22
       },
       {
-        "idx": 21,
+        "idx": 4,
         "kind": "sentence",
-        "text": "Gather round, my helpful little chicks!\"",
-        "t0": 104.171,
-        "t1": 107.111
+        "text": "\"Look!",
+        "t0": 12.22,
+        "t1": 12.64
       },
       {
-        "idx": 22,
+        "idx": 5,
         "kind": "sentence",
-        "text": "Together, the hen and her chicks enjoyed every warm crumb.",
-        "t0": 107.111,
-        "t1": 111.921
+        "text": "The animal books are getting wet!\" said Clara.",
+        "t0": 12.64,
+        "t1": 15.7
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Right away, Owen ran to tell Helper Rose at the front desk.",
+        "t0": 15.7,
+        "t1": 19.08
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "She came fast with a rolling book cart and a yellow bucket.",
+        "t0": 19.08,
+        "t1": 22.54
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "\"Let us team up before the water spreads!\" said Helper Rose.",
+        "t0": 22.54,
+        "t1": 26.08
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "She set the bucket under the drip.",
+        "t0": 26.08,
+        "t1": 28.12
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Owen and Clara stacked each dry book onto the cart.",
+        "t0": 28.12,
+        "t1": 31.28
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Soon every book sat safe by the sunny rug.",
+        "t0": 31.28,
+        "t1": 33.84
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Helper Rose gave both quick kids a gold star card!",
+        "t0": 33.84,
+        "t1": 36.96
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Every spring, workers hang wooden nest boxes along quiet farm fences so bluebirds find safe homes.",
+        "t0": 36.96,
+        "t1": 42.96
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Clean water dishes and native berry bushes invite even more cheerful songbirds back to the meadow!",
+        "t0": 42.96,
+        "t1": 48.35
       }
     ]
   },
@@ -2091,270 +2084,6 @@
       }
     ]
   },
-  "p86": {
-    "audio": "p86.mp3",
-    "folio": 86,
-    "folios": [
-      86
-    ],
-    "strand": "informational",
-    "title": "How Crayons Get Their Bright Colors",
-    "voice": "Aoede",
-    "model": "gemini-3.8-flash-lite-tts",
-    "rate": "+0%",
-    "duration": 85.8,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Open a new box of crayons, and bright colors wait for you!",
-        "t0": 2.74,
-        "t1": 7.86
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Long ago, school kids drew only with gray chalk.",
-        "t0": 7.86,
-        "t1": 13.08
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Two makers named Edwin and Harold wanted safe art sticks that would not mark small hands.",
-        "t0": 13.08,
-        "t1": 18.58
-      },
-      {
-        "idx": 4,
-        "kind": "subhead",
-        "text": "Melting and Mixing Color",
-        "t0": 18.58,
-        "t1": 21.2
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Each crayon starts as clear wax inside a big pot.",
-        "t0": 21.2,
-        "t1": 26.68
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Heat melts the wax like warm soup!",
-        "t0": 26.68,
-        "t1": 28.88
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Workers pour dry color powder into each pot.",
-        "t0": 28.88,
-        "t1": 32.62
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "They stir red, blue, or gold until the mix looks smooth.",
-        "t0": 32.62,
-        "t1": 37.74
-      },
-      {
-        "idx": 9,
-        "kind": "subhead",
-        "text": "Shaping and Wrapping",
-        "t0": 37.74,
-        "t1": 39.78
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Next, pipes pour the hot wax into a metal mold with round holes.",
-        "t0": 39.78,
-        "t1": 44.76
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Cold water runs past the mold so the wax can cool down and turn hard!",
-        "t0": 44.76,
-        "t1": 51.22
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Last, a fast wheel wraps a paper label around each stick.",
-        "t0": 51.22,
-        "t1": 54.74
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "The paper keeps hands clean and helps the stick stay strong.",
-        "t0": 54.74,
-        "t1": 59.8
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Machines pack the bright sticks side by side into boxes for your desk!",
-        "t0": 59.8,
-        "t1": 65.94
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Before any box leaves the factory floor, helpers test bright samples on white paper to check that every stick glides smoothly without snapping.",
-        "t0": 66.24,
-        "t1": 85.8
-      }
-    ]
-  },
-  "p36": {
-    "audio": "p36.mp3",
-    "folio": 36,
-    "folios": [
-      36,
-      37
-    ],
-    "strand": "literature",
-    "title": "The Fox and the Tall Stork",
-    "voice": "Aoede",
-    "model": "gemini-3.8-flash-lite-tts",
-    "rate": "+0%",
-    "duration": 113.921,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "One sunny afternoon, a tricky red fox met a tall white stork by the river reeds.",
-        "t0": 2.3,
-        "t1": 9.22
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Wanting to play a trick on his gentle neighbor, the fox bowed low with a grin.",
-        "t0": 9.22,
-        "t1": 14.64
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "\"Please come to my den tonight for a warm soup dinner!\" invited the fox.",
-        "t0": 14.64,
-        "t1": 18.62
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "The polite stork thanked him and promised to come.",
-        "t0": 18.62,
-        "t1": 23.4
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "That evening, delightful smells drifted from the fox's kitchen.",
-        "t0": 23.4,
-        "t1": 28.1
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Yet instead of pouring the pea soup into bowls, the sly fox served it on two flat, shallow stone plates!",
-        "t0": 28.1,
-        "t1": 34.54
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "With his wide tongue, the fox lapped up his soup in seconds.",
-        "t0": 34.54,
-        "t1": 41.12
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Poor Stork tapped the plate again and again with the tip of her long pointed bill, unable to get more than two tiny drops.",
-        "t0": 41.12,
-        "t1": 48.72
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "\"I hope you enjoyed my cooking!\" chuckled the fox, licking his whiskers.",
-        "t0": 48.72,
-        "t1": 54.74
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Rather than complain or shout, the calm stork smiled kindly.",
-        "t0": 54.74,
-        "t1": 58.32
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "\"Thank you, Fox.",
-        "t0": 58.32,
-        "t1": 60.04
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Please join me at my cottage tomorrow evening so I can cook for you!\"",
-        "t0": 60.04,
-        "t1": 65.531
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Next night, the hungry fox trotted to the river cottage, eager for baked fish stew.",
-        "t0": 65.831,
-        "t1": 73.211
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Stork welcomed him warmly and placed two tall glass jars with very narrow necks on the table!",
-        "t0": 73.211,
-        "t1": 78.931
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Stork slipped her long bill easily down into her jar and enjoyed every tasty bite.",
-        "t0": 78.931,
-        "t1": 86.851
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "The fox could only lick the outside glass while his stomach grumbled.",
-        "t0": 86.851,
-        "t1": 90.831
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Walking home hungry, Fox realized he had been paid back in the same coin: treat others the way you wish to be treated.",
-        "t0": 90.831,
-        "t1": 101.171
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Walking slowly past the whispering river reeds, hungry Fox realized that a host who plays selfish dinner jokes cannot complain when a wise neighbor serves the very same lesson back.",
-        "t0": 101.171,
-        "t1": 113.921
-      }
-    ]
-  },
   "p06": {
     "audio": "p06.mp3",
     "folio": 6,
@@ -2365,9 +2094,9 @@
     "strand": "literature",
     "title": "Scrapefoot the Clever Fox at the Bears' Castle",
     "voice": "Aoede",
-    "model": "gemini-3.8-flash-lite-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 153.791,
+    "duration": 129.051,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
@@ -2459,91 +2188,184 @@
         "kind": "sentence",
         "text": "Thirsty from his walk, he tasted the big bowl, yet that milk tasted sour!",
         "t0": 67.831,
-        "t1": 73.091
+        "t1": 72.991
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "The middle bowl tasted bitter too.",
-        "t0": 73.091,
-        "t1": 77.631
+        "t0": 72.991,
+        "t1": 75.491
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Then he sipped the little bowl.",
-        "t0": 77.631,
-        "t1": 79.971
+        "t0": 75.491,
+        "t1": 77.611
       },
       {
         "idx": 16,
         "kind": "sentence",
         "text": "It tasted cool and sweet, so Scrapefoot licked up every last drop!",
-        "t0": 79.971,
-        "t1": 84.151
+        "t0": 77.611,
+        "t1": 81.331
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Yawning widely, the fox went upstairs and tested three beds.",
-        "t0": 84.151,
-        "t1": 89.051
+        "t0": 81.331,
+        "t1": 84.331
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "The big bed felt lumpy, and the middle bed felt stiff.",
-        "t0": 89.051,
-        "t1": 94.731
+        "t0": 84.331,
+        "t1": 88.971
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "The little bed felt soft as moss, and Scrapefoot fell right to sleep.",
-        "t0": 94.731,
-        "t1": 100.111
+        "t0": 88.971,
+        "t1": 93.431
       },
       {
         "idx": 20,
         "kind": "sentence",
         "text": "Soon heavy paws thumped up the stairs!",
-        "t0": 100.111,
-        "t1": 103.291
+        "t0": 93.431,
+        "t1": 95.791
       },
       {
         "idx": 21,
         "kind": "sentence",
         "text": "\"Someone broke my chair and drank my milk!\" cried Little Bear.",
-        "t0": 103.291,
-        "t1": 108.151
+        "t0": 95.791,
+        "t1": 100.871
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "\"And look, he is sleeping in my bed!\"",
-        "t0": 108.151,
-        "t1": 111.531
+        "t0": 100.871,
+        "t1": 102.391
       },
       {
         "idx": 23,
         "kind": "sentence",
         "text": "Before the bears could catch him, Scrapefoot leaped through the low window, raced into the trees, and learned his lesson never to sneak into a neighbor's home again.",
-        "t0": 111.531,
-        "t1": 124.651
+        "t0": 102.391,
+        "t1": 113.131
       },
       {
         "idx": 24,
         "kind": "sentence",
         "text": "Rubbing his sore paws in the tall ferns, Scrapefoot promised never to sneak through an unlocked door without knocking politely first.",
-        "t0": 124.651,
-        "t1": 134.711
+        "t0": 113.131,
+        "t1": 120.961
       },
       {
         "idx": 25,
         "kind": "sentence",
         "text": "Upstairs in the stone castle, the three friendly bears fixed the little chair together and enjoyed fresh berry porridge in peace.",
-        "t0": 135.011,
-        "t1": 153.791
+        "t0": 121.261,
+        "t1": 129.051
+      }
+    ]
+  },
+  "p56": {
+    "audio": "p56.mp3",
+    "folio": 56,
+    "folios": [
+      56
+    ],
+    "strand": "informational",
+    "title": "Postcard From Yellowstone Camp",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 37.08,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "July 14, 2026",
+        "t0": 2.12,
+        "t1": 4.34
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Dear Grandpa,",
+        "t0": 4.34,
+        "t1": 5.44
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Hello from Pine Camp in the West!",
+        "t0": 5.44,
+        "t1": 7.3
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Yesterday our park ranger led us down a wood path to watch Old Faithful.",
+        "t0": 7.3,
+        "t1": 14.08
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Right on time, the hot geyser began to hiss!",
+        "t0": 14.08,
+        "t1": 17.56
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "White steam shot up past the tall pine tops while cool mist touched our cheeks.",
+        "t0": 17.56,
+        "t1": 22.56
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Today we saw brown bison eating green grass in the field.",
+        "t0": 22.56,
+        "t1": 26.52
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Tonight Mom cooked sweet treats by our warm campfire.",
+        "t0": 26.52,
+        "t1": 30.26
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "I picked a fun pine gift for your kitchen and can't wait to show you!",
+        "t0": 30.26,
+        "t1": 34.46
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Your grandson,",
+        "t0": 34.46,
+        "t1": 36.0
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Miles",
+        "t0": 36.0,
+        "t1": 37.08
       }
     ]
   },
@@ -2556,9 +2378,9 @@
     "strand": "literature",
     "title": "The Shepherd Boy Who Cried Wolf",
     "voice": "Aoede",
-    "model": "gemini-3.1-flash-tts-preview",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 86.071,
+    "duration": 80.021,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
@@ -2650,128 +2472,306 @@
         "kind": "sentence",
         "text": "The quiet boy walked slowly down the lantern-lit lane and promised the village elders he would guard every lamb with honest words from that day forward.",
         "t0": 63.671,
-        "t1": 75.031
+        "t1": 71.851
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "All next month, he watched the hillside carefully from sunrise to dusk, earning back his neighbors' trust one truthful report at a time.",
-        "t0": 75.031,
-        "t1": 86.071
+        "t0": 71.851,
+        "t1": 80.021
       }
     ]
   },
-  "p48": {
-    "audio": "p48.mp3",
-    "folio": 48,
+  "p68": {
+    "audio": "p68.mp3",
+    "folio": 68,
     "folios": [
-      48
+      68,
+      69
     ],
     "strand": "literature",
-    "title": "Saving Books on a Rainy Library Day",
+    "title": "Little Red Hen and the Golden Loaf",
     "voice": "Aoede",
-    "model": "gemini-3.1-flash-tts-preview",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 59.44,
+    "duration": 104.591,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Rain beat outside Oak Street Library while Owen and Clara picked books.",
-        "t0": 3.34,
-        "t1": 8.84
+        "text": "On a cheerful farm lived Little Red Hen with her three fluffy chicks.",
+        "t0": 3.02,
+        "t1": 7.72
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "All at once, wind shook the tall side glass.",
-        "t0": 8.84,
-        "t1": 12.92
+        "text": "Sharing the barnyard were a sleepy gray cat, a noisy white goose, and a lazy brown rat.",
+        "t0": 7.72,
+        "t1": 13.06
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Cold drops dripped onto the top wood shelf!",
-        "t0": 12.92,
-        "t1": 15.18
+        "text": "One spring morning, Little Red Hen scratched in the dirt and found a handful of golden wheat seeds.",
+        "t0": 13.06,
+        "t1": 21.32
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "\"Look!",
-        "t0": 15.18,
-        "t1": 16.22
+        "text": "\"Who will help me plant these wheat seeds?\" asked Little Red Hen.",
+        "t0": 21.32,
+        "t1": 25.18
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "The animal books are getting wet!\" said Clara.",
-        "t0": 16.22,
-        "t1": 19.16
+        "text": "\"Not I,\" yawned the cat on the fence.",
+        "t0": 25.18,
+        "t1": 28.58
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Right away, Owen ran to tell Helper Rose at the front desk.",
-        "t0": 19.16,
-        "t1": 23.56
+        "text": "\"Not I,\" honked the goose by the puddle.",
+        "t0": 28.58,
+        "t1": 31.34
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "She came fast with a rolling book cart and a yellow bucket.",
-        "t0": 23.56,
-        "t1": 28.16
+        "text": "\"Not I,\" squeaked the rat in the hay.",
+        "t0": 31.34,
+        "t1": 34.32
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "\"Let us team up before the water spreads!\" said Helper Rose.",
-        "t0": 28.16,
-        "t1": 32.3
+        "text": "\"Then I will plant them myself!\" said Little Red Hen, and she tucked every seed neatly into the soil.",
+        "t0": 34.32,
+        "t1": 41.3
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "She set the bucket under the drip.",
-        "t0": 32.3,
-        "t1": 34.76
+        "text": "All summer she watered the green sprouts until tall, ripe stalks waved in the breeze.",
+        "t0": 41.3,
+        "t1": 47.78
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Owen and Clara stacked each dry book onto the cart.",
-        "t0": 34.76,
-        "t1": 38.72
+        "text": "\"Who will help me cut the wheat and carry it to the stone mill?\" she called.",
+        "t0": 47.78,
+        "t1": 52.38
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Soon every book sat safe by the sunny rug.",
-        "t0": 38.72,
-        "t1": 41.64
+        "text": "Again the cat, the goose, and the rat refused to lift a paw or wing.",
+        "t0": 52.38,
+        "t1": 57.771
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "Helper Rose gave both quick kids a gold star card!",
-        "t0": 41.64,
-        "t1": 45.3
+        "text": "So Little Red Hen harvested the grain and carried heavy sacks to the mill all by herself.",
+        "t0": 58.071,
+        "t1": 63.451
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Every spring, workers hang wooden nest boxes along quiet farm fences so bluebirds find safe homes.",
-        "t0": 45.3,
-        "t1": 53.36
+        "text": "Back in her tidy kitchen, she asked, \"Who will help me mix the flour and bake the dough?\"",
+        "t0": 63.451,
+        "t1": 69.671
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "Clean water dishes and native berry bushes invite even more cheerful songbirds back to the meadow!",
-        "t0": 53.36,
-        "t1": 59.44
+        "text": "\"Not I!\" replied all three lazy neighbors.",
+        "t0": 69.671,
+        "t1": 72.031
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Soon a delicious warm scent drifted out her kitchen window as she pulled a crusty golden loaf from the oven.",
+        "t0": 72.031,
+        "t1": 80.451
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "\"Now, who will help me eat this fresh bread?\" asked Little Red Hen.",
+        "t0": 80.451,
+        "t1": 84.111
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "\"I will!",
+        "t0": 84.111,
+        "t1": 84.531
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "I will!\" shouted the cat, the goose, and the rat, rushing to her porch.",
+        "t0": 84.531,
+        "t1": 89.991
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "\"Oh, no,\" clucked Little Red Hen with a wise smile.",
+        "t0": 89.991,
+        "t1": 94.051
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "\"Those who refuse to share the work do not share the feast.",
+        "t0": 94.051,
+        "t1": 96.311
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Gather round, my helpful little chicks!\"",
+        "t0": 96.311,
+        "t1": 101.091
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Together, the hen and her chicks enjoyed every warm crumb.",
+        "t0": 101.091,
+        "t1": 104.591
+      }
+    ]
+  },
+  "p86": {
+    "audio": "p86.mp3",
+    "folio": 86,
+    "folios": [
+      86
+    ],
+    "strand": "informational",
+    "title": "How Crayons Get Their Bright Colors",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 62.26,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Open a new box of crayons, and bright colors wait for you!",
+        "t0": 2.64,
+        "t1": 6.6
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Long ago, school kids drew only with gray chalk.",
+        "t0": 6.6,
+        "t1": 10.08
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Two makers named Edwin and Harold wanted safe art sticks that would not mark small hands.",
+        "t0": 10.08,
+        "t1": 15.68
+      },
+      {
+        "idx": 4,
+        "kind": "subhead",
+        "text": "Melting and Mixing Color",
+        "t0": 15.68,
+        "t1": 17.48
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Each crayon starts as clear wax inside a big pot.",
+        "t0": 17.48,
+        "t1": 20.88
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Heat melts the wax like warm soup!",
+        "t0": 20.88,
+        "t1": 23.4
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Workers pour dry color powder into each pot.",
+        "t0": 23.4,
+        "t1": 26.56
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "They stir red, blue, or gold until the mix looks smooth.",
+        "t0": 26.56,
+        "t1": 30.82
+      },
+      {
+        "idx": 9,
+        "kind": "subhead",
+        "text": "Shaping and Wrapping",
+        "t0": 30.82,
+        "t1": 32.66
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Next, pipes pour the hot wax into a metal mold with round holes.",
+        "t0": 32.66,
+        "t1": 37.0
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Cold water runs past the mold so the wax can cool down and turn hard!",
+        "t0": 37.0,
+        "t1": 41.24
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Last, a fast wheel wraps a paper label around each stick.",
+        "t0": 41.24,
+        "t1": 45.38
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "The paper keeps hands clean and helps the stick stay strong.",
+        "t0": 45.38,
+        "t1": 48.82
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Machines pack the bright sticks side by side into boxes for your desk!",
+        "t0": 48.82,
+        "t1": 53.29
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Before any box leaves the factory floor, helpers test bright samples on white paper to check that every stick glides smoothly without snapping.",
+        "t0": 53.59,
+        "t1": 62.26
       }
     ]
   },
@@ -2784,94 +2784,94 @@
     "strand": "informational",
     "title": "Monarch Butterflies Fly South for Winter",
     "voice": "Aoede",
-    "model": "gemini-3.8-flash-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 76.52,
+    "duration": 58.26,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "How can a bug that weighs less than a dime fly across the land?",
-        "t0": 4.88,
-        "t1": 9.42
+        "t0": 2.72,
+        "t1": 6.66
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Each fall, bright monarch butterflies make one of nature's great trips!",
-        "t0": 9.42,
-        "t1": 15.16
+        "t0": 6.66,
+        "t1": 11.32
       },
       {
         "idx": 3,
         "kind": "subhead",
         "text": "Leaving Cold Fall Winds",
-        "t0": 15.16,
-        "t1": 16.92
+        "t0": 11.32,
+        "t1": 13.18
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "Young monarchs hatch on green milkweed leaves in summer.",
-        "t0": 16.92,
-        "t1": 22.38
+        "t0": 13.18,
+        "t1": 16.62
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Unlike bears with thick fur, thin butterflies cannot live in winter snow.",
-        "t0": 22.38,
-        "t1": 26.66
+        "t0": 16.62,
+        "t1": 21.34
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "When fall days grow cool, monarchs ride sky winds south for miles and miles!",
-        "t0": 26.66,
-        "t1": 34.94
+        "t0": 21.34,
+        "t1": 26.44
       },
       {
         "idx": 7,
         "kind": "subhead",
         "text": "Resting in Hill Woods",
-        "t0": 34.94,
-        "t1": 37.38
+        "t0": 26.44,
+        "t1": 28.44
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Soon the butterflies reach sunny hill woods far to the south.",
-        "t0": 37.38,
-        "t1": 41.9
+        "t0": 28.44,
+        "t1": 32.0
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Thousands of monarchs cluster close on tall pine limbs to stay warm!",
-        "t0": 41.9,
-        "t1": 47.66
+        "t0": 32.0,
+        "t1": 36.26
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "When spring blooms open, they fly north to lay eggs on fresh milkweed and start a new trip.",
-        "t0": 47.66,
-        "t1": 54.54
+        "t0": 36.26,
+        "t1": 42.08
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Along the sunny flyway, school gardens plant extra patches of milkweed and sweet nectar blooms so tired travelers can sip food and rest their thin orange wings.",
-        "t0": 54.54,
-        "t1": 67.68
+        "t0": 42.08,
+        "t1": 51.5
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "Scientists even place tiny paper tags on a few wings to track how far each brave monarch flies before winter!",
-        "t0": 67.68,
-        "t1": 76.52
+        "t0": 51.5,
+        "t1": 58.26
       }
     ]
   }

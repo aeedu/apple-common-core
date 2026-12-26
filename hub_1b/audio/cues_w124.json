@@ -4,6 +4,106 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
+    "p20": {
+      "audio": "p20.mp3",
+      "folio": 20,
+      "folios": [
+        20
+      ],
+      "strand": "literature",
+      "title": "Grandpa's Old Coin in the Garden",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 48.531,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "On Sunday, Roy pulls his wagon into the yard.",
+          "t0": 3.06,
+          "t1": 7.44
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "He kneels by the flowerbed with Grandpa's small shovel.",
+          "t0": 7.44,
+          "t1": 11.46
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Roy digs in the soft, brown soil to plant seeds.",
+          "t0": 11.46,
+          "t1": 16.12
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Suddenly, the shovel hits a hard spot under the dirt!",
+          "t0": 16.12,
+          "t1": 20.56
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Roy wipes off the dark soil with his fingers.",
+          "t0": 20.56,
+          "t1": 24.16
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "He picks up an old, shiny coin!",
+          "t0": 24.16,
+          "t1": 27.7
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Sunlight shines on the flat, round metal.",
+          "t0": 27.7,
+          "t1": 30.88
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Roy runs to the steps to show Grandpa.",
+          "t0": 30.88,
+          "t1": 34.28
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Grandpa reads the year on the coin and smiles with joy.",
+          "t0": 34.28,
+          "t1": 38.2
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "It comes from the year Grandpa is a young boy!",
+          "t0": 38.2,
+          "t1": 42.5
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Roy thanks Grandpa for the story.",
+          "t0": 42.5,
+          "t1": 44.8
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Grandpa lets Roy keep the coin in his box.",
+          "t0": 44.8,
+          "t1": 48.531
+        }
+      ]
+    },
     "p06": {
       "audio": "p06.mp3",
       "folio": 6,
@@ -101,99 +201,6 @@
           "text": "A kind friend brings joy on a snow day.",
           "t0": 39.82,
           "t1": 43.051
-        }
-      ]
-    },
-    "p08": {
-      "audio": "p08.mp3",
-      "folio": 8,
-      "folios": [
-        8
-      ],
-      "strand": "informational",
-      "title": "How Bears Sleep Through Winter",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 51.931,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "How does a big, brown bear live when snow covers the woods?",
-          "t0": 3.0,
-          "t1": 8.12
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "In winter, berries and fish stay under the ice.",
-          "t0": 8.12,
-          "t1": 12.8
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "So the bear uses a smart plan to save energy.",
-          "t0": 12.8,
-          "t1": 16.6
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "All summer and fall, the bear eats fish, nuts, and sweet fruit.",
-          "t0": 16.6,
-          "t1": 22.94
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Its body stores fat under a thick, soft coat of fur.",
-          "t0": 22.94,
-          "t1": 27.6
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "That fur and fat block the chill like a blanket!",
-          "t0": 27.6,
-          "t1": 31.38
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "When snow falls, the bear finds a quiet cave under the rocks.",
-          "t0": 31.38,
-          "t1": 36.94
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "It curls up and sleeps for weeks.",
-          "t0": 36.94,
-          "t1": 39.86
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "It does not eat or drink during that rest.",
-          "t0": 39.86,
-          "t1": 43.24
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "In spring, warm, bright sunlight melts the snow.",
-          "t0": 43.24,
-          "t1": 47.52
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "The hungry bear wakes up and walks out to find food.",
-          "t0": 47.52,
-          "t1": 51.931
         }
       ]
     },
@@ -297,103 +304,96 @@
         }
       ]
     },
-    "p20": {
-      "audio": "p20.mp3",
-      "folio": 20,
+    "p08": {
+      "audio": "p08.mp3",
+      "folio": 8,
       "folios": [
-        20
+        8
       ],
-      "strand": "literature",
-      "title": "Grandpa's Old Coin in the Garden",
+      "strand": "informational",
+      "title": "How Bears Sleep Through Winter",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "rate": "+0%",
-      "duration": 48.531,
+      "duration": 51.931,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "On Sunday, Roy pulls his wagon into the yard.",
-          "t0": 3.06,
-          "t1": 7.44
+          "text": "How does a big, brown bear live when snow covers the woods?",
+          "t0": 3.0,
+          "t1": 8.12
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "He kneels by the flowerbed with Grandpa's small shovel.",
-          "t0": 7.44,
-          "t1": 11.46
+          "text": "In winter, berries and fish stay under the ice.",
+          "t0": 8.12,
+          "t1": 12.8
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Roy digs in the soft, brown soil to plant seeds.",
-          "t0": 11.46,
-          "t1": 16.12
+          "text": "So the bear uses a smart plan to save energy.",
+          "t0": 12.8,
+          "t1": 16.6
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Suddenly, the shovel hits a hard spot under the dirt!",
-          "t0": 16.12,
-          "t1": 20.56
+          "text": "All summer and fall, the bear eats fish, nuts, and sweet fruit.",
+          "t0": 16.6,
+          "t1": 22.94
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Roy wipes off the dark soil with his fingers.",
-          "t0": 20.56,
-          "t1": 24.16
+          "text": "Its body stores fat under a thick, soft coat of fur.",
+          "t0": 22.94,
+          "t1": 27.6
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "He picks up an old, shiny coin!",
-          "t0": 24.16,
-          "t1": 27.7
+          "text": "That fur and fat block the chill like a blanket!",
+          "t0": 27.6,
+          "t1": 31.38
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Sunlight shines on the flat, round metal.",
-          "t0": 27.7,
-          "t1": 30.88
+          "text": "When snow falls, the bear finds a quiet cave under the rocks.",
+          "t0": 31.38,
+          "t1": 36.94
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Roy runs to the steps to show Grandpa.",
-          "t0": 30.88,
-          "t1": 34.28
+          "text": "It curls up and sleeps for weeks.",
+          "t0": 36.94,
+          "t1": 39.86
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Grandpa reads the year on the coin and smiles with joy.",
-          "t0": 34.28,
-          "t1": 38.2
+          "text": "It does not eat or drink during that rest.",
+          "t0": 39.86,
+          "t1": 43.24
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "It comes from the year Grandpa is a young boy!",
-          "t0": 38.2,
-          "t1": 42.5
+          "text": "In spring, warm, bright sunlight melts the snow.",
+          "t0": 43.24,
+          "t1": 47.52
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Roy thanks Grandpa for the story.",
-          "t0": 42.5,
-          "t1": 44.8
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Grandpa lets Roy keep the coin in his box.",
-          "t0": 44.8,
-          "t1": 48.531
+          "text": "The hungry bear wakes up and walks out to find food.",
+          "t0": 47.52,
+          "t1": 51.931
         }
       ]
     },
@@ -769,6 +769,106 @@
         }
       ]
     },
+    "p66": {
+      "audio": "p66.mp3",
+      "folio": 66,
+      "folios": [
+        66
+      ],
+      "strand": "literature",
+      "title": "How the Turtle Gets a Strong Shell",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 50.171,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Long ago, Turtle has a soft, flat back with no shell.",
+          "t0": 2.98,
+          "t1": 8.28
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "He swims in a quiet pond with frogs and fish.",
+          "t0": 8.28,
+          "t1": 12.16
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Birds fly over the water every morning.",
+          "t0": 12.16,
+          "t1": 14.14
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "One day, a kind painter visits the shore with jars of paint.",
+          "t0": 14.14,
+          "t1": 18.92
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"I can make a strong coat for you,\" says the painter.",
+          "t0": 18.92,
+          "t1": 22.74
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Turtle asks for a neat pattern of squares.",
+          "t0": 22.74,
+          "t1": 25.84
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "He sits without moving while the painter works on his back.",
+          "t0": 25.84,
+          "t1": 31.38
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Soon the paint dries into a hard, smooth, brown shell!",
+          "t0": 31.38,
+          "t1": 35.26
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Now Turtle pulls his legs inside when rain falls.",
+          "t0": 35.26,
+          "t1": 40.58
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "He carries his cozy, safe home everywhere he goes.",
+          "t0": 40.58,
+          "t1": 43.16
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Look at a turtle at the pond today.",
+          "t0": 43.16,
+          "t1": 47.16
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "You can still see those squares on its back!",
+          "t0": 47.16,
+          "t1": 50.171
+        }
+      ]
+    },
     "p54": {
       "audio": "p54.mp3",
       "folio": 54,
@@ -866,106 +966,6 @@
           "text": "A good map guides you home every time!",
           "t0": 47.78,
           "t1": 51.251
-        }
-      ]
-    },
-    "p68": {
-      "audio": "p68.mp3",
-      "folio": 68,
-      "folios": [
-        68
-      ],
-      "strand": "informational",
-      "title": "Sea Otters Float on Their Backs",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 53.131,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Have you ever seen an otter sleep on the blue ocean?",
-          "t0": 3.14,
-          "t1": 7.54
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Otters live in cold water near the shore.",
-          "t0": 7.54,
-          "t1": 11.2
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Thick, soft fur covers their bodies from head to tail.",
-          "t0": 11.2,
-          "t1": 16.14
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Water never touches their dry skin underneath.",
-          "t0": 16.14,
-          "t1": 19.72
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "At mealtime, an otter dives down to find a crab or a clam.",
-          "t0": 19.72,
-          "t1": 25.66
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "It brings the food up with a flat, gray rock.",
-          "t0": 25.66,
-          "t1": 29.56
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The otter floats on its back in the waves.",
-          "t0": 29.56,
-          "t1": 32.72
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "It sets the rock on its belly and taps the hard shell.",
-          "t0": 32.72,
-          "t1": 37.34
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "At nap time, otters wrap long, green seaweed around their legs.",
-          "t0": 37.34,
-          "t1": 43.06
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "The seaweed holds them in one place.",
-          "t0": 43.06,
-          "t1": 46.14
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Two otters even hold hands while they sleep!",
-          "t0": 46.14,
-          "t1": 50.0
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Waves cannot push the pair apart.",
-          "t0": 50.0,
-          "t1": 53.131
         }
       ]
     },
@@ -1083,103 +1083,103 @@
         }
       ]
     },
-    "p66": {
-      "audio": "p66.mp3",
-      "folio": 66,
+    "p68": {
+      "audio": "p68.mp3",
+      "folio": 68,
       "folios": [
-        66
+        68
       ],
-      "strand": "literature",
-      "title": "How the Turtle Gets a Strong Shell",
+      "strand": "informational",
+      "title": "Sea Otters Float on Their Backs",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "rate": "+0%",
-      "duration": 50.171,
+      "duration": 53.131,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Long ago, Turtle has a soft, flat back with no shell.",
-          "t0": 2.98,
-          "t1": 8.28
+          "text": "Have you ever seen an otter sleep on the blue ocean?",
+          "t0": 3.14,
+          "t1": 7.54
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "He swims in a quiet pond with frogs and fish.",
-          "t0": 8.28,
-          "t1": 12.16
+          "text": "Otters live in cold water near the shore.",
+          "t0": 7.54,
+          "t1": 11.2
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Birds fly over the water every morning.",
-          "t0": 12.16,
-          "t1": 14.14
+          "text": "Thick, soft fur covers their bodies from head to tail.",
+          "t0": 11.2,
+          "t1": 16.14
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "One day, a kind painter visits the shore with jars of paint.",
-          "t0": 14.14,
-          "t1": 18.92
+          "text": "Water never touches their dry skin underneath.",
+          "t0": 16.14,
+          "t1": 19.72
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "\"I can make a strong coat for you,\" says the painter.",
-          "t0": 18.92,
-          "t1": 22.74
+          "text": "At mealtime, an otter dives down to find a crab or a clam.",
+          "t0": 19.72,
+          "t1": 25.66
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Turtle asks for a neat pattern of squares.",
-          "t0": 22.74,
-          "t1": 25.84
+          "text": "It brings the food up with a flat, gray rock.",
+          "t0": 25.66,
+          "t1": 29.56
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "He sits without moving while the painter works on his back.",
-          "t0": 25.84,
-          "t1": 31.38
+          "text": "The otter floats on its back in the waves.",
+          "t0": 29.56,
+          "t1": 32.72
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Soon the paint dries into a hard, smooth, brown shell!",
-          "t0": 31.38,
-          "t1": 35.26
+          "text": "It sets the rock on its belly and taps the hard shell.",
+          "t0": 32.72,
+          "t1": 37.34
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Now Turtle pulls his legs inside when rain falls.",
-          "t0": 35.26,
-          "t1": 40.58
+          "text": "At nap time, otters wrap long, green seaweed around their legs.",
+          "t0": 37.34,
+          "t1": 43.06
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "He carries his cozy, safe home everywhere he goes.",
-          "t0": 40.58,
-          "t1": 43.16
+          "text": "The seaweed holds them in one place.",
+          "t0": 43.06,
+          "t1": 46.14
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Look at a turtle at the pond today.",
-          "t0": 43.16,
-          "t1": 47.16
+          "text": "Two otters even hold hands while they sleep!",
+          "t0": 46.14,
+          "t1": 50.0
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "You can still see those squares on its back!",
-          "t0": 47.16,
-          "t1": 50.171
+          "text": "Waves cannot push the pair apart.",
+          "t0": 50.0,
+          "t1": 53.131
         }
       ]
     },
@@ -1495,16 +1495,6 @@
       "text": "Unit 1. Bears in Winter · Vowel Teams ou and ow. Read and spell ou (cloud, house) and ow (owl, brown). Read a winter bear fable and a science article about bear dens.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u5_opener": {
-      "audio": "u5_opener.mp3",
-      "unit_num": 5,
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 18.091,
-      "text": "Unit 5. Amazing Ocean & River Animals · Compound Words. Read compound words (seaweed, shellfish) and 2-syllable words (tur-tle). Read a turtle shell folktale and a real ocean sea otter article.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u2_opener": {
       "audio": "u2_opener.mp3",
       "unit_num": 2,
@@ -1513,6 +1503,16 @@
       "rate": "+0%",
       "duration": 19.371,
       "text": "Unit 2. Helpful Hands & Money Smarts · oi and oy. Read and spell oi (coin, soil) and oy (boy, toy, joy). Read a garden discovery story and a town firefighter biography.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "unit_num": 3,
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 22.651,
+      "text": "Unit 3. Seeds, Gardens & How Things Grow · oo, aw & au. Read oo (book, moon, root) and aw / au (draw, August). Read a talking sunflower fantasy and a how-to bean plant guide.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u4_opener": {
@@ -1525,6 +1525,16 @@
       "text": "Unit 4. Our Town & Community Maps · Soft c, Soft g, kn & wr. Read soft c (city), soft g (gentle, bridge), and silent kn / wr. Read a city park poem and learn how to read a town compass map.",
       "source_mode": "gemini_aoede_natural_v32"
     },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "unit_num": 5,
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 18.091,
+      "text": "Unit 5. Amazing Ocean & River Animals · Compound Words. Read compound words (seaweed, shellfish) and 2-syllable words (tur-tle). Read a turtle shell folktale and a real ocean sea otter article.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
     "u6_opener": {
       "audio": "u6_opener.mp3",
       "unit_num": 6,
@@ -1534,17 +1544,107 @@
       "duration": 21.371,
       "text": "Unit 6. Seasons & American Celebrations · Prefixes & Suffixes. Read prefixes un-, re- (unpack, return) and suffixes -ful, -less (colorful). Read a Fourth of July friendly letter and a fall leaves science text.",
       "source_mode": "gemini_aoede_natural_v32"
-    },
-    "u3_opener": {
-      "audio": "u3_opener.mp3",
-      "unit_num": 3,
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 22.651,
-      "text": "Unit 3. Seeds, Gardens & How Things Grow · oo, aw & au. Read oo (book, moon, root) and aw / au (draw, August). Read a talking sunflower fantasy and a how-to bean plant guide.",
-      "source_mode": "gemini_aoede_natural_v32"
     }
+  },
+  "p20": {
+    "audio": "p20.mp3",
+    "folio": 20,
+    "folios": [
+      20
+    ],
+    "strand": "literature",
+    "title": "Grandpa's Old Coin in the Garden",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 48.531,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "On Sunday, Roy pulls his wagon into the yard.",
+        "t0": 3.06,
+        "t1": 7.44
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "He kneels by the flowerbed with Grandpa's small shovel.",
+        "t0": 7.44,
+        "t1": 11.46
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Roy digs in the soft, brown soil to plant seeds.",
+        "t0": 11.46,
+        "t1": 16.12
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Suddenly, the shovel hits a hard spot under the dirt!",
+        "t0": 16.12,
+        "t1": 20.56
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Roy wipes off the dark soil with his fingers.",
+        "t0": 20.56,
+        "t1": 24.16
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "He picks up an old, shiny coin!",
+        "t0": 24.16,
+        "t1": 27.7
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Sunlight shines on the flat, round metal.",
+        "t0": 27.7,
+        "t1": 30.88
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Roy runs to the steps to show Grandpa.",
+        "t0": 30.88,
+        "t1": 34.28
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Grandpa reads the year on the coin and smiles with joy.",
+        "t0": 34.28,
+        "t1": 38.2
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "It comes from the year Grandpa is a young boy!",
+        "t0": 38.2,
+        "t1": 42.5
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Roy thanks Grandpa for the story.",
+        "t0": 42.5,
+        "t1": 44.8
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Grandpa lets Roy keep the coin in his box.",
+        "t0": 44.8,
+        "t1": 48.531
+      }
+    ]
   },
   "p06": {
     "audio": "p06.mp3",
@@ -1643,99 +1743,6 @@
         "text": "A kind friend brings joy on a snow day.",
         "t0": 39.82,
         "t1": 43.051
-      }
-    ]
-  },
-  "p08": {
-    "audio": "p08.mp3",
-    "folio": 8,
-    "folios": [
-      8
-    ],
-    "strand": "informational",
-    "title": "How Bears Sleep Through Winter",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 51.931,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "How does a big, brown bear live when snow covers the woods?",
-        "t0": 3.0,
-        "t1": 8.12
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "In winter, berries and fish stay under the ice.",
-        "t0": 8.12,
-        "t1": 12.8
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "So the bear uses a smart plan to save energy.",
-        "t0": 12.8,
-        "t1": 16.6
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "All summer and fall, the bear eats fish, nuts, and sweet fruit.",
-        "t0": 16.6,
-        "t1": 22.94
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Its body stores fat under a thick, soft coat of fur.",
-        "t0": 22.94,
-        "t1": 27.6
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "That fur and fat block the chill like a blanket!",
-        "t0": 27.6,
-        "t1": 31.38
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "When snow falls, the bear finds a quiet cave under the rocks.",
-        "t0": 31.38,
-        "t1": 36.94
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "It curls up and sleeps for weeks.",
-        "t0": 36.94,
-        "t1": 39.86
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "It does not eat or drink during that rest.",
-        "t0": 39.86,
-        "t1": 43.24
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "In spring, warm, bright sunlight melts the snow.",
-        "t0": 43.24,
-        "t1": 47.52
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "The hungry bear wakes up and walks out to find food.",
-        "t0": 47.52,
-        "t1": 51.931
       }
     ]
   },
@@ -1839,103 +1846,96 @@
       }
     ]
   },
-  "p20": {
-    "audio": "p20.mp3",
-    "folio": 20,
+  "p08": {
+    "audio": "p08.mp3",
+    "folio": 8,
     "folios": [
-      20
+      8
     ],
-    "strand": "literature",
-    "title": "Grandpa's Old Coin in the Garden",
+    "strand": "informational",
+    "title": "How Bears Sleep Through Winter",
     "voice": "Aoede",
     "model": "gemini-2.5-pro-preview-tts",
     "rate": "+0%",
-    "duration": 48.531,
+    "duration": 51.931,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "On Sunday, Roy pulls his wagon into the yard.",
-        "t0": 3.06,
-        "t1": 7.44
+        "text": "How does a big, brown bear live when snow covers the woods?",
+        "t0": 3.0,
+        "t1": 8.12
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "He kneels by the flowerbed with Grandpa's small shovel.",
-        "t0": 7.44,
-        "t1": 11.46
+        "text": "In winter, berries and fish stay under the ice.",
+        "t0": 8.12,
+        "t1": 12.8
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Roy digs in the soft, brown soil to plant seeds.",
-        "t0": 11.46,
-        "t1": 16.12
+        "text": "So the bear uses a smart plan to save energy.",
+        "t0": 12.8,
+        "t1": 16.6
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Suddenly, the shovel hits a hard spot under the dirt!",
-        "t0": 16.12,
-        "t1": 20.56
+        "text": "All summer and fall, the bear eats fish, nuts, and sweet fruit.",
+        "t0": 16.6,
+        "t1": 22.94
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Roy wipes off the dark soil with his fingers.",
-        "t0": 20.56,
-        "t1": 24.16
+        "text": "Its body stores fat under a thick, soft coat of fur.",
+        "t0": 22.94,
+        "t1": 27.6
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "He picks up an old, shiny coin!",
-        "t0": 24.16,
-        "t1": 27.7
+        "text": "That fur and fat block the chill like a blanket!",
+        "t0": 27.6,
+        "t1": 31.38
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Sunlight shines on the flat, round metal.",
-        "t0": 27.7,
-        "t1": 30.88
+        "text": "When snow falls, the bear finds a quiet cave under the rocks.",
+        "t0": 31.38,
+        "t1": 36.94
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Roy runs to the steps to show Grandpa.",
-        "t0": 30.88,
-        "t1": 34.28
+        "text": "It curls up and sleeps for weeks.",
+        "t0": 36.94,
+        "t1": 39.86
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Grandpa reads the year on the coin and smiles with joy.",
-        "t0": 34.28,
-        "t1": 38.2
+        "text": "It does not eat or drink during that rest.",
+        "t0": 39.86,
+        "t1": 43.24
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "It comes from the year Grandpa is a young boy!",
-        "t0": 38.2,
-        "t1": 42.5
+        "text": "In spring, warm, bright sunlight melts the snow.",
+        "t0": 43.24,
+        "t1": 47.52
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Roy thanks Grandpa for the story.",
-        "t0": 42.5,
-        "t1": 44.8
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Grandpa lets Roy keep the coin in his box.",
-        "t0": 44.8,
-        "t1": 48.531
+        "text": "The hungry bear wakes up and walks out to find food.",
+        "t0": 47.52,
+        "t1": 51.931
       }
     ]
   },
@@ -2311,6 +2311,106 @@
       }
     ]
   },
+  "p66": {
+    "audio": "p66.mp3",
+    "folio": 66,
+    "folios": [
+      66
+    ],
+    "strand": "literature",
+    "title": "How the Turtle Gets a Strong Shell",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 50.171,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Long ago, Turtle has a soft, flat back with no shell.",
+        "t0": 2.98,
+        "t1": 8.28
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "He swims in a quiet pond with frogs and fish.",
+        "t0": 8.28,
+        "t1": 12.16
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Birds fly over the water every morning.",
+        "t0": 12.16,
+        "t1": 14.14
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "One day, a kind painter visits the shore with jars of paint.",
+        "t0": 14.14,
+        "t1": 18.92
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"I can make a strong coat for you,\" says the painter.",
+        "t0": 18.92,
+        "t1": 22.74
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Turtle asks for a neat pattern of squares.",
+        "t0": 22.74,
+        "t1": 25.84
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "He sits without moving while the painter works on his back.",
+        "t0": 25.84,
+        "t1": 31.38
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Soon the paint dries into a hard, smooth, brown shell!",
+        "t0": 31.38,
+        "t1": 35.26
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Now Turtle pulls his legs inside when rain falls.",
+        "t0": 35.26,
+        "t1": 40.58
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "He carries his cozy, safe home everywhere he goes.",
+        "t0": 40.58,
+        "t1": 43.16
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Look at a turtle at the pond today.",
+        "t0": 43.16,
+        "t1": 47.16
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "You can still see those squares on its back!",
+        "t0": 47.16,
+        "t1": 50.171
+      }
+    ]
+  },
   "p54": {
     "audio": "p54.mp3",
     "folio": 54,
@@ -2408,106 +2508,6 @@
         "text": "A good map guides you home every time!",
         "t0": 47.78,
         "t1": 51.251
-      }
-    ]
-  },
-  "p68": {
-    "audio": "p68.mp3",
-    "folio": 68,
-    "folios": [
-      68
-    ],
-    "strand": "informational",
-    "title": "Sea Otters Float on Their Backs",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 53.131,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Have you ever seen an otter sleep on the blue ocean?",
-        "t0": 3.14,
-        "t1": 7.54
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Otters live in cold water near the shore.",
-        "t0": 7.54,
-        "t1": 11.2
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Thick, soft fur covers their bodies from head to tail.",
-        "t0": 11.2,
-        "t1": 16.14
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Water never touches their dry skin underneath.",
-        "t0": 16.14,
-        "t1": 19.72
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "At mealtime, an otter dives down to find a crab or a clam.",
-        "t0": 19.72,
-        "t1": 25.66
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "It brings the food up with a flat, gray rock.",
-        "t0": 25.66,
-        "t1": 29.56
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The otter floats on its back in the waves.",
-        "t0": 29.56,
-        "t1": 32.72
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "It sets the rock on its belly and taps the hard shell.",
-        "t0": 32.72,
-        "t1": 37.34
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "At nap time, otters wrap long, green seaweed around their legs.",
-        "t0": 37.34,
-        "t1": 43.06
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "The seaweed holds them in one place.",
-        "t0": 43.06,
-        "t1": 46.14
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Two otters even hold hands while they sleep!",
-        "t0": 46.14,
-        "t1": 50.0
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Waves cannot push the pair apart.",
-        "t0": 50.0,
-        "t1": 53.131
       }
     ]
   },
@@ -2625,103 +2625,103 @@
       }
     ]
   },
-  "p66": {
-    "audio": "p66.mp3",
-    "folio": 66,
+  "p68": {
+    "audio": "p68.mp3",
+    "folio": 68,
     "folios": [
-      66
+      68
     ],
-    "strand": "literature",
-    "title": "How the Turtle Gets a Strong Shell",
+    "strand": "informational",
+    "title": "Sea Otters Float on Their Backs",
     "voice": "Aoede",
     "model": "gemini-2.5-pro-preview-tts",
     "rate": "+0%",
-    "duration": 50.171,
+    "duration": 53.131,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Long ago, Turtle has a soft, flat back with no shell.",
-        "t0": 2.98,
-        "t1": 8.28
+        "text": "Have you ever seen an otter sleep on the blue ocean?",
+        "t0": 3.14,
+        "t1": 7.54
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "He swims in a quiet pond with frogs and fish.",
-        "t0": 8.28,
-        "t1": 12.16
+        "text": "Otters live in cold water near the shore.",
+        "t0": 7.54,
+        "t1": 11.2
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Birds fly over the water every morning.",
-        "t0": 12.16,
-        "t1": 14.14
+        "text": "Thick, soft fur covers their bodies from head to tail.",
+        "t0": 11.2,
+        "t1": 16.14
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "One day, a kind painter visits the shore with jars of paint.",
-        "t0": 14.14,
-        "t1": 18.92
+        "text": "Water never touches their dry skin underneath.",
+        "t0": 16.14,
+        "t1": 19.72
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "\"I can make a strong coat for you,\" says the painter.",
-        "t0": 18.92,
-        "t1": 22.74
+        "text": "At mealtime, an otter dives down to find a crab or a clam.",
+        "t0": 19.72,
+        "t1": 25.66
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Turtle asks for a neat pattern of squares.",
-        "t0": 22.74,
-        "t1": 25.84
+        "text": "It brings the food up with a flat, gray rock.",
+        "t0": 25.66,
+        "t1": 29.56
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "He sits without moving while the painter works on his back.",
-        "t0": 25.84,
-        "t1": 31.38
+        "text": "The otter floats on its back in the waves.",
+        "t0": 29.56,
+        "t1": 32.72
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Soon the paint dries into a hard, smooth, brown shell!",
-        "t0": 31.38,
-        "t1": 35.26
+        "text": "It sets the rock on its belly and taps the hard shell.",
+        "t0": 32.72,
+        "t1": 37.34
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Now Turtle pulls his legs inside when rain falls.",
-        "t0": 35.26,
-        "t1": 40.58
+        "text": "At nap time, otters wrap long, green seaweed around their legs.",
+        "t0": 37.34,
+        "t1": 43.06
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "He carries his cozy, safe home everywhere he goes.",
-        "t0": 40.58,
-        "t1": 43.16
+        "text": "The seaweed holds them in one place.",
+        "t0": 43.06,
+        "t1": 46.14
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Look at a turtle at the pond today.",
-        "t0": 43.16,
-        "t1": 47.16
+        "text": "Two otters even hold hands while they sleep!",
+        "t0": 46.14,
+        "t1": 50.0
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "You can still see those squares on its back!",
-        "t0": 47.16,
-        "t1": 50.171
+        "text": "Waves cannot push the pair apart.",
+        "t0": 50.0,
+        "t1": 53.131
       }
     ]
   },
