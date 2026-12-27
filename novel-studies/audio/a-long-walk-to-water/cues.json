@@ -1,0 +1,1025 @@
+{
+  "slug": "a-long-walk-to-water",
+  "novel_title": "A Long Walk to Water",
+  "voice": "Aoede",
+  "engine": "kokoro-neural-tts-24khz-pcm",
+  "units": {
+    "1": {
+      "unit": 1,
+      "chapters": "Chapters 1–3",
+      "title": "Two Walks Begin: Nya's Pond & Salva's Escape",
+      "voice": "Aoede",
+      "model": "kokoro-82m-af_heart",
+      "story_so_far_mp3": "A_Long_Walk_to_Water_Story_So_Far_U01.mp3",
+      "story_so_far_dur": 32.677,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, by Linda Sue Park. Unit 1, Chapters 1–3: Two Walks Begin: Nya's Pond & Salva's Escape.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 8.8
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In 2008, eleven-year-old Nya walks barefoot through sharp thorns to fetch pond water (pp. 1, 8, 14).",
+          "is_body": true,
+          "t0": 8.8,
+          "t1": 17.08
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "In 1985, eleven-year-old Salva sits in class when loud war gunfire shakes the walls.",
+          "is_body": true,
+          "t0": 17.08,
+          "t1": 23.68
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "His teacher yells, 'Into the bush!'",
+          "is_body": true,
+          "t0": 23.68,
+          "t1": 26.1
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Split from his home, Salva hides in an old woman's barn until she must move on (pp. 2–19).",
+          "is_body": true,
+          "t0": 26.1,
+          "t1": 32.677
+        }
+      ],
+      "story_words_mp3": "A_Long_Walk_to_Water_Story_Words_U01.mp3",
+      "story_words_dur": 59.572,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, Unit 1 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.9
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "droned",
+          "text": "droned — Spoke in a steady low hum like a hot afternoon classroom lesson (p. 2).",
+          "t0": 4.9,
+          "t1": 9.94
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "Arabic",
+          "text": "Arabic — Official language taught at school, though Salva speaks Dinka at home (p. 2).",
+          "t0": 9.94,
+          "t1": 16.4
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "rebels",
+          "text": "rebels — Southern fighters battling the northern ruling group in Sudan's civil war (p. 6).",
+          "t0": 16.4,
+          "t1": 22.44
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "the bush",
+          "text": "the bush — Wild open countryside away from town roads and soldiers (p. 6).",
+          "t0": 22.44,
+          "t1": 27.9
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "scar patterns",
+          "text": "scar patterns — Old face marks that show Dinka and Nuer groups (p. 9).",
+          "t0": 27.9,
+          "t1": 32.76
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "hesitate",
+          "text": "hesitate — To pause nervously before stepping forward in danger (p. 11).",
+          "t0": 32.76,
+          "t1": 37.9
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "rebel camp",
+          "text": "rebel camp — Armed camp where fighters separate men from women and boys (p. 11).",
+          "t0": 37.9,
+          "t1": 43.32
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "gourd",
+          "text": "gourd — A dried hollow fruit shell Nya uses to scoop muddy pond water (p. 14).",
+          "t0": 43.32,
+          "t1": 48.92
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "artillery",
+          "text": "artillery — Loud army guns booming far off during the war (p. 18).",
+          "t0": 48.92,
+          "t1": 53.8
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "tribe",
+          "text": "tribe — A old social group like the Dinka or Nuer sharing language and roots (p. 16).",
+          "t0": 53.8,
+          "t1": 59.572
+        }
+      ]
+    },
+    "2": {
+      "unit": 2,
+      "chapters": "Chapters 4–6",
+      "title": "Honey Bees, Loyal Friend Marial & Uncle Jewiir",
+      "voice": "Aoede",
+      "model": "kokoro-82m-af_heart",
+      "story_so_far_mp3": "A_Long_Walk_to_Water_Story_So_Far_U02.mp3",
+      "story_so_far_dur": 36.047,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, by Linda Sue Park. Unit 2, Chapters 4–6: Honey Bees, Loyal Friend Marial & Uncle Jewiir.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.92
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In 2008, Nya brings little Akeer to the pond.",
+          "is_body": true,
+          "t0": 9.92,
+          "t1": 12.38
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Then her family moves to a dry lake camp for five months (pp. 20, 26, 33).",
+          "is_body": true,
+          "t0": 12.38,
+          "t1": 19.0
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "In 1985, Salva joins Dinka walkers, eats wild honey, and makes a loyal friend named Marial (pp. 21–31).",
+          "is_body": true,
+          "t0": 19.0,
+          "t1": 28.12
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Best of all, he finds his brave Uncle Jewiir!",
+          "is_body": true,
+          "t0": 28.12,
+          "t1": 31.42
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Yet lions prowl the dark land at night (pp. 34–38).",
+          "is_body": true,
+          "t0": 31.42,
+          "t1": 36.047
+        }
+      ],
+      "story_words_mp3": "A_Long_Walk_to_Water_Story_Words_U02.mp3",
+      "story_words_dur": 63.604,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, Unit 2 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.18
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "reluctantly",
+          "text": "reluctantly — Unwillingly, like walkers hesitant to let a small boy join them (p. 21).",
+          "t0": 5.18,
+          "t1": 11.22
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "honeyguide",
+          "text": "honeyguide — A clever African bird that leads people straight to wild beehives (p. 24).",
+          "t0": 11.22,
+          "t1": 17.3
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "feast",
+          "text": "feast — Delicious wild honey enjoyed even with swollen bee stings (p. 25).",
+          "t0": 17.3,
+          "t1": 22.8
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "gingerly",
+          "text": "gingerly — With extreme care, like rubbing painful bee-stung skin (p. 27).",
+          "t0": 22.8,
+          "t1": 28.92
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "inhabited",
+          "text": "inhabited — Lived in by people, like the Atuot lands famous for lions (p. 31).",
+          "t0": 28.92,
+          "t1": 34.54
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "stride",
+          "text": "stride — Stepping smoothly as one side by side with a good friend (p. 29).",
+          "t0": 34.54,
+          "t1": 40.0
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "makeshift",
+          "text": "makeshift — Quickly put as one from reeds and mud at Nya's seasonal camp (p. 33).",
+          "t0": 40.0,
+          "t1": 46.16
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "solemn",
+          "text": "solemn — Serious and quiet when Uncle carries bad news or stands guard (p. 35).",
+          "t0": 46.16,
+          "t1": 51.66
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "topi",
+          "text": "topi — A fast African antelope Uncle Jewiir hunts to feed the starving group (p. 36).",
+          "t0": 51.66,
+          "t1": 57.6
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "prowling",
+          "text": "prowling — Stalking silently through tall grass at night like hungry lions (p. 38).",
+          "t0": 57.6,
+          "t1": 63.604
+        }
+      ]
+    },
+    "3": {
+      "unit": 3,
+      "chapters": "Chapters 7–9",
+      "title": "Dirty Water, Nile Reed Canoes & The Akobo Desert",
+      "voice": "Aoede",
+      "model": "kokoro-82m-af_heart",
+      "story_so_far_mp3": "A_Long_Walk_to_Water_Story_So_Far_U03.mp3",
+      "story_so_far_dur": 34.469,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, by Linda Sue Park. Unit 3, Chapters 7–9: Dirty Water, Nile Reed Canoes & The Akobo Desert.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.1
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In 2008, little Akeer gets sick from brown pond water.",
+          "is_body": true,
+          "t0": 9.1,
+          "t1": 13.3
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "A nurse says they must boil it first, which is hard with only tiny drops (pp. 39, 45, 51).",
+          "is_body": true,
+          "t0": 13.3,
+          "t1": 21.02
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "In 1985, Salva helps weave tall reed canoes to cross the wide Nile River.",
+          "is_body": true,
+          "t0": 21.02,
+          "t1": 26.94
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Next comes the hot three-day Akobo Desert, where Uncle says: 'One step at a time' (pp. 40–56).",
+          "is_body": true,
+          "t0": 26.94,
+          "t1": 34.469
+        }
+      ],
+      "story_words_mp3": "A_Long_Walk_to_Water_Story_Words_U03.mp3",
+      "story_words_dur": 67.444,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, Unit 3 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.2
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "unsafe",
+          "text": "unsafe — Dirty with germs that cause severe stomach illness, like Akeer's pond water (p. 45).",
+          "t0": 5.2,
+          "t1": 11.82
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "reeds",
+          "text": "reeds — Tall marsh plants tied tightly as one to build floating Nile canoes (p. 43).",
+          "t0": 11.82,
+          "t1": 17.96
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "terror",
+          "text": "terror — Deep fear gripping Salva after lions take his friend Marial (p. 40).",
+          "t0": 17.96,
+          "t1": 23.6
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "monotonous",
+          "text": "monotonous — Repeating the same paddling stroke hour after hour across the wide river (p. 46).",
+          "t0": 23.6,
+          "t1": 30.2
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "swarm",
+          "text": "swarm — A huge humming cloud of biting bugs rising at dusk on the island (p. 49).",
+          "t0": 30.2,
+          "t1": 36.34
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "sugarcane",
+          "text": "sugarcane — Sweet juicy stalks island fishermen chew and give Salva (p. 47).",
+          "t0": 36.34,
+          "t1": 41.62
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "Akobo Desert",
+          "text": "Akobo Desert — A scorching three-day desert east of the Nile with almost zero water (p. 52).",
+          "t0": 41.62,
+          "t1": 48.14
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "parched",
+          "text": "parched — Dried out and aching for even one drop of water under blazing sun (p. 53).",
+          "t0": 48.14,
+          "t1": 54.28
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "nonstop",
+          "text": "nonstop — Never easing up, like the white-hot desert sun beating down (p. 52).",
+          "t0": 54.28,
+          "t1": 60.297
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "one step at a time",
+          "text": "one step at a time — Uncle Jewiir's wise coaching method that gets Salva across the desert (p. 53)!",
+          "t0": 60.617,
+          "t1": 67.444
+        }
+      ]
+    },
+    "4": {
+      "unit": 4,
+      "chapters": "Chapters 10–12",
+      "title": "Loss in the Desert, Itang Camp & The Orange Headscarf",
+      "voice": "Aoede",
+      "model": "kokoro-82m-af_heart",
+      "story_so_far_mp3": "A_Long_Walk_to_Water_Story_So_Far_U04.mp3",
+      "story_so_far_dur": 37.114,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, by Linda Sue Park. Unit 4, Chapters 10–12: Loss in the Desert, Itang Camp & The Orange Headscarf.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 10.24
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In 2008, men tell Nya's town chief that clean water lies deep underground.",
+          "is_body": true,
+          "t0": 10.24,
+          "t1": 16.0
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Loud drilling starts, though Nya doubts water can hide in dry red dirt (pp. 57, 64, 70).",
+          "is_body": true,
+          "t0": 16.0,
+          "t1": 22.46
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "In 1985, raiders kill brave Uncle Jewiir at the desert's edge.",
+          "is_body": true,
+          "t0": 22.46,
+          "t1": 27.52
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Inside Ethiopia's crowded Itang camp, Salva sees a woman's orange headscarf and vows to live on for his home (pp. 58–75).",
+          "is_body": true,
+          "t0": 27.52,
+          "t1": 37.114
+        }
+      ],
+      "story_words_mp3": "A_Long_Walk_to_Water_Story_Words_U04.mp3",
+      "story_words_dur": 65.225,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, Unit 4 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.06
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "revived",
+          "text": "revived — Brought back from near death after drinking water in the desert (p. 58).",
+          "t0": 5.06,
+          "t1": 10.76
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "raiders",
+          "text": "raiders — Armed Nuer men who rob the walkers and shoot Uncle Jewiir (p. 62).",
+          "t0": 10.76,
+          "t1": 16.44
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "corpse",
+          "text": "corpse — A dead body left behind in the harsh desert crossing (p. 59).",
+          "t0": 16.44,
+          "t1": 21.38
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "camp camp",
+          "text": "camp camp — A vast crowded camp in the east holding folks fleeing war (p. 66).",
+          "t0": 21.38,
+          "t1": 27.16
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "scythed",
+          "text": "scythed — Cut tall grass clean down to clear a town drilling spot (p. 64).",
+          "t0": 27.16,
+          "t1": 32.74
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "mourn",
+          "text": "mourn — To grieve quietly for a beloved kin member who has died (p. 65).",
+          "t0": 32.74,
+          "t1": 38.14
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "orange headscarf",
+          "text": "orange headscarf — Bright cloth color Salva's mother always wore, sparking wild hope in camp (p. 69).",
+          "t0": 38.14,
+          "t1": 45.66
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "despair",
+          "text": "despair — A heavy feeling that hope has died; which Salva fights hard to beat (p. 72).",
+          "t0": 45.66,
+          "t1": 52.04
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "strong will",
+          "text": "strong will — Firm inner resolve to survive one day at a time for his kin (p. 73).",
+          "t0": 52.04,
+          "t1": 58.164
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "evacuate",
+          "text": "evacuate — Pushed fast out of camp when new leaders take over in 1991 (p. 74).",
+          "t0": 58.484,
+          "t1": 65.225
+        }
+      ]
+    },
+    "5": {
+      "unit": 5,
+      "chapters": "Chapters 13–14",
+      "title": "The Gilo River, Leading 1,500 Boys & Muddy Hope",
+      "voice": "Aoede",
+      "model": "kokoro-82m-af_heart",
+      "story_so_far_mp3": "A_Long_Walk_to_Water_Story_So_Far_U05.mp3",
+      "story_so_far_dur": 37.498,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, by Linda Sue Park. Unit 5, Chapters 13–14: The Gilo River, Leading 1,500 Boys & Muddy Hope.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 10.48
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In 2008, the water drill breaks and workers want to quit.",
+          "is_body": true,
+          "t0": 10.48,
+          "t1": 14.66
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "The calm boss cheers them back until muddy brown water sprays up (pp. 76, 83).",
+          "is_body": true,
+          "t0": 14.66,
+          "t1": 21.32
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "In 1991–1996, Salva crosses the scary Gilo River.",
+          "is_body": true,
+          "t0": 21.32,
+          "t1": 26.86
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "He leads 1,500 Lost Boys safely to Kenya, learns English in camp, and sees his name on the list for America (pp. 77–89).",
+          "is_body": true,
+          "t0": 26.86,
+          "t1": 37.498
+        }
+      ],
+      "story_words_mp3": "A_Long_Walk_to_Water_Story_Words_U05.mp3",
+      "story_words_dur": 66.057,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, Unit 5 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.38
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "Gilo River",
+          "text": "Gilo River — A swollen, crocodile-filled river soldiers force fleeing kids to cross in rain (p. 77).",
+          "t0": 4.38,
+          "t1": 12.24
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "current",
+          "text": "current — Fast deep river flow pulling swimmers down (p. 78).",
+          "t0": 12.24,
+          "t1": 16.84
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "peril",
+          "text": "peril — Great risk from war shots, fast waves, and crocs (p. 79).",
+          "t0": 16.84,
+          "t1": 22.44
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "organize",
+          "text": "organize — How Salva divides 1,500 boys into teams to cook, guard, and share food (p. 81).",
+          "t0": 22.44,
+          "t1": 29.54
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "Lost Boys",
+          "text": "Lost Boys — Young Sudan boys forced from home who walked far to Kenya (p. 82).",
+          "t0": 29.54,
+          "t1": 35.24
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "disappointment",
+          "text": "disappointment — Nya's sinking feeling when the first well spray comes out muddy brown (p. 83).",
+          "t0": 35.24,
+          "t1": 41.7
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "Kakuma & Ifo",
+          "text": "Kakuma & Ifo — Kenyan camp camps where Salva spends years studying English (pp. 84–85).",
+          "t0": 41.7,
+          "t1": 48.52
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "misery",
+          "text": "misery — Hard hunger, wire fences, and long days in Kakuma camp (p. 84).",
+          "t0": 48.52,
+          "t1": 54.18
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "aid worker",
+          "text": "aid worker — Kind helper Michael who teaches Salva to read and play ball (p. 85).",
+          "t0": 54.18,
+          "t1": 59.96
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "resettlement",
+          "text": "resettlement — A plan that brings chosen boys safely to new homes in the US (p. 88).",
+          "t0": 59.96,
+          "t1": 66.057
+        }
+      ]
+    },
+    "6": {
+      "unit": 6,
+      "chapters": "Chapters 15–16",
+      "title": "Snow in Rochester, New Life & A Miracle Reunion",
+      "voice": "Aoede",
+      "model": "kokoro-82m-af_heart",
+      "story_so_far_mp3": "A_Long_Walk_to_Water_Story_So_Far_U06.mp3",
+      "story_so_far_dur": 37.903,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, by Linda Sue Park. Unit 6, Chapters 15–16: Snow in Rochester, New Life & A Miracle Reunion.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.66
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In 2009, Nya's village lays gravel and stone.",
+          "is_body": true,
+          "t0": 9.66,
+          "t1": 13.56
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Workers start building a mystery new room near the well (pp. 90, 97).",
+          "is_body": true,
+          "t0": 13.56,
+          "t1": 19.12
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "In 1996–2003, Salva flies to snowy Rochester, New York, where kind Chris and Louise welcome him home.",
+          "is_body": true,
+          "t0": 19.12,
+          "t1": 27.52
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Years later, an email brings wild news: his dad is alive in a Sudan clinic!",
+          "is_body": true,
+          "t0": 27.52,
+          "t1": 32.94
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "That visit sparks Salva's grand dream (pp. 91–102).",
+          "is_body": true,
+          "t0": 32.94,
+          "t1": 37.903
+        }
+      ],
+      "story_words_mp3": "A_Long_Walk_to_Water_Story_Words_U06.mp3",
+      "story_words_dur": 67.785,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, Unit 6 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.34
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "culture shock",
+          "text": "culture shock — Salva's shock at jets, wide roads, and cold white snow (p. 94).",
+          "t0": 4.34,
+          "t1": 11.26
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "Coca-Cola",
+          "text": "Coca-Cola — Warm fizzy drink on the plane reminding Salva of his father's bike treats (p. 93).",
+          "t0": 11.26,
+          "t1": 17.68
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "frigid",
+          "text": "frigid — Freezing winter air in New York that takes Salva's breath away (p. 95).",
+          "t0": 17.68,
+          "t1": 23.08
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "adoptive kin",
+          "text": "adoptive kin — Kind parents Chris and Louise who welcome Salva with winter coats and love (p. 95).",
+          "t0": 23.08,
+          "t1": 30.54
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "abruptly",
+          "text": "abruptly — Suddenly changing from scorching desert life to snowbanks in days (p. 96).",
+          "t0": 30.54,
+          "t1": 35.8
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "guinea worms",
+          "text": "guinea worms — Bad worms from brown water that make Salva's dad sick (p. 102).",
+          "t0": 35.8,
+          "t1": 41.86
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "reunion",
+          "text": "reunion — Salva hugging his dad many years after war split them (p. 101)!",
+          "t0": 41.86,
+          "t1": 47.28
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "blessing",
+          "text": "blessing — Salva's father sprinkling water over his head to welcome a son thought dead (p. 101)!",
+          "t0": 47.28,
+          "t1": 53.92
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "vague",
+          "text": "vague — Salva's early dream of helping Sudan, until his father's illness makes it crystal clear (p. 98).",
+          "t0": 53.92,
+          "t1": 61.471
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "purpose",
+          "text": "purpose — Salva's life mission: bringing clean well water to South Sudan! (p. 102).",
+          "t0": 61.791,
+          "t1": 67.785
+        }
+      ]
+    },
+    "7": {
+      "unit": 7,
+      "chapters": "Ch. 17–18 & Notes",
+      "title": "Two Timelines Meet: Clear Water, School & Peace",
+      "voice": "Aoede",
+      "model": "kokoro-82m-af_heart",
+      "story_so_far_mp3": "A_Long_Walk_to_Water_Story_So_Far_U07.mp3",
+      "story_so_far_dur": 38.543,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, by Linda Sue Park. Unit 7, Ch. 17–18 & Notes: Two Timelines Meet: Clear Water, School & Peace.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 10.36
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In 2009, Nya learns the secret of the new building: it is a school!",
+          "is_body": true,
+          "t0": 10.36,
+          "t1": 15.08
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "With clean water close by, girls can go to school too (pp. 103–104).",
+          "is_body": true,
+          "t0": 15.08,
+          "t1": 21.92
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Meanwhile, Salva gives brave talks in US schools to raise funds for wells (pp. 105–110).",
+          "is_body": true,
+          "t0": 21.92,
+          "t1": 28.78
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "On opening day, Nya drinks clear cool water and walks up to thank the Dinka crew chief, whose name is Salva (pp. 111–128).",
+          "is_body": true,
+          "t0": 28.78,
+          "t1": 38.543
+        }
+      ],
+      "story_words_mp3": "A_Long_Walk_to_Water_Story_Words_U07.mp3",
+      "story_words_dur": 70.26,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "A Long Walk to Water, Unit 7 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.24
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "overwhelmed",
+          "text": "overwhelmed — Filled with huge joy as Nya hears girls will learn to read and write (p. 104).",
+          "t0": 5.24,
+          "t1": 11.38
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "fundraising",
+          "text": "fundraising — Speaking at American schools and churches to gather money for wells (p. 107).",
+          "t0": 11.38,
+          "t1": 18.1
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "nervous",
+          "text": "nervous — How Salva felt before his first speech, recalling Uncle's 'step by step' (p. 108).",
+          "t0": 18.1,
+          "t1": 25.0
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "foundation",
+          "text": "foundation — Salva's real aid group, Water for South Sudan (p. 109).",
+          "t0": 25.0,
+          "t1": 30.38
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "crystal clear",
+          "text": "crystal clear — Delicious, safe, sparkling water pouring freely from the new town pump (p. 112)!",
+          "t0": 30.38,
+          "t1": 37.86
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "big joy",
+          "text": "big joy — Singing, laughing, and sharing clean cups of water as one (p. 111).",
+          "t0": 37.86,
+          "t1": 44.2
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "making peace",
+          "text": "making peace — Dinka hero Salva bringing clean well water to a Nuer town (p. 114)!",
+          "t0": 44.2,
+          "t1": 50.22
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "astonished",
+          "text": "astonished — Nya's joy that a Dinka man helped her Nuer town with zero hate (p. 114).",
+          "t0": 50.22,
+          "t1": 56.1
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "grit",
+          "text": "grit — Salva's own parting advice to young readers: 'Stay calm and never give up' (p. 116).",
+          "t0": 56.1,
+          "t1": 63.156
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "ripple effect",
+          "text": "ripple effect — How one clean well sparks health, schooling, markets, and lasting peace (p. 120).",
+          "t0": 63.476,
+          "t1": 70.26
+        }
+      ]
+    }
+  }
+}
