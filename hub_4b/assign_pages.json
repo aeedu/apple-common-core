@@ -338,7 +338,7 @@
             {
               "num": "Write",
               "stem": "3. Author's Viewpoint Check: 3. How does the author feel about Babe Ruth? Quote one phrase from pages 6–7 that proves the author's viewpoint, and tell whether you agree.",
-              "lines": 6
+              "lines": 8
             }
           ]
         }
@@ -396,7 +396,7 @@
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_4b/art/4a_u4_r2_serena_tennis_serve.jpg",
+      "art": "./hub_4b/art/4b_v33_serena_venus_doubles_court.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [
@@ -1411,7 +1411,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Text & Chart Check — Use pages 24–25 and the Morse Code Chart to answer items 2–3."
+          "text": "Text & Chart Check — Use pages 24–25, the 1844 Telegraph Schematic, and the Morse Code Chart to answer items 2–4."
         },
         {
           "type": "mc_questions",
@@ -1434,6 +1434,16 @@
                 "Telegraph poles lit up dark tracks like streetlamps.",
                 "Conductors used dots and dashes to sell train tickets faster.",
                 "Clerks wired storm alerts ahead of trains."
+              ]
+            },
+            {
+              "num": 4,
+              "q": "Look at the 1844 Telegraph Key Schematic on page 24. Which part did an operator press to tap electric pulses along the wire?",
+              "options": [
+                "The Paper Tape Register",
+                "The Coiled Electromagnet",
+                "The Sounder Arm",
+                "The Brass Lever Key"
               ]
             }
           ]
@@ -2748,7 +2758,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Text Connections Check — Use pages 46–47 to answer items 2–3. Circle A, B, C, or D."
+          "text": "Text Connections Check — Use pages 46–47 and the Flyway Map to answer items 2–4. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
@@ -2772,6 +2782,16 @@
                 "They build silk nests inside hollow oak trunks.",
                 "They glide on wind currents to save energy."
               ]
+            },
+            {
+              "num": 4,
+              "q": "Look at the North America Monarch Flyway Map and compass rose on page 47. Which direction do monarchs travel in autumn?",
+              "options": [
+                "North",
+                "East",
+                "West",
+                "South"
+              ]
             }
           ]
         },
@@ -2780,8 +2800,8 @@
           "items": [
             {
               "num": "Write",
-              "stem": "4. Conservation Action · Protecting Monarchs: 4. Based on page 47, what is one practical thing schools or towns could plant to help monarch butterflies, and why would it help?",
-              "lines": 6
+              "stem": "5. Conservation Action · Protecting Monarchs: 5. Based on page 47, what is one practical thing schools or towns could plant to help monarch butterflies, and why would it help?",
+              "lines": 4
             }
           ]
         }
@@ -4042,7 +4062,7 @@
             {
               "num": "Write",
               "stem": "3. Playful Wordplay Check · The Tin Woodman's Joke: 3. Why is the Tin Woodman's remark about 'heart trouble' both funny and kind? Explain in 2–3 complete sentences.",
-              "lines": 6
+              "lines": 8
             }
           ]
         }

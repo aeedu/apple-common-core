@@ -2753,6 +2753,16 @@
                 "Stepping inside without an invitation",
                 "Looking at tall oak trees behind the cottage"
               ]
+            },
+            {
+              "num": 4,
+              "q": "Why did the author and printer show Papa Bear's spoken words in BIG, bold letters and Baby Bear's spoken words in small letters on page 37?",
+              "options": [
+                "Because Papa Bear forgot which room held his warm breakfast bowl",
+                "Because Baby Bear stayed completely silent inside the upstairs room",
+                "To hide all the quotation marks around spoken dialogue in the story",
+                "To show Papa Bear's loud, deep voice and Baby Bear's small voice"
+              ]
             }
           ]
         },
@@ -2761,8 +2771,8 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Think & Write About Better Choices: 4. What could Goldilocks have done differently after nobody answered her knock? Explain how that choice would change the story.",
-              "lines": 5
+              "stem": "Part B · Think & Write About Better Choices: 5. What could Goldilocks have done differently after nobody answered her knock? Explain how that choice would change the story.",
+              "lines": 3
             }
           ]
         }
@@ -4170,7 +4180,7 @@
           "type": "rule_table",
           "heading": "Analyzing Character Choices, Sequence & Consequences",
           "tag": "READING TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> Track the exact <b>order</b> of rooms Scrapefoot visits on pages 56–57 and notice how it differs from Unit 3.<br/><strong>Step 2:</strong> Connect a character's <b>choices</b> (snooping, breaking, drinking) to the <b>consequence</b> at the ending.",
+          "intro": "<strong>Step 1:</strong> Track the exact <b>order</b> of rooms Scrapefoot visits on pages 56–57 and notice how it differs from Unit 3.<br/><strong>Step 2:</strong> Connect a character's <b>choices</b> and <b>voice cues</b> (BIG bold vs. small print on p. 57) to the <b>consequence</b> at the ending.",
           "headers": [],
           "rows": []
         },
@@ -5165,7 +5175,7 @@
       "genre": "Informational Science Article (Subheadings & Cutaway Diagram)",
       "is_poem": false,
       "continues_on_next": true,
-      "art": "./hub_3a/art/3a_v33_cactus_cutaway_diagram.png",
+      "art": "./hub_3a/art/3a_v33_cactus_cutaway_wide.png",
       "art_caption": "",
       "key_words": [
         [
@@ -5546,7 +5556,7 @@
             {
               "num": "Write",
               "stem": "Part B · Explain the Whole System: 3. Which cactus part do you think is MOST important for surviving dry months: shallow roots, waxy skin, or spines? Explain why with one fact from pages 70–71.",
-              "lines": 6
+              "lines": 7
             }
           ]
         }
@@ -7658,7 +7668,7 @@
       "genre": "Informational Life-Cycle Science (4-Stage Sequence & Diagram)",
       "is_poem": false,
       "continues_on_next": true,
-      "art": "./hub_3a/art/3a_v33_tadpole_frog_lifecycle.png",
+      "art": "./hub_3a/art/3a_v33_tadpole_frog_lifecycle_labeled.png",
       "art_caption": "",
       "key_words": [
         [
@@ -7795,13 +7805,13 @@
               "label": "5. Water Stage (Tadpole Breathing & Food)",
               "example": "",
               "starter": "In Stage 2, a tadpole uses gills to breathe and eats",
-              "lines": 2
+              "lines": 3
             },
             {
               "label": "6. Land Stage (Adult Frog Breathing & Food)",
               "example": "",
               "starter": "In Stage 4, an adult frog uses lungs to breathe and catches",
-              "lines": 2
+              "lines": 3
             }
           ]
         }

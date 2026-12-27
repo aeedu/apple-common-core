@@ -210,6 +210,289 @@
         }
       ]
     },
+    "p50": {
+      "audio": "p50.mp3",
+      "folio": 50,
+      "folios": [
+        50,
+        51
+      ],
+      "strand": "literature",
+      "title": "Little Red Hen and the Golden Loaf",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 168.98,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "One spring morning, Little Red Hen scratched near the barn fence and uncovered a handful of wheat seeds.",
+          "t0": 2.36,
+          "t1": 8.9
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "She carried them to her three farmyard neighbors: a cat curled on a barrel, a goose paddling in a trough, and a rat dozing under a wagon.",
+          "t0": 8.9,
+          "t1": 17.18
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"Who will help me plant this wheat?\" asked Little Red Hen.",
+          "t0": 17.18,
+          "t1": 21.14
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "\"Not I,\" yawned the cat.",
+          "t0": 21.14,
+          "t1": 24.34
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"Not I,\" honked the goose.",
+          "t0": 24.34,
+          "t1": 26.1
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"Not I,\" muttered the rat.",
+          "t0": 26.1,
+          "t1": 27.62
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "\"Then I will do it myself,\" said Little Red Hen.",
+          "t0": 27.62,
+          "t1": 31.0
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "She scratched shallow rows in the garden soil, dropped in every seed, and covered the rows before noon.",
+          "t0": 31.0,
+          "t1": 37.92
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "All summer, Little Red Hen pulled weeds and carried water while the other animals rested in the shade.",
+          "t0": 37.92,
+          "t1": 45.8
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "By August, the stalks stood waist-high and turned ripe and golden in the sun.",
+          "t0": 45.8,
+          "t1": 50.18
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "\"Who will help me cut this wheat?\" called Little Red Hen.",
+          "t0": 50.18,
+          "t1": 52.26
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "\"Not I,\" stretched the cat.",
+          "t0": 52.26,
+          "t1": 55.2
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "\"Not I,\" splashed the goose.",
+          "t0": 55.2,
+          "t1": 57.3
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "\"Not I,\" squeaked the rat.",
+          "t0": 57.3,
+          "t1": 59.44
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "\"Then I will cut it myself,\" replied Little Red Hen, and she worked steadily until evening.",
+          "t0": 59.74,
+          "t1": 64.94
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Next came the job of threshing the stalks to shake loose the grain.",
+          "t0": 64.94,
+          "t1": 68.64
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Once again, every neighbor refused to lift a wing or a paw.",
+          "t0": 68.64,
+          "t1": 72.5
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Little Red Hen threshed the sheaves alone, poured the grain into a sack, and asked, \"Who will help me carry this wheat to the mill?\"",
+          "t0": 72.5,
+          "t1": 79.66
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "\"Not I,\" chorused the cat, the goose, and the rat.",
+          "t0": 79.66,
+          "t1": 83.08
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "So Little Red Hen pushed the heavy wheelbarrow down the lane and waited while the miller's stones ground her grain into flour.",
+          "t0": 83.08,
+          "t1": 89.66
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Back in her kitchen, Little Red Hen swept the table and set out a bowl, yeast, and water.",
+          "t0": 89.66,
+          "t1": 95.12
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "\"Who will help me knead the dough and bake the bread?\" she called through the screen door.",
+          "t0": 95.12,
+          "t1": 99.7
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "\"Not I,\" purred the cat from the porch rail.",
+          "t0": 99.7,
+          "t1": 102.44
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "\"Not I,\" grumbled the goose from the puddle.",
+          "t0": 102.44,
+          "t1": 105.24
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "\"Not I,\" answered the rat from the hayloft.",
+          "t0": 105.24,
+          "t1": 108.14
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "\"Then I will bake it myself,\" sighed Little Red Hen.",
+          "t0": 108.44,
+          "t1": 112.14
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "She mixed the flour into dough, shaped a round loaf, and slid the pan into the oven.",
+          "t0": 112.14,
+          "t1": 117.9
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "An hour later, a rich scent drifted across the barn yard and woke every animal from its nap.",
+          "t0": 117.9,
+          "t1": 123.86
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "Little Red Hen carried the golden loaf onto the porch table and asked, \"Now who will help me eat this bread?\"",
+          "t0": 123.86,
+          "t1": 130.86
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "\"I will!\" leaped the cat.",
+          "t0": 130.86,
+          "t1": 132.92
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "\"I will!\" flapped the goose.",
+          "t0": 132.92,
+          "t1": 134.34
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "\"I will!\" scrambled the rat, all racing up the steps together.",
+          "t0": 134.34,
+          "t1": 139.78
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "Little Red Hen shook her head calmly.",
+          "t0": 139.78,
+          "t1": 142.38
+        },
+        {
+          "idx": 34,
+          "kind": "sentence",
+          "text": "\"No, you will not,\" she answered.",
+          "t0": 142.38,
+          "t1": 144.42
+        },
+        {
+          "idx": 35,
+          "kind": "sentence",
+          "text": "\"You refused to plant, cut, thresh, grind, or bake with me.",
+          "t0": 144.42,
+          "t1": 148.54
+        },
+        {
+          "idx": 36,
+          "kind": "sentence",
+          "text": "My chicks helped sweep the kitchen and carry water, so they and I shall eat this loaf.\"",
+          "t0": 148.54,
+          "t1": 155.34
+        },
+        {
+          "idx": 37,
+          "kind": "sentence",
+          "text": "Little Red Hen sliced the bread and shared every warm piece with her chicks.",
+          "t0": 155.34,
+          "t1": 159.86
+        },
+        {
+          "idx": 38,
+          "kind": "sentence",
+          "text": "The cat, the goose, and the rat sat quietly by the fence, realizing that anyone who hopes to share the harvest must first share the work.",
+          "t0": 160.16,
+          "t1": 168.98
+        }
+      ]
+    },
     "p36": {
       "audio": "p36.mp3",
       "folio": 36,
@@ -560,289 +843,6 @@
           "text": "Evan kept his hands in his pockets, smiled at his sister, and held the screen door wide open for the team.",
           "t0": 156.15,
           "t1": 162.46
-        }
-      ]
-    },
-    "p50": {
-      "audio": "p50.mp3",
-      "folio": 50,
-      "folios": [
-        50,
-        51
-      ],
-      "strand": "literature",
-      "title": "Little Red Hen and the Golden Loaf",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 168.98,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "One spring morning, Little Red Hen scratched near the barn fence and uncovered a handful of wheat seeds.",
-          "t0": 2.36,
-          "t1": 8.9
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "She carried them to her three farmyard neighbors: a cat curled on a barrel, a goose paddling in a trough, and a rat dozing under a wagon.",
-          "t0": 8.9,
-          "t1": 17.18
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "\"Who will help me plant this wheat?\" asked Little Red Hen.",
-          "t0": 17.18,
-          "t1": 21.14
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "\"Not I,\" yawned the cat.",
-          "t0": 21.14,
-          "t1": 24.34
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "\"Not I,\" honked the goose.",
-          "t0": 24.34,
-          "t1": 26.1
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "\"Not I,\" muttered the rat.",
-          "t0": 26.1,
-          "t1": 27.62
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "\"Then I will do it myself,\" said Little Red Hen.",
-          "t0": 27.62,
-          "t1": 31.0
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "She scratched shallow rows in the garden soil, dropped in every seed, and covered the rows before noon.",
-          "t0": 31.0,
-          "t1": 37.92
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "All summer, Little Red Hen pulled weeds and carried water while the other animals rested in the shade.",
-          "t0": 37.92,
-          "t1": 45.8
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "By August, the stalks stood waist-high and turned ripe and golden in the sun.",
-          "t0": 45.8,
-          "t1": 50.18
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "\"Who will help me cut this wheat?\" called Little Red Hen.",
-          "t0": 50.18,
-          "t1": 52.26
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "\"Not I,\" stretched the cat.",
-          "t0": 52.26,
-          "t1": 55.2
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "\"Not I,\" splashed the goose.",
-          "t0": 55.2,
-          "t1": 57.3
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "\"Not I,\" squeaked the rat.",
-          "t0": 57.3,
-          "t1": 59.44
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "\"Then I will cut it myself,\" replied Little Red Hen, and she worked steadily until evening.",
-          "t0": 59.74,
-          "t1": 64.94
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Next came the job of threshing the stalks to shake loose the grain.",
-          "t0": 64.94,
-          "t1": 68.64
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Once again, every neighbor refused to lift a wing or a paw.",
-          "t0": 68.64,
-          "t1": 72.5
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Little Red Hen threshed the sheaves alone, poured the grain into a sack, and asked, \"Who will help me carry this wheat to the mill?\"",
-          "t0": 72.5,
-          "t1": 79.66
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "\"Not I,\" chorused the cat, the goose, and the rat.",
-          "t0": 79.66,
-          "t1": 83.08
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "So Little Red Hen pushed the heavy wheelbarrow down the lane and waited while the miller's stones ground her grain into flour.",
-          "t0": 83.08,
-          "t1": 89.66
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Back in her kitchen, Little Red Hen swept the table and set out a bowl, yeast, and water.",
-          "t0": 89.66,
-          "t1": 95.12
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "\"Who will help me knead the dough and bake the bread?\" she called through the screen door.",
-          "t0": 95.12,
-          "t1": 99.7
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "\"Not I,\" purred the cat from the porch rail.",
-          "t0": 99.7,
-          "t1": 102.44
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "\"Not I,\" grumbled the goose from the puddle.",
-          "t0": 102.44,
-          "t1": 105.24
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "\"Not I,\" answered the rat from the hayloft.",
-          "t0": 105.24,
-          "t1": 108.14
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "\"Then I will bake it myself,\" sighed Little Red Hen.",
-          "t0": 108.44,
-          "t1": 112.14
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "She mixed the flour into dough, shaped a round loaf, and slid the pan into the oven.",
-          "t0": 112.14,
-          "t1": 117.9
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "An hour later, a rich scent drifted across the barn yard and woke every animal from its nap.",
-          "t0": 117.9,
-          "t1": 123.86
-        },
-        {
-          "idx": 29,
-          "kind": "sentence",
-          "text": "Little Red Hen carried the golden loaf onto the porch table and asked, \"Now who will help me eat this bread?\"",
-          "t0": 123.86,
-          "t1": 130.86
-        },
-        {
-          "idx": 30,
-          "kind": "sentence",
-          "text": "\"I will!\" leaped the cat.",
-          "t0": 130.86,
-          "t1": 132.92
-        },
-        {
-          "idx": 31,
-          "kind": "sentence",
-          "text": "\"I will!\" flapped the goose.",
-          "t0": 132.92,
-          "t1": 134.34
-        },
-        {
-          "idx": 32,
-          "kind": "sentence",
-          "text": "\"I will!\" scrambled the rat, all racing up the steps together.",
-          "t0": 134.34,
-          "t1": 139.78
-        },
-        {
-          "idx": 33,
-          "kind": "sentence",
-          "text": "Little Red Hen shook her head calmly.",
-          "t0": 139.78,
-          "t1": 142.38
-        },
-        {
-          "idx": 34,
-          "kind": "sentence",
-          "text": "\"No, you will not,\" she answered.",
-          "t0": 142.38,
-          "t1": 144.42
-        },
-        {
-          "idx": 35,
-          "kind": "sentence",
-          "text": "\"You refused to plant, cut, thresh, grind, or bake with me.",
-          "t0": 144.42,
-          "t1": 148.54
-        },
-        {
-          "idx": 36,
-          "kind": "sentence",
-          "text": "My chicks helped sweep the kitchen and carry water, so they and I shall eat this loaf.\"",
-          "t0": 148.54,
-          "t1": 155.34
-        },
-        {
-          "idx": 37,
-          "kind": "sentence",
-          "text": "Little Red Hen sliced the bread and shared every warm piece with her chicks.",
-          "t0": 155.34,
-          "t1": 159.86
-        },
-        {
-          "idx": 38,
-          "kind": "sentence",
-          "text": "The cat, the goose, and the rat sat quietly by the fence, realizing that anyone who hopes to share the harvest must first share the work.",
-          "t0": 160.16,
-          "t1": 168.98
         }
       ]
     },
@@ -1262,106 +1262,6 @@
         }
       ]
     },
-    "p87": {
-      "audio": "p87.mp3",
-      "folio": 87,
-      "folios": [
-        87
-      ],
-      "strand": "literature",
-      "title": "The Little Turtle",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 26.9,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "There was a little turtle.",
-          "t0": 3.0,
-          "t1": 5.2
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "He lived in a box.",
-          "t0": 5.2,
-          "t1": 5.72
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "He swam in a puddle.",
-          "t0": 5.72,
-          "t1": 7.46
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "He climbed on the rocks.",
-          "t0": 7.46,
-          "t1": 10.04
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "He snapped at a mosquito.",
-          "t0": 10.04,
-          "t1": 12.62
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "He snapped at a flea.",
-          "t0": 12.62,
-          "t1": 14.98
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "He snapped at a minnow.",
-          "t0": 14.98,
-          "t1": 15.42
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "And he snapped at me.",
-          "t0": 15.42,
-          "t1": 18.1
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "He caught the mosquito.",
-          "t0": 18.1,
-          "t1": 20.52
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "He caught the flea.",
-          "t0": 20.52,
-          "t1": 22.04
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "He caught the minnow.",
-          "t0": 22.04,
-          "t1": 24.14
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "But he didn't catch me.",
-          "t0": 24.14,
-          "t1": 26.9
-        }
-      ]
-    },
     "p86": {
       "audio": "p86.mp3",
       "folio": 86,
@@ -1487,6 +1387,106 @@
           "text": "And wave a swift and safe goodbye!",
           "t0": 36.88,
           "t1": 39.32
+        }
+      ]
+    },
+    "p87": {
+      "audio": "p87.mp3",
+      "folio": 87,
+      "folios": [
+        87
+      ],
+      "strand": "literature",
+      "title": "The Little Turtle",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 26.9,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "There was a little turtle.",
+          "t0": 3.0,
+          "t1": 5.2
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "He lived in a box.",
+          "t0": 5.2,
+          "t1": 5.72
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "He swam in a puddle.",
+          "t0": 5.72,
+          "t1": 7.46
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "He climbed on the rocks.",
+          "t0": 7.46,
+          "t1": 10.04
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "He snapped at a mosquito.",
+          "t0": 10.04,
+          "t1": 12.62
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "He snapped at a flea.",
+          "t0": 12.62,
+          "t1": 14.98
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "He snapped at a minnow.",
+          "t0": 14.98,
+          "t1": 15.42
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "And he snapped at me.",
+          "t0": 15.42,
+          "t1": 18.1
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "He caught the mosquito.",
+          "t0": 18.1,
+          "t1": 20.52
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "He caught the flea.",
+          "t0": 20.52,
+          "t1": 22.04
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "He caught the minnow.",
+          "t0": 22.04,
+          "t1": 24.14
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "But he didn't catch me.",
+          "t0": 24.14,
+          "t1": 26.9
         }
       ]
     },
@@ -2035,226 +2035,6 @@
         }
       ]
     },
-    "p102": {
-      "audio": "p102.mp3",
-      "folio": 102,
-      "folios": [
-        102,
-        103
-      ],
-      "strand": "informational",
-      "title": "How Desert Camels Beat the Heat",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 116.85,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "subhead",
-          "text": "Built for Sun, Sand, and Miles Without Water",
-          "t0": 2.28,
-          "t1": 5.9
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Crossing a sunlit desert is a tough test for most animals.",
-          "t0": 5.9,
-          "t1": 9.7
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Daytime sand bakes hot enough to blister bare skin.",
-          "t0": 9.7,
-          "t1": 13.08
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Stinging dust storms whirl across dunes, and miles stretch between water holes.",
-          "t0": 13.08,
-          "t1": 18.38
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Yet camels cross these dunes with ease.",
-          "t0": 18.38,
-          "t1": 21.28
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Their bodies carry special adaptations from crown to toe.",
-          "t0": 21.28,
-          "t1": 25.0
-        },
-        {
-          "idx": 7,
-          "kind": "subhead",
-          "text": "Built-In Sandstorm Shields",
-          "t0": 25.0,
-          "t1": 27.44
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "When desert winds lift clouds of grit, a camel stays safe without slowing down.",
-          "t0": 27.44,
-          "t1": 32.54
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Two rows of thick eyelashes lock together over its eyes like woven curtains.",
-          "t0": 32.54,
-          "t1": 37.38
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Behind them sits a clear third eyelid.",
-          "t0": 37.38,
-          "t1": 40.26
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "It sweeps sideways like a windshield wiper to clear dust while the camel still sees the trail.",
-          "t0": 40.26,
-          "t1": 45.52
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Muscles also pull the camel's nostrils shut into slits so sand stays out of its lungs.",
-          "t0": 45.52,
-          "t1": 50.96
-        },
-        {
-          "idx": 13,
-          "kind": "subhead",
-          "text": "Wide Feet & Tough Pads",
-          "t0": 50.96,
-          "t1": 52.86
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Walking on loose sand drains energy if feet sink with every step.",
-          "t0": 52.86,
-          "t1": 57.12
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "A camel's broad feet spread wide as weight presses down.",
-          "t0": 57.12,
-          "t1": 60.83
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "They act like natural snowshoes over soft dunes.",
-          "t0": 61.13,
-          "t1": 64.19
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Thick pads on its knees and chest also protect its skin when it kneels on hot sand.",
-          "t0": 64.19,
-          "t1": 69.19
-        },
-        {
-          "idx": 18,
-          "kind": "subhead",
-          "text": "The Truth About a Camel's Hump",
-          "t0": 69.19,
-          "t1": 71.39
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Many travelers once guessed that a camel's hump sloshes with water.",
-          "t0": 71.39,
-          "t1": 75.73
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Scientists now know the hump actually stores fat, not liquid!",
-          "t0": 75.73,
-          "t1": 79.23
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Packing fat in one mound on its back lets heat escape smoothly through its sides.",
-          "t0": 79.23,
-          "t1": 85.09
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "When food grows scarce along a trip, the body turns that stored fat into energy.",
-          "t0": 85.09,
-          "t1": 89.89
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "The hump shrinks and tilts sideways until the camel eats again.",
-          "t0": 89.89,
-          "t1": 93.63
-        },
-        {
-          "idx": 24,
-          "kind": "subhead",
-          "text": "Saving Every Drop of Water",
-          "t0": 93.63,
-          "t1": 95.93
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Even a camel's nose works as a water saver.",
-          "t0": 95.93,
-          "t1": 98.89
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Cool folds inside its nose trap moisture from each breath before dry air carries it away.",
-          "t0": 98.89,
-          "t1": 104.05
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "A camel also lets its body temperature rise gently at midday instead of sweating heavily.",
-          "t0": 104.05,
-          "t1": 109.23
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "When the herd reaches an oasis, one camel can drink twenty gallons in minutes.",
-          "t0": 109.23,
-          "t1": 114.01
-        },
-        {
-          "idx": 29,
-          "kind": "sentence",
-          "text": "Then it is ready for the next long crossing.",
-          "t0": 114.01,
-          "t1": 116.85
-        }
-      ]
-    },
     "p98": {
       "audio": "p98.mp3",
       "folio": 98,
@@ -2493,6 +2273,226 @@
           "text": "One teenager's simple idea warmed people around the world.",
           "t0": 117.38,
           "t1": 121.33
+        }
+      ]
+    },
+    "p102": {
+      "audio": "p102.mp3",
+      "folio": 102,
+      "folios": [
+        102,
+        103
+      ],
+      "strand": "informational",
+      "title": "How Desert Camels Beat the Heat",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 116.85,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "Built for Sun, Sand, and Miles Without Water",
+          "t0": 2.28,
+          "t1": 5.9
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Crossing a sunlit desert is a tough test for most animals.",
+          "t0": 5.9,
+          "t1": 9.7
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Daytime sand bakes hot enough to blister bare skin.",
+          "t0": 9.7,
+          "t1": 13.08
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Stinging dust storms whirl across dunes, and miles stretch between water holes.",
+          "t0": 13.08,
+          "t1": 18.38
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Yet camels cross these dunes with ease.",
+          "t0": 18.38,
+          "t1": 21.28
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Their bodies carry special adaptations from crown to toe.",
+          "t0": 21.28,
+          "t1": 25.0
+        },
+        {
+          "idx": 7,
+          "kind": "subhead",
+          "text": "Built-In Sandstorm Shields",
+          "t0": 25.0,
+          "t1": 27.44
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "When desert winds lift clouds of grit, a camel stays safe without slowing down.",
+          "t0": 27.44,
+          "t1": 32.54
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Two rows of thick eyelashes lock together over its eyes like woven curtains.",
+          "t0": 32.54,
+          "t1": 37.38
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Behind them sits a clear third eyelid.",
+          "t0": 37.38,
+          "t1": 40.26
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "It sweeps sideways like a windshield wiper to clear dust while the camel still sees the trail.",
+          "t0": 40.26,
+          "t1": 45.52
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Muscles also pull the camel's nostrils shut into slits so sand stays out of its lungs.",
+          "t0": 45.52,
+          "t1": 50.96
+        },
+        {
+          "idx": 13,
+          "kind": "subhead",
+          "text": "Wide Feet & Tough Pads",
+          "t0": 50.96,
+          "t1": 52.86
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Walking on loose sand drains energy if feet sink with every step.",
+          "t0": 52.86,
+          "t1": 57.12
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "A camel's broad feet spread wide as weight presses down.",
+          "t0": 57.12,
+          "t1": 60.83
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "They act like natural snowshoes over soft dunes.",
+          "t0": 61.13,
+          "t1": 64.19
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Thick pads on its knees and chest also protect its skin when it kneels on hot sand.",
+          "t0": 64.19,
+          "t1": 69.19
+        },
+        {
+          "idx": 18,
+          "kind": "subhead",
+          "text": "The Truth About a Camel's Hump",
+          "t0": 69.19,
+          "t1": 71.39
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Many travelers once guessed that a camel's hump sloshes with water.",
+          "t0": 71.39,
+          "t1": 75.73
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Scientists now know the hump actually stores fat, not liquid!",
+          "t0": 75.73,
+          "t1": 79.23
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Packing fat in one mound on its back lets heat escape smoothly through its sides.",
+          "t0": 79.23,
+          "t1": 85.09
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "When food grows scarce along a trip, the body turns that stored fat into energy.",
+          "t0": 85.09,
+          "t1": 89.89
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "The hump shrinks and tilts sideways until the camel eats again.",
+          "t0": 89.89,
+          "t1": 93.63
+        },
+        {
+          "idx": 24,
+          "kind": "subhead",
+          "text": "Saving Every Drop of Water",
+          "t0": 93.63,
+          "t1": 95.93
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Even a camel's nose works as a water saver.",
+          "t0": 95.93,
+          "t1": 98.89
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Cool folds inside its nose trap moisture from each breath before dry air carries it away.",
+          "t0": 98.89,
+          "t1": 104.05
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "A camel also lets its body temperature rise gently at midday instead of sweating heavily.",
+          "t0": 104.05,
+          "t1": 109.23
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "When the herd reaches an oasis, one camel can drink twenty gallons in minutes.",
+          "t0": 109.23,
+          "t1": 114.01
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "Then it is ready for the next long crossing.",
+          "t0": 114.01,
+          "t1": 116.85
         }
       ]
     }
@@ -2762,6 +2762,289 @@
         "text": "Liam",
         "t0": 112.36,
         "t1": 113.12
+      }
+    ]
+  },
+  "p50": {
+    "audio": "p50.mp3",
+    "folio": 50,
+    "folios": [
+      50,
+      51
+    ],
+    "strand": "literature",
+    "title": "Little Red Hen and the Golden Loaf",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 168.98,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "One spring morning, Little Red Hen scratched near the barn fence and uncovered a handful of wheat seeds.",
+        "t0": 2.36,
+        "t1": 8.9
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "She carried them to her three farmyard neighbors: a cat curled on a barrel, a goose paddling in a trough, and a rat dozing under a wagon.",
+        "t0": 8.9,
+        "t1": 17.18
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"Who will help me plant this wheat?\" asked Little Red Hen.",
+        "t0": 17.18,
+        "t1": 21.14
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "\"Not I,\" yawned the cat.",
+        "t0": 21.14,
+        "t1": 24.34
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"Not I,\" honked the goose.",
+        "t0": 24.34,
+        "t1": 26.1
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"Not I,\" muttered the rat.",
+        "t0": 26.1,
+        "t1": 27.62
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "\"Then I will do it myself,\" said Little Red Hen.",
+        "t0": 27.62,
+        "t1": 31.0
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "She scratched shallow rows in the garden soil, dropped in every seed, and covered the rows before noon.",
+        "t0": 31.0,
+        "t1": 37.92
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "All summer, Little Red Hen pulled weeds and carried water while the other animals rested in the shade.",
+        "t0": 37.92,
+        "t1": 45.8
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "By August, the stalks stood waist-high and turned ripe and golden in the sun.",
+        "t0": 45.8,
+        "t1": 50.18
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "\"Who will help me cut this wheat?\" called Little Red Hen.",
+        "t0": 50.18,
+        "t1": 52.26
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "\"Not I,\" stretched the cat.",
+        "t0": 52.26,
+        "t1": 55.2
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "\"Not I,\" splashed the goose.",
+        "t0": 55.2,
+        "t1": 57.3
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "\"Not I,\" squeaked the rat.",
+        "t0": 57.3,
+        "t1": 59.44
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "\"Then I will cut it myself,\" replied Little Red Hen, and she worked steadily until evening.",
+        "t0": 59.74,
+        "t1": 64.94
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Next came the job of threshing the stalks to shake loose the grain.",
+        "t0": 64.94,
+        "t1": 68.64
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Once again, every neighbor refused to lift a wing or a paw.",
+        "t0": 68.64,
+        "t1": 72.5
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Little Red Hen threshed the sheaves alone, poured the grain into a sack, and asked, \"Who will help me carry this wheat to the mill?\"",
+        "t0": 72.5,
+        "t1": 79.66
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "\"Not I,\" chorused the cat, the goose, and the rat.",
+        "t0": 79.66,
+        "t1": 83.08
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "So Little Red Hen pushed the heavy wheelbarrow down the lane and waited while the miller's stones ground her grain into flour.",
+        "t0": 83.08,
+        "t1": 89.66
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Back in her kitchen, Little Red Hen swept the table and set out a bowl, yeast, and water.",
+        "t0": 89.66,
+        "t1": 95.12
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "\"Who will help me knead the dough and bake the bread?\" she called through the screen door.",
+        "t0": 95.12,
+        "t1": 99.7
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "\"Not I,\" purred the cat from the porch rail.",
+        "t0": 99.7,
+        "t1": 102.44
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "\"Not I,\" grumbled the goose from the puddle.",
+        "t0": 102.44,
+        "t1": 105.24
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "\"Not I,\" answered the rat from the hayloft.",
+        "t0": 105.24,
+        "t1": 108.14
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "\"Then I will bake it myself,\" sighed Little Red Hen.",
+        "t0": 108.44,
+        "t1": 112.14
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "She mixed the flour into dough, shaped a round loaf, and slid the pan into the oven.",
+        "t0": 112.14,
+        "t1": 117.9
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "An hour later, a rich scent drifted across the barn yard and woke every animal from its nap.",
+        "t0": 117.9,
+        "t1": 123.86
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "Little Red Hen carried the golden loaf onto the porch table and asked, \"Now who will help me eat this bread?\"",
+        "t0": 123.86,
+        "t1": 130.86
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "\"I will!\" leaped the cat.",
+        "t0": 130.86,
+        "t1": 132.92
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "\"I will!\" flapped the goose.",
+        "t0": 132.92,
+        "t1": 134.34
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "\"I will!\" scrambled the rat, all racing up the steps together.",
+        "t0": 134.34,
+        "t1": 139.78
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "Little Red Hen shook her head calmly.",
+        "t0": 139.78,
+        "t1": 142.38
+      },
+      {
+        "idx": 34,
+        "kind": "sentence",
+        "text": "\"No, you will not,\" she answered.",
+        "t0": 142.38,
+        "t1": 144.42
+      },
+      {
+        "idx": 35,
+        "kind": "sentence",
+        "text": "\"You refused to plant, cut, thresh, grind, or bake with me.",
+        "t0": 144.42,
+        "t1": 148.54
+      },
+      {
+        "idx": 36,
+        "kind": "sentence",
+        "text": "My chicks helped sweep the kitchen and carry water, so they and I shall eat this loaf.\"",
+        "t0": 148.54,
+        "t1": 155.34
+      },
+      {
+        "idx": 37,
+        "kind": "sentence",
+        "text": "Little Red Hen sliced the bread and shared every warm piece with her chicks.",
+        "t0": 155.34,
+        "t1": 159.86
+      },
+      {
+        "idx": 38,
+        "kind": "sentence",
+        "text": "The cat, the goose, and the rat sat quietly by the fence, realizing that anyone who hopes to share the harvest must first share the work.",
+        "t0": 160.16,
+        "t1": 168.98
       }
     ]
   },
@@ -3115,289 +3398,6 @@
         "text": "Evan kept his hands in his pockets, smiled at his sister, and held the screen door wide open for the team.",
         "t0": 156.15,
         "t1": 162.46
-      }
-    ]
-  },
-  "p50": {
-    "audio": "p50.mp3",
-    "folio": 50,
-    "folios": [
-      50,
-      51
-    ],
-    "strand": "literature",
-    "title": "Little Red Hen and the Golden Loaf",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 168.98,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "One spring morning, Little Red Hen scratched near the barn fence and uncovered a handful of wheat seeds.",
-        "t0": 2.36,
-        "t1": 8.9
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "She carried them to her three farmyard neighbors: a cat curled on a barrel, a goose paddling in a trough, and a rat dozing under a wagon.",
-        "t0": 8.9,
-        "t1": 17.18
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "\"Who will help me plant this wheat?\" asked Little Red Hen.",
-        "t0": 17.18,
-        "t1": 21.14
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "\"Not I,\" yawned the cat.",
-        "t0": 21.14,
-        "t1": 24.34
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "\"Not I,\" honked the goose.",
-        "t0": 24.34,
-        "t1": 26.1
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "\"Not I,\" muttered the rat.",
-        "t0": 26.1,
-        "t1": 27.62
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "\"Then I will do it myself,\" said Little Red Hen.",
-        "t0": 27.62,
-        "t1": 31.0
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "She scratched shallow rows in the garden soil, dropped in every seed, and covered the rows before noon.",
-        "t0": 31.0,
-        "t1": 37.92
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "All summer, Little Red Hen pulled weeds and carried water while the other animals rested in the shade.",
-        "t0": 37.92,
-        "t1": 45.8
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "By August, the stalks stood waist-high and turned ripe and golden in the sun.",
-        "t0": 45.8,
-        "t1": 50.18
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "\"Who will help me cut this wheat?\" called Little Red Hen.",
-        "t0": 50.18,
-        "t1": 52.26
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "\"Not I,\" stretched the cat.",
-        "t0": 52.26,
-        "t1": 55.2
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "\"Not I,\" splashed the goose.",
-        "t0": 55.2,
-        "t1": 57.3
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "\"Not I,\" squeaked the rat.",
-        "t0": 57.3,
-        "t1": 59.44
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "\"Then I will cut it myself,\" replied Little Red Hen, and she worked steadily until evening.",
-        "t0": 59.74,
-        "t1": 64.94
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Next came the job of threshing the stalks to shake loose the grain.",
-        "t0": 64.94,
-        "t1": 68.64
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Once again, every neighbor refused to lift a wing or a paw.",
-        "t0": 68.64,
-        "t1": 72.5
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Little Red Hen threshed the sheaves alone, poured the grain into a sack, and asked, \"Who will help me carry this wheat to the mill?\"",
-        "t0": 72.5,
-        "t1": 79.66
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "\"Not I,\" chorused the cat, the goose, and the rat.",
-        "t0": 79.66,
-        "t1": 83.08
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "So Little Red Hen pushed the heavy wheelbarrow down the lane and waited while the miller's stones ground her grain into flour.",
-        "t0": 83.08,
-        "t1": 89.66
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Back in her kitchen, Little Red Hen swept the table and set out a bowl, yeast, and water.",
-        "t0": 89.66,
-        "t1": 95.12
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "\"Who will help me knead the dough and bake the bread?\" she called through the screen door.",
-        "t0": 95.12,
-        "t1": 99.7
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "\"Not I,\" purred the cat from the porch rail.",
-        "t0": 99.7,
-        "t1": 102.44
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "\"Not I,\" grumbled the goose from the puddle.",
-        "t0": 102.44,
-        "t1": 105.24
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "\"Not I,\" answered the rat from the hayloft.",
-        "t0": 105.24,
-        "t1": 108.14
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "\"Then I will bake it myself,\" sighed Little Red Hen.",
-        "t0": 108.44,
-        "t1": 112.14
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "She mixed the flour into dough, shaped a round loaf, and slid the pan into the oven.",
-        "t0": 112.14,
-        "t1": 117.9
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "An hour later, a rich scent drifted across the barn yard and woke every animal from its nap.",
-        "t0": 117.9,
-        "t1": 123.86
-      },
-      {
-        "idx": 29,
-        "kind": "sentence",
-        "text": "Little Red Hen carried the golden loaf onto the porch table and asked, \"Now who will help me eat this bread?\"",
-        "t0": 123.86,
-        "t1": 130.86
-      },
-      {
-        "idx": 30,
-        "kind": "sentence",
-        "text": "\"I will!\" leaped the cat.",
-        "t0": 130.86,
-        "t1": 132.92
-      },
-      {
-        "idx": 31,
-        "kind": "sentence",
-        "text": "\"I will!\" flapped the goose.",
-        "t0": 132.92,
-        "t1": 134.34
-      },
-      {
-        "idx": 32,
-        "kind": "sentence",
-        "text": "\"I will!\" scrambled the rat, all racing up the steps together.",
-        "t0": 134.34,
-        "t1": 139.78
-      },
-      {
-        "idx": 33,
-        "kind": "sentence",
-        "text": "Little Red Hen shook her head calmly.",
-        "t0": 139.78,
-        "t1": 142.38
-      },
-      {
-        "idx": 34,
-        "kind": "sentence",
-        "text": "\"No, you will not,\" she answered.",
-        "t0": 142.38,
-        "t1": 144.42
-      },
-      {
-        "idx": 35,
-        "kind": "sentence",
-        "text": "\"You refused to plant, cut, thresh, grind, or bake with me.",
-        "t0": 144.42,
-        "t1": 148.54
-      },
-      {
-        "idx": 36,
-        "kind": "sentence",
-        "text": "My chicks helped sweep the kitchen and carry water, so they and I shall eat this loaf.\"",
-        "t0": 148.54,
-        "t1": 155.34
-      },
-      {
-        "idx": 37,
-        "kind": "sentence",
-        "text": "Little Red Hen sliced the bread and shared every warm piece with her chicks.",
-        "t0": 155.34,
-        "t1": 159.86
-      },
-      {
-        "idx": 38,
-        "kind": "sentence",
-        "text": "The cat, the goose, and the rat sat quietly by the fence, realizing that anyone who hopes to share the harvest must first share the work.",
-        "t0": 160.16,
-        "t1": 168.98
       }
     ]
   },
@@ -3817,106 +3817,6 @@
       }
     ]
   },
-  "p87": {
-    "audio": "p87.mp3",
-    "folio": 87,
-    "folios": [
-      87
-    ],
-    "strand": "literature",
-    "title": "The Little Turtle",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 26.9,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "There was a little turtle.",
-        "t0": 3.0,
-        "t1": 5.2
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "He lived in a box.",
-        "t0": 5.2,
-        "t1": 5.72
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "He swam in a puddle.",
-        "t0": 5.72,
-        "t1": 7.46
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "He climbed on the rocks.",
-        "t0": 7.46,
-        "t1": 10.04
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "He snapped at a mosquito.",
-        "t0": 10.04,
-        "t1": 12.62
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "He snapped at a flea.",
-        "t0": 12.62,
-        "t1": 14.98
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "He snapped at a minnow.",
-        "t0": 14.98,
-        "t1": 15.42
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "And he snapped at me.",
-        "t0": 15.42,
-        "t1": 18.1
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "He caught the mosquito.",
-        "t0": 18.1,
-        "t1": 20.52
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "He caught the flea.",
-        "t0": 20.52,
-        "t1": 22.04
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "He caught the minnow.",
-        "t0": 22.04,
-        "t1": 24.14
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "But he didn't catch me.",
-        "t0": 24.14,
-        "t1": 26.9
-      }
-    ]
-  },
   "p86": {
     "audio": "p86.mp3",
     "folio": 86,
@@ -4042,6 +3942,106 @@
         "text": "And wave a swift and safe goodbye!",
         "t0": 36.88,
         "t1": 39.32
+      }
+    ]
+  },
+  "p87": {
+    "audio": "p87.mp3",
+    "folio": 87,
+    "folios": [
+      87
+    ],
+    "strand": "literature",
+    "title": "The Little Turtle",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 26.9,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "There was a little turtle.",
+        "t0": 3.0,
+        "t1": 5.2
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "He lived in a box.",
+        "t0": 5.2,
+        "t1": 5.72
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "He swam in a puddle.",
+        "t0": 5.72,
+        "t1": 7.46
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "He climbed on the rocks.",
+        "t0": 7.46,
+        "t1": 10.04
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "He snapped at a mosquito.",
+        "t0": 10.04,
+        "t1": 12.62
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "He snapped at a flea.",
+        "t0": 12.62,
+        "t1": 14.98
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "He snapped at a minnow.",
+        "t0": 14.98,
+        "t1": 15.42
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "And he snapped at me.",
+        "t0": 15.42,
+        "t1": 18.1
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "He caught the mosquito.",
+        "t0": 18.1,
+        "t1": 20.52
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "He caught the flea.",
+        "t0": 20.52,
+        "t1": 22.04
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "He caught the minnow.",
+        "t0": 22.04,
+        "t1": 24.14
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "But he didn't catch me.",
+        "t0": 24.14,
+        "t1": 26.9
       }
     ]
   },
@@ -4590,226 +4590,6 @@
       }
     ]
   },
-  "p102": {
-    "audio": "p102.mp3",
-    "folio": 102,
-    "folios": [
-      102,
-      103
-    ],
-    "strand": "informational",
-    "title": "How Desert Camels Beat the Heat",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 116.85,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "subhead",
-        "text": "Built for Sun, Sand, and Miles Without Water",
-        "t0": 2.28,
-        "t1": 5.9
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Crossing a sunlit desert is a tough test for most animals.",
-        "t0": 5.9,
-        "t1": 9.7
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Daytime sand bakes hot enough to blister bare skin.",
-        "t0": 9.7,
-        "t1": 13.08
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Stinging dust storms whirl across dunes, and miles stretch between water holes.",
-        "t0": 13.08,
-        "t1": 18.38
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Yet camels cross these dunes with ease.",
-        "t0": 18.38,
-        "t1": 21.28
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Their bodies carry special adaptations from crown to toe.",
-        "t0": 21.28,
-        "t1": 25.0
-      },
-      {
-        "idx": 7,
-        "kind": "subhead",
-        "text": "Built-In Sandstorm Shields",
-        "t0": 25.0,
-        "t1": 27.44
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "When desert winds lift clouds of grit, a camel stays safe without slowing down.",
-        "t0": 27.44,
-        "t1": 32.54
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Two rows of thick eyelashes lock together over its eyes like woven curtains.",
-        "t0": 32.54,
-        "t1": 37.38
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Behind them sits a clear third eyelid.",
-        "t0": 37.38,
-        "t1": 40.26
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "It sweeps sideways like a windshield wiper to clear dust while the camel still sees the trail.",
-        "t0": 40.26,
-        "t1": 45.52
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Muscles also pull the camel's nostrils shut into slits so sand stays out of its lungs.",
-        "t0": 45.52,
-        "t1": 50.96
-      },
-      {
-        "idx": 13,
-        "kind": "subhead",
-        "text": "Wide Feet & Tough Pads",
-        "t0": 50.96,
-        "t1": 52.86
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Walking on loose sand drains energy if feet sink with every step.",
-        "t0": 52.86,
-        "t1": 57.12
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "A camel's broad feet spread wide as weight presses down.",
-        "t0": 57.12,
-        "t1": 60.83
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "They act like natural snowshoes over soft dunes.",
-        "t0": 61.13,
-        "t1": 64.19
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Thick pads on its knees and chest also protect its skin when it kneels on hot sand.",
-        "t0": 64.19,
-        "t1": 69.19
-      },
-      {
-        "idx": 18,
-        "kind": "subhead",
-        "text": "The Truth About a Camel's Hump",
-        "t0": 69.19,
-        "t1": 71.39
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Many travelers once guessed that a camel's hump sloshes with water.",
-        "t0": 71.39,
-        "t1": 75.73
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Scientists now know the hump actually stores fat, not liquid!",
-        "t0": 75.73,
-        "t1": 79.23
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Packing fat in one mound on its back lets heat escape smoothly through its sides.",
-        "t0": 79.23,
-        "t1": 85.09
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "When food grows scarce along a trip, the body turns that stored fat into energy.",
-        "t0": 85.09,
-        "t1": 89.89
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "The hump shrinks and tilts sideways until the camel eats again.",
-        "t0": 89.89,
-        "t1": 93.63
-      },
-      {
-        "idx": 24,
-        "kind": "subhead",
-        "text": "Saving Every Drop of Water",
-        "t0": 93.63,
-        "t1": 95.93
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Even a camel's nose works as a water saver.",
-        "t0": 95.93,
-        "t1": 98.89
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Cool folds inside its nose trap moisture from each breath before dry air carries it away.",
-        "t0": 98.89,
-        "t1": 104.05
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "A camel also lets its body temperature rise gently at midday instead of sweating heavily.",
-        "t0": 104.05,
-        "t1": 109.23
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "When the herd reaches an oasis, one camel can drink twenty gallons in minutes.",
-        "t0": 109.23,
-        "t1": 114.01
-      },
-      {
-        "idx": 29,
-        "kind": "sentence",
-        "text": "Then it is ready for the next long crossing.",
-        "t0": 114.01,
-        "t1": 116.85
-      }
-    ]
-  },
   "p98": {
     "audio": "p98.mp3",
     "folio": 98,
@@ -5048,6 +4828,226 @@
         "text": "One teenager's simple idea warmed people around the world.",
         "t0": 117.38,
         "t1": 121.33
+      }
+    ]
+  },
+  "p102": {
+    "audio": "p102.mp3",
+    "folio": 102,
+    "folios": [
+      102,
+      103
+    ],
+    "strand": "informational",
+    "title": "How Desert Camels Beat the Heat",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 116.85,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "Built for Sun, Sand, and Miles Without Water",
+        "t0": 2.28,
+        "t1": 5.9
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Crossing a sunlit desert is a tough test for most animals.",
+        "t0": 5.9,
+        "t1": 9.7
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Daytime sand bakes hot enough to blister bare skin.",
+        "t0": 9.7,
+        "t1": 13.08
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Stinging dust storms whirl across dunes, and miles stretch between water holes.",
+        "t0": 13.08,
+        "t1": 18.38
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Yet camels cross these dunes with ease.",
+        "t0": 18.38,
+        "t1": 21.28
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Their bodies carry special adaptations from crown to toe.",
+        "t0": 21.28,
+        "t1": 25.0
+      },
+      {
+        "idx": 7,
+        "kind": "subhead",
+        "text": "Built-In Sandstorm Shields",
+        "t0": 25.0,
+        "t1": 27.44
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "When desert winds lift clouds of grit, a camel stays safe without slowing down.",
+        "t0": 27.44,
+        "t1": 32.54
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Two rows of thick eyelashes lock together over its eyes like woven curtains.",
+        "t0": 32.54,
+        "t1": 37.38
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Behind them sits a clear third eyelid.",
+        "t0": 37.38,
+        "t1": 40.26
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "It sweeps sideways like a windshield wiper to clear dust while the camel still sees the trail.",
+        "t0": 40.26,
+        "t1": 45.52
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Muscles also pull the camel's nostrils shut into slits so sand stays out of its lungs.",
+        "t0": 45.52,
+        "t1": 50.96
+      },
+      {
+        "idx": 13,
+        "kind": "subhead",
+        "text": "Wide Feet & Tough Pads",
+        "t0": 50.96,
+        "t1": 52.86
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Walking on loose sand drains energy if feet sink with every step.",
+        "t0": 52.86,
+        "t1": 57.12
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "A camel's broad feet spread wide as weight presses down.",
+        "t0": 57.12,
+        "t1": 60.83
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "They act like natural snowshoes over soft dunes.",
+        "t0": 61.13,
+        "t1": 64.19
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Thick pads on its knees and chest also protect its skin when it kneels on hot sand.",
+        "t0": 64.19,
+        "t1": 69.19
+      },
+      {
+        "idx": 18,
+        "kind": "subhead",
+        "text": "The Truth About a Camel's Hump",
+        "t0": 69.19,
+        "t1": 71.39
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Many travelers once guessed that a camel's hump sloshes with water.",
+        "t0": 71.39,
+        "t1": 75.73
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Scientists now know the hump actually stores fat, not liquid!",
+        "t0": 75.73,
+        "t1": 79.23
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Packing fat in one mound on its back lets heat escape smoothly through its sides.",
+        "t0": 79.23,
+        "t1": 85.09
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "When food grows scarce along a trip, the body turns that stored fat into energy.",
+        "t0": 85.09,
+        "t1": 89.89
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "The hump shrinks and tilts sideways until the camel eats again.",
+        "t0": 89.89,
+        "t1": 93.63
+      },
+      {
+        "idx": 24,
+        "kind": "subhead",
+        "text": "Saving Every Drop of Water",
+        "t0": 93.63,
+        "t1": 95.93
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Even a camel's nose works as a water saver.",
+        "t0": 95.93,
+        "t1": 98.89
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Cool folds inside its nose trap moisture from each breath before dry air carries it away.",
+        "t0": 98.89,
+        "t1": 104.05
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "A camel also lets its body temperature rise gently at midday instead of sweating heavily.",
+        "t0": 104.05,
+        "t1": 109.23
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "When the herd reaches an oasis, one camel can drink twenty gallons in minutes.",
+        "t0": 109.23,
+        "t1": 114.01
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "Then it is ready for the next long crossing.",
+        "t0": 114.01,
+        "t1": 116.85
       }
     ]
   }

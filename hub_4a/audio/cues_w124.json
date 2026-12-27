@@ -1013,156 +1013,6 @@
         }
       ]
     },
-    "p74": {
-      "audio": "p74.mp3",
-      "folio": 74,
-      "folios": [
-        74,
-        75
-      ],
-      "strand": "informational",
-      "title": "Carving Four Presidents at Mount Rushmore",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 108.04,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "subhead",
-          "text": "A Plan for the Black Hills",
-          "t0": 2.52,
-          "t1": 4.54
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "South Dakota has wide plains and pine hills, yet a hundred years ago not many travelers came to visit.",
-          "t0": 4.54,
-          "t1": 10.68
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Doane Robinson, the state historian, wanted a landmark that would bring tourists from across the country.",
-          "t0": 10.68,
-          "t1": 17.14
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "He wrote to a sculptor named Gutzon Borglum with a bold plan to carve figures into a rock wall in the Black Hills.",
-          "t0": 17.14,
-          "t1": 23.68
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Work started on October 4, 1927, and took fourteen years and nearly four hundred workers to finish.",
-          "t0": 23.68,
-          "t1": 30.2
-        },
-        {
-          "idx": 6,
-          "kind": "subhead",
-          "text": "Four Presidents in Stone",
-          "t0": 30.2,
-          "t1": 32.22
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Borglum liked the plan right away and chose four presidents to stand for the first 150 years of American history: George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.",
-          "t0": 32.22,
-          "t1": 43.72
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Crews blasted tons of rock off the cliff with dynamite, then shaped each sixty-foot face with drills and hand tools.",
-          "t0": 43.72,
-          "t1": 50.28
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Today, millions of people visit Mount Rushmore each year.",
-          "t0": 50.28,
-          "t1": 53.88
-        },
-        {
-          "idx": 10,
-          "kind": "subhead",
-          "text": "Web Sidebar · Fast Facts for Visitors",
-          "t0": 53.88,
-          "t1": 56.66
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Height: Mount Rushmore rises 5,725 feet high in Keystone, South Dakota.",
-          "t0": 56.96,
-          "t1": 62.68
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "How It Got Its Name: In 1885, the peak was named for Charles E.",
-          "t0": 62.68,
-          "t1": 68.7
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Rushmore, a lawyer who visited from New York.",
-          "t0": 68.7,
-          "t1": 70.48
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Winter Weather: Snowfall around the monument averages 10 to 20 inches every winter.",
-          "t0": 70.48,
-          "t1": 76.78
-        },
-        {
-          "idx": 15,
-          "kind": "subhead",
-          "text": "Wildlife Along the Park Trails",
-          "t0": 76.78,
-          "t1": 79.16
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Guests who walk the trails below the cliff often spot wildlife moving through the woods.",
-          "t0": 79.16,
-          "t1": 84.28
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Rocky Mountain goats climb stone ledges, while mule deer, bison, elk, sheep, and bobcats roam the hills nearby.",
-          "t0": 84.28,
-          "t1": 92.32
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Park rangers remind guests to watch animals from afar and read more park guides online at www.nps.gov/moru.",
-          "t0": 92.32,
-          "t1": 100.7
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "At the visitor center, exhibits also show the original plaster models and tools Borglum's team used to measure every inch of granite.",
-          "t0": 100.7,
-          "t1": 108.04
-        }
-      ]
-    },
     "p58": {
       "audio": "p58.mp3",
       "folio": 58,
@@ -1327,146 +1177,153 @@
         }
       ]
     },
-    "p94": {
-      "audio": "p94.mp3",
-      "folio": 94,
+    "p74": {
+      "audio": "p74.mp3",
+      "folio": 74,
       "folios": [
-        94,
-        95
+        74,
+        75
       ],
-      "strand": "literature",
-      "title": "Abadeja and the Enchanted Chicken",
+      "strand": "informational",
+      "title": "Carving Four Presidents at Mount Rushmore",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 100.87,
+      "duration": 108.04,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
-          "kind": "sentence",
-          "text": "In a village in the Philippines lived a girl named Abadeja whose father wed again after her mother died.",
-          "t0": 2.28,
-          "t1": 8.34
+          "kind": "subhead",
+          "text": "A Plan for the Black Hills",
+          "t0": 2.52,
+          "t1": 4.54
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Her stepmother disliked Abadeja's calm ways and gave her tasks no person could finish.",
-          "t0": 8.34,
-          "t1": 13.86
+          "text": "South Dakota has wide plains and pine hills, yet a hundred years ago not many travelers came to visit.",
+          "t0": 4.54,
+          "t1": 10.68
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "One day she handed Abadeja a black cloth and a white cloth and ordered her to wash them in the creek until their colors traded places.",
-          "t0": 13.86,
-          "t1": 21.58
+          "text": "Doane Robinson, the state historian, wanted a landmark that would bring tourists from across the country.",
+          "t0": 10.68,
+          "t1": 17.14
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Abadeja scrubbed by the bank until her hands grew sore, yet the colors stayed the same.",
-          "t0": 21.58,
-          "t1": 26.98
+          "text": "He wrote to a sculptor named Gutzon Borglum with a bold plan to carve figures into a rock wall in the Black Hills.",
+          "t0": 17.14,
+          "t1": 23.68
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Just then a kind spirit stepped out of the trees, washed both cloths clean, and gave Abadeja a pet chicken to keep her company.",
-          "t0": 26.98,
-          "t1": 34.98
+          "text": "Work started on October 4, 1927, and took fourteen years and nearly four hundred workers to finish.",
+          "t0": 23.68,
+          "t1": 30.2
         },
         {
           "idx": 6,
-          "kind": "sentence",
-          "text": "Weeks later, the stepmother grew jealous and cooked the bird for supper, leaving Abadeja heartbroken over losing her friend.",
-          "t0": 34.98,
-          "t1": 42.06
+          "kind": "subhead",
+          "text": "Four Presidents in Stone",
+          "t0": 30.2,
+          "t1": 32.22
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "The spirit came back to comfort her and whispered, \"Plant the feet of the chicken in the forest.\"",
-          "t0": 42.06,
-          "t1": 47.68
+          "text": "Borglum liked the plan right away and chose four presidents to stand for the first 150 years of American history: George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.",
+          "t0": 32.22,
+          "t1": 43.72
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Abadeja made a garden in a woods clearing and buried them there.",
-          "t0": 47.68,
-          "t1": 51.79
+          "text": "Crews blasted tons of rock off the cliff with dynamite, then shaped each sixty-foot face with drills and hand tools.",
+          "t0": 43.72,
+          "t1": 50.28
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Overnight, tall trees sprouted and hung with silk dresses and rings of gold.",
-          "t0": 52.09,
-          "t1": 56.71
+          "text": "Today, millions of people visit Mount Rushmore each year.",
+          "t0": 50.28,
+          "t1": 53.88
         },
         {
           "idx": 10,
-          "kind": "sentence",
-          "text": "One afternoon, a prince walked through the woods and found the grove of treasure trees.",
-          "t0": 56.71,
-          "t1": 61.45
+          "kind": "subhead",
+          "text": "Web Sidebar · Fast Facts for Visitors",
+          "t0": 53.88,
+          "t1": 56.66
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "He picked a ring from a branch and slipped it onto his finger, yet the band clamped shut and would not budge.",
-          "t0": 61.45,
-          "t1": 67.55
+          "text": "Height: Mount Rushmore rises 5,725 feet high in Keystone, South Dakota.",
+          "t0": 56.96,
+          "t1": 62.68
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "Healers from across the island tried oil and soap, but the ring stayed stuck.",
-          "t0": 67.55,
-          "t1": 71.99
+          "text": "How It Got Its Name: In 1885, the peak was named for Charles E.",
+          "t0": 62.68,
+          "t1": 68.7
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "At last the prince had a dream telling him that only the girl who planted the grove could slip the ring free.",
-          "t0": 71.99,
-          "t1": 77.91
+          "text": "Rushmore, a lawyer who visited from New York.",
+          "t0": 68.7,
+          "t1": 70.48
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "Guards brought women from every town to the courtyard, yet none could move the ring.",
-          "t0": 77.91,
-          "t1": 82.65
+          "text": "Winter Weather: Snowfall around the monument averages 10 to 20 inches every winter.",
+          "t0": 70.48,
+          "t1": 76.78
         },
         {
           "idx": 15,
-          "kind": "sentence",
-          "text": "When the prince reached Abadeja's house, her stepmother hid her behind the stove.",
-          "t0": 82.65,
-          "t1": 87.07
+          "kind": "subhead",
+          "text": "Wildlife Along the Park Trails",
+          "t0": 76.78,
+          "t1": 79.16
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "Hearing her father call, Abadeja stepped out into the yard.",
-          "t0": 87.07,
-          "t1": 90.85
+          "text": "Guests who walk the trails below the cliff often spot wildlife moving through the woods.",
+          "t0": 79.16,
+          "t1": 84.28
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "The moment her hand touched the band, the ring slid off with ease.",
-          "t0": 90.85,
-          "t1": 94.75
+          "text": "Rocky Mountain goats climb stone ledges, while mule deer, bison, elk, sheep, and bobcats roam the hills nearby.",
+          "t0": 84.28,
+          "t1": 92.32
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "Seeing her honesty and grace, the prince asked Abadeja to marry him, and she pardoned her stepmother.",
-          "t0": 94.75,
-          "t1": 100.87
+          "text": "Park rangers remind guests to watch animals from afar and read more park guides online at www.nps.gov/moru.",
+          "t0": 92.32,
+          "t1": 100.7
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "At the visitor center, exhibits also show the original plaster models and tools Borglum's team used to measure every inch of granite.",
+          "t0": 100.7,
+          "t1": 108.04
         }
       ]
     },
@@ -1997,6 +1854,149 @@
           "t1": 96.02
         }
       ]
+    },
+    "p94": {
+      "audio": "p94.mp3",
+      "folio": 94,
+      "folios": [
+        94,
+        95
+      ],
+      "strand": "literature",
+      "title": "Abadeja and the Enchanted Chicken",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 100.87,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "In a village in the Philippines lived a girl named Abadeja whose father wed again after her mother died.",
+          "t0": 2.28,
+          "t1": 8.34
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Her stepmother disliked Abadeja's calm ways and gave her tasks no person could finish.",
+          "t0": 8.34,
+          "t1": 13.86
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "One day she handed Abadeja a black cloth and a white cloth and ordered her to wash them in the creek until their colors traded places.",
+          "t0": 13.86,
+          "t1": 21.58
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Abadeja scrubbed by the bank until her hands grew sore, yet the colors stayed the same.",
+          "t0": 21.58,
+          "t1": 26.98
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Just then a kind spirit stepped out of the trees, washed both cloths clean, and gave Abadeja a pet chicken to keep her company.",
+          "t0": 26.98,
+          "t1": 34.98
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Weeks later, the stepmother grew jealous and cooked the bird for supper, leaving Abadeja heartbroken over losing her friend.",
+          "t0": 34.98,
+          "t1": 42.06
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The spirit came back to comfort her and whispered, \"Plant the feet of the chicken in the forest.\"",
+          "t0": 42.06,
+          "t1": 47.68
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Abadeja made a garden in a woods clearing and buried them there.",
+          "t0": 47.68,
+          "t1": 51.79
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Overnight, tall trees sprouted and hung with silk dresses and rings of gold.",
+          "t0": 52.09,
+          "t1": 56.71
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "One afternoon, a prince walked through the woods and found the grove of treasure trees.",
+          "t0": 56.71,
+          "t1": 61.45
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "He picked a ring from a branch and slipped it onto his finger, yet the band clamped shut and would not budge.",
+          "t0": 61.45,
+          "t1": 67.55
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Healers from across the island tried oil and soap, but the ring stayed stuck.",
+          "t0": 67.55,
+          "t1": 71.99
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "At last the prince had a dream telling him that only the girl who planted the grove could slip the ring free.",
+          "t0": 71.99,
+          "t1": 77.91
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Guards brought women from every town to the courtyard, yet none could move the ring.",
+          "t0": 77.91,
+          "t1": 82.65
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "When the prince reached Abadeja's house, her stepmother hid her behind the stove.",
+          "t0": 82.65,
+          "t1": 87.07
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Hearing her father call, Abadeja stepped out into the yard.",
+          "t0": 87.07,
+          "t1": 90.85
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "The moment her hand touched the band, the ring slid off with ease.",
+          "t0": 90.85,
+          "t1": 94.75
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Seeing her honesty and grace, the prince asked Abadeja to marry him, and she pardoned her stepmother.",
+          "t0": 94.75,
+          "t1": 100.87
+        }
+      ]
     }
   },
   "openers": {
@@ -2020,16 +2020,6 @@
       "text": "Unit 2. Animals With and Without Backbones · Paired Zoology. Decode zoology roots (in-, exo-, pod) and read dictionary entries. Compare vertebrates and invertebrates—including arthropods, sponges, and earthworms. Write 2 complete sentences predicting how a lobster's outer shell helps it survive without bones inside.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u3_opener": {
-      "audio": "u3_opener.mp3",
-      "unit_num": 3,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 23.99,
-      "text": "Unit 3. Sequoyah's Talking Leaves · American History Biography. Build historical nouns and adjectives with suffixes -ment, -tion, and -able. Trace how Sequoyah invented the 86-symbol Cherokee syllabary (1809–1821). Write 2 complete sentences about one important message or story you would want preserved in writing forever.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u4_opener": {
       "audio": "u4_opener.mp3",
       "unit_num": 4,
@@ -2038,6 +2028,16 @@
       "rate": "+0%",
       "duration": 22.04,
       "text": "Unit 4. Sally Ride Reaches Orbit · American Space Pioneers. Use dictionary guide words and Greek space roots (astro, naut). Analyze author's purpose, subheadings, and cause-and-effect in Sally Ride's life. Write 2 complete sentences about what you would want to observe or test first from space orbit.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "unit_num": 3,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 23.99,
+      "text": "Unit 3. Sequoyah's Talking Leaves · American History Biography. Build historical nouns and adjectives with suffixes -ment, -tion, and -able. Trace how Sequoyah invented the 86-symbol Cherokee syllabary (1809–1821). Write 2 complete sentences about one important message or story you would want preserved in writing forever.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u5_opener": {
@@ -3070,156 +3070,6 @@
       }
     ]
   },
-  "p74": {
-    "audio": "p74.mp3",
-    "folio": 74,
-    "folios": [
-      74,
-      75
-    ],
-    "strand": "informational",
-    "title": "Carving Four Presidents at Mount Rushmore",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 108.04,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "subhead",
-        "text": "A Plan for the Black Hills",
-        "t0": 2.52,
-        "t1": 4.54
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "South Dakota has wide plains and pine hills, yet a hundred years ago not many travelers came to visit.",
-        "t0": 4.54,
-        "t1": 10.68
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Doane Robinson, the state historian, wanted a landmark that would bring tourists from across the country.",
-        "t0": 10.68,
-        "t1": 17.14
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "He wrote to a sculptor named Gutzon Borglum with a bold plan to carve figures into a rock wall in the Black Hills.",
-        "t0": 17.14,
-        "t1": 23.68
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Work started on October 4, 1927, and took fourteen years and nearly four hundred workers to finish.",
-        "t0": 23.68,
-        "t1": 30.2
-      },
-      {
-        "idx": 6,
-        "kind": "subhead",
-        "text": "Four Presidents in Stone",
-        "t0": 30.2,
-        "t1": 32.22
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Borglum liked the plan right away and chose four presidents to stand for the first 150 years of American history: George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.",
-        "t0": 32.22,
-        "t1": 43.72
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Crews blasted tons of rock off the cliff with dynamite, then shaped each sixty-foot face with drills and hand tools.",
-        "t0": 43.72,
-        "t1": 50.28
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Today, millions of people visit Mount Rushmore each year.",
-        "t0": 50.28,
-        "t1": 53.88
-      },
-      {
-        "idx": 10,
-        "kind": "subhead",
-        "text": "Web Sidebar · Fast Facts for Visitors",
-        "t0": 53.88,
-        "t1": 56.66
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Height: Mount Rushmore rises 5,725 feet high in Keystone, South Dakota.",
-        "t0": 56.96,
-        "t1": 62.68
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "How It Got Its Name: In 1885, the peak was named for Charles E.",
-        "t0": 62.68,
-        "t1": 68.7
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Rushmore, a lawyer who visited from New York.",
-        "t0": 68.7,
-        "t1": 70.48
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Winter Weather: Snowfall around the monument averages 10 to 20 inches every winter.",
-        "t0": 70.48,
-        "t1": 76.78
-      },
-      {
-        "idx": 15,
-        "kind": "subhead",
-        "text": "Wildlife Along the Park Trails",
-        "t0": 76.78,
-        "t1": 79.16
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Guests who walk the trails below the cliff often spot wildlife moving through the woods.",
-        "t0": 79.16,
-        "t1": 84.28
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Rocky Mountain goats climb stone ledges, while mule deer, bison, elk, sheep, and bobcats roam the hills nearby.",
-        "t0": 84.28,
-        "t1": 92.32
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Park rangers remind guests to watch animals from afar and read more park guides online at www.nps.gov/moru.",
-        "t0": 92.32,
-        "t1": 100.7
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "At the visitor center, exhibits also show the original plaster models and tools Borglum's team used to measure every inch of granite.",
-        "t0": 100.7,
-        "t1": 108.04
-      }
-    ]
-  },
   "p58": {
     "audio": "p58.mp3",
     "folio": 58,
@@ -3384,146 +3234,153 @@
       }
     ]
   },
-  "p94": {
-    "audio": "p94.mp3",
-    "folio": 94,
+  "p74": {
+    "audio": "p74.mp3",
+    "folio": 74,
     "folios": [
-      94,
-      95
+      74,
+      75
     ],
-    "strand": "literature",
-    "title": "Abadeja and the Enchanted Chicken",
+    "strand": "informational",
+    "title": "Carving Four Presidents at Mount Rushmore",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 100.87,
+    "duration": 108.04,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
-        "kind": "sentence",
-        "text": "In a village in the Philippines lived a girl named Abadeja whose father wed again after her mother died.",
-        "t0": 2.28,
-        "t1": 8.34
+        "kind": "subhead",
+        "text": "A Plan for the Black Hills",
+        "t0": 2.52,
+        "t1": 4.54
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Her stepmother disliked Abadeja's calm ways and gave her tasks no person could finish.",
-        "t0": 8.34,
-        "t1": 13.86
+        "text": "South Dakota has wide plains and pine hills, yet a hundred years ago not many travelers came to visit.",
+        "t0": 4.54,
+        "t1": 10.68
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "One day she handed Abadeja a black cloth and a white cloth and ordered her to wash them in the creek until their colors traded places.",
-        "t0": 13.86,
-        "t1": 21.58
+        "text": "Doane Robinson, the state historian, wanted a landmark that would bring tourists from across the country.",
+        "t0": 10.68,
+        "t1": 17.14
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Abadeja scrubbed by the bank until her hands grew sore, yet the colors stayed the same.",
-        "t0": 21.58,
-        "t1": 26.98
+        "text": "He wrote to a sculptor named Gutzon Borglum with a bold plan to carve figures into a rock wall in the Black Hills.",
+        "t0": 17.14,
+        "t1": 23.68
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Just then a kind spirit stepped out of the trees, washed both cloths clean, and gave Abadeja a pet chicken to keep her company.",
-        "t0": 26.98,
-        "t1": 34.98
+        "text": "Work started on October 4, 1927, and took fourteen years and nearly four hundred workers to finish.",
+        "t0": 23.68,
+        "t1": 30.2
       },
       {
         "idx": 6,
-        "kind": "sentence",
-        "text": "Weeks later, the stepmother grew jealous and cooked the bird for supper, leaving Abadeja heartbroken over losing her friend.",
-        "t0": 34.98,
-        "t1": 42.06
+        "kind": "subhead",
+        "text": "Four Presidents in Stone",
+        "t0": 30.2,
+        "t1": 32.22
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "The spirit came back to comfort her and whispered, \"Plant the feet of the chicken in the forest.\"",
-        "t0": 42.06,
-        "t1": 47.68
+        "text": "Borglum liked the plan right away and chose four presidents to stand for the first 150 years of American history: George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.",
+        "t0": 32.22,
+        "t1": 43.72
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Abadeja made a garden in a woods clearing and buried them there.",
-        "t0": 47.68,
-        "t1": 51.79
+        "text": "Crews blasted tons of rock off the cliff with dynamite, then shaped each sixty-foot face with drills and hand tools.",
+        "t0": 43.72,
+        "t1": 50.28
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Overnight, tall trees sprouted and hung with silk dresses and rings of gold.",
-        "t0": 52.09,
-        "t1": 56.71
+        "text": "Today, millions of people visit Mount Rushmore each year.",
+        "t0": 50.28,
+        "t1": 53.88
       },
       {
         "idx": 10,
-        "kind": "sentence",
-        "text": "One afternoon, a prince walked through the woods and found the grove of treasure trees.",
-        "t0": 56.71,
-        "t1": 61.45
+        "kind": "subhead",
+        "text": "Web Sidebar · Fast Facts for Visitors",
+        "t0": 53.88,
+        "t1": 56.66
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "He picked a ring from a branch and slipped it onto his finger, yet the band clamped shut and would not budge.",
-        "t0": 61.45,
-        "t1": 67.55
+        "text": "Height: Mount Rushmore rises 5,725 feet high in Keystone, South Dakota.",
+        "t0": 56.96,
+        "t1": 62.68
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "Healers from across the island tried oil and soap, but the ring stayed stuck.",
-        "t0": 67.55,
-        "t1": 71.99
+        "text": "How It Got Its Name: In 1885, the peak was named for Charles E.",
+        "t0": 62.68,
+        "t1": 68.7
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "At last the prince had a dream telling him that only the girl who planted the grove could slip the ring free.",
-        "t0": 71.99,
-        "t1": 77.91
+        "text": "Rushmore, a lawyer who visited from New York.",
+        "t0": 68.7,
+        "t1": 70.48
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "Guards brought women from every town to the courtyard, yet none could move the ring.",
-        "t0": 77.91,
-        "t1": 82.65
+        "text": "Winter Weather: Snowfall around the monument averages 10 to 20 inches every winter.",
+        "t0": 70.48,
+        "t1": 76.78
       },
       {
         "idx": 15,
-        "kind": "sentence",
-        "text": "When the prince reached Abadeja's house, her stepmother hid her behind the stove.",
-        "t0": 82.65,
-        "t1": 87.07
+        "kind": "subhead",
+        "text": "Wildlife Along the Park Trails",
+        "t0": 76.78,
+        "t1": 79.16
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "Hearing her father call, Abadeja stepped out into the yard.",
-        "t0": 87.07,
-        "t1": 90.85
+        "text": "Guests who walk the trails below the cliff often spot wildlife moving through the woods.",
+        "t0": 79.16,
+        "t1": 84.28
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "The moment her hand touched the band, the ring slid off with ease.",
-        "t0": 90.85,
-        "t1": 94.75
+        "text": "Rocky Mountain goats climb stone ledges, while mule deer, bison, elk, sheep, and bobcats roam the hills nearby.",
+        "t0": 84.28,
+        "t1": 92.32
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "Seeing her honesty and grace, the prince asked Abadeja to marry him, and she pardoned her stepmother.",
-        "t0": 94.75,
-        "t1": 100.87
+        "text": "Park rangers remind guests to watch animals from afar and read more park guides online at www.nps.gov/moru.",
+        "t0": 92.32,
+        "t1": 100.7
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "At the visitor center, exhibits also show the original plaster models and tools Borglum's team used to measure every inch of granite.",
+        "t0": 100.7,
+        "t1": 108.04
       }
     ]
   },
@@ -4052,6 +3909,149 @@
         "text": "Later she broke one more barrier by serving as the first Hispanic director of NASA's Johnson Space Center.",
         "t0": 89.9,
         "t1": 96.02
+      }
+    ]
+  },
+  "p94": {
+    "audio": "p94.mp3",
+    "folio": 94,
+    "folios": [
+      94,
+      95
+    ],
+    "strand": "literature",
+    "title": "Abadeja and the Enchanted Chicken",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 100.87,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "In a village in the Philippines lived a girl named Abadeja whose father wed again after her mother died.",
+        "t0": 2.28,
+        "t1": 8.34
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Her stepmother disliked Abadeja's calm ways and gave her tasks no person could finish.",
+        "t0": 8.34,
+        "t1": 13.86
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "One day she handed Abadeja a black cloth and a white cloth and ordered her to wash them in the creek until their colors traded places.",
+        "t0": 13.86,
+        "t1": 21.58
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Abadeja scrubbed by the bank until her hands grew sore, yet the colors stayed the same.",
+        "t0": 21.58,
+        "t1": 26.98
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Just then a kind spirit stepped out of the trees, washed both cloths clean, and gave Abadeja a pet chicken to keep her company.",
+        "t0": 26.98,
+        "t1": 34.98
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Weeks later, the stepmother grew jealous and cooked the bird for supper, leaving Abadeja heartbroken over losing her friend.",
+        "t0": 34.98,
+        "t1": 42.06
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The spirit came back to comfort her and whispered, \"Plant the feet of the chicken in the forest.\"",
+        "t0": 42.06,
+        "t1": 47.68
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Abadeja made a garden in a woods clearing and buried them there.",
+        "t0": 47.68,
+        "t1": 51.79
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Overnight, tall trees sprouted and hung with silk dresses and rings of gold.",
+        "t0": 52.09,
+        "t1": 56.71
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "One afternoon, a prince walked through the woods and found the grove of treasure trees.",
+        "t0": 56.71,
+        "t1": 61.45
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "He picked a ring from a branch and slipped it onto his finger, yet the band clamped shut and would not budge.",
+        "t0": 61.45,
+        "t1": 67.55
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Healers from across the island tried oil and soap, but the ring stayed stuck.",
+        "t0": 67.55,
+        "t1": 71.99
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "At last the prince had a dream telling him that only the girl who planted the grove could slip the ring free.",
+        "t0": 71.99,
+        "t1": 77.91
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Guards brought women from every town to the courtyard, yet none could move the ring.",
+        "t0": 77.91,
+        "t1": 82.65
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "When the prince reached Abadeja's house, her stepmother hid her behind the stove.",
+        "t0": 82.65,
+        "t1": 87.07
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Hearing her father call, Abadeja stepped out into the yard.",
+        "t0": 87.07,
+        "t1": 90.85
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "The moment her hand touched the band, the ring slid off with ease.",
+        "t0": 90.85,
+        "t1": 94.75
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Seeing her honesty and grace, the prince asked Abadeja to marry him, and she pardoned her stepmother.",
+        "t0": 94.75,
+        "t1": 100.87
       }
     ]
   }

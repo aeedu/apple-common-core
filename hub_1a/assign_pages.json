@@ -221,9 +221,9 @@
         ]
       ],
       "paragraphs": [
-        "Today is Grandma's birthday, and Jake has a plan. He stands in the clean kitchen with Mom. They mix eggs, milk, and sweet, white sugar in a bowl.",
-        "Next, Mom pours the batter into a round, silver pan. The cake bakes inside the warm oven. Jake waits by the table and makes a bright, colorful card. Soon a sweet smell fills the house!",
-        "Dad sets the cake on a flat plate. Jake puts six candles on top of the tray. Grandma walks in and claps her hands! Everyone sings together, and Grandma makes a wish."
+        "Today is Grandma's birthday, and Jake has a plan. He stands in the kitchen with Mom. They mix eggs, milk, and sugar in a bowl.",
+        "Next, Mom pours the batter into a pan. The cake bakes inside the oven. Jake sits by the table and makes a card. Soon a sweet smell fills the house.",
+        "Dad sets the cake on a plate. Jake puts six candles on top of the tray. Grandma walks in and claps her hands. Everyone sings, and Grandma makes a wish."
       ],
       "blocks": []
     },
@@ -360,9 +360,9 @@
         ]
       ],
       "paragraphs": [
-        "Do you want to make a fast airplane at home? Lay one clean, white sheet of paper on your desk. Step 1: Fold the paper in half from top to bottom. Open the page so you see a straight line in the middle.",
-        "Step 2: Fold both top corners down to touch that line. Press the sharp, flat edges with your finger. Step 3: Fold the paper in half again.",
-        "Step 4: Bend both sides down to make two wide, smooth wings. Hold the bottom of your plane and toss it gently. Watch it sail across the room!"
+        "Do you want to make an airplane at home? Lay one sheet of paper on your desk. Step 1: Fold the paper in half from top to bottom. Open the page so you see a line in the middle.",
+        "Step 2: Fold both top corners down to touch that line. Press the edges with your finger. Step 3: Fold the paper in half again.",
+        "Step 4: Bend both sides down to make two wings. Hold the bottom of your plane and toss it gently. Watch it sail across the room."
       ],
       "blocks": []
     },
@@ -446,6 +446,15 @@
                 "Drop it down into cold lake water",
                 "Throw it straight down very hard",
                 "Hold the bottom and toss it gently"
+              ]
+            },
+            {
+              "num": 5,
+              "q": "Look at the 4-step diagram on page 8. What do the blue arrows show?",
+              "options": [
+                "Where to glue stars on the tail",
+                "How to color the wings green",
+                "Which way to fold the paper"
               ]
             }
           ]
@@ -875,7 +884,7 @@
             {
               "stage": "3. Last (How do you finish or enjoy it?):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             }
           ]
         }
@@ -909,7 +918,7 @@
             {
               "num": "Draft",
               "stem": "Write your how-to steps neatly on the lines below:",
-              "lines": 6
+              "lines": 8
             }
           ]
         },
@@ -1314,9 +1323,9 @@
         ]
       ],
       "paragraphs": [
-        "A narrow, wooden log crosses a stream in the hills. Cold, clear water rushes over the rocks below. One goat walks east, and another goat walks west. They meet in the middle of the log!",
-        "\"Step back and let me pass!\" calls the big goat. \"No, I am here first!\" answers the little goat. Both goats lower their hard, curved horns. If they push each other, both goats fall into the deep water!",
-        "Then the little goat thinks of a smart plan. He kneels down flat on the log. The other goat steps over him carefully. Teamwork keeps both friends dry and safe!"
+        "A narrow log crosses a stream in the hills. Water rushes over the rocks below. One goat walks east, and another goat walks west. They meet in the middle of the log.",
+        "\"Step back and let me pass!\" calls the goat on the left. \"No, I am here first,\" answers the goat on the right. Both goats lower their horns. If they push each other, both goats fall into the water.",
+        "Then one goat thinks of a plan. He kneels down on the log. The other goat steps over him carefully. Teamwork keeps both friends safe."
       ],
       "blocks": []
     },
@@ -1454,9 +1463,9 @@
         ]
       ],
       "paragraphs": [
-        "Look at the tall, green trees along our street. Trees work hard for people and animals every day. Their leaves make cool shade on summer afternoons. Families sit under the branches to rest.",
-        "Trees also help us breathe fresh, clean air! Leaves take in dirty air and send out air for us. Deep, strong roots hold the soil in place when rain falls.",
-        "Birds build cozy nests high in the branches. Squirrels eat nuts and seeds from the tree. When we plant a tree, we help the Earth!"
+        "Look at the trees along our street. Trees work for people and animals every day. Their leaves make shade on summer afternoons. Families sit under the branches to rest.",
+        "Trees also help us breathe air. Leaves take in dust and send out air for us. Roots hold the soil in place when rain falls.",
+        "Birds build nests in the branches. Squirrels eat nuts and seeds from the tree. When we plant a tree, we help the Earth."
       ],
       "blocks": []
     },
@@ -1506,13 +1515,13 @@
               "label": "1. Clean Air",
               "example": "",
               "starter": "Leaves send",
-              "lines": 2
+              "lines": 3
             },
             {
               "label": "2. Animal Homes",
               "example": "",
               "starter": "Birds build",
-              "lines": 2
+              "lines": 3
             }
           ]
         },
@@ -2009,7 +2018,7 @@
             {
               "num": "Draft",
               "stem": "Write your O.R.E.O. opinion paragraph neatly on the lines below:",
-              "lines": 6
+              "lines": 8
             }
           ]
         },
@@ -2414,9 +2423,9 @@
         ]
       ],
       "paragraphs": [
-        "A hungry traveler walks down a cold, snowy road in a long coat. He knocks on doors, but everyone hides their food at home. So the traveler sets a big, black pot in the square. He fills it with water and drops in one smooth, gray stone!",
-        "\"I am making tasty soup!\" he tells the crowd. \"It just needs a bit of vegetable.\" A woman brings three carrots from her basket. A baker adds potatoes, beans, and warm bread.",
-        "Soon steam rises from the full pot. Every neighbor brings a bowl to the table. Sharing turns a plain stone into a feast!"
+        "A traveler walks down a road in a coat. He knocks on doors, but people keep their food inside. So the traveler sets a pot in the square. He fills it with water and drops in a stone.",
+        "\"I am making soup,\" he tells the crowd. \"It just needs a bit of carrot.\" A woman brings carrots from her basket. A baker adds beans and bread.",
+        "Soon steam rises from the pot. Every neighbor brings a bowl to the table. Sharing turns a stone into a feast."
       ],
       "blocks": []
     },
@@ -2553,9 +2562,9 @@
         ]
       ],
       "paragraphs": [
-        "Welcome to Boat Cove Camp by the blue lake! Our camp map shows every road and trail. Check the compass in the corner before you walk. North is at the top, and south is at the bottom.",
-        "Start at the wooden cabins on the west side. Follow the dirt path east to reach the long dock. Yellow rowboats float on the calm, clear water there.",
-        "Walk north from the dock to visit the snack post. Campers eat toast and cold juice at the tables. South of the cabins sits a stone fire ring for songs!"
+        "Welcome to Boat Cove Camp by the lake. Our camp map shows every road and trail. Check the compass in the corner before you walk. North is at the top, and south is at the bottom.",
+        "Start at the cabins on the west side. Follow the dirt path east to reach the dock. Rowboats float on the water there.",
+        "Walk north from the dock to visit the snack post. Campers eat toast and juice at the tables. South of the cabins sits a stone fire ring for songs."
       ],
       "blocks": []
     },
@@ -2639,6 +2648,15 @@
                 "Stone soup and beans",
                 "Birthday cake and milk",
                 "Toast and cold juice"
+              ]
+            },
+            {
+              "num": 5,
+              "q": "Use the compass star on page 36. Which place sits SOUTH of the cabins?",
+              "options": [
+                "The wooden boat dock",
+                "The snack post tables",
+                "The stone fire ring"
               ]
             }
           ]
@@ -3108,7 +3126,7 @@
             {
               "stage": "3. Ending (How do you feel at the end?):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             }
           ]
         }
@@ -3142,7 +3160,7 @@
             {
               "num": "Draft",
               "stem": "Write your sharing story neatly on the lines below:",
-              "lines": 6
+              "lines": 8
             }
           ]
         },
@@ -3410,9 +3428,9 @@
         ]
       ],
       "paragraphs": [
-        "Cole and May hold tickets at Pine Lake Station. Dark, gray clouds cover the sky, and rain drops fall. \"Can the little train still run today?\" asks May.",
-        "The driver smiles and points to the train cars. Each green car has a strong, dry roof on top! \"All aboard!\" calls the driver, and the bell rings.",
-        "The train rolls past the wet, green shore. Ducks swim near the reeds by the shore. Soon the rain stops, and bright sun shines on the water! Cole and May wave from their cozy seats."
+        "Cole and May hold tickets at Pine Lake Station. Clouds cover the sky, and rain drops fall. \"Can the train still run today?\" asks May.",
+        "The driver smiles and points to the train cars. Each car has a roof on top. \"All aboard!\" calls the driver, and the bell rings.",
+        "The train rolls past the shore. Ducks swim near the reeds by the shore. Soon the rain stops, and sun shines on the water. Cole and May wave from their seats."
       ],
       "blocks": []
     },
@@ -3965,9 +3983,9 @@
         ]
       ],
       "paragraphs": [
-        "Look up at the sky on a clear, dark night. The moon shines down on houses and trees. It looks like a bright lamp in space. Still, the moon makes no light on its own!",
-        "The moon is a huge, cold ball of rock. Where does its light come from? Our sun sends bright, warm light across space. Sunlight hits the moon and bounces back to Earth!",
-        "Each week, we see a new shape in the sky. Sometimes the moon looks thin, and sometimes it looks round! Kids look through tubes to see craters on the moon."
+        "Look up at the sky at night. The moon shines down on houses and trees. It looks like a lamp in space. Still, the moon makes no light on its own.",
+        "The moon is a ball of rock. Where does its light come from? Our sun sends light across space. Sunlight hits the moon and bounces back to Earth.",
+        "Each week, we see a shape in the sky. Sometimes the moon looks thin, and sometimes it looks round. Kids look through tubes to see craters on the moon."
       ],
       "blocks": []
     },
@@ -4046,6 +4064,15 @@
                 "Sunlight that bounces back to Earth",
                 "Warm campfires burning on the ground",
                 "Small flashlights shining in the trees"
+              ]
+            },
+            {
+              "num": 5,
+              "q": "Look at the Sun and Moon diagram on page 54. What does Arrow 1 show?",
+              "options": [
+                "Rain falling onto dark rocks",
+                "Sunlight crossing space to hit the moon",
+                "Earth spinning under bright stars"
               ]
             }
           ]
@@ -4537,7 +4564,7 @@
             {
               "num": "Draft",
               "stem": "Write your sky opinion paragraph neatly on the lines below:",
-              "lines": 6
+              "lines": 8
             }
           ]
         },
@@ -4942,9 +4969,9 @@
         ]
       ],
       "paragraphs": [
-        "George Carver loves plants as a young boy. Neighbors call him the plant helper! He cares for sick flowers in his yard. He studies at school and becomes a smart teacher.",
-        "Farmers in the South grow cotton in the dirt each year. Soon the tired, dry soil wears out. Carver rides a horse wagon to visit farms.",
-        "He teaches farmers to plant peanuts and sweet corn. Those crops put rich food into the dark, brown dirt! Carver makes soap, ink, and oil from peanuts. His smart ideas help farms across the land."
+        "George Carver loves plants as a boy. Neighbors call him the plant helper. He cares for flowers in his yard. He studies at school and becomes a teacher.",
+        "Farmers in the South grow cotton in the dirt each year. Soon the soil wears out. Carver rides a wagon to visit farms.",
+        "He teaches farmers to plant peanuts and corn. Those crops put food into the dirt. Carver makes soap, ink, and oil from peanuts. His ideas help farms across the land."
       ],
       "blocks": []
     },
@@ -5084,9 +5111,9 @@
       "paragraphs": [
         "November 26, 2026",
         "Dear Aunt Grace,",
-        "Happy Thanksgiving from our home in New York! All morning, Dad cooks a big, golden turkey in the kitchen. I help Mom set forks and plates on the long table.",
-        "Grandma brings warm corn bread and sweet apple pie from her farm. My sister draws paper leaves for every chair. Before we eat, each person shares one thing we are thankful for.",
-        "After dinner, we watch football and play games in the yard. We miss you today and send a big hug!",
+        "Happy Thanksgiving from our home in New York. All morning, Dad cooks a turkey in the kitchen. I help Mom set forks and plates on the table.",
+        "Grandma brings corn bread and apple pie from her farm. My sister draws paper leaves for every chair. Before we eat, each person shares one thing we are thankful for.",
+        "After dinner, we watch football and play games in the yard. We miss you today and send a hug.",
         "Love,",
         "Luke"
       ],
@@ -5138,7 +5165,7 @@
               "clue": "1. Giving Thanks",
               "example": "",
               "starter": "Each person",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "After Dinner",
@@ -5640,7 +5667,7 @@
             {
               "stage": "3. Closing & Your Name (Love, or Your friend,):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             }
           ]
         }
@@ -5674,7 +5701,7 @@
             {
               "num": "Draft",
               "stem": "Write your Thanksgiving thank-you note neatly below:",
-              "lines": 6
+              "lines": 8
             }
           ]
         },
@@ -6079,9 +6106,9 @@
         ]
       ],
       "paragraphs": [
-        "Deep in the woods lives a squirrel named Pip. Pip wears a neat, purple coat over his fur! Each morning, he brushes his tail before lunch. Then he fills his pockets with shiny, brown nuts.",
-        "\"Hello, Pip!\" chirps a little bird on a fern. \"My wings feel cold in this fall wind!\" Pip opens his door inside the oak tree.",
-        "He pulls out a tiny, warm scarf of wool. The bird puts on the scarf and sings on a branch! Pip buttons up his coat and pours two cups of tea."
+        "In the woods lives a squirrel named Pip. Pip wears a purple coat over his fur. Each morning, he brushes his tail before lunch. Then he fills his pockets with nuts.",
+        "\"Hello, Pip,\" chirps a bird on a fern. \"My wings feel cold in this wind!\" Pip opens his door inside the oak tree.",
+        "He pulls out a scarf of wool. The bird puts on the scarf and sings on a branch. Pip buttons up his coat and pours two cups of tea."
       ],
       "blocks": []
     },
@@ -6218,9 +6245,9 @@
         ]
       ],
       "paragraphs": [
-        "Pond turtles and sea turtles carry hard shells. Both turtles breathe air and lay eggs on land. Still, they live in two very different homes!",
-        "A pond turtle swims in calm, quiet lakes. It uses short legs to climb up on logs. When danger comes near, it hides inside its shell.",
-        "A sea turtle lives in the big, blue sea. It moves long, flat flippers like paddles! It cannot hide in its shell, so it swims fast through the waves. Both turtles love sun and water."
+        "Pond turtles and sea turtles carry shells. Both turtles breathe air and lay eggs on land. Still, they live in two homes.",
+        "A pond turtle swims in lakes. It uses legs to climb up on logs. When danger comes near, it hides inside its shell.",
+        "A sea turtle lives in the sea. It moves flippers like paddles. It cannot hide in its shell, so it swims through the waves. Both turtles like sun and water."
       ],
       "blocks": []
     },
@@ -6756,7 +6783,7 @@
             {
               "num": "Draft",
               "stem": "Write your informative turtle report neatly below:",
-              "lines": 6
+              "lines": 8
             }
           ]
         },
@@ -7024,9 +7051,9 @@
         ]
       ],
       "paragraphs": [
-        "The North Wind and the Sun watch a man walk down a dirt road. The man wears a thick, heavy cloak. \"I am stronger than you!\" brags the cold Wind. \"Let us see who makes that man take off his cloak.\"",
-        "First, the Wind blows hard through the tall trees! Cold air shakes the branches, so the man wraps his cloak tight. The Wind puffs and puffs, yet the coat stays on.",
-        "Next, the quiet, golden Sun shines down from the blue sky. Soon the man feels warm and takes off his cloak with a smile! Gentle words work better than force."
+        "The North Wind and the Sun watch a man walk down a road. The man wears a cloak. \"I am stronger than you,\" brags the Wind. \"Let us see who makes that man take off his cloak.\"",
+        "First, the Wind blows through the trees. Air shakes the branches, so the man wraps his cloak tight. The Wind puffs and puffs, yet the coat stays on.",
+        "Next, the Sun shines down from the sky. Soon the man feels warm and takes off his cloak with a smile. Gentle words work better than force."
       ],
       "blocks": []
     },
@@ -7297,9 +7324,9 @@
         ]
       ],
       "paragraphs": [
-        "Where does the sweet, red apple in your bag come from? Its trip starts on a sunny farm in spring! White flowers open on the trees. Bees carry pollen from tree to tree.",
-        "All summer, small, green apples grow in the sun. By fall, the fruit turns ripe on the branch! Workers climb up and pick each apple by hand.",
-        "Cold water washes off the fruit. Workers pack the apples into boxes. Trucks bring the boxes to stores in town. We buy the fruit and eat a snack at home!"
+        "Where does the apple in your bag come from? Its trip starts on a farm in spring. Flowers open on the trees. Bees carry pollen from tree to tree.",
+        "All summer, apples grow in the sun. By fall, the fruit turns ripe on the branch. Workers climb up and pick each apple by hand.",
+        "Water washes off the fruit. Workers pack the apples into boxes. Trucks bring the boxes to stores in town. We buy the fruit and eat a snack at home."
       ],
       "blocks": []
     },
@@ -7685,7 +7712,7 @@
             {
               "num": "Draft",
               "stem": "Write your complete draft neatly below.",
-              "lines": 2
+              "lines": 3
             }
           ]
         },
@@ -7744,7 +7771,7 @@
             {
               "num": "Draft",
               "stem": "Write your complete draft neatly below.",
-              "lines": 6
+              "lines": 8
             }
           ]
         }
@@ -7778,7 +7805,7 @@
             {
               "num": "Draft",
               "stem": "Write your complete draft neatly below.",
-              "lines": 6
+              "lines": 8
             }
           ]
         },

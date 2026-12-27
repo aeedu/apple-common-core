@@ -4,99 +4,6 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
-      "folios": [
-        6
-      ],
-      "strand": "literature",
-      "title": "Jake Bakes a Birthday Cake",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 45.011,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Today is Grandma's birthday, and Jake has a plan.",
-          "t0": 2.8,
-          "t1": 6.88
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "He stands in the clean kitchen with Mom.",
-          "t0": 6.88,
-          "t1": 10.16
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "They mix eggs, milk, and sweet, white sugar in a bowl.",
-          "t0": 10.16,
-          "t1": 15.32
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Next, Mom pours the batter into a round, silver pan.",
-          "t0": 15.32,
-          "t1": 20.22
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "The cake bakes inside the warm oven.",
-          "t0": 20.22,
-          "t1": 23.34
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Jake waits by the table and makes a bright, colorful card.",
-          "t0": 23.34,
-          "t1": 27.96
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Soon a sweet smell fills the house!",
-          "t0": 27.96,
-          "t1": 31.52
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Dad sets the cake on a flat plate.",
-          "t0": 31.52,
-          "t1": 33.72
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Jake puts six candles on top of the tray.",
-          "t0": 33.72,
-          "t1": 38.2
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Grandma walks in and claps her hands!",
-          "t0": 38.2,
-          "t1": 41.18
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Everyone sings together, and Grandma makes a wish.",
-          "t0": 41.18,
-          "t1": 45.011
-        }
-      ]
-    },
     "p22": {
       "audio": "p22.mp3",
       "folio": 22,
@@ -106,180 +13,173 @@
       "strand": "informational",
       "title": "Green Trees Give Us Clean Air",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 39.091,
+      "duration": 31.08,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Look at the tall, green trees along our street.",
-          "t0": 3.2,
-          "t1": 6.66
+          "text": "Look at the trees along our street.",
+          "t0": 2.3,
+          "t1": 4.74
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Trees work hard for people and animals every day.",
-          "t0": 6.66,
-          "t1": 10.72
+          "text": "Trees work for people and animals every day.",
+          "t0": 4.74,
+          "t1": 7.82
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Their leaves make cool shade on summer afternoons.",
-          "t0": 10.72,
-          "t1": 14.36
+          "text": "Their leaves make shade on summer afternoons.",
+          "t0": 7.82,
+          "t1": 10.98
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "Families sit under the branches to rest.",
-          "t0": 14.36,
-          "t1": 17.06
+          "t0": 10.98,
+          "t1": 13.74
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Trees also help us breathe fresh, clean air!",
-          "t0": 17.06,
-          "t1": 20.9
+          "text": "Trees also help us breathe air.",
+          "t0": 13.74,
+          "t1": 16.02
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Leaves take in dirty air and send out air for us.",
-          "t0": 20.9,
-          "t1": 24.7
+          "text": "Leaves take in dust and send out air for us.",
+          "t0": 16.02,
+          "t1": 19.16
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Deep, strong roots hold the soil in place when rain falls.",
-          "t0": 24.7,
-          "t1": 29.44
+          "text": "Roots hold the soil in place when rain falls.",
+          "t0": 19.16,
+          "t1": 22.36
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Birds build cozy nests high in the branches.",
-          "t0": 29.44,
-          "t1": 32.82
+          "text": "Birds build nests in the branches.",
+          "t0": 22.36,
+          "t1": 24.78
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Squirrels eat nuts and seeds from the tree.",
-          "t0": 32.82,
-          "t1": 35.46
+          "t0": 24.78,
+          "t1": 27.68
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "When we plant a tree, we help the Earth!",
-          "t0": 35.46,
-          "t1": 39.091
+          "text": "When we plant a tree, we help the Earth.",
+          "t0": 27.68,
+          "t1": 31.08
         }
       ]
     },
-    "p20": {
-      "audio": "p20.mp3",
-      "folio": 20,
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
       "folios": [
-        20
+        6
       ],
       "strand": "literature",
-      "title": "Two Goats on a Stream Bridge",
+      "title": "Jake Bakes a Birthday Cake",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 49.211,
+      "duration": 32.11,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "A narrow, wooden log crosses a stream in the hills.",
-          "t0": 2.86,
-          "t1": 7.68
+          "text": "Today is Grandma's birthday, and Jake has a plan.",
+          "t0": 1.98,
+          "t1": 5.5
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Cold, clear water rushes over the rocks below.",
-          "t0": 7.68,
-          "t1": 11.54
+          "text": "He stands in the kitchen with Mom.",
+          "t0": 5.5,
+          "t1": 7.7
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "One goat walks east, and another goat walks west.",
-          "t0": 11.54,
-          "t1": 16.32
+          "text": "They mix eggs, milk, and sugar in a bowl.",
+          "t0": 7.7,
+          "t1": 11.06
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "They meet in the middle of the log!",
-          "t0": 16.32,
-          "t1": 19.0
+          "text": "Next, Mom pours the batter into a pan.",
+          "t0": 11.06,
+          "t1": 13.98
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "\"Step back and let me pass!\" calls the big goat.",
-          "t0": 19.0,
-          "t1": 22.02
+          "text": "The cake bakes inside the oven.",
+          "t0": 13.98,
+          "t1": 16.26
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "\"No, I am here first!\" answers the little goat.",
-          "t0": 22.02,
-          "t1": 27.32
+          "text": "Jake sits by the table and makes a card.",
+          "t0": 16.26,
+          "t1": 18.9
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Both goats lower their hard, curved horns.",
-          "t0": 27.32,
-          "t1": 31.26
+          "text": "Soon a sweet smell fills the house.",
+          "t0": 18.9,
+          "t1": 21.4
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "If they push each other, both goats fall into the deep water!",
-          "t0": 31.26,
-          "t1": 35.92
+          "text": "Dad sets the cake on a plate.",
+          "t0": 21.4,
+          "t1": 23.42
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Then the little goat thinks of a smart plan.",
-          "t0": 35.92,
-          "t1": 39.58
+          "text": "Jake puts six candles on top of the tray.",
+          "t0": 23.42,
+          "t1": 26.24
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "He kneels down flat on the log.",
-          "t0": 39.58,
-          "t1": 42.3
+          "text": "Grandma walks in and claps her hands.",
+          "t0": 26.24,
+          "t1": 28.8
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "The other goat steps over him carefully.",
-          "t0": 42.3,
-          "t1": 45.58
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Teamwork keeps both friends dry and safe!",
-          "t0": 45.58,
-          "t1": 49.211
+          "text": "Everyone sings, and Grandma makes a wish.",
+          "t0": 28.8,
+          "t1": 32.11
         }
       ]
     },
@@ -292,80 +192,180 @@
       "strand": "informational",
       "title": "How to Make a Paper Airplane",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 52.051,
+      "duration": 34.32,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Do you want to make a fast airplane at home?",
-          "t0": 3.28,
-          "t1": 7.52
+          "text": "Do you want to make an airplane at home?",
+          "t0": 2.02,
+          "t1": 4.2
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Lay one clean, white sheet of paper on your desk.",
-          "t0": 7.52,
-          "t1": 12.52
+          "text": "Lay one sheet of paper on your desk.",
+          "t0": 4.2,
+          "t1": 7.86
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Step 1: Fold the paper in half from top to bottom.",
-          "t0": 12.52,
-          "t1": 17.88
+          "t0": 7.86,
+          "t1": 11.04
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Open the page so you see a straight line in the middle.",
-          "t0": 17.88,
-          "t1": 23.02
+          "text": "Open the page so you see a line in the middle.",
+          "t0": 11.04,
+          "t1": 15.06
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Step 2: Fold both top corners down to touch that line.",
-          "t0": 23.02,
-          "t1": 28.66
+          "t0": 15.06,
+          "t1": 18.66
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Press the sharp, flat edges with your finger.",
-          "t0": 28.66,
-          "t1": 33.74
+          "text": "Press the edges with your finger.",
+          "t0": 18.66,
+          "t1": 21.92
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Step 3: Fold the paper in half again.",
-          "t0": 33.74,
-          "t1": 37.32
+          "t0": 21.92,
+          "t1": 24.72
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Step 4: Bend both sides down to make two wide, smooth wings.",
-          "t0": 37.32,
-          "t1": 44.36
+          "text": "Step 4: Bend both sides down to make two wings.",
+          "t0": 24.72,
+          "t1": 28.9
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Hold the bottom of your plane and toss it gently.",
-          "t0": 44.36,
-          "t1": 48.7
+          "t0": 28.9,
+          "t1": 31.88
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Watch it sail across the room!",
-          "t0": 48.7,
-          "t1": 52.051
+          "text": "Watch it sail across the room.",
+          "t0": 31.88,
+          "t1": 34.32
+        }
+      ]
+    },
+    "p20": {
+      "audio": "p20.mp3",
+      "folio": 20,
+      "folios": [
+        20
+      ],
+      "strand": "literature",
+      "title": "Two Goats on a Stream Bridge",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 34.76,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "A narrow log crosses a stream in the hills.",
+          "t0": 2.02,
+          "t1": 4.8
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Water rushes over the rocks below.",
+          "t0": 4.8,
+          "t1": 7.02
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "One goat walks east, and another goat walks west.",
+          "t0": 7.02,
+          "t1": 10.4
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "They meet in the middle of the log.",
+          "t0": 10.4,
+          "t1": 12.66
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"Step back and let me pass!\" calls the goat on the left.",
+          "t0": 12.66,
+          "t1": 16.14
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"No, I am here first,\" answers the goat on the right.",
+          "t0": 16.14,
+          "t1": 19.98
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Both goats lower their horns.",
+          "t0": 19.98,
+          "t1": 22.12
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "If they push each other, both goats fall into the water.",
+          "t0": 22.12,
+          "t1": 25.78
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Then one goat thinks of a plan.",
+          "t0": 25.78,
+          "t1": 27.88
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "He kneels down on the log.",
+          "t0": 27.88,
+          "t1": 29.68
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "The other goat steps over him carefully.",
+          "t0": 29.68,
+          "t1": 32.3
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Teamwork keeps both friends safe.",
+          "t0": 32.3,
+          "t1": 34.76
         }
       ]
     },
@@ -441,99 +441,6 @@
         }
       ]
     },
-    "p34": {
-      "audio": "p34.mp3",
-      "folio": 34,
-      "folios": [
-        34
-      ],
-      "strand": "literature",
-      "title": "Stone Soup in the Town Square",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 47.851,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "A hungry traveler walks down a cold, snowy road in a long coat.",
-          "t0": 2.88,
-          "t1": 8.78
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "He knocks on doors, but everyone hides their food at home.",
-          "t0": 8.78,
-          "t1": 13.5
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "So the traveler sets a big, black pot in the square.",
-          "t0": 13.5,
-          "t1": 17.92
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "He fills it with water and drops in one smooth, gray stone!",
-          "t0": 17.92,
-          "t1": 23.08
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "\"I am making tasty soup!\" he tells the crowd.",
-          "t0": 23.08,
-          "t1": 25.8
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "\"It just needs a bit of vegetable.\"",
-          "t0": 25.8,
-          "t1": 29.9
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "A woman brings three carrots from her basket.",
-          "t0": 29.9,
-          "t1": 33.22
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "A baker adds potatoes, beans, and warm bread.",
-          "t0": 33.22,
-          "t1": 37.44
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Soon steam rises from the full pot.",
-          "t0": 37.44,
-          "t1": 40.66
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Every neighbor brings a bowl to the table.",
-          "t0": 40.66,
-          "t1": 44.02
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Sharing turns a plain stone into a feast!",
-          "t0": 44.02,
-          "t1": 47.851
-        }
-      ]
-    },
     "p36": {
       "audio": "p36.mp3",
       "folio": 36,
@@ -543,80 +450,173 @@
       "strand": "informational",
       "title": "Reading the Boat Cove Map",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 42.131,
+      "duration": 30.26,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Welcome to Boat Cove Camp by the blue lake!",
-          "t0": 2.56,
-          "t1": 6.22
+          "text": "Welcome to Boat Cove Camp by the lake.",
+          "t0": 1.8,
+          "t1": 4.42
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Our camp map shows every road and trail.",
-          "t0": 6.22,
-          "t1": 10.0
+          "t0": 4.42,
+          "t1": 7.3
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Check the compass in the corner before you walk.",
-          "t0": 10.0,
-          "t1": 13.4
+          "t0": 7.3,
+          "t1": 10.02
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "North is at the top, and south is at the bottom.",
-          "t0": 13.4,
-          "t1": 17.52
+          "t0": 10.02,
+          "t1": 13.34
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Start at the wooden cabins on the west side.",
-          "t0": 17.52,
-          "t1": 21.04
+          "text": "Start at the cabins on the west side.",
+          "t0": 13.34,
+          "t1": 15.78
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Follow the dirt path east to reach the long dock.",
-          "t0": 21.04,
-          "t1": 25.32
+          "text": "Follow the dirt path east to reach the dock.",
+          "t0": 15.78,
+          "t1": 18.6
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Yellow rowboats float on the calm, clear water there.",
-          "t0": 25.32,
-          "t1": 29.94
+          "text": "Rowboats float on the water there.",
+          "t0": 18.6,
+          "t1": 20.88
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Walk north from the dock to visit the snack post.",
-          "t0": 29.94,
-          "t1": 33.68
+          "t0": 20.88,
+          "t1": 24.0
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Campers eat toast and cold juice at the tables.",
-          "t0": 33.68,
-          "t1": 37.54
+          "text": "Campers eat toast and juice at the tables.",
+          "t0": 24.0,
+          "t1": 26.62
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "South of the cabins sits a stone fire ring for songs!",
-          "t0": 37.54,
-          "t1": 42.131
+          "text": "South of the cabins sits a stone fire ring for songs.",
+          "t0": 26.62,
+          "t1": 30.26
+        }
+      ]
+    },
+    "p34": {
+      "audio": "p34.mp3",
+      "folio": 34,
+      "folios": [
+        34
+      ],
+      "strand": "literature",
+      "title": "Stone Soup in the Town Square",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 32.95,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "A traveler walks down a road in a coat.",
+          "t0": 2.18,
+          "t1": 5.16
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "He knocks on doors, but people keep their food inside.",
+          "t0": 5.16,
+          "t1": 8.9
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "So the traveler sets a pot in the square.",
+          "t0": 8.9,
+          "t1": 11.76
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "He fills it with water and drops in a stone.",
+          "t0": 11.76,
+          "t1": 14.82
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"I am making soup,\" he tells the crowd.",
+          "t0": 14.82,
+          "t1": 17.68
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"It just needs a bit of carrot.\"",
+          "t0": 17.68,
+          "t1": 19.94
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "A woman brings carrots from her basket.",
+          "t0": 19.94,
+          "t1": 22.46
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "A baker adds beans and bread.",
+          "t0": 22.46,
+          "t1": 24.92
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Soon steam rises from the pot.",
+          "t0": 24.92,
+          "t1": 27.26
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Every neighbor brings a bowl to the table.",
+          "t0": 27.26,
+          "t1": 30.18
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Sharing turns a stone into a feast.",
+          "t0": 30.18,
+          "t1": 32.95
         }
       ]
     },
@@ -629,80 +629,80 @@
       "strand": "literature",
       "title": "Rain on Train Day at Pine Lake",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 47.731,
+      "duration": 31.35,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Cole and May hold tickets at Pine Lake Station.",
-          "t0": 3.12,
-          "t1": 7.98
+          "t0": 2.36,
+          "t1": 5.42
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Dark, gray clouds cover the sky, and rain drops fall.",
-          "t0": 7.98,
-          "t1": 13.2
+          "text": "Clouds cover the sky, and rain drops fall.",
+          "t0": 5.42,
+          "t1": 8.72
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "\"Can the little train still run today?\" asks May.",
-          "t0": 13.2,
-          "t1": 17.34
+          "text": "\"Can the train still run today?\" asks May.",
+          "t0": 8.72,
+          "t1": 11.04
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "The driver smiles and points to the train cars.",
-          "t0": 17.34,
-          "t1": 21.68
+          "t0": 11.04,
+          "t1": 14.86
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Each green car has a strong, dry roof on top!",
-          "t0": 21.68,
-          "t1": 26.44
+          "text": "Each car has a roof on top.",
+          "t0": 14.86,
+          "t1": 16.84
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "\"All aboard!\" calls the driver, and the bell rings.",
-          "t0": 26.44,
-          "t1": 31.32
+          "t0": 16.84,
+          "t1": 20.5
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "The train rolls past the wet, green shore.",
-          "t0": 31.32,
-          "t1": 35.3
+          "text": "The train rolls past the shore.",
+          "t0": 20.5,
+          "t1": 22.8
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Ducks swim near the reeds by the shore.",
-          "t0": 35.3,
-          "t1": 38.68
+          "t0": 22.8,
+          "t1": 25.28
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Soon the rain stops, and bright sun shines on the water!",
-          "t0": 38.68,
-          "t1": 43.96
+          "text": "Soon the rain stops, and sun shines on the water.",
+          "t0": 25.28,
+          "t1": 28.66
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Cole and May wave from their cozy seats.",
-          "t0": 43.96,
-          "t1": 47.731
+          "text": "Cole and May wave from their seats.",
+          "t0": 28.66,
+          "t1": 31.35
         }
       ]
     },
@@ -715,87 +715,87 @@
       "strand": "informational",
       "title": "Why Does the Moon Shine at Night?",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 42.451,
+      "duration": 31.86,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Look up at the sky on a clear, dark night.",
-          "t0": 3.0,
-          "t1": 6.66
+          "text": "Look up at the sky at night.",
+          "t0": 2.16,
+          "t1": 4.06
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "The moon shines down on houses and trees.",
-          "t0": 6.66,
-          "t1": 10.7
+          "t0": 4.06,
+          "t1": 7.04
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "It looks like a bright lamp in space.",
-          "t0": 10.7,
-          "t1": 13.58
+          "text": "It looks like a lamp in space.",
+          "t0": 7.04,
+          "t1": 9.02
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Still, the moon makes no light on its own!",
-          "t0": 13.58,
-          "t1": 16.84
+          "text": "Still, the moon makes no light on its own.",
+          "t0": 9.02,
+          "t1": 12.14
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "The moon is a huge, cold ball of rock.",
-          "t0": 16.84,
-          "t1": 20.58
+          "text": "The moon is a ball of rock.",
+          "t0": 12.14,
+          "t1": 14.06
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "Where does its light come from?",
-          "t0": 20.58,
-          "t1": 22.52
+          "t0": 14.06,
+          "t1": 16.14
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Our sun sends bright, warm light across space.",
-          "t0": 22.52,
-          "t1": 27.06
+          "text": "Our sun sends light across space.",
+          "t0": 16.14,
+          "t1": 18.68
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Sunlight hits the moon and bounces back to Earth!",
-          "t0": 27.06,
-          "t1": 30.18
+          "text": "Sunlight hits the moon and bounces back to Earth.",
+          "t0": 18.68,
+          "t1": 21.92
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Each week, we see a new shape in the sky.",
-          "t0": 30.18,
-          "t1": 34.36
+          "text": "Each week, we see a shape in the sky.",
+          "t0": 21.92,
+          "t1": 24.58
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Sometimes the moon looks thin, and sometimes it looks round!",
-          "t0": 34.36,
-          "t1": 38.6
+          "text": "Sometimes the moon looks thin, and sometimes it looks round.",
+          "t0": 24.58,
+          "t1": 28.5
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Kids look through tubes to see craters on the moon.",
-          "t0": 38.6,
-          "t1": 42.451
+          "t0": 28.5,
+          "t1": 31.86
         }
       ]
     },
@@ -808,273 +808,80 @@
       "strand": "literature",
       "title": "The Squirrel in the Purple Coat",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 40.091,
+      "duration": 29.3,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Deep in the woods lives a squirrel named Pip.",
-          "t0": 3.44,
-          "t1": 5.98
+          "text": "In the woods lives a squirrel named Pip.",
+          "t0": 1.94,
+          "t1": 4.8
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Pip wears a neat, purple coat over his fur!",
-          "t0": 5.98,
-          "t1": 9.42
+          "text": "Pip wears a purple coat over his fur.",
+          "t0": 4.8,
+          "t1": 7.24
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "Each morning, he brushes his tail before lunch.",
-          "t0": 9.42,
-          "t1": 12.96
+          "t0": 7.24,
+          "t1": 10.38
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Then he fills his pockets with shiny, brown nuts.",
-          "t0": 12.96,
-          "t1": 18.34
+          "text": "Then he fills his pockets with nuts.",
+          "t0": 10.38,
+          "t1": 12.82
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "\"Hello, Pip!\" chirps a little bird on a fern.",
-          "t0": 18.34,
-          "t1": 20.82
+          "text": "\"Hello, Pip,\" chirps a bird on a fern.",
+          "t0": 12.82,
+          "t1": 15.6
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "\"My wings feel cold in this fall wind!\"",
-          "t0": 20.82,
-          "t1": 24.92
+          "text": "\"My wings feel cold in this wind!\"",
+          "t0": 15.6,
+          "t1": 18.18
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Pip opens his door inside the oak tree.",
-          "t0": 24.92,
-          "t1": 28.06
+          "t0": 18.18,
+          "t1": 20.72
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "He pulls out a tiny, warm scarf of wool.",
-          "t0": 28.06,
-          "t1": 31.8
+          "text": "He pulls out a scarf of wool.",
+          "t0": 20.72,
+          "t1": 22.72
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "The bird puts on the scarf and sings on a branch!",
-          "t0": 31.8,
-          "t1": 35.92
+          "text": "The bird puts on the scarf and sings on a branch.",
+          "t0": 22.72,
+          "t1": 25.98
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Pip buttons up his coat and pours two cups of tea.",
-          "t0": 35.92,
-          "t1": 40.091
-        }
-      ]
-    },
-    "p68": {
-      "audio": "p68.mp3",
-      "folio": 68,
-      "folios": [
-        68
-      ],
-      "strand": "literature",
-      "title": "Our Family Thanksgiving Table",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 46.371,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "November 26, 2026",
-          "t0": 3.04,
-          "t1": 5.36
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Dear Aunt Grace,",
-          "t0": 5.36,
-          "t1": 7.12
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Happy Thanksgiving from our home in New York!",
-          "t0": 7.12,
-          "t1": 9.7
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "All morning, Dad cooks a big, golden turkey in the kitchen.",
-          "t0": 9.7,
-          "t1": 15.74
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "I help Mom set forks and plates on the long table.",
-          "t0": 15.74,
-          "t1": 22.2
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Grandma brings warm corn bread and sweet apple pie from her farm.",
-          "t0": 22.2,
-          "t1": 25.34
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "My sister draws paper leaves for every chair.",
-          "t0": 25.34,
-          "t1": 30.02
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Before we eat, each person shares one thing we are thankful for.",
-          "t0": 30.02,
-          "t1": 36.6
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "After dinner, we watch football and play games in the yard.",
-          "t0": 36.6,
-          "t1": 41.04
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "We miss you today and send a big hug!",
-          "t0": 41.04,
-          "t1": 44.26
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Love,",
-          "t0": 44.26,
-          "t1": 45.44
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Luke",
-          "t0": 45.44,
-          "t1": 46.371
-        }
-      ]
-    },
-    "p66": {
-      "audio": "p66.mp3",
-      "folio": 66,
-      "folios": [
-        66
-      ],
-      "strand": "informational",
-      "title": "George Washington Carver Helps Farm Gardens",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 49.331,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "George Carver loves plants as a young boy.",
-          "t0": 4.08,
-          "t1": 7.92
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Neighbors call him the plant helper!",
-          "t0": 7.92,
-          "t1": 11.06
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "He cares for sick flowers in his yard.",
-          "t0": 11.06,
-          "t1": 14.4
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "He studies at school and becomes a smart teacher.",
-          "t0": 14.4,
-          "t1": 18.82
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Farmers in the South grow cotton in the dirt each year.",
-          "t0": 18.82,
-          "t1": 23.56
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Soon the tired, dry soil wears out.",
-          "t0": 23.56,
-          "t1": 27.46
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Carver rides a horse wagon to visit farms.",
-          "t0": 27.46,
-          "t1": 31.42
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "He teaches farmers to plant peanuts and sweet corn.",
-          "t0": 31.42,
-          "t1": 35.66
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Those crops put rich food into the dark, brown dirt!",
-          "t0": 35.66,
-          "t1": 40.38
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Carver makes soap, ink, and oil from peanuts.",
-          "t0": 40.38,
-          "t1": 45.14
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "His smart ideas help farms across the land.",
-          "t0": 45.14,
-          "t1": 49.331
+          "t0": 25.98,
+          "t1": 29.3
         }
       ]
     },
@@ -1087,166 +894,273 @@
       "strand": "informational",
       "title": "Pond Turtles and Sea Turtles",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 39.931,
+      "duration": 28.35,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Pond turtles and sea turtles carry hard shells.",
-          "t0": 2.68,
-          "t1": 6.98
+          "text": "Pond turtles and sea turtles carry shells.",
+          "t0": 1.94,
+          "t1": 4.4
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Both turtles breathe air and lay eggs on land.",
-          "t0": 6.98,
-          "t1": 10.32
+          "t0": 4.4,
+          "t1": 7.96
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Still, they live in two very different homes!",
-          "t0": 10.32,
-          "t1": 14.0
+          "text": "Still, they live in two homes.",
+          "t0": 7.96,
+          "t1": 9.94
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "A pond turtle swims in calm, quiet lakes.",
-          "t0": 14.0,
-          "t1": 17.66
+          "text": "A pond turtle swims in lakes.",
+          "t0": 9.94,
+          "t1": 11.86
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "It uses short legs to climb up on logs.",
-          "t0": 17.66,
-          "t1": 21.38
+          "text": "It uses legs to climb up on logs.",
+          "t0": 11.86,
+          "t1": 14.24
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "When danger comes near, it hides inside its shell.",
-          "t0": 21.38,
-          "t1": 25.1
+          "t0": 14.24,
+          "t1": 17.64
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "A sea turtle lives in the big, blue sea.",
-          "t0": 25.1,
-          "t1": 28.78
+          "text": "A sea turtle lives in the sea.",
+          "t0": 17.64,
+          "t1": 19.78
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "It moves long, flat flippers like paddles!",
-          "t0": 28.78,
-          "t1": 32.44
+          "text": "It moves flippers like paddles.",
+          "t0": 19.78,
+          "t1": 21.92
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "It cannot hide in its shell, so it swims fast through the waves.",
-          "t0": 32.44,
-          "t1": 37.08
+          "text": "It cannot hide in its shell, so it swims through the waves.",
+          "t0": 21.92,
+          "t1": 25.86
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Both turtles love sun and water.",
-          "t0": 37.08,
-          "t1": 39.931
+          "text": "Both turtles like sun and water.",
+          "t0": 25.86,
+          "t1": 28.35
         }
       ]
     },
-    "p92": {
-      "audio": "p92.mp3",
-      "folio": 92,
+    "p66": {
+      "audio": "p66.mp3",
+      "folio": 66,
       "folios": [
-        92
+        66
       ],
-      "strand": "literature",
-      "title": "The Warm Sun and the North Wind",
+      "strand": "informational",
+      "title": "George Washington Carver Helps Farm Gardens",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 52.771,
+      "duration": 33.74,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "The North Wind and the Sun watch a man walk down a dirt road.",
-          "t0": 3.38,
-          "t1": 8.62
+          "text": "George Carver loves plants as a boy.",
+          "t0": 3.06,
+          "t1": 5.7
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "The man wears a thick, heavy cloak.",
-          "t0": 8.62,
-          "t1": 12.08
+          "text": "Neighbors call him the plant helper.",
+          "t0": 5.7,
+          "t1": 8.18
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "\"I am stronger than you!\" brags the cold Wind.",
-          "t0": 12.08,
-          "t1": 16.96
+          "text": "He cares for flowers in his yard.",
+          "t0": 8.18,
+          "t1": 10.34
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "\"Let us see who makes that man take off his cloak.\"",
-          "t0": 16.96,
-          "t1": 21.58
+          "text": "He studies at school and becomes a teacher.",
+          "t0": 10.34,
+          "t1": 13.54
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "First, the Wind blows hard through the tall trees!",
-          "t0": 21.58,
-          "t1": 26.22
+          "text": "Farmers in the South grow cotton in the dirt each year.",
+          "t0": 13.54,
+          "t1": 16.86
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Cold air shakes the branches, so the man wraps his cloak tight.",
-          "t0": 26.22,
-          "t1": 32.74
+          "text": "Soon the soil wears out.",
+          "t0": 16.86,
+          "t1": 19.06
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "The Wind puffs and puffs, yet the coat stays on.",
-          "t0": 32.74,
-          "t1": 37.42
+          "text": "Carver rides a wagon to visit farms.",
+          "t0": 19.06,
+          "t1": 21.62
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Next, the quiet, golden Sun shines down from the blue sky.",
-          "t0": 37.42,
-          "t1": 43.6
+          "text": "He teaches farmers to plant peanuts and corn.",
+          "t0": 21.62,
+          "t1": 24.72
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Soon the man feels warm and takes off his cloak with a smile!",
-          "t0": 43.6,
-          "t1": 49.02
+          "text": "Those crops put food into the dirt.",
+          "t0": 24.72,
+          "t1": 27.18
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Gentle words work better than force.",
-          "t0": 49.02,
-          "t1": 52.771
+          "text": "Carver makes soap, ink, and oil from peanuts.",
+          "t0": 27.18,
+          "t1": 30.94
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "His ideas help farms across the land.",
+          "t0": 30.94,
+          "t1": 33.74
+        }
+      ]
+    },
+    "p68": {
+      "audio": "p68.mp3",
+      "folio": 68,
+      "folios": [
+        68
+      ],
+      "strand": "literature",
+      "title": "Our Family Thanksgiving Table",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 35.67,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "November 26, 2026",
+          "t0": 2.4,
+          "t1": 4.3
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Dear Aunt Grace,",
+          "t0": 4.3,
+          "t1": 5.8
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Happy Thanksgiving from our home in New York.",
+          "t0": 5.8,
+          "t1": 7.94
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "All morning, Dad cooks a turkey in the kitchen.",
+          "t0": 7.94,
+          "t1": 11.82
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "I help Mom set forks and plates on the table.",
+          "t0": 11.82,
+          "t1": 16.64
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Grandma brings corn bread and apple pie from her farm.",
+          "t0": 16.64,
+          "t1": 20.0
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "My sister draws paper leaves for every chair.",
+          "t0": 20.0,
+          "t1": 23.04
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Before we eat, each person shares one thing we are thankful for.",
+          "t0": 23.04,
+          "t1": 27.24
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "After dinner, we watch football and play games in the yard.",
+          "t0": 27.24,
+          "t1": 31.3
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "We miss you today and send a hug.",
+          "t0": 31.3,
+          "t1": 33.78
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Love,",
+          "t0": 33.78,
+          "t1": 34.74
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Luke",
+          "t0": 34.74,
+          "t1": 35.67
         }
       ]
     },
@@ -1259,87 +1173,173 @@
       "strand": "informational",
       "title": "How Farm Apples Reach Our Table",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 41.651,
+      "duration": 34.28,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Where does the sweet, red apple in your bag come from?",
-          "t0": 3.4,
-          "t1": 7.96
+          "text": "Where does the apple in your bag come from?",
+          "t0": 2.42,
+          "t1": 5.68
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Its trip starts on a sunny farm in spring!",
-          "t0": 7.96,
-          "t1": 11.7
+          "text": "Its trip starts on a farm in spring.",
+          "t0": 5.68,
+          "t1": 8.44
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "White flowers open on the trees.",
-          "t0": 11.7,
-          "t1": 14.36
+          "text": "Flowers open on the trees.",
+          "t0": 8.44,
+          "t1": 10.54
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "Bees carry pollen from tree to tree.",
-          "t0": 14.36,
-          "t1": 17.32
+          "t0": 10.54,
+          "t1": 13.28
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "All summer, small, green apples grow in the sun.",
-          "t0": 17.32,
-          "t1": 21.84
+          "text": "All summer, apples grow in the sun.",
+          "t0": 13.28,
+          "t1": 16.24
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "By fall, the fruit turns ripe on the branch!",
-          "t0": 21.84,
-          "t1": 25.54
+          "text": "By fall, the fruit turns ripe on the branch.",
+          "t0": 16.24,
+          "t1": 19.76
         },
         {
           "idx": 7,
           "kind": "sentence",
           "text": "Workers climb up and pick each apple by hand.",
-          "t0": 25.54,
-          "t1": 29.52
+          "t0": 19.76,
+          "t1": 23.12
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Cold water washes off the fruit.",
-          "t0": 29.52,
-          "t1": 32.12
+          "text": "Water washes off the fruit.",
+          "t0": 23.12,
+          "t1": 25.36
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Workers pack the apples into boxes.",
-          "t0": 32.12,
-          "t1": 35.08
+          "t0": 25.36,
+          "t1": 28.14
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Trucks bring the boxes to stores in town.",
-          "t0": 35.08,
-          "t1": 38.44
+          "t0": 28.14,
+          "t1": 31.18
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "We buy the fruit and eat a snack at home!",
-          "t0": 38.44,
-          "t1": 41.651
+          "text": "We buy the fruit and eat a snack at home.",
+          "t0": 31.18,
+          "t1": 34.28
+        }
+      ]
+    },
+    "p92": {
+      "audio": "p92.mp3",
+      "folio": 92,
+      "folios": [
+        92
+      ],
+      "strand": "literature",
+      "title": "The Warm Sun and the North Wind",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 35.6,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "The North Wind and the Sun watch a man walk down a road.",
+          "t0": 2.46,
+          "t1": 6.7
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "The man wears a cloak.",
+          "t0": 6.7,
+          "t1": 8.24
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"I am stronger than you,\" brags the Wind.",
+          "t0": 8.24,
+          "t1": 10.78
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "\"Let us see who makes that man take off his cloak.\"",
+          "t0": 10.78,
+          "t1": 14.9
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "First, the Wind blows through the trees.",
+          "t0": 14.9,
+          "t1": 17.92
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Air shakes the branches, so the man wraps his cloak tight.",
+          "t0": 17.92,
+          "t1": 22.0
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The Wind puffs and puffs, yet the coat stays on.",
+          "t0": 22.0,
+          "t1": 25.6
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Next, the Sun shines down from the sky.",
+          "t0": 25.6,
+          "t1": 28.8
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Soon the man feels warm and takes off his cloak with a smile.",
+          "t0": 28.8,
+          "t1": 32.86
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Gentle words work better than force.",
+          "t0": 32.86,
+          "t1": 35.6
         }
       ]
     }
@@ -1406,99 +1406,6 @@
       "source_mode": "gemini_aoede_natural_v32"
     }
   },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
-    "folios": [
-      6
-    ],
-    "strand": "literature",
-    "title": "Jake Bakes a Birthday Cake",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 45.011,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Today is Grandma's birthday, and Jake has a plan.",
-        "t0": 2.8,
-        "t1": 6.88
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "He stands in the clean kitchen with Mom.",
-        "t0": 6.88,
-        "t1": 10.16
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "They mix eggs, milk, and sweet, white sugar in a bowl.",
-        "t0": 10.16,
-        "t1": 15.32
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Next, Mom pours the batter into a round, silver pan.",
-        "t0": 15.32,
-        "t1": 20.22
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "The cake bakes inside the warm oven.",
-        "t0": 20.22,
-        "t1": 23.34
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Jake waits by the table and makes a bright, colorful card.",
-        "t0": 23.34,
-        "t1": 27.96
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Soon a sweet smell fills the house!",
-        "t0": 27.96,
-        "t1": 31.52
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Dad sets the cake on a flat plate.",
-        "t0": 31.52,
-        "t1": 33.72
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Jake puts six candles on top of the tray.",
-        "t0": 33.72,
-        "t1": 38.2
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Grandma walks in and claps her hands!",
-        "t0": 38.2,
-        "t1": 41.18
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Everyone sings together, and Grandma makes a wish.",
-        "t0": 41.18,
-        "t1": 45.011
-      }
-    ]
-  },
   "p22": {
     "audio": "p22.mp3",
     "folio": 22,
@@ -1508,180 +1415,173 @@
     "strand": "informational",
     "title": "Green Trees Give Us Clean Air",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 39.091,
+    "duration": 31.08,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Look at the tall, green trees along our street.",
-        "t0": 3.2,
-        "t1": 6.66
+        "text": "Look at the trees along our street.",
+        "t0": 2.3,
+        "t1": 4.74
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Trees work hard for people and animals every day.",
-        "t0": 6.66,
-        "t1": 10.72
+        "text": "Trees work for people and animals every day.",
+        "t0": 4.74,
+        "t1": 7.82
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Their leaves make cool shade on summer afternoons.",
-        "t0": 10.72,
-        "t1": 14.36
+        "text": "Their leaves make shade on summer afternoons.",
+        "t0": 7.82,
+        "t1": 10.98
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "Families sit under the branches to rest.",
-        "t0": 14.36,
-        "t1": 17.06
+        "t0": 10.98,
+        "t1": 13.74
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Trees also help us breathe fresh, clean air!",
-        "t0": 17.06,
-        "t1": 20.9
+        "text": "Trees also help us breathe air.",
+        "t0": 13.74,
+        "t1": 16.02
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Leaves take in dirty air and send out air for us.",
-        "t0": 20.9,
-        "t1": 24.7
+        "text": "Leaves take in dust and send out air for us.",
+        "t0": 16.02,
+        "t1": 19.16
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Deep, strong roots hold the soil in place when rain falls.",
-        "t0": 24.7,
-        "t1": 29.44
+        "text": "Roots hold the soil in place when rain falls.",
+        "t0": 19.16,
+        "t1": 22.36
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Birds build cozy nests high in the branches.",
-        "t0": 29.44,
-        "t1": 32.82
+        "text": "Birds build nests in the branches.",
+        "t0": 22.36,
+        "t1": 24.78
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Squirrels eat nuts and seeds from the tree.",
-        "t0": 32.82,
-        "t1": 35.46
+        "t0": 24.78,
+        "t1": 27.68
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "When we plant a tree, we help the Earth!",
-        "t0": 35.46,
-        "t1": 39.091
+        "text": "When we plant a tree, we help the Earth.",
+        "t0": 27.68,
+        "t1": 31.08
       }
     ]
   },
-  "p20": {
-    "audio": "p20.mp3",
-    "folio": 20,
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
     "folios": [
-      20
+      6
     ],
     "strand": "literature",
-    "title": "Two Goats on a Stream Bridge",
+    "title": "Jake Bakes a Birthday Cake",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 49.211,
+    "duration": 32.11,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "A narrow, wooden log crosses a stream in the hills.",
-        "t0": 2.86,
-        "t1": 7.68
+        "text": "Today is Grandma's birthday, and Jake has a plan.",
+        "t0": 1.98,
+        "t1": 5.5
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Cold, clear water rushes over the rocks below.",
-        "t0": 7.68,
-        "t1": 11.54
+        "text": "He stands in the kitchen with Mom.",
+        "t0": 5.5,
+        "t1": 7.7
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "One goat walks east, and another goat walks west.",
-        "t0": 11.54,
-        "t1": 16.32
+        "text": "They mix eggs, milk, and sugar in a bowl.",
+        "t0": 7.7,
+        "t1": 11.06
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "They meet in the middle of the log!",
-        "t0": 16.32,
-        "t1": 19.0
+        "text": "Next, Mom pours the batter into a pan.",
+        "t0": 11.06,
+        "t1": 13.98
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "\"Step back and let me pass!\" calls the big goat.",
-        "t0": 19.0,
-        "t1": 22.02
+        "text": "The cake bakes inside the oven.",
+        "t0": 13.98,
+        "t1": 16.26
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "\"No, I am here first!\" answers the little goat.",
-        "t0": 22.02,
-        "t1": 27.32
+        "text": "Jake sits by the table and makes a card.",
+        "t0": 16.26,
+        "t1": 18.9
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Both goats lower their hard, curved horns.",
-        "t0": 27.32,
-        "t1": 31.26
+        "text": "Soon a sweet smell fills the house.",
+        "t0": 18.9,
+        "t1": 21.4
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "If they push each other, both goats fall into the deep water!",
-        "t0": 31.26,
-        "t1": 35.92
+        "text": "Dad sets the cake on a plate.",
+        "t0": 21.4,
+        "t1": 23.42
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Then the little goat thinks of a smart plan.",
-        "t0": 35.92,
-        "t1": 39.58
+        "text": "Jake puts six candles on top of the tray.",
+        "t0": 23.42,
+        "t1": 26.24
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "He kneels down flat on the log.",
-        "t0": 39.58,
-        "t1": 42.3
+        "text": "Grandma walks in and claps her hands.",
+        "t0": 26.24,
+        "t1": 28.8
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "The other goat steps over him carefully.",
-        "t0": 42.3,
-        "t1": 45.58
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Teamwork keeps both friends dry and safe!",
-        "t0": 45.58,
-        "t1": 49.211
+        "text": "Everyone sings, and Grandma makes a wish.",
+        "t0": 28.8,
+        "t1": 32.11
       }
     ]
   },
@@ -1694,80 +1594,180 @@
     "strand": "informational",
     "title": "How to Make a Paper Airplane",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 52.051,
+    "duration": 34.32,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Do you want to make a fast airplane at home?",
-        "t0": 3.28,
-        "t1": 7.52
+        "text": "Do you want to make an airplane at home?",
+        "t0": 2.02,
+        "t1": 4.2
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Lay one clean, white sheet of paper on your desk.",
-        "t0": 7.52,
-        "t1": 12.52
+        "text": "Lay one sheet of paper on your desk.",
+        "t0": 4.2,
+        "t1": 7.86
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Step 1: Fold the paper in half from top to bottom.",
-        "t0": 12.52,
-        "t1": 17.88
+        "t0": 7.86,
+        "t1": 11.04
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Open the page so you see a straight line in the middle.",
-        "t0": 17.88,
-        "t1": 23.02
+        "text": "Open the page so you see a line in the middle.",
+        "t0": 11.04,
+        "t1": 15.06
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Step 2: Fold both top corners down to touch that line.",
-        "t0": 23.02,
-        "t1": 28.66
+        "t0": 15.06,
+        "t1": 18.66
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Press the sharp, flat edges with your finger.",
-        "t0": 28.66,
-        "t1": 33.74
+        "text": "Press the edges with your finger.",
+        "t0": 18.66,
+        "t1": 21.92
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Step 3: Fold the paper in half again.",
-        "t0": 33.74,
-        "t1": 37.32
+        "t0": 21.92,
+        "t1": 24.72
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Step 4: Bend both sides down to make two wide, smooth wings.",
-        "t0": 37.32,
-        "t1": 44.36
+        "text": "Step 4: Bend both sides down to make two wings.",
+        "t0": 24.72,
+        "t1": 28.9
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Hold the bottom of your plane and toss it gently.",
-        "t0": 44.36,
-        "t1": 48.7
+        "t0": 28.9,
+        "t1": 31.88
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Watch it sail across the room!",
-        "t0": 48.7,
-        "t1": 52.051
+        "text": "Watch it sail across the room.",
+        "t0": 31.88,
+        "t1": 34.32
+      }
+    ]
+  },
+  "p20": {
+    "audio": "p20.mp3",
+    "folio": 20,
+    "folios": [
+      20
+    ],
+    "strand": "literature",
+    "title": "Two Goats on a Stream Bridge",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 34.76,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "A narrow log crosses a stream in the hills.",
+        "t0": 2.02,
+        "t1": 4.8
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Water rushes over the rocks below.",
+        "t0": 4.8,
+        "t1": 7.02
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "One goat walks east, and another goat walks west.",
+        "t0": 7.02,
+        "t1": 10.4
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "They meet in the middle of the log.",
+        "t0": 10.4,
+        "t1": 12.66
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"Step back and let me pass!\" calls the goat on the left.",
+        "t0": 12.66,
+        "t1": 16.14
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"No, I am here first,\" answers the goat on the right.",
+        "t0": 16.14,
+        "t1": 19.98
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Both goats lower their horns.",
+        "t0": 19.98,
+        "t1": 22.12
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "If they push each other, both goats fall into the water.",
+        "t0": 22.12,
+        "t1": 25.78
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Then one goat thinks of a plan.",
+        "t0": 25.78,
+        "t1": 27.88
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "He kneels down on the log.",
+        "t0": 27.88,
+        "t1": 29.68
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "The other goat steps over him carefully.",
+        "t0": 29.68,
+        "t1": 32.3
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Teamwork keeps both friends safe.",
+        "t0": 32.3,
+        "t1": 34.76
       }
     ]
   },
@@ -1843,99 +1843,6 @@
       }
     ]
   },
-  "p34": {
-    "audio": "p34.mp3",
-    "folio": 34,
-    "folios": [
-      34
-    ],
-    "strand": "literature",
-    "title": "Stone Soup in the Town Square",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 47.851,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "A hungry traveler walks down a cold, snowy road in a long coat.",
-        "t0": 2.88,
-        "t1": 8.78
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "He knocks on doors, but everyone hides their food at home.",
-        "t0": 8.78,
-        "t1": 13.5
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "So the traveler sets a big, black pot in the square.",
-        "t0": 13.5,
-        "t1": 17.92
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "He fills it with water and drops in one smooth, gray stone!",
-        "t0": 17.92,
-        "t1": 23.08
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "\"I am making tasty soup!\" he tells the crowd.",
-        "t0": 23.08,
-        "t1": 25.8
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "\"It just needs a bit of vegetable.\"",
-        "t0": 25.8,
-        "t1": 29.9
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "A woman brings three carrots from her basket.",
-        "t0": 29.9,
-        "t1": 33.22
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "A baker adds potatoes, beans, and warm bread.",
-        "t0": 33.22,
-        "t1": 37.44
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Soon steam rises from the full pot.",
-        "t0": 37.44,
-        "t1": 40.66
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Every neighbor brings a bowl to the table.",
-        "t0": 40.66,
-        "t1": 44.02
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Sharing turns a plain stone into a feast!",
-        "t0": 44.02,
-        "t1": 47.851
-      }
-    ]
-  },
   "p36": {
     "audio": "p36.mp3",
     "folio": 36,
@@ -1945,80 +1852,173 @@
     "strand": "informational",
     "title": "Reading the Boat Cove Map",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 42.131,
+    "duration": 30.26,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Welcome to Boat Cove Camp by the blue lake!",
-        "t0": 2.56,
-        "t1": 6.22
+        "text": "Welcome to Boat Cove Camp by the lake.",
+        "t0": 1.8,
+        "t1": 4.42
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Our camp map shows every road and trail.",
-        "t0": 6.22,
-        "t1": 10.0
+        "t0": 4.42,
+        "t1": 7.3
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Check the compass in the corner before you walk.",
-        "t0": 10.0,
-        "t1": 13.4
+        "t0": 7.3,
+        "t1": 10.02
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "North is at the top, and south is at the bottom.",
-        "t0": 13.4,
-        "t1": 17.52
+        "t0": 10.02,
+        "t1": 13.34
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Start at the wooden cabins on the west side.",
-        "t0": 17.52,
-        "t1": 21.04
+        "text": "Start at the cabins on the west side.",
+        "t0": 13.34,
+        "t1": 15.78
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Follow the dirt path east to reach the long dock.",
-        "t0": 21.04,
-        "t1": 25.32
+        "text": "Follow the dirt path east to reach the dock.",
+        "t0": 15.78,
+        "t1": 18.6
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Yellow rowboats float on the calm, clear water there.",
-        "t0": 25.32,
-        "t1": 29.94
+        "text": "Rowboats float on the water there.",
+        "t0": 18.6,
+        "t1": 20.88
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Walk north from the dock to visit the snack post.",
-        "t0": 29.94,
-        "t1": 33.68
+        "t0": 20.88,
+        "t1": 24.0
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Campers eat toast and cold juice at the tables.",
-        "t0": 33.68,
-        "t1": 37.54
+        "text": "Campers eat toast and juice at the tables.",
+        "t0": 24.0,
+        "t1": 26.62
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "South of the cabins sits a stone fire ring for songs!",
-        "t0": 37.54,
-        "t1": 42.131
+        "text": "South of the cabins sits a stone fire ring for songs.",
+        "t0": 26.62,
+        "t1": 30.26
+      }
+    ]
+  },
+  "p34": {
+    "audio": "p34.mp3",
+    "folio": 34,
+    "folios": [
+      34
+    ],
+    "strand": "literature",
+    "title": "Stone Soup in the Town Square",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 32.95,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "A traveler walks down a road in a coat.",
+        "t0": 2.18,
+        "t1": 5.16
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "He knocks on doors, but people keep their food inside.",
+        "t0": 5.16,
+        "t1": 8.9
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "So the traveler sets a pot in the square.",
+        "t0": 8.9,
+        "t1": 11.76
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "He fills it with water and drops in a stone.",
+        "t0": 11.76,
+        "t1": 14.82
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"I am making soup,\" he tells the crowd.",
+        "t0": 14.82,
+        "t1": 17.68
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"It just needs a bit of carrot.\"",
+        "t0": 17.68,
+        "t1": 19.94
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "A woman brings carrots from her basket.",
+        "t0": 19.94,
+        "t1": 22.46
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "A baker adds beans and bread.",
+        "t0": 22.46,
+        "t1": 24.92
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Soon steam rises from the pot.",
+        "t0": 24.92,
+        "t1": 27.26
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Every neighbor brings a bowl to the table.",
+        "t0": 27.26,
+        "t1": 30.18
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Sharing turns a stone into a feast.",
+        "t0": 30.18,
+        "t1": 32.95
       }
     ]
   },
@@ -2031,80 +2031,80 @@
     "strand": "literature",
     "title": "Rain on Train Day at Pine Lake",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 47.731,
+    "duration": 31.35,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Cole and May hold tickets at Pine Lake Station.",
-        "t0": 3.12,
-        "t1": 7.98
+        "t0": 2.36,
+        "t1": 5.42
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Dark, gray clouds cover the sky, and rain drops fall.",
-        "t0": 7.98,
-        "t1": 13.2
+        "text": "Clouds cover the sky, and rain drops fall.",
+        "t0": 5.42,
+        "t1": 8.72
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "\"Can the little train still run today?\" asks May.",
-        "t0": 13.2,
-        "t1": 17.34
+        "text": "\"Can the train still run today?\" asks May.",
+        "t0": 8.72,
+        "t1": 11.04
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "The driver smiles and points to the train cars.",
-        "t0": 17.34,
-        "t1": 21.68
+        "t0": 11.04,
+        "t1": 14.86
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Each green car has a strong, dry roof on top!",
-        "t0": 21.68,
-        "t1": 26.44
+        "text": "Each car has a roof on top.",
+        "t0": 14.86,
+        "t1": 16.84
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "\"All aboard!\" calls the driver, and the bell rings.",
-        "t0": 26.44,
-        "t1": 31.32
+        "t0": 16.84,
+        "t1": 20.5
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "The train rolls past the wet, green shore.",
-        "t0": 31.32,
-        "t1": 35.3
+        "text": "The train rolls past the shore.",
+        "t0": 20.5,
+        "t1": 22.8
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Ducks swim near the reeds by the shore.",
-        "t0": 35.3,
-        "t1": 38.68
+        "t0": 22.8,
+        "t1": 25.28
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Soon the rain stops, and bright sun shines on the water!",
-        "t0": 38.68,
-        "t1": 43.96
+        "text": "Soon the rain stops, and sun shines on the water.",
+        "t0": 25.28,
+        "t1": 28.66
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Cole and May wave from their cozy seats.",
-        "t0": 43.96,
-        "t1": 47.731
+        "text": "Cole and May wave from their seats.",
+        "t0": 28.66,
+        "t1": 31.35
       }
     ]
   },
@@ -2117,87 +2117,87 @@
     "strand": "informational",
     "title": "Why Does the Moon Shine at Night?",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 42.451,
+    "duration": 31.86,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Look up at the sky on a clear, dark night.",
-        "t0": 3.0,
-        "t1": 6.66
+        "text": "Look up at the sky at night.",
+        "t0": 2.16,
+        "t1": 4.06
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "The moon shines down on houses and trees.",
-        "t0": 6.66,
-        "t1": 10.7
+        "t0": 4.06,
+        "t1": 7.04
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "It looks like a bright lamp in space.",
-        "t0": 10.7,
-        "t1": 13.58
+        "text": "It looks like a lamp in space.",
+        "t0": 7.04,
+        "t1": 9.02
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Still, the moon makes no light on its own!",
-        "t0": 13.58,
-        "t1": 16.84
+        "text": "Still, the moon makes no light on its own.",
+        "t0": 9.02,
+        "t1": 12.14
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "The moon is a huge, cold ball of rock.",
-        "t0": 16.84,
-        "t1": 20.58
+        "text": "The moon is a ball of rock.",
+        "t0": 12.14,
+        "t1": 14.06
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "Where does its light come from?",
-        "t0": 20.58,
-        "t1": 22.52
+        "t0": 14.06,
+        "t1": 16.14
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Our sun sends bright, warm light across space.",
-        "t0": 22.52,
-        "t1": 27.06
+        "text": "Our sun sends light across space.",
+        "t0": 16.14,
+        "t1": 18.68
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Sunlight hits the moon and bounces back to Earth!",
-        "t0": 27.06,
-        "t1": 30.18
+        "text": "Sunlight hits the moon and bounces back to Earth.",
+        "t0": 18.68,
+        "t1": 21.92
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Each week, we see a new shape in the sky.",
-        "t0": 30.18,
-        "t1": 34.36
+        "text": "Each week, we see a shape in the sky.",
+        "t0": 21.92,
+        "t1": 24.58
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Sometimes the moon looks thin, and sometimes it looks round!",
-        "t0": 34.36,
-        "t1": 38.6
+        "text": "Sometimes the moon looks thin, and sometimes it looks round.",
+        "t0": 24.58,
+        "t1": 28.5
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Kids look through tubes to see craters on the moon.",
-        "t0": 38.6,
-        "t1": 42.451
+        "t0": 28.5,
+        "t1": 31.86
       }
     ]
   },
@@ -2210,273 +2210,80 @@
     "strand": "literature",
     "title": "The Squirrel in the Purple Coat",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 40.091,
+    "duration": 29.3,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Deep in the woods lives a squirrel named Pip.",
-        "t0": 3.44,
-        "t1": 5.98
+        "text": "In the woods lives a squirrel named Pip.",
+        "t0": 1.94,
+        "t1": 4.8
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Pip wears a neat, purple coat over his fur!",
-        "t0": 5.98,
-        "t1": 9.42
+        "text": "Pip wears a purple coat over his fur.",
+        "t0": 4.8,
+        "t1": 7.24
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "Each morning, he brushes his tail before lunch.",
-        "t0": 9.42,
-        "t1": 12.96
+        "t0": 7.24,
+        "t1": 10.38
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Then he fills his pockets with shiny, brown nuts.",
-        "t0": 12.96,
-        "t1": 18.34
+        "text": "Then he fills his pockets with nuts.",
+        "t0": 10.38,
+        "t1": 12.82
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "\"Hello, Pip!\" chirps a little bird on a fern.",
-        "t0": 18.34,
-        "t1": 20.82
+        "text": "\"Hello, Pip,\" chirps a bird on a fern.",
+        "t0": 12.82,
+        "t1": 15.6
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "\"My wings feel cold in this fall wind!\"",
-        "t0": 20.82,
-        "t1": 24.92
+        "text": "\"My wings feel cold in this wind!\"",
+        "t0": 15.6,
+        "t1": 18.18
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Pip opens his door inside the oak tree.",
-        "t0": 24.92,
-        "t1": 28.06
+        "t0": 18.18,
+        "t1": 20.72
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "He pulls out a tiny, warm scarf of wool.",
-        "t0": 28.06,
-        "t1": 31.8
+        "text": "He pulls out a scarf of wool.",
+        "t0": 20.72,
+        "t1": 22.72
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "The bird puts on the scarf and sings on a branch!",
-        "t0": 31.8,
-        "t1": 35.92
+        "text": "The bird puts on the scarf and sings on a branch.",
+        "t0": 22.72,
+        "t1": 25.98
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Pip buttons up his coat and pours two cups of tea.",
-        "t0": 35.92,
-        "t1": 40.091
-      }
-    ]
-  },
-  "p68": {
-    "audio": "p68.mp3",
-    "folio": 68,
-    "folios": [
-      68
-    ],
-    "strand": "literature",
-    "title": "Our Family Thanksgiving Table",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 46.371,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "November 26, 2026",
-        "t0": 3.04,
-        "t1": 5.36
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Dear Aunt Grace,",
-        "t0": 5.36,
-        "t1": 7.12
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Happy Thanksgiving from our home in New York!",
-        "t0": 7.12,
-        "t1": 9.7
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "All morning, Dad cooks a big, golden turkey in the kitchen.",
-        "t0": 9.7,
-        "t1": 15.74
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "I help Mom set forks and plates on the long table.",
-        "t0": 15.74,
-        "t1": 22.2
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Grandma brings warm corn bread and sweet apple pie from her farm.",
-        "t0": 22.2,
-        "t1": 25.34
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "My sister draws paper leaves for every chair.",
-        "t0": 25.34,
-        "t1": 30.02
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Before we eat, each person shares one thing we are thankful for.",
-        "t0": 30.02,
-        "t1": 36.6
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "After dinner, we watch football and play games in the yard.",
-        "t0": 36.6,
-        "t1": 41.04
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "We miss you today and send a big hug!",
-        "t0": 41.04,
-        "t1": 44.26
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Love,",
-        "t0": 44.26,
-        "t1": 45.44
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Luke",
-        "t0": 45.44,
-        "t1": 46.371
-      }
-    ]
-  },
-  "p66": {
-    "audio": "p66.mp3",
-    "folio": 66,
-    "folios": [
-      66
-    ],
-    "strand": "informational",
-    "title": "George Washington Carver Helps Farm Gardens",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 49.331,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "George Carver loves plants as a young boy.",
-        "t0": 4.08,
-        "t1": 7.92
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Neighbors call him the plant helper!",
-        "t0": 7.92,
-        "t1": 11.06
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "He cares for sick flowers in his yard.",
-        "t0": 11.06,
-        "t1": 14.4
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "He studies at school and becomes a smart teacher.",
-        "t0": 14.4,
-        "t1": 18.82
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Farmers in the South grow cotton in the dirt each year.",
-        "t0": 18.82,
-        "t1": 23.56
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Soon the tired, dry soil wears out.",
-        "t0": 23.56,
-        "t1": 27.46
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Carver rides a horse wagon to visit farms.",
-        "t0": 27.46,
-        "t1": 31.42
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "He teaches farmers to plant peanuts and sweet corn.",
-        "t0": 31.42,
-        "t1": 35.66
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Those crops put rich food into the dark, brown dirt!",
-        "t0": 35.66,
-        "t1": 40.38
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Carver makes soap, ink, and oil from peanuts.",
-        "t0": 40.38,
-        "t1": 45.14
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "His smart ideas help farms across the land.",
-        "t0": 45.14,
-        "t1": 49.331
+        "t0": 25.98,
+        "t1": 29.3
       }
     ]
   },
@@ -2489,166 +2296,273 @@
     "strand": "informational",
     "title": "Pond Turtles and Sea Turtles",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 39.931,
+    "duration": 28.35,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Pond turtles and sea turtles carry hard shells.",
-        "t0": 2.68,
-        "t1": 6.98
+        "text": "Pond turtles and sea turtles carry shells.",
+        "t0": 1.94,
+        "t1": 4.4
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Both turtles breathe air and lay eggs on land.",
-        "t0": 6.98,
-        "t1": 10.32
+        "t0": 4.4,
+        "t1": 7.96
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Still, they live in two very different homes!",
-        "t0": 10.32,
-        "t1": 14.0
+        "text": "Still, they live in two homes.",
+        "t0": 7.96,
+        "t1": 9.94
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "A pond turtle swims in calm, quiet lakes.",
-        "t0": 14.0,
-        "t1": 17.66
+        "text": "A pond turtle swims in lakes.",
+        "t0": 9.94,
+        "t1": 11.86
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "It uses short legs to climb up on logs.",
-        "t0": 17.66,
-        "t1": 21.38
+        "text": "It uses legs to climb up on logs.",
+        "t0": 11.86,
+        "t1": 14.24
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "When danger comes near, it hides inside its shell.",
-        "t0": 21.38,
-        "t1": 25.1
+        "t0": 14.24,
+        "t1": 17.64
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "A sea turtle lives in the big, blue sea.",
-        "t0": 25.1,
-        "t1": 28.78
+        "text": "A sea turtle lives in the sea.",
+        "t0": 17.64,
+        "t1": 19.78
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "It moves long, flat flippers like paddles!",
-        "t0": 28.78,
-        "t1": 32.44
+        "text": "It moves flippers like paddles.",
+        "t0": 19.78,
+        "t1": 21.92
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "It cannot hide in its shell, so it swims fast through the waves.",
-        "t0": 32.44,
-        "t1": 37.08
+        "text": "It cannot hide in its shell, so it swims through the waves.",
+        "t0": 21.92,
+        "t1": 25.86
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Both turtles love sun and water.",
-        "t0": 37.08,
-        "t1": 39.931
+        "text": "Both turtles like sun and water.",
+        "t0": 25.86,
+        "t1": 28.35
       }
     ]
   },
-  "p92": {
-    "audio": "p92.mp3",
-    "folio": 92,
+  "p66": {
+    "audio": "p66.mp3",
+    "folio": 66,
     "folios": [
-      92
+      66
     ],
-    "strand": "literature",
-    "title": "The Warm Sun and the North Wind",
+    "strand": "informational",
+    "title": "George Washington Carver Helps Farm Gardens",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 52.771,
+    "duration": 33.74,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "The North Wind and the Sun watch a man walk down a dirt road.",
-        "t0": 3.38,
-        "t1": 8.62
+        "text": "George Carver loves plants as a boy.",
+        "t0": 3.06,
+        "t1": 5.7
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "The man wears a thick, heavy cloak.",
-        "t0": 8.62,
-        "t1": 12.08
+        "text": "Neighbors call him the plant helper.",
+        "t0": 5.7,
+        "t1": 8.18
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "\"I am stronger than you!\" brags the cold Wind.",
-        "t0": 12.08,
-        "t1": 16.96
+        "text": "He cares for flowers in his yard.",
+        "t0": 8.18,
+        "t1": 10.34
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "\"Let us see who makes that man take off his cloak.\"",
-        "t0": 16.96,
-        "t1": 21.58
+        "text": "He studies at school and becomes a teacher.",
+        "t0": 10.34,
+        "t1": 13.54
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "First, the Wind blows hard through the tall trees!",
-        "t0": 21.58,
-        "t1": 26.22
+        "text": "Farmers in the South grow cotton in the dirt each year.",
+        "t0": 13.54,
+        "t1": 16.86
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Cold air shakes the branches, so the man wraps his cloak tight.",
-        "t0": 26.22,
-        "t1": 32.74
+        "text": "Soon the soil wears out.",
+        "t0": 16.86,
+        "t1": 19.06
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "The Wind puffs and puffs, yet the coat stays on.",
-        "t0": 32.74,
-        "t1": 37.42
+        "text": "Carver rides a wagon to visit farms.",
+        "t0": 19.06,
+        "t1": 21.62
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Next, the quiet, golden Sun shines down from the blue sky.",
-        "t0": 37.42,
-        "t1": 43.6
+        "text": "He teaches farmers to plant peanuts and corn.",
+        "t0": 21.62,
+        "t1": 24.72
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Soon the man feels warm and takes off his cloak with a smile!",
-        "t0": 43.6,
-        "t1": 49.02
+        "text": "Those crops put food into the dirt.",
+        "t0": 24.72,
+        "t1": 27.18
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Gentle words work better than force.",
-        "t0": 49.02,
-        "t1": 52.771
+        "text": "Carver makes soap, ink, and oil from peanuts.",
+        "t0": 27.18,
+        "t1": 30.94
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "His ideas help farms across the land.",
+        "t0": 30.94,
+        "t1": 33.74
+      }
+    ]
+  },
+  "p68": {
+    "audio": "p68.mp3",
+    "folio": 68,
+    "folios": [
+      68
+    ],
+    "strand": "literature",
+    "title": "Our Family Thanksgiving Table",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 35.67,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "November 26, 2026",
+        "t0": 2.4,
+        "t1": 4.3
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Dear Aunt Grace,",
+        "t0": 4.3,
+        "t1": 5.8
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Happy Thanksgiving from our home in New York.",
+        "t0": 5.8,
+        "t1": 7.94
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "All morning, Dad cooks a turkey in the kitchen.",
+        "t0": 7.94,
+        "t1": 11.82
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "I help Mom set forks and plates on the table.",
+        "t0": 11.82,
+        "t1": 16.64
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Grandma brings corn bread and apple pie from her farm.",
+        "t0": 16.64,
+        "t1": 20.0
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "My sister draws paper leaves for every chair.",
+        "t0": 20.0,
+        "t1": 23.04
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Before we eat, each person shares one thing we are thankful for.",
+        "t0": 23.04,
+        "t1": 27.24
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "After dinner, we watch football and play games in the yard.",
+        "t0": 27.24,
+        "t1": 31.3
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "We miss you today and send a hug.",
+        "t0": 31.3,
+        "t1": 33.78
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Love,",
+        "t0": 33.78,
+        "t1": 34.74
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Luke",
+        "t0": 34.74,
+        "t1": 35.67
       }
     ]
   },
@@ -2661,87 +2575,173 @@
     "strand": "informational",
     "title": "How Farm Apples Reach Our Table",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 41.651,
+    "duration": 34.28,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Where does the sweet, red apple in your bag come from?",
-        "t0": 3.4,
-        "t1": 7.96
+        "text": "Where does the apple in your bag come from?",
+        "t0": 2.42,
+        "t1": 5.68
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Its trip starts on a sunny farm in spring!",
-        "t0": 7.96,
-        "t1": 11.7
+        "text": "Its trip starts on a farm in spring.",
+        "t0": 5.68,
+        "t1": 8.44
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "White flowers open on the trees.",
-        "t0": 11.7,
-        "t1": 14.36
+        "text": "Flowers open on the trees.",
+        "t0": 8.44,
+        "t1": 10.54
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "Bees carry pollen from tree to tree.",
-        "t0": 14.36,
-        "t1": 17.32
+        "t0": 10.54,
+        "t1": 13.28
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "All summer, small, green apples grow in the sun.",
-        "t0": 17.32,
-        "t1": 21.84
+        "text": "All summer, apples grow in the sun.",
+        "t0": 13.28,
+        "t1": 16.24
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "By fall, the fruit turns ripe on the branch!",
-        "t0": 21.84,
-        "t1": 25.54
+        "text": "By fall, the fruit turns ripe on the branch.",
+        "t0": 16.24,
+        "t1": 19.76
       },
       {
         "idx": 7,
         "kind": "sentence",
         "text": "Workers climb up and pick each apple by hand.",
-        "t0": 25.54,
-        "t1": 29.52
+        "t0": 19.76,
+        "t1": 23.12
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Cold water washes off the fruit.",
-        "t0": 29.52,
-        "t1": 32.12
+        "text": "Water washes off the fruit.",
+        "t0": 23.12,
+        "t1": 25.36
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Workers pack the apples into boxes.",
-        "t0": 32.12,
-        "t1": 35.08
+        "t0": 25.36,
+        "t1": 28.14
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Trucks bring the boxes to stores in town.",
-        "t0": 35.08,
-        "t1": 38.44
+        "t0": 28.14,
+        "t1": 31.18
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "We buy the fruit and eat a snack at home!",
-        "t0": 38.44,
-        "t1": 41.651
+        "text": "We buy the fruit and eat a snack at home.",
+        "t0": 31.18,
+        "t1": 34.28
+      }
+    ]
+  },
+  "p92": {
+    "audio": "p92.mp3",
+    "folio": 92,
+    "folios": [
+      92
+    ],
+    "strand": "literature",
+    "title": "The Warm Sun and the North Wind",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 35.6,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "The North Wind and the Sun watch a man walk down a road.",
+        "t0": 2.46,
+        "t1": 6.7
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "The man wears a cloak.",
+        "t0": 6.7,
+        "t1": 8.24
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"I am stronger than you,\" brags the Wind.",
+        "t0": 8.24,
+        "t1": 10.78
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "\"Let us see who makes that man take off his cloak.\"",
+        "t0": 10.78,
+        "t1": 14.9
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "First, the Wind blows through the trees.",
+        "t0": 14.9,
+        "t1": 17.92
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Air shakes the branches, so the man wraps his cloak tight.",
+        "t0": 17.92,
+        "t1": 22.0
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The Wind puffs and puffs, yet the coat stays on.",
+        "t0": 22.0,
+        "t1": 25.6
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Next, the Sun shines down from the sky.",
+        "t0": 25.6,
+        "t1": 28.8
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Soon the man feels warm and takes off his cloak with a smile.",
+        "t0": 28.8,
+        "t1": 32.86
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Gentle words work better than force.",
+        "t0": 32.86,
+        "t1": 35.6
       }
     ]
   }

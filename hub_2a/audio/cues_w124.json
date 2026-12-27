@@ -127,101 +127,229 @@
       "strand": "literature",
       "title": "Baker Rosa's Big Red Soup Pot",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 54.691,
+      "duration": 41.57,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Every Saturday, Baker Rosa cooked warm soup in her kitchen next door.",
-          "t0": 2.82,
-          "t1": 9.14
+          "text": "Every Saturday, Baker Rosa cooked soup inside her kitchen next door.",
+          "t0": 2.22,
+          "t1": 6.56
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Toby and Ella walked past her window.",
-          "t0": 9.14,
-          "t1": 11.12
+          "t0": 6.56,
+          "t1": 9.0
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "They smelled carrots, corn, and peas!",
-          "t0": 11.12,
-          "t1": 14.24
+          "text": "They smelled carrots, corn, and peas.",
+          "t0": 9.0,
+          "t1": 11.54
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "\"What is inside your big red pot, Baker Rosa?\"",
-          "t0": 14.24,
-          "t1": 18.7
+          "text": "\"What is inside your pot, Baker Rosa?\"",
+          "t0": 11.54,
+          "t1": 13.44
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Toby asked with a smile.",
-          "t0": 18.7,
-          "t1": 21.54
+          "t0": 13.44,
+          "t1": 15.86
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Baker Rosa loved to share food with kids on her street.",
-          "t0": 21.54,
-          "t1": 26.36
+          "text": "Baker Rosa always liked sharing dinner with neighbors on her street.",
+          "t0": 15.86,
+          "t1": 19.6
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "\"Step onto the porch and taste it!\" she called.",
-          "t0": 26.36,
-          "t1": 29.5
+          "text": "\"Step onto the porch and taste some,\" she answered.",
+          "t0": 19.6,
+          "t1": 22.8
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "She filled two blue bowls with a spoon and handed each child a soft roll.",
-          "t0": 29.5,
-          "t1": 35.2
+          "text": "She filled two bowls with a spoon and handed each visitor a roll.",
+          "t0": 22.8,
+          "t1": 26.58
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "Toby and Ella tasted the soup.",
-          "t0": 35.2,
-          "t1": 38.18
+          "t0": 26.58,
+          "t1": 29.0
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "They carried a jar home for Mom and Dad too.",
-          "t0": 38.18,
-          "t1": 41.92
+          "text": "They also carried a jar home for Mom and Dad.",
+          "t0": 29.0,
+          "t1": 31.48
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Later that day, the kids wanted to thank Baker Rosa.",
-          "t0": 41.92,
-          "t1": 45.8
+          "text": "Later that afternoon, the children wanted to thank Baker Rosa.",
+          "t0": 31.48,
+          "t1": 35.18
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "They painted a wood spoon rest and tied a green bow on top.",
-          "t0": 45.8,
-          "t1": 50.76
+          "text": "They painted a wood spoon rest and tied a bow on top.",
+          "t0": 35.18,
+          "t1": 38.5
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "\"Thank you for your kind treat!\" they cheered at her door.",
-          "t0": 50.76,
-          "t1": 54.691
+          "text": "\"Thank you for your treat,\" they cheered at her door.",
+          "t0": 38.5,
+          "t1": 41.57
+        }
+      ]
+    },
+    "p48": {
+      "audio": "p48.mp3",
+      "folio": 48,
+      "folios": [
+        48
+      ],
+      "strand": "literature",
+      "title": "The Lion and the Helpful Little Mouse",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 48.54,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "One afternoon, a lion slept under a shady tree.",
+          "t0": 2.54,
+          "t1": 5.78
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "A mouse ran across the grass and bumped right into the lion's nose.",
+          "t0": 5.78,
+          "t1": 9.98
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "The lion woke up with a growl.",
+          "t0": 9.98,
+          "t1": 12.0
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "He placed his paw over the mouse.",
+          "t0": 12.0,
+          "t1": 14.22
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"Please spare me, King,\" squeaked the mouse.",
+          "t0": 14.22,
+          "t1": 17.34
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"If you let me go today, I promise to help you someday.\"",
+          "t0": 17.34,
+          "t1": 21.02
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The lion laughed softly.",
+          "t0": 21.02,
+          "t1": 23.02
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "How could a tiny mouse ever help a lion?",
+          "t0": 23.02,
+          "t1": 25.64
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Still, he lifted his paw and let the mouse run home.",
+          "t0": 25.64,
+          "t1": 29.22
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "A week later, hunters tied a rope net between two trees.",
+          "t0": 29.22,
+          "t1": 33.0
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "The lion walked right into the trap.",
+          "t0": 33.0,
+          "t1": 35.32
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "His roars echoed across the grass.",
+          "t0": 35.32,
+          "t1": 37.7
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "The mouse heard that cry and ran back.",
+          "t0": 37.7,
+          "t1": 40.24
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "He climbed the net and gnawed through the ropes.",
+          "t0": 40.24,
+          "t1": 43.24
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "At last, the lion stepped free.",
+          "t0": 43.24,
+          "t1": 45.64
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Even one little friend can become a hero.",
+          "t0": 45.64,
+          "t1": 48.54
         }
       ]
     },
@@ -235,143 +363,143 @@
       "strand": "informational",
       "title": "Finding Your Way With Maps and Globes",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 71.162,
+      "duration": 64.99,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Have you ever visited a new park and wondered which way to walk?",
-          "t0": 3.02,
-          "t1": 7.12
+          "text": "Have you ever visited a park and wondered which way to walk?",
+          "t0": 2.72,
+          "t1": 6.32
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "A map is a flat drawing that shows where roads, lakes, and buildings sit.",
-          "t0": 7.12,
-          "t1": 12.34
+          "text": "A map is a drawing that shows where roads, lakes, and buildings sit.",
+          "t0": 6.32,
+          "t1": 11.12
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "People use maps for many trips.",
-          "t0": 12.34,
-          "t1": 14.6
+          "text": "People use maps for trips.",
+          "t0": 11.12,
+          "t1": 13.22
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "One map shows the streets near your school.",
-          "t0": 14.6,
-          "t1": 17.5
+          "t0": 13.22,
+          "t1": 15.68
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "A big map shows states or countries!",
-          "t0": 17.5,
-          "t1": 20.24
+          "text": "Another map shows states or countries.",
+          "t0": 15.68,
+          "t1": 18.42
         },
         {
           "idx": 6,
           "kind": "sentence",
           "text": "In the corner of a map sits a star called a compass rose.",
-          "t0": 20.24,
-          "t1": 24.38
+          "t0": 18.42,
+          "t1": 22.1
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Its four points show four main ways to go.",
-          "t0": 24.38,
-          "t1": 27.12
+          "text": "Its four points show four ways to go.",
+          "t0": 22.1,
+          "t1": 24.92
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "They are North, East, South, and West.",
-          "t0": 27.12,
-          "t1": 29.78
+          "t0": 24.92,
+          "t1": 28.42
         },
         {
           "idx": 9,
           "kind": "sentence",
           "text": "North points up, and East points right.",
-          "t0": 29.78,
-          "t1": 33.4
+          "t0": 28.42,
+          "t1": 31.04
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "South points down, and West points left.",
-          "t0": 33.4,
-          "t1": 36.5
+          "t0": 31.04,
+          "t1": 34.1
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Many kids recall the order like a clock by saying, \"Never Eat Soggy Waffles!\"",
-          "t0": 36.5,
-          "t1": 41.7
+          "text": "Students remember the order like a clock by saying, \"Never Eat Soggy Waffles.\"",
+          "t0": 34.1,
+          "t1": 39.58
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "A globe is another tool that shows places on Earth.",
-          "t0": 41.7,
-          "t1": 45.26
+          "t0": 39.58,
+          "t1": 42.96
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Because Earth is shaped like a ball, a globe is a round model of our world.",
-          "t0": 45.26,
-          "t1": 49.96
+          "text": "Because Earth is shaped like a ball, a globe is a model of our world.",
+          "t0": 42.96,
+          "t1": 47.54
         },
         {
           "idx": 14,
           "kind": "sentence",
           "text": "Blue parts show oceans and seas.",
-          "t0": 49.96,
-          "t1": 52.64
+          "t0": 47.54,
+          "t1": 50.04
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "Green and brown parts show land.",
-          "t0": 52.64,
-          "t1": 54.62
+          "text": "Brown and green parts show land.",
+          "t0": 50.04,
+          "t1": 52.3
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "You can spin a globe with your hand to see how Earth turns!",
-          "t0": 54.62,
-          "t1": 58.531
+          "text": "You can spin a globe to watch how Earth turns.",
+          "t0": 52.3,
+          "t1": 55.22
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Both tools help us learn about our world.",
-          "t0": 58.831,
-          "t1": 61.971
+          "t0": 55.22,
+          "t1": 58.1
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "A flat map folds neatly into your bag for a walk.",
-          "t0": 61.971,
-          "t1": 65.791
+          "text": "A map folds into your bag for a walk.",
+          "t0": 58.4,
+          "t1": 60.8
         },
         {
           "idx": 19,
           "kind": "sentence",
-          "text": "A round globe stays on a desk and shows every sea and land on Earth.",
-          "t0": 65.791,
-          "t1": 71.162
+          "text": "A globe stays on a desk and shows every sea and land on Earth.",
+          "t0": 60.8,
+          "t1": 64.99
         }
       ]
     },
@@ -385,299 +513,199 @@
       "strand": "literature",
       "title": "Goldilocks and the Three Woodland Bears",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 116.482,
+      "duration": 89.46,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Long ago, Papa Bear, Mama Bear, and Little Bear lived in a log cottage in the woods.",
-          "t0": 3.38,
-          "t1": 10.58
+          "text": "Long ago, Papa Bear, Mama Bear, and Little Bear lived in a cottage in the woods.",
+          "t0": 2.58,
+          "t1": 8.12
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "One morning, Papa Bear cooked hot oatmeal for breakfast.",
-          "t0": 10.58,
-          "t1": 15.16
+          "text": "One morning, Papa Bear cooked oatmeal for breakfast.",
+          "t0": 8.12,
+          "t1": 11.28
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "It was too hot to eat right away.",
-          "t0": 15.16,
-          "t1": 17.8
+          "text": "Because it was steaming, they poured it into three bowls and walked down the path.",
+          "t0": 11.28,
+          "t1": 15.78
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "They poured it into three bowls and walked down the path while it cooled off.",
-          "t0": 17.8,
-          "t1": 22.84
+          "text": "Soon a girl named Goldilocks came up to the cottage.",
+          "t0": 15.78,
+          "t1": 19.14
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Soon a girl named Goldilocks walked by the house.",
-          "t0": 22.84,
-          "t1": 26.8
+          "text": "She forgot her manners and pushed open the door without knocking.",
+          "t0": 19.14,
+          "t1": 23.92
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "She forgot her manners and pushed open the door without knocking!",
-          "t0": 26.8,
-          "t1": 31.44
+          "text": "On the table sat three bowls.",
+          "t0": 23.92,
+          "t1": 25.14
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "On the table sat three bowls.",
-          "t0": 31.44,
-          "t1": 33.94
+          "text": "She tried the first bowl, which burned her tongue.",
+          "t0": 25.14,
+          "t1": 29.76
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "She tasted the big bowl first, but it was too hot.",
-          "t0": 33.94,
-          "t1": 38.08
+          "text": "Next, she tried the middle bowl, which felt cold.",
+          "t0": 29.76,
+          "t1": 32.9
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Next, she tasted the middle bowl, which was too cold.",
-          "t0": 38.08,
-          "t1": 42.04
+          "text": "Then she tried the third bowl.",
+          "t0": 32.9,
+          "t1": 34.62
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Then she tasted the small bowl.",
-          "t0": 42.04,
-          "t1": 46.04
+          "text": "Because it tasted sweet, she ate every spoonful.",
+          "t0": 34.62,
+          "t1": 36.7
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "It was warm and sweet, so she ate every bite!",
-          "t0": 46.04,
-          "t1": 49.72
+          "text": "Goldilocks saw three chairs beside the fire.",
+          "t0": 36.7,
+          "t1": 39.86
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "Feeling tired, Goldilocks saw three wood chairs by the fire.",
-          "t0": 49.72,
-          "t1": 53.28
+          "text": "Papa Bear's chair felt hard like rock.",
+          "t0": 39.86,
+          "t1": 42.4
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Papa Bear's tall chair felt hard like rock.",
-          "t0": 53.28,
-          "t1": 56.94
+          "text": "Mama Bear's chair sank down.",
+          "t0": 42.4,
+          "t1": 44.7
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "Mama Bear's wide chair sank too low.",
-          "t0": 56.94,
-          "t1": 60.1
+          "text": "Little Bear's chair felt right until crack!",
+          "t0": 44.7,
+          "t1": 47.5
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "Little Bear's small chair felt just right.",
-          "t0": 60.1,
-          "t1": 63.54
+          "text": "One leg broke apart.",
+          "t0": 47.5,
+          "t1": 49.12
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "Suddenly, crack!",
-          "t0": 63.54,
-          "t1": 65.34
+          "text": "Goldilocks climbed upstairs to a bedroom with three beds.",
+          "t0": 49.12,
+          "t1": 52.64
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "One leg broke apart.",
-          "t0": 65.34,
-          "t1": 67.491
+          "text": "The first bed felt lumpy.",
+          "t0": 52.64,
+          "t1": 54.38
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "Goldilocks went upstairs to a room with three neat beds.",
-          "t0": 67.791,
-          "t1": 72.751
+          "text": "The middle bed stood much too high.",
+          "t0": 54.38,
+          "t1": 56.9
         },
         {
           "idx": 19,
           "kind": "sentence",
-          "text": "The big bed was too hard, and the middle bed was too high.",
-          "t0": 72.751,
-          "t1": 77.511
+          "text": "The third bed felt like a cloud, so Goldilocks fell fast asleep.",
+          "t0": 57.2,
+          "t1": 61.6
         },
         {
           "idx": 20,
           "kind": "sentence",
-          "text": "The small bed felt soft as a cloud.",
-          "t0": 77.511,
-          "t1": 80.931
+          "text": "Minutes later, the bears came home together.",
+          "t0": 61.6,
+          "t1": 65.0
         },
         {
           "idx": 21,
           "kind": "sentence",
-          "text": "Soon Goldilocks was fast asleep.",
-          "t0": 80.931,
-          "t1": 82.851
+          "text": "\"Someone tasted my oatmeal!\" boomed Papa Bear.",
+          "t0": 65.0,
+          "t1": 68.14
         },
         {
           "idx": 22,
           "kind": "sentence",
-          "text": "Minutes later, the three bears came home.",
-          "t0": 82.851,
-          "t1": 87.671
+          "text": "\"Someone tasted mine too,\" said Mama Bear.",
+          "t0": 68.14,
+          "t1": 71.4
         },
         {
           "idx": 23,
           "kind": "sentence",
-          "text": "\"Someone tasted my oatmeal!\" boomed Papa Bear.",
-          "t0": 87.671,
-          "t1": 90.511
+          "text": "\"Someone ate all of mine,\" cried Little Bear, pointing at his chair.",
+          "t0": 71.4,
+          "t1": 76.3
         },
         {
           "idx": 24,
           "kind": "sentence",
-          "text": "\"Someone tasted mine too!\" said Mama Bear.",
-          "t0": 90.511,
-          "t1": 94.351
+          "text": "Upstairs, Papa Bear and Mama Bear saw blankets on their beds.",
+          "t0": 76.3,
+          "t1": 80.7
         },
         {
           "idx": 25,
           "kind": "sentence",
-          "text": "\"Someone ate all of mine!\" cried Little Bear, pointing at his broken chair.",
-          "t0": 94.351,
-          "t1": 100.191
+          "text": "\"Look!",
+          "t0": 80.7,
+          "t1": 81.7
         },
         {
           "idx": 26,
           "kind": "sentence",
-          "text": "Upstairs, Papa Bear and Mama Bear saw messy blankets on their beds.",
-          "t0": 100.191,
-          "t1": 106.871
+          "text": "Someone is still in my bed,\" cried Little Bear.",
+          "t0": 81.7,
+          "t1": 85.02
         },
         {
           "idx": 27,
           "kind": "sentence",
-          "text": "\"Look!",
-          "t0": 106.871,
-          "t1": 107.731
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "Someone is still in my bed!\" cried Little Bear.",
-          "t0": 107.731,
-          "t1": 109.931
-        },
-        {
-          "idx": 29,
-          "kind": "sentence",
-          "text": "Goldilocks woke up, gasped at the bears, and ran all the way home!",
-          "t0": 109.931,
-          "t1": 116.482
-        }
-      ]
-    },
-    "p48": {
-      "audio": "p48.mp3",
-      "folio": 48,
-      "folios": [
-        48
-      ],
-      "strand": "literature",
-      "title": "The Lion and the Helpful Little Mouse",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 61.171,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "One warm afternoon, a mighty lion slept under a shady acacia tree.",
-          "t0": 3.1,
-          "t1": 9.12
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "A tiny brown mouse scurried across the grass and bumped right into the lion's nose!",
-          "t0": 9.12,
-          "t1": 13.98
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Waking with a growl, the lion placed his huge paw over the trembling mouse.",
-          "t0": 13.98,
-          "t1": 19.46
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "\"Please spare me, great King!\" squeaked the little mouse.",
-          "t0": 19.46,
-          "t1": 23.8
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "\"If you let me go today, I promise to help you someday!\"",
-          "t0": 23.8,
-          "t1": 27.18
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "The lion chuckled at the thought that such a tiny creature could ever help him, yet he lifted his paw kindly and let the mouse run home.",
-          "t0": 27.18,
-          "t1": 38.0
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "A week later, hunters tied a thick rope net between two trees, and the lion walked straight into the trap!",
-          "t0": 38.0,
-          "t1": 45.7
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "His loud roars echoed across the plain.",
-          "t0": 45.7,
-          "t1": 48.98
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Hearing the cry, the little mouse raced back, climbed the net, and gnawed through the tough ropes until the lion stepped free.",
-          "t0": 48.98,
-          "t1": 57.62
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Even the smallest friend can be a big hero.",
-          "t0": 57.62,
-          "t1": 61.171
+          "text": "Goldilocks woke up, gasped at the bears, and ran home.",
+          "t0": 85.02,
+          "t1": 89.46
         }
       ]
     },
@@ -691,279 +719,150 @@
       "strand": "informational",
       "title": "Nora's Saturday Dolphin Notebook",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 86.402,
+      "duration": 64.19,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Today my class went to Ocean Bay Park and met Coach Wells!",
-          "t0": 2.84,
-          "t1": 7.9
+          "text": "Today my class visited Ocean Bay Park and met Coach Wells.",
+          "t0": 2.26,
+          "t1": 5.34
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "He works with sea animals.",
-          "t0": 7.9,
-          "t1": 9.9
+          "text": "He works with sea animals every day.",
+          "t0": 5.34,
+          "t1": 8.26
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "He taught us that dolphins and kids do many of the same things.",
-          "t0": 9.9,
-          "t1": 14.74
+          "t0": 8.26,
+          "t1": 11.84
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "First, Coach Wells told us how a dolphin pod works as a team to catch fish.",
-          "t0": 14.74,
-          "t1": 21.1
+          "text": "First, Coach Wells showed how a dolphin pod works as a team to catch fish.",
+          "t0": 11.84,
+          "t1": 16.14
         },
         {
           "idx": 5,
           "kind": "sentence",
           "text": "Half of the pod swims around a school of fish.",
-          "t0": 21.1,
-          "t1": 24.86
+          "t0": 16.14,
+          "t1": 18.78
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "The other dolphins chase the fish close together!",
-          "t0": 24.86,
-          "t1": 27.24
+          "text": "The other dolphins chase the fish together.",
+          "t0": 18.78,
+          "t1": 20.96
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "One dolphin can eat thirty pounds of fish in a day.",
-          "t0": 27.24,
-          "t1": 32.86
+          "text": "One dolphin eats thirty pounds of fish in a day.",
+          "t0": 20.96,
+          "t1": 23.8
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "That made me think of last Saturday in our yard.",
-          "t0": 32.86,
-          "t1": 36.2
+          "text": "That reminded me of Saturday in our yard.",
+          "t0": 23.8,
+          "t1": 26.26
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "I pulled carrots from the dirt while Mom held the bag open.",
-          "t0": 36.2,
-          "t1": 40.24
+          "text": "I pulled carrots from the dirt while Mom held the bag.",
+          "t0": 26.26,
+          "t1": 29.08
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Together, we carried the food inside!",
-          "t0": 40.24,
-          "t1": 43.32
+          "text": "Together, we carried the food inside.",
+          "t0": 29.08,
+          "t1": 31.28
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Next, we saw how dolphins zoom through the waves.",
-          "t0": 43.32,
-          "t1": 47.66
+          "text": "Next, we saw how dolphins move through waves.",
+          "t0": 31.28,
+          "t1": 34.34
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "Smooth side fins steer left and right.",
-          "t0": 47.66,
-          "t1": 51.24
+          "text": "Side fins steer left and right.",
+          "t0": 34.34,
+          "t1": 36.6
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Their strong flat tail fluke pumps up and down.",
-          "t0": 51.24,
-          "t1": 54.28
+          "text": "Their tail fluke pumps up and down.",
+          "t0": 36.6,
+          "t1": 38.88
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "Dolphins hold their breath under water for ten minutes, yet they are not fish!",
-          "t0": 54.28,
-          "t1": 60.32
+          "text": "Dolphins hold their breath underwater for ten minutes, even though they are not fish.",
+          "t0": 38.88,
+          "t1": 43.28
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "They swim to the top to breathe air through a blowhole on their heads.",
-          "t0": 60.32,
-          "t1": 65.851
+          "t0": 43.28,
+          "t1": 46.9
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "When I swam at the pool, I kicked my legs and held my breath for ten seconds.",
-          "t0": 66.151,
-          "t1": 72.231
+          "text": "At the pool, I kicked my legs and held my breath for ten seconds.",
+          "t0": 46.9,
+          "t1": 51.06
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "Last, Coach Wells played sea sounds for us.",
-          "t0": 72.231,
-          "t1": 75.811
+          "text": "Finally, Coach Wells played sea sounds for us.",
+          "t0": 51.36,
+          "t1": 54.36
         },
         {
           "idx": 18,
           "kind": "sentence",
           "text": "Dolphins click, whistle, and swim close to greet friends.",
-          "t0": 75.811,
-          "t1": 80.151
+          "t0": 54.36,
+          "t1": 58.3
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Dad taught me to whistle last week.",
-          "t0": 80.151,
-          "t1": 82.411
+          "t0": 58.3,
+          "t1": 60.46
         },
         {
           "idx": 20,
           "kind": "sentence",
-          "text": "Every night my family talks at dinner, just like a pod!",
-          "t0": 82.411,
-          "t1": 86.402
-        }
-      ]
-    },
-    "p86": {
-      "audio": "p86.mp3",
-      "folio": 86,
-      "folios": [
-        86,
-        87
-      ],
-      "strand": "informational",
-      "title": "Ruby the Painting Elephant",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 67.802,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Can an elephant paint a bright picture?",
-          "t0": 2.48,
-          "t1": 5.42
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "At a sunny zoo in the West lived an elephant named Ruby!",
-          "t0": 5.42,
-          "t1": 9.7
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Young Ruby had lots of pep and loved to explore.",
-          "t0": 9.7,
-          "t1": 13.88
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Her helpers saw a fun habit each day.",
-          "t0": 13.88,
-          "t1": 17.0
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Ruby picked up sticks with her trunk and drew lines and circles in the sand!",
-          "t0": 17.0,
-          "t1": 22.3
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Her helpers built a strong wood stand and clipped a wide white board on front.",
-          "t0": 22.3,
-          "t1": 28.0
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "They gave Ruby safe paints and thick brushes.",
-          "t0": 28.0,
-          "t1": 31.34
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Right away, Ruby held a brush in her trunk.",
-          "t0": 31.34,
-          "t1": 34.74
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "She swept bold lines of blue, gold, red, and green across the page!",
-          "t0": 34.74,
-          "t1": 40.82
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "No one ever made Ruby paint.",
-          "t0": 40.82,
-          "t1": 43.28
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Painting was a fun game for her busy mind!",
-          "t0": 43.28,
-          "t1": 46.22
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Best of all, Ruby picked her own paint colors.",
-          "t0": 46.22,
-          "t1": 49.76
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "She pointed her trunk at the cup of red or blue she wanted next.",
-          "t0": 49.76,
-          "t1": 54.1
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Guests from near and far loved Ruby's happy art.",
-          "t0": 54.1,
-          "t1": 58.14
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "The zoo sold many of her paintings.",
-          "t0": 58.14,
-          "t1": 60.851
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "That money helped care for wild elephants and build nice homes for zoo animals.",
-          "t0": 61.151,
-          "t1": 67.802
+          "text": "Every night my family talks at dinner, just like a pod.",
+          "t0": 60.46,
+          "t1": 64.19
         }
       ]
     },
@@ -977,150 +876,150 @@
       "strand": "informational",
       "title": "Hello From an African Elephant",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 82.322,
+      "duration": 64.37,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Hello there!",
-          "t0": 2.62,
-          "t1": 3.98
+          "text": "Hello, friends!",
+          "t0": 2.08,
+          "t1": 3.5
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "My name is Esther, and I am a big gray elephant.",
-          "t0": 3.98,
-          "t1": 7.66
+          "text": "My name is Esther, and I am an elephant.",
+          "t0": 3.5,
+          "t1": 6.46
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "I weigh as much as a school bus!",
-          "t0": 7.66,
-          "t1": 10.44
+          "text": "I weigh as much as a school bus.",
+          "t0": 6.46,
+          "t1": 8.76
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Still, you and I do many things in the same way.",
-          "t0": 10.44,
-          "t1": 13.72
+          "text": "Still, you and I do things in the same way.",
+          "t0": 8.76,
+          "t1": 11.6
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "My long trunk works like your nose, hand, and straw all in one!",
-          "t0": 13.72,
-          "t1": 18.8
+          "text": "My trunk works like your nose, hand, and straw all in one.",
+          "t0": 11.6,
+          "t1": 14.96
         },
         {
           "idx": 6,
           "kind": "subhead",
           "text": "Daily Meals on the Grassy Plain",
-          "t0": 18.8,
-          "t1": 21.48
+          "t0": 14.96,
+          "t1": 17.94
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "I walk across the warm plain with my group, called a herd.",
-          "t0": 21.48,
-          "t1": 25.86
+          "text": "I walk across the plain with my family herd.",
+          "t0": 17.94,
+          "t1": 20.74
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Looking for food keeps us busy all day!",
-          "t0": 25.86,
-          "t1": 28.82
+          "text": "Looking for plants keeps us busy all day.",
+          "t0": 20.74,
+          "t1": 23.46
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "I use the soft tip of my trunk like two fingers to pick grass, leaves, and fruit.",
-          "t0": 28.82,
-          "t1": 34.52
+          "text": "I use the tip of my trunk like fingers to pick grass, leaves, and fruit.",
+          "t0": 23.46,
+          "t1": 27.98
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Each day I eat three hundred pounds of plants and drink fifty jugs of water!",
-          "t0": 34.52,
-          "t1": 40.6
+          "text": "Each day I eat three hundred pounds of plants and drink fifty jugs of water.",
+          "t0": 27.98,
+          "t1": 32.58
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "I pull cool water into my trunk and spray it into my mouth.",
-          "t0": 40.6,
-          "t1": 44.74
+          "text": "I pull water into my trunk and spray it into my mouth.",
+          "t0": 32.58,
+          "t1": 35.78
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "I spray water on my back for a bath too.",
-          "t0": 44.74,
-          "t1": 47.38
+          "t0": 35.78,
+          "t1": 38.4
         },
         {
           "idx": 13,
           "kind": "subhead",
           "text": "Strong and Gentle",
-          "t0": 47.38,
-          "t1": 47.86
+          "t0": 38.4,
+          "t1": 38.82
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "My trunk is strong enough to lift heavy tree branches.",
-          "t0": 47.86,
-          "t1": 53.22
+          "text": "My trunk can lift tree branches off the ground.",
+          "t0": 38.82,
+          "t1": 42.82
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "At the same time, it is gentle enough to pick up one small berry without breaking it!",
-          "t0": 53.22,
-          "t1": 58.52
+          "text": "At the same time, it can pick up one berry without breaking it.",
+          "t0": 42.82,
+          "t1": 46.44
         },
         {
           "idx": 16,
           "kind": "subhead",
           "text": "Talking With My Herd",
-          "t0": 58.52,
-          "t1": 60.331
+          "t0": 46.44,
+          "t1": 48.02
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "Elephants use our trunks to share news too.",
-          "t0": 60.631,
-          "t1": 64.391
+          "text": "Elephants also use our trunks to share news.",
+          "t0": 48.02,
+          "t1": 50.94
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "When lions come near, I make a loud trumpet call to warn my herd.",
-          "t0": 64.391,
-          "t1": 70.111
+          "text": "When lions come near, I blow a trumpet call to warn my herd.",
+          "t0": 51.24,
+          "t1": 55.5
         },
         {
           "idx": 19,
           "kind": "sentence",
-          "text": "We also make deep low sounds that other herds feel through their feet miles away!",
-          "t0": 70.111,
-          "t1": 76.711
+          "text": "We also make low sounds that other herds feel through their feet miles away.",
+          "t0": 55.5,
+          "t1": 60.38
         },
         {
           "idx": 20,
           "kind": "sentence",
-          "text": "When I meet a friend, we wrap our trunks together like a warm hug.",
-          "t0": 76.711,
-          "t1": 82.322
+          "text": "When I meet a friend, we wrap our trunks like a hug.",
+          "t0": 60.38,
+          "t1": 64.37
         }
       ]
     },
@@ -1134,164 +1033,328 @@
       "strand": "literature",
       "title": "The Happy Prince and the Little Swallow",
       "voice": "Aoede",
-      "model": "gemini-2.5-flash-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 132.953,
+      "duration": 93.54,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "High on a stone column above a quiet city stood a tall golden statue.",
-          "t0": 3.34,
-          "t1": 7.52
+          "text": "High on a stone column above a city stood a statue of a prince.",
+          "t0": 2.76,
+          "t1": 7.0
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Two bright blue sapphires sparkled for his eyes, and every citizen called him the Happy Prince.",
-          "t0": 7.52,
-          "t1": 16.56
+          "text": "Two sapphires sparkled for his eyes.",
+          "t0": 7.0,
+          "t1": 9.56
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "One crisp autumn evening, a little swallow flew over the rooftops on his long journey south for winter.",
-          "t0": 16.56,
-          "t1": 21.92
+          "text": "Everyone in town called him the Happy Prince.",
+          "t0": 9.56,
+          "t1": 12.52
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Tired from flying all day, the bird landed softly between the statue's golden feet.",
-          "t0": 21.92,
-          "t1": 30.04
+          "text": "One autumn evening, a swallow flew over the roofs on his trip south for winter.",
+          "t0": 12.52,
+          "t1": 17.74
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "\"This high pedestal will make a safe bedroom for tonight,\" the swallow whispered.",
-          "t0": 30.04,
-          "t1": 35.26
+          "text": "Tired from flying, the bird landed between the statue's feet.",
+          "t0": 17.74,
+          "t1": 21.94
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Just then, a warm drop fell onto his wing!",
-          "t0": 35.26,
-          "t1": 38.84
+          "text": "\"This pedestal will make a bed for tonight,\" the bird whispered.",
+          "t0": 21.94,
+          "t1": 26.22
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Looking up in surprise, the bird saw tears rolling down the golden cheeks.",
-          "t0": 38.84,
-          "t1": 44.44
+          "text": "Then a drop fell onto his wing.",
+          "t0": 26.22,
+          "t1": 28.56
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "\"Why are you crying?\" asked the gentle swallow.",
-          "t0": 44.44,
-          "t1": 47.38
+          "text": "He looked up in surprise.",
+          "t0": 28.56,
+          "t1": 30.42
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "\"Neighbors call me the Happy Prince, yet my heart aches,\" the statue replied softly.",
-          "t0": 47.38,
-          "t1": 55.6
+          "text": "Tears rolled down the statue's cheeks.",
+          "t0": 30.42,
+          "t1": 33.06
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "\"From up here, I see hungry families in cold cottages, and my metal feet cannot move to help them.",
-          "t0": 55.6,
-          "t1": 62.72
+          "text": "\"Why are you crying?\" asked the swallow.",
+          "t0": 33.06,
+          "t1": 35.78
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Dear Swallow, will you stay one night as my helper?\"",
-          "t0": 62.72,
-          "t1": 66.611
+          "text": "\"People call me the Happy Prince, yet my heart aches,\" said the statue.",
+          "t0": 35.78,
+          "t1": 40.9
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "Although the swallow wished to reach warm sunny lands, he nodded kindly.",
-          "t0": 66.911,
-          "t1": 72.351
+          "text": "\"From up here, I watch hungry families inside cold homes.",
+          "t0": 40.9,
+          "t1": 45.1
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "\"Please pluck one blue sapphire from my eye,\" said the Prince.",
-          "t0": 72.351,
-          "t1": 76.951
+          "text": "My feet cannot move to help them.",
+          "t0": 45.1,
+          "t1": 47.38
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "\"Carry it to the mother sewing by candlelight across the lane so she can buy medicine and warm soup for her sick little boy.\"",
-          "t0": 76.951,
-          "t1": 85.091
+          "text": "Swallow, will you stay one night as my helper?\"",
+          "t0": 47.38,
+          "t1": 50.6
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "The swallow gasped at taking the Prince's eye, yet the statue begged him to help the child first.",
-          "t0": 85.091,
-          "t1": 91.191
+          "text": "The swallow wished to reach warmer lands, yet he nodded.",
+          "t0": 50.6,
+          "t1": 54.62
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "Flying silently through the dusk, the bird placed the jewel on the mother's table, bringing instant joy to her home.",
-          "t0": 91.191,
-          "t1": 100.431
+          "text": "\"Please take one sapphire from my eye,\" said the Prince.",
+          "t0": 54.62,
+          "t1": 58.56
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "Next evening, the Prince asked one last favor: \"Across the square stands a cold young girl with no winter coat.",
-          "t0": 100.431,
-          "t1": 108.951
+          "text": "\"Carry it to the mother across the lane.",
+          "t0": 58.56,
+          "t1": 61.43
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "Please bring her my second sapphire.\"",
-          "t0": 108.951,
-          "t1": 111.571
+          "text": "She sews by candlelight so she can buy soup for her sick boy.\"",
+          "t0": 61.73,
+          "t1": 65.43
         },
         {
           "idx": 19,
           "kind": "sentence",
-          "text": "\"Then you will not see at all!\" cried the swallow.",
-          "t0": 111.571,
-          "t1": 113.931
+          "text": "The swallow gasped at the plan.",
+          "t0": 65.43,
+          "t1": 67.57
         },
         {
           "idx": 20,
           "kind": "sentence",
-          "text": "Still, he carried the jewel to the grateful girl, and then flew straight back to the Prince's shoulder.",
-          "t0": 113.931,
-          "t1": 121.391
+          "text": "Still, he carried the jewel across the roofs and placed it on her table.",
+          "t0": 67.57,
+          "t1": 71.89
         },
         {
           "idx": 21,
           "kind": "sentence",
-          "text": "\"You gave away your sight out of kindness,\" said the loyal swallow.",
-          "t0": 121.391,
-          "t1": 126.242
+          "text": "The next night, the Prince asked one more favor.",
+          "t0": 71.89,
+          "t1": 75.03
         },
         {
           "idx": 22,
           "kind": "sentence",
-          "text": "\"I will stay beside you always and tell you every wonderful sight across the city.\"",
-          "t0": 126.542,
-          "t1": 132.953
+          "text": "\"Across the square stands a girl with no coat.",
+          "t0": 75.03,
+          "t1": 78.05
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Please bring her my second sapphire.\"",
+          "t0": 78.05,
+          "t1": 80.43
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "\"Then you will not see,\" cried the swallow.",
+          "t0": 80.43,
+          "t1": 82.43
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Still, he brought the jewel to the girl and flew back to the Prince.",
+          "t0": 82.43,
+          "t1": 87.17
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "\"You gave away your sight out of kindness,\" said the bird.",
+          "t0": 87.17,
+          "t1": 90.73
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "\"I will stay with you and tell you what I see.\"",
+          "t0": 90.73,
+          "t1": 93.54
+        }
+      ]
+    },
+    "p86": {
+      "audio": "p86.mp3",
+      "folio": 86,
+      "folios": [
+        86,
+        87
+      ],
+      "strand": "informational",
+      "title": "Ruby the Painting Elephant",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 53.18,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Could an elephant paint a picture?",
+          "t0": 1.96,
+          "t1": 4.18
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "At a zoo in the West lived an elephant named Ruby.",
+          "t0": 4.18,
+          "t1": 7.5
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Ruby had lots of pep and loved to explore.",
+          "t0": 7.5,
+          "t1": 10.9
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Her keepers saw a fun habit each day.",
+          "t0": 10.9,
+          "t1": 13.82
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Ruby lifted sticks with her trunk and drew lines in the sand.",
+          "t0": 13.82,
+          "t1": 17.4
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Her keepers built a wood stand and clipped a board onto the front.",
+          "t0": 17.4,
+          "t1": 21.1
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "They gave Ruby safe paints and brushes.",
+          "t0": 21.1,
+          "t1": 23.66
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Right away, Ruby held a brush in her trunk.",
+          "t0": 23.66,
+          "t1": 26.68
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "She swept bold lines of gold, blue, red, and green across the page.",
+          "t0": 26.68,
+          "t1": 31.34
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "No one ever made Ruby paint.",
+          "t0": 31.34,
+          "t1": 33.68
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Painting was a fun game for her mind.",
+          "t0": 33.68,
+          "t1": 36.16
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Best of all, Ruby picked her own colors.",
+          "t0": 36.16,
+          "t1": 39.14
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "She pointed her trunk toward the cup of red or blue she wanted next.",
+          "t0": 39.14,
+          "t1": 42.98
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Guests from near and far liked Ruby's artwork.",
+          "t0": 42.98,
+          "t1": 46.36
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "The zoo sold dozens of her paintings.",
+          "t0": 46.36,
+          "t1": 48.62
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "That money helped care for wild elephants and build homes for zoo animals.",
+          "t0": 48.62,
+          "t1": 53.18
         }
       ]
     },
@@ -1304,87 +1367,94 @@
       "strand": "literature",
       "title": "The Crow and the Clever Fox",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 58.011,
+      "duration": 39.16,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "One bright morning, a black crow found a tasty wedge of yellow cheese on a picnic table.",
-          "t0": 2.42,
-          "t1": 8.88
+          "text": "One morning, a crow found a piece of cheese on a bench.",
+          "t0": 1.82,
+          "t1": 5.24
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Flapping up to a high oak branch, she held the prize tightly in her beak.",
-          "t0": 8.88,
-          "t1": 13.96
+          "text": "She flapped up to an oak branch and held the prize in her beak.",
+          "t0": 5.24,
+          "t1": 8.58
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Soon a hungry red fox trotted down the forest path and smelled the cheese.",
-          "t0": 13.96,
-          "t1": 19.18
+          "text": "Soon a fox trotted along the trail and smelled the cheese.",
+          "t0": 8.58,
+          "t1": 12.0
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Knowing he could not climb the tree, the sly fox sat beneath the branch and put on his sweetest smile.",
-          "t0": 19.18,
-          "t1": 26.66
+          "text": "Because he could not climb the tree, the fox sat beneath the branch and smiled.",
+          "t0": 12.0,
+          "t1": 16.36
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "\"Good morning, noble Crow!\" he called up smoothly.",
-          "t0": 26.66,
-          "t1": 29.9
+          "text": "\"Good morning, Crow,\" he called up.",
+          "t0": 16.36,
+          "t1": 18.62
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "\"Your glossy feathers shine brighter than any bird in the woods!",
-          "t0": 29.9,
-          "t1": 34.06
+          "text": "\"Your feathers shine more than any bird in the woods.",
+          "t0": 18.62,
+          "t1": 21.64
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Surely your singing voice must be the prettiest in the kingdom too!\"",
-          "t0": 34.06,
-          "t1": 39.98
+          "text": "Surely your voice is the best in the land too.\"",
+          "t0": 21.64,
+          "t1": 24.48
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Puffed with pride and eager to boast, the crow opened her beak wide to let out a loud \"Caw!\"",
-          "t0": 39.98,
-          "t1": 46.66
+          "text": "Puffed with pride, the crow wanted to boast.",
+          "t0": 24.48,
+          "t1": 27.36
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Down tumbled the cheese, and the fox snatched it right away.",
-          "t0": 46.66,
-          "t1": 50.96
+          "text": "She opened her beak to sing a loud \"Caw!\"",
+          "t0": 27.36,
+          "t1": 30.06
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "\"Thank you for breakfast,\" laughed the fox.",
-          "t0": 50.96,
-          "t1": 54.0
+          "text": "Down fell the cheese, and the fox snatched it right away.",
+          "t0": 30.06,
+          "t1": 33.4
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "\"Never trust sudden flattery from someone eyeing your lunch!\"",
-          "t0": 54.0,
-          "t1": 58.011
+          "text": "\"Thank you for breakfast,\" laughed the fox.",
+          "t0": 33.4,
+          "t1": 36.04
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "\"Never trust flattery from someone eyeing your lunch.\"",
+          "t0": 36.04,
+          "t1": 39.16
         }
       ]
     },
@@ -1397,130 +1467,113 @@
       "strand": "informational",
       "title": "The Liberty Bell in Philadelphia",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 62.451,
+      "duration": 58.42,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "In an old brick park in the East stands one of our country's great treasures.",
-          "t0": 2.96,
-          "t1": 8.28
+          "text": "Inside a brick park in the East stands one of our country's treasures.",
+          "t0": 2.14,
+          "t1": 5.78
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "It is the Liberty Bell!",
-          "t0": 8.28,
-          "t1": 11.4
+          "text": "It is the Liberty Bell.",
+          "t0": 5.78,
+          "t1": 6.2
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Makers poured hot bronze metal to shape this bell long ago.",
-          "t0": 11.4,
-          "t1": 16.5
+          "text": "Makers poured bronze metal to cast this bell long ago.",
+          "t0": 6.2,
+          "t1": 7.44
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "It weighs two thousand pounds.",
-          "t0": 16.5,
-          "t1": 17.82
+          "text": "It weighs two thousand pounds, as heavy as a car.",
+          "t0": 7.44,
+          "t1": 11.16
         },
         {
           "idx": 5,
-          "kind": "sentence",
-          "text": "That is as heavy as a small car!",
-          "t0": 17.82,
-          "t1": 19.76
+          "kind": "subhead",
+          "text": "Ringing Out Big News",
+          "t0": 11.16,
+          "t1": 11.88
         },
         {
           "idx": 6,
-          "kind": "subhead",
-          "text": "Ringing Out Big News",
-          "t0": 19.76,
-          "t1": 22.4
+          "kind": "sentence",
+          "text": "Long ago, towns had no phones or TVs.",
+          "t0": 11.88,
+          "t1": 13.18
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Long ago, towns had no phones or TVs.",
-          "t0": 22.4,
-          "t1": 25.94
+          "text": "People used tower bells to call neighbors together.",
+          "t0": 13.18,
+          "t1": 14.42
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "People used tall tower bells to call neighbors together.",
-          "t0": 25.94,
-          "t1": 28.78
+          "text": "Whenever the bell rang inside the tower, families ran to the square.",
+          "t0": 14.42,
+          "t1": 16.76
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "When the big bell rang high up in the tower, families ran to the square.",
-          "t0": 28.78,
-          "t1": 35.98
+          "text": "They came to hear news about freedom.",
+          "t0": 16.76,
+          "t1": 19.94
         },
         {
           "idx": 10,
-          "kind": "sentence",
-          "text": "They came to hear big news about freedom!",
-          "t0": 35.98,
-          "t1": 39.08
+          "kind": "subhead",
+          "text": "A Famous Crack",
+          "t0": 19.94,
+          "t1": 20.36
         },
         {
           "idx": 11,
-          "kind": "subhead",
-          "text": "A Famous Crack",
-          "t0": 39.08,
-          "t1": 40.98
+          "kind": "sentence",
+          "text": "After years of ringing, a crack grew up the side of the bell.",
+          "t0": 20.36,
+          "t1": 23.06
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "After years of ringing, a thin crack grew up the side of the bell.",
-          "t0": 40.98,
-          "t1": 45.28
+          "text": "Workers tried to fix the metal.",
+          "t0": 23.06,
+          "t1": 24.56
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Workers tried to fix the metal.",
-          "t0": 45.28,
-          "t1": 48.12
+          "text": "Still, when the bell rang on George Washington's birthday, the crack grew too wide to ring again.",
+          "t0": 24.56,
+          "t1": 27.14
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "Still, when the bell rang on George Washington's birthday, the crack grew too wide to ring again!",
-          "t0": 48.12,
-          "t1": 56.3
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Today, guests read the words on top and smile at this quiet bell of freedom.",
-          "t0": 56.3,
-          "t1": 62.451
+          "text": "Today, guests read the words on top and smile at this bell of freedom.",
+          "t0": 27.14,
+          "t1": 58.42
         }
       ]
     }
   },
   "openers": {
-    "u2_opener": {
-      "audio": "u2_opener.mp3",
-      "unit_num": 2,
-      "voice": "Aoede",
-      "model": "gemini-2.5-flash-preview-tts",
-      "rate": "+0%",
-      "duration": 18.731,
-      "text": "Unit 2. Goldilocks & the Three Bears · Classic Folktales. Use context clues and real-life connections for story words. Map characters, setting, and S.W.B.S.T. folktale events. Write one polite rule you follow when visiting a friend's house.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u1_opener": {
       "audio": "u1_opener.mp3",
       "unit_num": 1,
@@ -1529,6 +1582,16 @@
       "rate": "+0%",
       "duration": 23.611,
       "text": "Unit 1. Neighbors & Busy Pollinators · Kind Actions. Spot root words and endings (-s, -ed, -ing). Find story details, an 'I' poem speaker, and AABB rhyme. Write one kind thing you did for a family member or neighbor.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u2_opener": {
+      "audio": "u2_opener.mp3",
+      "unit_num": 2,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "rate": "+0%",
+      "duration": 18.731,
+      "text": "Unit 2. Goldilocks & the Three Bears · Classic Folktales. Use context clues and real-life connections for story words. Map characters, setting, and S.W.B.S.T. folktale events. Write one polite rule you follow when visiting a friend's house.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u3_opener": {
@@ -1695,101 +1758,229 @@
     "strand": "literature",
     "title": "Baker Rosa's Big Red Soup Pot",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 54.691,
+    "duration": 41.57,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Every Saturday, Baker Rosa cooked warm soup in her kitchen next door.",
-        "t0": 2.82,
-        "t1": 9.14
+        "text": "Every Saturday, Baker Rosa cooked soup inside her kitchen next door.",
+        "t0": 2.22,
+        "t1": 6.56
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Toby and Ella walked past her window.",
-        "t0": 9.14,
-        "t1": 11.12
+        "t0": 6.56,
+        "t1": 9.0
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "They smelled carrots, corn, and peas!",
-        "t0": 11.12,
-        "t1": 14.24
+        "text": "They smelled carrots, corn, and peas.",
+        "t0": 9.0,
+        "t1": 11.54
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "\"What is inside your big red pot, Baker Rosa?\"",
-        "t0": 14.24,
-        "t1": 18.7
+        "text": "\"What is inside your pot, Baker Rosa?\"",
+        "t0": 11.54,
+        "t1": 13.44
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Toby asked with a smile.",
-        "t0": 18.7,
-        "t1": 21.54
+        "t0": 13.44,
+        "t1": 15.86
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Baker Rosa loved to share food with kids on her street.",
-        "t0": 21.54,
-        "t1": 26.36
+        "text": "Baker Rosa always liked sharing dinner with neighbors on her street.",
+        "t0": 15.86,
+        "t1": 19.6
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "\"Step onto the porch and taste it!\" she called.",
-        "t0": 26.36,
-        "t1": 29.5
+        "text": "\"Step onto the porch and taste some,\" she answered.",
+        "t0": 19.6,
+        "t1": 22.8
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "She filled two blue bowls with a spoon and handed each child a soft roll.",
-        "t0": 29.5,
-        "t1": 35.2
+        "text": "She filled two bowls with a spoon and handed each visitor a roll.",
+        "t0": 22.8,
+        "t1": 26.58
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "Toby and Ella tasted the soup.",
-        "t0": 35.2,
-        "t1": 38.18
+        "t0": 26.58,
+        "t1": 29.0
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "They carried a jar home for Mom and Dad too.",
-        "t0": 38.18,
-        "t1": 41.92
+        "text": "They also carried a jar home for Mom and Dad.",
+        "t0": 29.0,
+        "t1": 31.48
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Later that day, the kids wanted to thank Baker Rosa.",
-        "t0": 41.92,
-        "t1": 45.8
+        "text": "Later that afternoon, the children wanted to thank Baker Rosa.",
+        "t0": 31.48,
+        "t1": 35.18
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "They painted a wood spoon rest and tied a green bow on top.",
-        "t0": 45.8,
-        "t1": 50.76
+        "text": "They painted a wood spoon rest and tied a bow on top.",
+        "t0": 35.18,
+        "t1": 38.5
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "\"Thank you for your kind treat!\" they cheered at her door.",
-        "t0": 50.76,
-        "t1": 54.691
+        "text": "\"Thank you for your treat,\" they cheered at her door.",
+        "t0": 38.5,
+        "t1": 41.57
+      }
+    ]
+  },
+  "p48": {
+    "audio": "p48.mp3",
+    "folio": 48,
+    "folios": [
+      48
+    ],
+    "strand": "literature",
+    "title": "The Lion and the Helpful Little Mouse",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 48.54,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "One afternoon, a lion slept under a shady tree.",
+        "t0": 2.54,
+        "t1": 5.78
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "A mouse ran across the grass and bumped right into the lion's nose.",
+        "t0": 5.78,
+        "t1": 9.98
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "The lion woke up with a growl.",
+        "t0": 9.98,
+        "t1": 12.0
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "He placed his paw over the mouse.",
+        "t0": 12.0,
+        "t1": 14.22
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"Please spare me, King,\" squeaked the mouse.",
+        "t0": 14.22,
+        "t1": 17.34
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"If you let me go today, I promise to help you someday.\"",
+        "t0": 17.34,
+        "t1": 21.02
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The lion laughed softly.",
+        "t0": 21.02,
+        "t1": 23.02
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "How could a tiny mouse ever help a lion?",
+        "t0": 23.02,
+        "t1": 25.64
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Still, he lifted his paw and let the mouse run home.",
+        "t0": 25.64,
+        "t1": 29.22
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "A week later, hunters tied a rope net between two trees.",
+        "t0": 29.22,
+        "t1": 33.0
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "The lion walked right into the trap.",
+        "t0": 33.0,
+        "t1": 35.32
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "His roars echoed across the grass.",
+        "t0": 35.32,
+        "t1": 37.7
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "The mouse heard that cry and ran back.",
+        "t0": 37.7,
+        "t1": 40.24
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "He climbed the net and gnawed through the ropes.",
+        "t0": 40.24,
+        "t1": 43.24
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "At last, the lion stepped free.",
+        "t0": 43.24,
+        "t1": 45.64
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Even one little friend can become a hero.",
+        "t0": 45.64,
+        "t1": 48.54
       }
     ]
   },
@@ -1803,143 +1994,143 @@
     "strand": "informational",
     "title": "Finding Your Way With Maps and Globes",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 71.162,
+    "duration": 64.99,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Have you ever visited a new park and wondered which way to walk?",
-        "t0": 3.02,
-        "t1": 7.12
+        "text": "Have you ever visited a park and wondered which way to walk?",
+        "t0": 2.72,
+        "t1": 6.32
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "A map is a flat drawing that shows where roads, lakes, and buildings sit.",
-        "t0": 7.12,
-        "t1": 12.34
+        "text": "A map is a drawing that shows where roads, lakes, and buildings sit.",
+        "t0": 6.32,
+        "t1": 11.12
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "People use maps for many trips.",
-        "t0": 12.34,
-        "t1": 14.6
+        "text": "People use maps for trips.",
+        "t0": 11.12,
+        "t1": 13.22
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "One map shows the streets near your school.",
-        "t0": 14.6,
-        "t1": 17.5
+        "t0": 13.22,
+        "t1": 15.68
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "A big map shows states or countries!",
-        "t0": 17.5,
-        "t1": 20.24
+        "text": "Another map shows states or countries.",
+        "t0": 15.68,
+        "t1": 18.42
       },
       {
         "idx": 6,
         "kind": "sentence",
         "text": "In the corner of a map sits a star called a compass rose.",
-        "t0": 20.24,
-        "t1": 24.38
+        "t0": 18.42,
+        "t1": 22.1
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Its four points show four main ways to go.",
-        "t0": 24.38,
-        "t1": 27.12
+        "text": "Its four points show four ways to go.",
+        "t0": 22.1,
+        "t1": 24.92
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "They are North, East, South, and West.",
-        "t0": 27.12,
-        "t1": 29.78
+        "t0": 24.92,
+        "t1": 28.42
       },
       {
         "idx": 9,
         "kind": "sentence",
         "text": "North points up, and East points right.",
-        "t0": 29.78,
-        "t1": 33.4
+        "t0": 28.42,
+        "t1": 31.04
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "South points down, and West points left.",
-        "t0": 33.4,
-        "t1": 36.5
+        "t0": 31.04,
+        "t1": 34.1
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Many kids recall the order like a clock by saying, \"Never Eat Soggy Waffles!\"",
-        "t0": 36.5,
-        "t1": 41.7
+        "text": "Students remember the order like a clock by saying, \"Never Eat Soggy Waffles.\"",
+        "t0": 34.1,
+        "t1": 39.58
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "A globe is another tool that shows places on Earth.",
-        "t0": 41.7,
-        "t1": 45.26
+        "t0": 39.58,
+        "t1": 42.96
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Because Earth is shaped like a ball, a globe is a round model of our world.",
-        "t0": 45.26,
-        "t1": 49.96
+        "text": "Because Earth is shaped like a ball, a globe is a model of our world.",
+        "t0": 42.96,
+        "t1": 47.54
       },
       {
         "idx": 14,
         "kind": "sentence",
         "text": "Blue parts show oceans and seas.",
-        "t0": 49.96,
-        "t1": 52.64
+        "t0": 47.54,
+        "t1": 50.04
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "Green and brown parts show land.",
-        "t0": 52.64,
-        "t1": 54.62
+        "text": "Brown and green parts show land.",
+        "t0": 50.04,
+        "t1": 52.3
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "You can spin a globe with your hand to see how Earth turns!",
-        "t0": 54.62,
-        "t1": 58.531
+        "text": "You can spin a globe to watch how Earth turns.",
+        "t0": 52.3,
+        "t1": 55.22
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Both tools help us learn about our world.",
-        "t0": 58.831,
-        "t1": 61.971
+        "t0": 55.22,
+        "t1": 58.1
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "A flat map folds neatly into your bag for a walk.",
-        "t0": 61.971,
-        "t1": 65.791
+        "text": "A map folds into your bag for a walk.",
+        "t0": 58.4,
+        "t1": 60.8
       },
       {
         "idx": 19,
         "kind": "sentence",
-        "text": "A round globe stays on a desk and shows every sea and land on Earth.",
-        "t0": 65.791,
-        "t1": 71.162
+        "text": "A globe stays on a desk and shows every sea and land on Earth.",
+        "t0": 60.8,
+        "t1": 64.99
       }
     ]
   },
@@ -1953,299 +2144,199 @@
     "strand": "literature",
     "title": "Goldilocks and the Three Woodland Bears",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 116.482,
+    "duration": 89.46,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Long ago, Papa Bear, Mama Bear, and Little Bear lived in a log cottage in the woods.",
-        "t0": 3.38,
-        "t1": 10.58
+        "text": "Long ago, Papa Bear, Mama Bear, and Little Bear lived in a cottage in the woods.",
+        "t0": 2.58,
+        "t1": 8.12
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "One morning, Papa Bear cooked hot oatmeal for breakfast.",
-        "t0": 10.58,
-        "t1": 15.16
+        "text": "One morning, Papa Bear cooked oatmeal for breakfast.",
+        "t0": 8.12,
+        "t1": 11.28
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "It was too hot to eat right away.",
-        "t0": 15.16,
-        "t1": 17.8
+        "text": "Because it was steaming, they poured it into three bowls and walked down the path.",
+        "t0": 11.28,
+        "t1": 15.78
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "They poured it into three bowls and walked down the path while it cooled off.",
-        "t0": 17.8,
-        "t1": 22.84
+        "text": "Soon a girl named Goldilocks came up to the cottage.",
+        "t0": 15.78,
+        "t1": 19.14
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Soon a girl named Goldilocks walked by the house.",
-        "t0": 22.84,
-        "t1": 26.8
+        "text": "She forgot her manners and pushed open the door without knocking.",
+        "t0": 19.14,
+        "t1": 23.92
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "She forgot her manners and pushed open the door without knocking!",
-        "t0": 26.8,
-        "t1": 31.44
+        "text": "On the table sat three bowls.",
+        "t0": 23.92,
+        "t1": 25.14
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "On the table sat three bowls.",
-        "t0": 31.44,
-        "t1": 33.94
+        "text": "She tried the first bowl, which burned her tongue.",
+        "t0": 25.14,
+        "t1": 29.76
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "She tasted the big bowl first, but it was too hot.",
-        "t0": 33.94,
-        "t1": 38.08
+        "text": "Next, she tried the middle bowl, which felt cold.",
+        "t0": 29.76,
+        "t1": 32.9
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Next, she tasted the middle bowl, which was too cold.",
-        "t0": 38.08,
-        "t1": 42.04
+        "text": "Then she tried the third bowl.",
+        "t0": 32.9,
+        "t1": 34.62
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Then she tasted the small bowl.",
-        "t0": 42.04,
-        "t1": 46.04
+        "text": "Because it tasted sweet, she ate every spoonful.",
+        "t0": 34.62,
+        "t1": 36.7
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "It was warm and sweet, so she ate every bite!",
-        "t0": 46.04,
-        "t1": 49.72
+        "text": "Goldilocks saw three chairs beside the fire.",
+        "t0": 36.7,
+        "t1": 39.86
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "Feeling tired, Goldilocks saw three wood chairs by the fire.",
-        "t0": 49.72,
-        "t1": 53.28
+        "text": "Papa Bear's chair felt hard like rock.",
+        "t0": 39.86,
+        "t1": 42.4
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Papa Bear's tall chair felt hard like rock.",
-        "t0": 53.28,
-        "t1": 56.94
+        "text": "Mama Bear's chair sank down.",
+        "t0": 42.4,
+        "t1": 44.7
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "Mama Bear's wide chair sank too low.",
-        "t0": 56.94,
-        "t1": 60.1
+        "text": "Little Bear's chair felt right until crack!",
+        "t0": 44.7,
+        "t1": 47.5
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "Little Bear's small chair felt just right.",
-        "t0": 60.1,
-        "t1": 63.54
+        "text": "One leg broke apart.",
+        "t0": 47.5,
+        "t1": 49.12
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "Suddenly, crack!",
-        "t0": 63.54,
-        "t1": 65.34
+        "text": "Goldilocks climbed upstairs to a bedroom with three beds.",
+        "t0": 49.12,
+        "t1": 52.64
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "One leg broke apart.",
-        "t0": 65.34,
-        "t1": 67.491
+        "text": "The first bed felt lumpy.",
+        "t0": 52.64,
+        "t1": 54.38
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "Goldilocks went upstairs to a room with three neat beds.",
-        "t0": 67.791,
-        "t1": 72.751
+        "text": "The middle bed stood much too high.",
+        "t0": 54.38,
+        "t1": 56.9
       },
       {
         "idx": 19,
         "kind": "sentence",
-        "text": "The big bed was too hard, and the middle bed was too high.",
-        "t0": 72.751,
-        "t1": 77.511
+        "text": "The third bed felt like a cloud, so Goldilocks fell fast asleep.",
+        "t0": 57.2,
+        "t1": 61.6
       },
       {
         "idx": 20,
         "kind": "sentence",
-        "text": "The small bed felt soft as a cloud.",
-        "t0": 77.511,
-        "t1": 80.931
+        "text": "Minutes later, the bears came home together.",
+        "t0": 61.6,
+        "t1": 65.0
       },
       {
         "idx": 21,
         "kind": "sentence",
-        "text": "Soon Goldilocks was fast asleep.",
-        "t0": 80.931,
-        "t1": 82.851
+        "text": "\"Someone tasted my oatmeal!\" boomed Papa Bear.",
+        "t0": 65.0,
+        "t1": 68.14
       },
       {
         "idx": 22,
         "kind": "sentence",
-        "text": "Minutes later, the three bears came home.",
-        "t0": 82.851,
-        "t1": 87.671
+        "text": "\"Someone tasted mine too,\" said Mama Bear.",
+        "t0": 68.14,
+        "t1": 71.4
       },
       {
         "idx": 23,
         "kind": "sentence",
-        "text": "\"Someone tasted my oatmeal!\" boomed Papa Bear.",
-        "t0": 87.671,
-        "t1": 90.511
+        "text": "\"Someone ate all of mine,\" cried Little Bear, pointing at his chair.",
+        "t0": 71.4,
+        "t1": 76.3
       },
       {
         "idx": 24,
         "kind": "sentence",
-        "text": "\"Someone tasted mine too!\" said Mama Bear.",
-        "t0": 90.511,
-        "t1": 94.351
+        "text": "Upstairs, Papa Bear and Mama Bear saw blankets on their beds.",
+        "t0": 76.3,
+        "t1": 80.7
       },
       {
         "idx": 25,
         "kind": "sentence",
-        "text": "\"Someone ate all of mine!\" cried Little Bear, pointing at his broken chair.",
-        "t0": 94.351,
-        "t1": 100.191
+        "text": "\"Look!",
+        "t0": 80.7,
+        "t1": 81.7
       },
       {
         "idx": 26,
         "kind": "sentence",
-        "text": "Upstairs, Papa Bear and Mama Bear saw messy blankets on their beds.",
-        "t0": 100.191,
-        "t1": 106.871
+        "text": "Someone is still in my bed,\" cried Little Bear.",
+        "t0": 81.7,
+        "t1": 85.02
       },
       {
         "idx": 27,
         "kind": "sentence",
-        "text": "\"Look!",
-        "t0": 106.871,
-        "t1": 107.731
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "Someone is still in my bed!\" cried Little Bear.",
-        "t0": 107.731,
-        "t1": 109.931
-      },
-      {
-        "idx": 29,
-        "kind": "sentence",
-        "text": "Goldilocks woke up, gasped at the bears, and ran all the way home!",
-        "t0": 109.931,
-        "t1": 116.482
-      }
-    ]
-  },
-  "p48": {
-    "audio": "p48.mp3",
-    "folio": 48,
-    "folios": [
-      48
-    ],
-    "strand": "literature",
-    "title": "The Lion and the Helpful Little Mouse",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 61.171,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "One warm afternoon, a mighty lion slept under a shady acacia tree.",
-        "t0": 3.1,
-        "t1": 9.12
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "A tiny brown mouse scurried across the grass and bumped right into the lion's nose!",
-        "t0": 9.12,
-        "t1": 13.98
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Waking with a growl, the lion placed his huge paw over the trembling mouse.",
-        "t0": 13.98,
-        "t1": 19.46
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "\"Please spare me, great King!\" squeaked the little mouse.",
-        "t0": 19.46,
-        "t1": 23.8
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "\"If you let me go today, I promise to help you someday!\"",
-        "t0": 23.8,
-        "t1": 27.18
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "The lion chuckled at the thought that such a tiny creature could ever help him, yet he lifted his paw kindly and let the mouse run home.",
-        "t0": 27.18,
-        "t1": 38.0
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "A week later, hunters tied a thick rope net between two trees, and the lion walked straight into the trap!",
-        "t0": 38.0,
-        "t1": 45.7
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "His loud roars echoed across the plain.",
-        "t0": 45.7,
-        "t1": 48.98
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Hearing the cry, the little mouse raced back, climbed the net, and gnawed through the tough ropes until the lion stepped free.",
-        "t0": 48.98,
-        "t1": 57.62
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Even the smallest friend can be a big hero.",
-        "t0": 57.62,
-        "t1": 61.171
+        "text": "Goldilocks woke up, gasped at the bears, and ran home.",
+        "t0": 85.02,
+        "t1": 89.46
       }
     ]
   },
@@ -2259,279 +2350,150 @@
     "strand": "informational",
     "title": "Nora's Saturday Dolphin Notebook",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 86.402,
+    "duration": 64.19,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Today my class went to Ocean Bay Park and met Coach Wells!",
-        "t0": 2.84,
-        "t1": 7.9
+        "text": "Today my class visited Ocean Bay Park and met Coach Wells.",
+        "t0": 2.26,
+        "t1": 5.34
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "He works with sea animals.",
-        "t0": 7.9,
-        "t1": 9.9
+        "text": "He works with sea animals every day.",
+        "t0": 5.34,
+        "t1": 8.26
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "He taught us that dolphins and kids do many of the same things.",
-        "t0": 9.9,
-        "t1": 14.74
+        "t0": 8.26,
+        "t1": 11.84
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "First, Coach Wells told us how a dolphin pod works as a team to catch fish.",
-        "t0": 14.74,
-        "t1": 21.1
+        "text": "First, Coach Wells showed how a dolphin pod works as a team to catch fish.",
+        "t0": 11.84,
+        "t1": 16.14
       },
       {
         "idx": 5,
         "kind": "sentence",
         "text": "Half of the pod swims around a school of fish.",
-        "t0": 21.1,
-        "t1": 24.86
+        "t0": 16.14,
+        "t1": 18.78
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "The other dolphins chase the fish close together!",
-        "t0": 24.86,
-        "t1": 27.24
+        "text": "The other dolphins chase the fish together.",
+        "t0": 18.78,
+        "t1": 20.96
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "One dolphin can eat thirty pounds of fish in a day.",
-        "t0": 27.24,
-        "t1": 32.86
+        "text": "One dolphin eats thirty pounds of fish in a day.",
+        "t0": 20.96,
+        "t1": 23.8
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "That made me think of last Saturday in our yard.",
-        "t0": 32.86,
-        "t1": 36.2
+        "text": "That reminded me of Saturday in our yard.",
+        "t0": 23.8,
+        "t1": 26.26
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "I pulled carrots from the dirt while Mom held the bag open.",
-        "t0": 36.2,
-        "t1": 40.24
+        "text": "I pulled carrots from the dirt while Mom held the bag.",
+        "t0": 26.26,
+        "t1": 29.08
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Together, we carried the food inside!",
-        "t0": 40.24,
-        "t1": 43.32
+        "text": "Together, we carried the food inside.",
+        "t0": 29.08,
+        "t1": 31.28
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Next, we saw how dolphins zoom through the waves.",
-        "t0": 43.32,
-        "t1": 47.66
+        "text": "Next, we saw how dolphins move through waves.",
+        "t0": 31.28,
+        "t1": 34.34
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "Smooth side fins steer left and right.",
-        "t0": 47.66,
-        "t1": 51.24
+        "text": "Side fins steer left and right.",
+        "t0": 34.34,
+        "t1": 36.6
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Their strong flat tail fluke pumps up and down.",
-        "t0": 51.24,
-        "t1": 54.28
+        "text": "Their tail fluke pumps up and down.",
+        "t0": 36.6,
+        "t1": 38.88
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "Dolphins hold their breath under water for ten minutes, yet they are not fish!",
-        "t0": 54.28,
-        "t1": 60.32
+        "text": "Dolphins hold their breath underwater for ten minutes, even though they are not fish.",
+        "t0": 38.88,
+        "t1": 43.28
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "They swim to the top to breathe air through a blowhole on their heads.",
-        "t0": 60.32,
-        "t1": 65.851
+        "t0": 43.28,
+        "t1": 46.9
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "When I swam at the pool, I kicked my legs and held my breath for ten seconds.",
-        "t0": 66.151,
-        "t1": 72.231
+        "text": "At the pool, I kicked my legs and held my breath for ten seconds.",
+        "t0": 46.9,
+        "t1": 51.06
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "Last, Coach Wells played sea sounds for us.",
-        "t0": 72.231,
-        "t1": 75.811
+        "text": "Finally, Coach Wells played sea sounds for us.",
+        "t0": 51.36,
+        "t1": 54.36
       },
       {
         "idx": 18,
         "kind": "sentence",
         "text": "Dolphins click, whistle, and swim close to greet friends.",
-        "t0": 75.811,
-        "t1": 80.151
+        "t0": 54.36,
+        "t1": 58.3
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Dad taught me to whistle last week.",
-        "t0": 80.151,
-        "t1": 82.411
+        "t0": 58.3,
+        "t1": 60.46
       },
       {
         "idx": 20,
         "kind": "sentence",
-        "text": "Every night my family talks at dinner, just like a pod!",
-        "t0": 82.411,
-        "t1": 86.402
-      }
-    ]
-  },
-  "p86": {
-    "audio": "p86.mp3",
-    "folio": 86,
-    "folios": [
-      86,
-      87
-    ],
-    "strand": "informational",
-    "title": "Ruby the Painting Elephant",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 67.802,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Can an elephant paint a bright picture?",
-        "t0": 2.48,
-        "t1": 5.42
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "At a sunny zoo in the West lived an elephant named Ruby!",
-        "t0": 5.42,
-        "t1": 9.7
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Young Ruby had lots of pep and loved to explore.",
-        "t0": 9.7,
-        "t1": 13.88
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Her helpers saw a fun habit each day.",
-        "t0": 13.88,
-        "t1": 17.0
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Ruby picked up sticks with her trunk and drew lines and circles in the sand!",
-        "t0": 17.0,
-        "t1": 22.3
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Her helpers built a strong wood stand and clipped a wide white board on front.",
-        "t0": 22.3,
-        "t1": 28.0
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "They gave Ruby safe paints and thick brushes.",
-        "t0": 28.0,
-        "t1": 31.34
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Right away, Ruby held a brush in her trunk.",
-        "t0": 31.34,
-        "t1": 34.74
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "She swept bold lines of blue, gold, red, and green across the page!",
-        "t0": 34.74,
-        "t1": 40.82
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "No one ever made Ruby paint.",
-        "t0": 40.82,
-        "t1": 43.28
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Painting was a fun game for her busy mind!",
-        "t0": 43.28,
-        "t1": 46.22
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Best of all, Ruby picked her own paint colors.",
-        "t0": 46.22,
-        "t1": 49.76
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "She pointed her trunk at the cup of red or blue she wanted next.",
-        "t0": 49.76,
-        "t1": 54.1
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Guests from near and far loved Ruby's happy art.",
-        "t0": 54.1,
-        "t1": 58.14
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "The zoo sold many of her paintings.",
-        "t0": 58.14,
-        "t1": 60.851
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "That money helped care for wild elephants and build nice homes for zoo animals.",
-        "t0": 61.151,
-        "t1": 67.802
+        "text": "Every night my family talks at dinner, just like a pod.",
+        "t0": 60.46,
+        "t1": 64.19
       }
     ]
   },
@@ -2545,150 +2507,150 @@
     "strand": "informational",
     "title": "Hello From an African Elephant",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 82.322,
+    "duration": 64.37,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Hello there!",
-        "t0": 2.62,
-        "t1": 3.98
+        "text": "Hello, friends!",
+        "t0": 2.08,
+        "t1": 3.5
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "My name is Esther, and I am a big gray elephant.",
-        "t0": 3.98,
-        "t1": 7.66
+        "text": "My name is Esther, and I am an elephant.",
+        "t0": 3.5,
+        "t1": 6.46
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "I weigh as much as a school bus!",
-        "t0": 7.66,
-        "t1": 10.44
+        "text": "I weigh as much as a school bus.",
+        "t0": 6.46,
+        "t1": 8.76
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Still, you and I do many things in the same way.",
-        "t0": 10.44,
-        "t1": 13.72
+        "text": "Still, you and I do things in the same way.",
+        "t0": 8.76,
+        "t1": 11.6
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "My long trunk works like your nose, hand, and straw all in one!",
-        "t0": 13.72,
-        "t1": 18.8
+        "text": "My trunk works like your nose, hand, and straw all in one.",
+        "t0": 11.6,
+        "t1": 14.96
       },
       {
         "idx": 6,
         "kind": "subhead",
         "text": "Daily Meals on the Grassy Plain",
-        "t0": 18.8,
-        "t1": 21.48
+        "t0": 14.96,
+        "t1": 17.94
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "I walk across the warm plain with my group, called a herd.",
-        "t0": 21.48,
-        "t1": 25.86
+        "text": "I walk across the plain with my family herd.",
+        "t0": 17.94,
+        "t1": 20.74
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Looking for food keeps us busy all day!",
-        "t0": 25.86,
-        "t1": 28.82
+        "text": "Looking for plants keeps us busy all day.",
+        "t0": 20.74,
+        "t1": 23.46
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "I use the soft tip of my trunk like two fingers to pick grass, leaves, and fruit.",
-        "t0": 28.82,
-        "t1": 34.52
+        "text": "I use the tip of my trunk like fingers to pick grass, leaves, and fruit.",
+        "t0": 23.46,
+        "t1": 27.98
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Each day I eat three hundred pounds of plants and drink fifty jugs of water!",
-        "t0": 34.52,
-        "t1": 40.6
+        "text": "Each day I eat three hundred pounds of plants and drink fifty jugs of water.",
+        "t0": 27.98,
+        "t1": 32.58
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "I pull cool water into my trunk and spray it into my mouth.",
-        "t0": 40.6,
-        "t1": 44.74
+        "text": "I pull water into my trunk and spray it into my mouth.",
+        "t0": 32.58,
+        "t1": 35.78
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "I spray water on my back for a bath too.",
-        "t0": 44.74,
-        "t1": 47.38
+        "t0": 35.78,
+        "t1": 38.4
       },
       {
         "idx": 13,
         "kind": "subhead",
         "text": "Strong and Gentle",
-        "t0": 47.38,
-        "t1": 47.86
+        "t0": 38.4,
+        "t1": 38.82
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "My trunk is strong enough to lift heavy tree branches.",
-        "t0": 47.86,
-        "t1": 53.22
+        "text": "My trunk can lift tree branches off the ground.",
+        "t0": 38.82,
+        "t1": 42.82
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "At the same time, it is gentle enough to pick up one small berry without breaking it!",
-        "t0": 53.22,
-        "t1": 58.52
+        "text": "At the same time, it can pick up one berry without breaking it.",
+        "t0": 42.82,
+        "t1": 46.44
       },
       {
         "idx": 16,
         "kind": "subhead",
         "text": "Talking With My Herd",
-        "t0": 58.52,
-        "t1": 60.331
+        "t0": 46.44,
+        "t1": 48.02
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "Elephants use our trunks to share news too.",
-        "t0": 60.631,
-        "t1": 64.391
+        "text": "Elephants also use our trunks to share news.",
+        "t0": 48.02,
+        "t1": 50.94
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "When lions come near, I make a loud trumpet call to warn my herd.",
-        "t0": 64.391,
-        "t1": 70.111
+        "text": "When lions come near, I blow a trumpet call to warn my herd.",
+        "t0": 51.24,
+        "t1": 55.5
       },
       {
         "idx": 19,
         "kind": "sentence",
-        "text": "We also make deep low sounds that other herds feel through their feet miles away!",
-        "t0": 70.111,
-        "t1": 76.711
+        "text": "We also make low sounds that other herds feel through their feet miles away.",
+        "t0": 55.5,
+        "t1": 60.38
       },
       {
         "idx": 20,
         "kind": "sentence",
-        "text": "When I meet a friend, we wrap our trunks together like a warm hug.",
-        "t0": 76.711,
-        "t1": 82.322
+        "text": "When I meet a friend, we wrap our trunks like a hug.",
+        "t0": 60.38,
+        "t1": 64.37
       }
     ]
   },
@@ -2702,164 +2664,328 @@
     "strand": "literature",
     "title": "The Happy Prince and the Little Swallow",
     "voice": "Aoede",
-    "model": "gemini-2.5-flash-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 132.953,
+    "duration": 93.54,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "High on a stone column above a quiet city stood a tall golden statue.",
-        "t0": 3.34,
-        "t1": 7.52
+        "text": "High on a stone column above a city stood a statue of a prince.",
+        "t0": 2.76,
+        "t1": 7.0
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Two bright blue sapphires sparkled for his eyes, and every citizen called him the Happy Prince.",
-        "t0": 7.52,
-        "t1": 16.56
+        "text": "Two sapphires sparkled for his eyes.",
+        "t0": 7.0,
+        "t1": 9.56
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "One crisp autumn evening, a little swallow flew over the rooftops on his long journey south for winter.",
-        "t0": 16.56,
-        "t1": 21.92
+        "text": "Everyone in town called him the Happy Prince.",
+        "t0": 9.56,
+        "t1": 12.52
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Tired from flying all day, the bird landed softly between the statue's golden feet.",
-        "t0": 21.92,
-        "t1": 30.04
+        "text": "One autumn evening, a swallow flew over the roofs on his trip south for winter.",
+        "t0": 12.52,
+        "t1": 17.74
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "\"This high pedestal will make a safe bedroom for tonight,\" the swallow whispered.",
-        "t0": 30.04,
-        "t1": 35.26
+        "text": "Tired from flying, the bird landed between the statue's feet.",
+        "t0": 17.74,
+        "t1": 21.94
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Just then, a warm drop fell onto his wing!",
-        "t0": 35.26,
-        "t1": 38.84
+        "text": "\"This pedestal will make a bed for tonight,\" the bird whispered.",
+        "t0": 21.94,
+        "t1": 26.22
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Looking up in surprise, the bird saw tears rolling down the golden cheeks.",
-        "t0": 38.84,
-        "t1": 44.44
+        "text": "Then a drop fell onto his wing.",
+        "t0": 26.22,
+        "t1": 28.56
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "\"Why are you crying?\" asked the gentle swallow.",
-        "t0": 44.44,
-        "t1": 47.38
+        "text": "He looked up in surprise.",
+        "t0": 28.56,
+        "t1": 30.42
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "\"Neighbors call me the Happy Prince, yet my heart aches,\" the statue replied softly.",
-        "t0": 47.38,
-        "t1": 55.6
+        "text": "Tears rolled down the statue's cheeks.",
+        "t0": 30.42,
+        "t1": 33.06
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "\"From up here, I see hungry families in cold cottages, and my metal feet cannot move to help them.",
-        "t0": 55.6,
-        "t1": 62.72
+        "text": "\"Why are you crying?\" asked the swallow.",
+        "t0": 33.06,
+        "t1": 35.78
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Dear Swallow, will you stay one night as my helper?\"",
-        "t0": 62.72,
-        "t1": 66.611
+        "text": "\"People call me the Happy Prince, yet my heart aches,\" said the statue.",
+        "t0": 35.78,
+        "t1": 40.9
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "Although the swallow wished to reach warm sunny lands, he nodded kindly.",
-        "t0": 66.911,
-        "t1": 72.351
+        "text": "\"From up here, I watch hungry families inside cold homes.",
+        "t0": 40.9,
+        "t1": 45.1
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "\"Please pluck one blue sapphire from my eye,\" said the Prince.",
-        "t0": 72.351,
-        "t1": 76.951
+        "text": "My feet cannot move to help them.",
+        "t0": 45.1,
+        "t1": 47.38
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "\"Carry it to the mother sewing by candlelight across the lane so she can buy medicine and warm soup for her sick little boy.\"",
-        "t0": 76.951,
-        "t1": 85.091
+        "text": "Swallow, will you stay one night as my helper?\"",
+        "t0": 47.38,
+        "t1": 50.6
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "The swallow gasped at taking the Prince's eye, yet the statue begged him to help the child first.",
-        "t0": 85.091,
-        "t1": 91.191
+        "text": "The swallow wished to reach warmer lands, yet he nodded.",
+        "t0": 50.6,
+        "t1": 54.62
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "Flying silently through the dusk, the bird placed the jewel on the mother's table, bringing instant joy to her home.",
-        "t0": 91.191,
-        "t1": 100.431
+        "text": "\"Please take one sapphire from my eye,\" said the Prince.",
+        "t0": 54.62,
+        "t1": 58.56
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "Next evening, the Prince asked one last favor: \"Across the square stands a cold young girl with no winter coat.",
-        "t0": 100.431,
-        "t1": 108.951
+        "text": "\"Carry it to the mother across the lane.",
+        "t0": 58.56,
+        "t1": 61.43
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "Please bring her my second sapphire.\"",
-        "t0": 108.951,
-        "t1": 111.571
+        "text": "She sews by candlelight so she can buy soup for her sick boy.\"",
+        "t0": 61.73,
+        "t1": 65.43
       },
       {
         "idx": 19,
         "kind": "sentence",
-        "text": "\"Then you will not see at all!\" cried the swallow.",
-        "t0": 111.571,
-        "t1": 113.931
+        "text": "The swallow gasped at the plan.",
+        "t0": 65.43,
+        "t1": 67.57
       },
       {
         "idx": 20,
         "kind": "sentence",
-        "text": "Still, he carried the jewel to the grateful girl, and then flew straight back to the Prince's shoulder.",
-        "t0": 113.931,
-        "t1": 121.391
+        "text": "Still, he carried the jewel across the roofs and placed it on her table.",
+        "t0": 67.57,
+        "t1": 71.89
       },
       {
         "idx": 21,
         "kind": "sentence",
-        "text": "\"You gave away your sight out of kindness,\" said the loyal swallow.",
-        "t0": 121.391,
-        "t1": 126.242
+        "text": "The next night, the Prince asked one more favor.",
+        "t0": 71.89,
+        "t1": 75.03
       },
       {
         "idx": 22,
         "kind": "sentence",
-        "text": "\"I will stay beside you always and tell you every wonderful sight across the city.\"",
-        "t0": 126.542,
-        "t1": 132.953
+        "text": "\"Across the square stands a girl with no coat.",
+        "t0": 75.03,
+        "t1": 78.05
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Please bring her my second sapphire.\"",
+        "t0": 78.05,
+        "t1": 80.43
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "\"Then you will not see,\" cried the swallow.",
+        "t0": 80.43,
+        "t1": 82.43
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Still, he brought the jewel to the girl and flew back to the Prince.",
+        "t0": 82.43,
+        "t1": 87.17
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "\"You gave away your sight out of kindness,\" said the bird.",
+        "t0": 87.17,
+        "t1": 90.73
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "\"I will stay with you and tell you what I see.\"",
+        "t0": 90.73,
+        "t1": 93.54
+      }
+    ]
+  },
+  "p86": {
+    "audio": "p86.mp3",
+    "folio": 86,
+    "folios": [
+      86,
+      87
+    ],
+    "strand": "informational",
+    "title": "Ruby the Painting Elephant",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 53.18,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Could an elephant paint a picture?",
+        "t0": 1.96,
+        "t1": 4.18
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "At a zoo in the West lived an elephant named Ruby.",
+        "t0": 4.18,
+        "t1": 7.5
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Ruby had lots of pep and loved to explore.",
+        "t0": 7.5,
+        "t1": 10.9
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Her keepers saw a fun habit each day.",
+        "t0": 10.9,
+        "t1": 13.82
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Ruby lifted sticks with her trunk and drew lines in the sand.",
+        "t0": 13.82,
+        "t1": 17.4
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Her keepers built a wood stand and clipped a board onto the front.",
+        "t0": 17.4,
+        "t1": 21.1
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "They gave Ruby safe paints and brushes.",
+        "t0": 21.1,
+        "t1": 23.66
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Right away, Ruby held a brush in her trunk.",
+        "t0": 23.66,
+        "t1": 26.68
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "She swept bold lines of gold, blue, red, and green across the page.",
+        "t0": 26.68,
+        "t1": 31.34
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "No one ever made Ruby paint.",
+        "t0": 31.34,
+        "t1": 33.68
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Painting was a fun game for her mind.",
+        "t0": 33.68,
+        "t1": 36.16
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Best of all, Ruby picked her own colors.",
+        "t0": 36.16,
+        "t1": 39.14
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "She pointed her trunk toward the cup of red or blue she wanted next.",
+        "t0": 39.14,
+        "t1": 42.98
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Guests from near and far liked Ruby's artwork.",
+        "t0": 42.98,
+        "t1": 46.36
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "The zoo sold dozens of her paintings.",
+        "t0": 46.36,
+        "t1": 48.62
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "That money helped care for wild elephants and build homes for zoo animals.",
+        "t0": 48.62,
+        "t1": 53.18
       }
     ]
   },
@@ -2872,87 +2998,94 @@
     "strand": "literature",
     "title": "The Crow and the Clever Fox",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 58.011,
+    "duration": 39.16,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "One bright morning, a black crow found a tasty wedge of yellow cheese on a picnic table.",
-        "t0": 2.42,
-        "t1": 8.88
+        "text": "One morning, a crow found a piece of cheese on a bench.",
+        "t0": 1.82,
+        "t1": 5.24
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Flapping up to a high oak branch, she held the prize tightly in her beak.",
-        "t0": 8.88,
-        "t1": 13.96
+        "text": "She flapped up to an oak branch and held the prize in her beak.",
+        "t0": 5.24,
+        "t1": 8.58
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Soon a hungry red fox trotted down the forest path and smelled the cheese.",
-        "t0": 13.96,
-        "t1": 19.18
+        "text": "Soon a fox trotted along the trail and smelled the cheese.",
+        "t0": 8.58,
+        "t1": 12.0
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Knowing he could not climb the tree, the sly fox sat beneath the branch and put on his sweetest smile.",
-        "t0": 19.18,
-        "t1": 26.66
+        "text": "Because he could not climb the tree, the fox sat beneath the branch and smiled.",
+        "t0": 12.0,
+        "t1": 16.36
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "\"Good morning, noble Crow!\" he called up smoothly.",
-        "t0": 26.66,
-        "t1": 29.9
+        "text": "\"Good morning, Crow,\" he called up.",
+        "t0": 16.36,
+        "t1": 18.62
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "\"Your glossy feathers shine brighter than any bird in the woods!",
-        "t0": 29.9,
-        "t1": 34.06
+        "text": "\"Your feathers shine more than any bird in the woods.",
+        "t0": 18.62,
+        "t1": 21.64
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Surely your singing voice must be the prettiest in the kingdom too!\"",
-        "t0": 34.06,
-        "t1": 39.98
+        "text": "Surely your voice is the best in the land too.\"",
+        "t0": 21.64,
+        "t1": 24.48
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Puffed with pride and eager to boast, the crow opened her beak wide to let out a loud \"Caw!\"",
-        "t0": 39.98,
-        "t1": 46.66
+        "text": "Puffed with pride, the crow wanted to boast.",
+        "t0": 24.48,
+        "t1": 27.36
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Down tumbled the cheese, and the fox snatched it right away.",
-        "t0": 46.66,
-        "t1": 50.96
+        "text": "She opened her beak to sing a loud \"Caw!\"",
+        "t0": 27.36,
+        "t1": 30.06
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "\"Thank you for breakfast,\" laughed the fox.",
-        "t0": 50.96,
-        "t1": 54.0
+        "text": "Down fell the cheese, and the fox snatched it right away.",
+        "t0": 30.06,
+        "t1": 33.4
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "\"Never trust sudden flattery from someone eyeing your lunch!\"",
-        "t0": 54.0,
-        "t1": 58.011
+        "text": "\"Thank you for breakfast,\" laughed the fox.",
+        "t0": 33.4,
+        "t1": 36.04
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "\"Never trust flattery from someone eyeing your lunch.\"",
+        "t0": 36.04,
+        "t1": 39.16
       }
     ]
   },
@@ -2965,115 +3098,108 @@
     "strand": "informational",
     "title": "The Liberty Bell in Philadelphia",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 62.451,
+    "duration": 58.42,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "In an old brick park in the East stands one of our country's great treasures.",
-        "t0": 2.96,
-        "t1": 8.28
+        "text": "Inside a brick park in the East stands one of our country's treasures.",
+        "t0": 2.14,
+        "t1": 5.78
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "It is the Liberty Bell!",
-        "t0": 8.28,
-        "t1": 11.4
+        "text": "It is the Liberty Bell.",
+        "t0": 5.78,
+        "t1": 6.2
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Makers poured hot bronze metal to shape this bell long ago.",
-        "t0": 11.4,
-        "t1": 16.5
+        "text": "Makers poured bronze metal to cast this bell long ago.",
+        "t0": 6.2,
+        "t1": 7.44
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "It weighs two thousand pounds.",
-        "t0": 16.5,
-        "t1": 17.82
+        "text": "It weighs two thousand pounds, as heavy as a car.",
+        "t0": 7.44,
+        "t1": 11.16
       },
       {
         "idx": 5,
-        "kind": "sentence",
-        "text": "That is as heavy as a small car!",
-        "t0": 17.82,
-        "t1": 19.76
+        "kind": "subhead",
+        "text": "Ringing Out Big News",
+        "t0": 11.16,
+        "t1": 11.88
       },
       {
         "idx": 6,
-        "kind": "subhead",
-        "text": "Ringing Out Big News",
-        "t0": 19.76,
-        "t1": 22.4
+        "kind": "sentence",
+        "text": "Long ago, towns had no phones or TVs.",
+        "t0": 11.88,
+        "t1": 13.18
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Long ago, towns had no phones or TVs.",
-        "t0": 22.4,
-        "t1": 25.94
+        "text": "People used tower bells to call neighbors together.",
+        "t0": 13.18,
+        "t1": 14.42
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "People used tall tower bells to call neighbors together.",
-        "t0": 25.94,
-        "t1": 28.78
+        "text": "Whenever the bell rang inside the tower, families ran to the square.",
+        "t0": 14.42,
+        "t1": 16.76
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "When the big bell rang high up in the tower, families ran to the square.",
-        "t0": 28.78,
-        "t1": 35.98
+        "text": "They came to hear news about freedom.",
+        "t0": 16.76,
+        "t1": 19.94
       },
       {
         "idx": 10,
-        "kind": "sentence",
-        "text": "They came to hear big news about freedom!",
-        "t0": 35.98,
-        "t1": 39.08
+        "kind": "subhead",
+        "text": "A Famous Crack",
+        "t0": 19.94,
+        "t1": 20.36
       },
       {
         "idx": 11,
-        "kind": "subhead",
-        "text": "A Famous Crack",
-        "t0": 39.08,
-        "t1": 40.98
+        "kind": "sentence",
+        "text": "After years of ringing, a crack grew up the side of the bell.",
+        "t0": 20.36,
+        "t1": 23.06
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "After years of ringing, a thin crack grew up the side of the bell.",
-        "t0": 40.98,
-        "t1": 45.28
+        "text": "Workers tried to fix the metal.",
+        "t0": 23.06,
+        "t1": 24.56
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Workers tried to fix the metal.",
-        "t0": 45.28,
-        "t1": 48.12
+        "text": "Still, when the bell rang on George Washington's birthday, the crack grew too wide to ring again.",
+        "t0": 24.56,
+        "t1": 27.14
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "Still, when the bell rang on George Washington's birthday, the crack grew too wide to ring again!",
-        "t0": 48.12,
-        "t1": 56.3
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Today, guests read the words on top and smile at this quiet bell of freedom.",
-        "t0": 56.3,
-        "t1": 62.451
+        "text": "Today, guests read the words on top and smile at this bell of freedom.",
+        "t0": 27.14,
+        "t1": 58.42
       }
     ]
   }
