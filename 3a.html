@@ -66,15 +66,23 @@
 </head>
 <body>
   <audio id="hubAudio" preload="none"></audio>
+  <!-- 1-Time AE Edu Class Access Gate (protects full book audio/text from random public visitors) -->
+  <div id="hubAccessGate" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,0.78);z-index:200;align-items:center;justify-content:center;padding:18px;">
+    <div style="background:#FFFFFF;border-top:6px solid var(--col);border-radius:16px;max-width:420px;width:100%;padding:26px 24px;text-align:center;box-shadow:0 18px 44px rgba(15,23,42,0.34);">
+      <img src="./ae_edu_cap_logo_trimmed.png" draggable="false" alt="AE Edu" style="height:40px;margin:0 auto 10px;display:block;"/>
+      <h2 style="margin:0 0 6px;font-family:'SourceSerif4',Georgia,serif;font-size:22px;">AE Edu Student Audio &amp; Video Hub</h2>
+      <p style="color:#475569;font-size:14px;margin:0 0 14px;line-height:1.45;">Enter your AE Edu Class Access Code once on this device to unlock Book 3A read-along audio and curated videos.</p>
+      <input type="password" id="hubGateInp" style="width:100%;padding:10px 12px;border:1.5px solid #94A3B8;border-radius:9px;text-align:center;font-size:16px;letter-spacing:0.06em;" placeholder="Enter Class Code..." onkeydown="if(event.key==='Enter')unlockHubGate()"/>
+      <div id="hubGateErr" style="color:#DC2626;font-size:13px;font-weight:700;margin-top:8px;min-height:18px;"></div>
+      <button class="pill-btn active" style="margin-top:8px;padding:9px 22px;font-size:14.5px;" onclick="unlockHubGate()">Unlock Audio &amp; Videos</button>
+    </div>
+  </div>
   <div class="topbar">
-    <a class="brand" href="./index.html">
+    <a class="brand" href="./3a.html">
       <img src="./ae_edu_cap_logo_trimmed.png" draggable="false" alt="AE Edu"/>
       <div class="brand-txt">AE Edu &middot; <span>Common Core</span> &middot; 3A</div>
     </a>
     <div style="margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-      <a class="pill-btn" href="./index.html">&larr; All 16 Books</a>
-      <a class="pill-btn" id="topAssignLink" href="./assign.html?book=3a&amp;pages=4-17">Google Classroom Pages</a>
-      <button class="pill-btn" id="krToggleBtn" onclick="toggleKr()">Teacher Korean Helper</button>
       <button class="pill-btn" onclick="stopAll()">Stop Audio</button>
     </div>
   </div>
@@ -96,7 +104,6 @@
       <button class="pill-btn active" id="tab-read" onclick="setMode('read')">1. Story &amp; Article Read-Along (0.85x / 1.0x)</button>
       <button class="pill-btn" id="tab-video" onclick="setMode('video')">2. Curated YouTube Phonics, Topic &amp; Grammar Videos</button>
       <button class="pill-btn" id="tab-practice" onclick="setMode('practice')">3. Interactive Skill &amp; Grammar Practice</button>
-      <button class="pill-btn" id="tab-classroom" onclick="setMode('classroom')">4. Google Classroom Digital Pages</button>
     </div>
 
     <div id="mainStage"></div>
@@ -513,6 +520,21 @@
     }
     window.addEventListener('hashchange', applyHash);
     applyHash();
+    (function initHubGate() {
+      const gate = document.getElementById('hubAccessGate');
+      if (!gate) return;
+      const unlocked = (window.location.protocol === 'file:') || (localStorage.getItem('ae_edu_hub_unlocked_v1') === '1');
+      if (!unlocked) gate.style.display = 'flex';
+    })();
+    function unlockHubGate() {
+      const v = (document.getElementById('hubGateInp').value || '').trim().toUpperCase();
+      if (v === 'APPLE2026' || v === 'APPLETEACHER') {
+        localStorage.setItem('ae_edu_hub_unlocked_v1', '1');
+        document.getElementById('hubAccessGate').style.display = 'none';
+      } else {
+        document.getElementById('hubGateErr').textContent = 'Invalid Class Code. Please ask your AE Edu teacher.';
+      }
+    }
   </script>
 </body>
 </html>

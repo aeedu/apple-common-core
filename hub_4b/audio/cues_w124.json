@@ -608,254 +608,6 @@
         }
       ]
     },
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
-      "folios": [
-        6,
-        7
-      ],
-      "strand": "informational",
-      "title": "Babe Ruth: Baseball's Home-Run Legend",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 146.2,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Baseball has thrilled fans for more than a hundred years.",
-          "t0": 2.74,
-          "t1": 4.94
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "When a batter cracks the ball past the fence, crowds jump to their feet!",
-          "t0": 4.94,
-          "t1": 10.4
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "The hitter jogs around all four bases in one play to score a home run.",
-          "t0": 10.4,
-          "t1": 15.9
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Players who smash home runs quickly become the stars everyone wants to watch.",
-          "t0": 15.9,
-          "t1": 20.22
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "For fifty-three years, one slugger stood at the top of baseball's home-run chart.",
-          "t0": 20.22,
-          "t1": 24.8
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "His name was Babe Ruth.",
-          "t0": 24.8,
-          "t1": 26.86
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "George Herman Ruth was born on February 6, 1895, in Baltimore, Maryland.",
-          "t0": 26.86,
-          "t1": 30.6
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "As a boy, he often got into trouble around the docks near his home.",
-          "t0": 30.6,
-          "t1": 35.4
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "His parents sent him to a boys' school in Baltimore so teachers could guide him.",
-          "t0": 35.4,
-          "t1": 42.06
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "That school changed his life.",
-          "t0": 42.06,
-          "t1": 42.52
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "There, a kind mentor taught George how to catch, throw strikes, and swing a bat.",
-          "t0": 42.52,
-          "t1": 48.78
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Each day, he stayed on the dirt field until dusk.",
-          "t0": 48.78,
-          "t1": 51.72
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "By age nineteen, scouts heard about his gift for the game.",
-          "t0": 51.72,
-          "t1": 55.5
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "The owner of the Baltimore Orioles, a minor-league team, came to watch him play.",
-          "t0": 55.8,
-          "t1": 60.52
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Impressed by the boy's speed and aim, the owner signed him to a contract right away.",
-          "t0": 60.52,
-          "t1": 65.88
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Because Ruth looked so young beside older men, his teammates nicknamed him 'Babe.'",
-          "t0": 65.88,
-          "t1": 71.06
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "The name stuck for life.",
-          "t0": 71.06,
-          "t1": 72.74
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Ruth entered the major leagues with the Boston Red Sox.",
-          "t0": 72.74,
-          "t1": 76.04
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "He threw so well that fans ranked him among the league's top pitchers.",
-          "t0": 76.04,
-          "t1": 79.94
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Still, crowds cheered loudest whenever he stepped up to bat.",
-          "t0": 79.94,
-          "t1": 83.78
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Because pitchers must rest their arms, Ruth could play only two or three games a week.",
-          "t0": 83.78,
-          "t1": 88.82
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Fans wished they could see him hit every day.",
-          "t0": 88.82,
-          "t1": 91.84
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "After the 1919 season, the New York Yankees bought Ruth's contract.",
-          "t0": 91.84,
-          "t1": 96.26
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "In New York, his manager moved him to the outfield so he could bat in every single game.",
-          "t0": 96.26,
-          "t1": 101.4
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Playing daily changed baseball forever.",
-          "t0": 101.4,
-          "t1": 104.02
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Ruth crushed records and posted a high batting average.",
-          "t0": 104.02,
-          "t1": 107.58
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "In 1920 alone, he blasted fifty-four home runs, more than any other player in the American League.",
-          "t0": 107.88,
-          "t1": 114.22
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "Over one million fans came to New York's ballpark that year to watch him swing.",
-          "t0": 114.22,
-          "t1": 118.82
-        },
-        {
-          "idx": 29,
-          "kind": "sentence",
-          "text": "Ruth spent his final season with the Boston Braves in 1935 before leaving the field.",
-          "t0": 118.82,
-          "t1": 123.96
-        },
-        {
-          "idx": 30,
-          "kind": "sentence",
-          "text": "Across his career, he hit 714 home runs, a mark that stood unbroken for decades.",
-          "t0": 123.96,
-          "t1": 129.92
-        },
-        {
-          "idx": 31,
-          "kind": "sentence",
-          "text": "Teammates recalled how eagerly he signed baseballs for kids outside the stadium gates before games.",
-          "t0": 129.92,
-          "t1": 135.34
-        },
-        {
-          "idx": 32,
-          "kind": "sentence",
-          "text": "Because his talent lifted baseball to new heights, voters elected Babe Ruth to the Baseball Hall of Fame in 1936.",
-          "t0": 135.34,
-          "t1": 142.28
-        },
-        {
-          "idx": 33,
-          "kind": "sentence",
-          "text": "His grit and joy for the game still inspire athletes today.",
-          "t0": 142.28,
-          "t1": 146.2
-        }
-      ]
-    },
     "p58": {
       "audio": "p58.mp3",
       "folio": 58,
@@ -1453,244 +1205,61 @@
         }
       ]
     },
-    "p64": {
-      "audio": "p64.mp3",
-      "folio": 64,
+    "p94": {
+      "audio": "p94.mp3",
+      "folio": 94,
       "folios": [
-        64,
-        65
+        94
       ],
       "strand": "literature",
-      "title": "Meeting the Cowardly Lion on the Yellow Brick Road",
+      "title": "My Shadow",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 139.08,
+      "duration": 57.17,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Dorothy gazed at the lion standing beside the yellow brick road, for he was as big as a pony.",
-          "t0": 3.02,
-          "t1": 8.46
+          "text": "I have a little shadow that goes in and out with me, And what can be the use of him is more than I can see.",
+          "t0": 0.92,
+          "t1": 7.62
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "'What makes you a coward?' she asked in wonder.",
-          "t0": 8.46,
-          "t1": 11.5
+          "text": "He is very, very like me from the heels up to the head; And I see him jump before me, when I jump into my bed.",
+          "t0": 7.62,
+          "t1": 14.64
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "'It is a mystery,' the Lion answered.",
-          "t0": 11.5,
-          "t1": 14.24
+          "text": "The funniest thing about him is the way he likes to grow, Not at all like proper children, which is always very slow; For he sometimes shoots up taller like an India-rubber ball, And he sometimes gets so little that there's none of him at all.",
+          "t0": 14.64,
+          "t1": 28.68
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "'I guess I was born that way.",
-          "t0": 14.24,
-          "t1": 16.14
+          "text": "He hasn't got a notion of how children ought to play, And can only make a fool of me in every sort of way.",
+          "t0": 28.68,
+          "t1": 34.98
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Every animal in the woods expects me to act brave because everyone calls the lion the King of Beasts.",
-          "t0": 16.14,
-          "t1": 22.06
+          "text": "He stays so close beside me, he's a coward you can see; I'd think shame to stick to nursie as that shadow sticks to me!",
+          "t0": 34.98,
+          "t1": 42.47
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Long ago, I learned that if I roared loudly, every living creature got scared and rushed out of my way.",
-          "t0": 22.06,
-          "t1": 28.08
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Whenever I meet a man, I feel terrified inside, yet I roar at him and he sprints away as fast as his legs will carry him.",
-          "t0": 28.08,
-          "t1": 35.5
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "If elephants, tigers, or bears had ever tried to fight me, I would have bolted myself!",
-          "t0": 35.5,
-          "t1": 40.6
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Instead, the moment they hear my roar, they scatter, and I gladly let them go.'",
-          "t0": 40.6,
-          "t1": 45.42
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "'That does not seem right,' said the Scarecrow.",
-          "t0": 45.42,
-          "t1": 48.4
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "'The King of Beasts should never live as a coward.'",
-          "t0": 48.4,
-          "t1": 51.52
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "'I know it,' sighed the Lion, dabbing away a tear with his tail tip.",
-          "t0": 51.82,
-          "t1": 56.52
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "'That fear brings sorrow and ruins my peace.",
-          "t0": 56.52,
-          "t1": 59.46
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Whenever danger nears, my heart starts thumping fast inside my ribs.'",
-          "t0": 59.46,
-          "t1": 63.82
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "'Maybe your heart is out of tune,' guessed the Tin Woodman.",
-          "t0": 63.82,
-          "t1": 68.1
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "'That might be true,' replied the Lion.",
-          "t0": 68.1,
-          "t1": 70.46
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "'In that case,' the Tin Woodman went on, 'you should feel thankful, because a pounding chest proves you own a heart.",
-          "t0": 70.46,
-          "t1": 78.16
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Since I have none inside my chest, my heart can never ache.'",
-          "t0": 78.16,
-          "t1": 82.14
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "'Perhaps if I had no heart,' the Lion mused, 'I would not feel like a coward.'",
-          "t0": 82.14,
-          "t1": 87.38
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "'Do you have brains?' asked the Scarecrow.",
-          "t0": 87.38,
-          "t1": 90.54
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "'I think so, though I have never looked,' answered the Lion.",
-          "t0": 90.54,
-          "t1": 94.04
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "'I am walking to the Great Oz to ask him for brains,' the Scarecrow explained, 'because my head holds nothing but straw.'",
-          "t0": 94.04,
-          "t1": 101.98
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "'I plan to ask the Wizard for a heart,' said the Tin Woodman.",
-          "t0": 101.98,
-          "t1": 106.22
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "'And I hope he will send Toto and me back to our farm in Kansas,' added Dorothy.",
-          "t0": 106.52,
-          "t1": 111.38
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "The Lion gazed ahead down the path.",
-          "t0": 111.38,
-          "t1": 113.82
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "'Could Oz really grant me courage?' he asked.",
-          "t0": 113.82,
-          "t1": 116.3
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "'As easily as he can hand me brains,' promised the Scarecrow.",
-          "t0": 116.3,
-          "t1": 119.7
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "'Or give me a beating heart,' echoed the Tin Woodman.",
-          "t0": 119.7,
-          "t1": 124.06
-        },
-        {
-          "idx": 29,
-          "kind": "sentence",
-          "text": "'Or send us home to Kansas,'",
-          "t0": 124.06,
-          "t1": 126.08
-        },
-        {
-          "idx": 30,
-          "kind": "sentence",
-          "text": "Dorothy agreed.",
-          "t0": 126.08,
-          "t1": 127.0
-        },
-        {
-          "idx": 31,
-          "kind": "sentence",
-          "text": "'Then if none of you object, I shall travel beside you,' declared the Lion, 'for living without a spark of courage feels unbearable.'",
-          "t0": 127.0,
-          "t1": 134.92
-        },
-        {
-          "idx": 32,
-          "kind": "sentence",
-          "text": "Side by side, all four companions headed down the yellow road.",
-          "t0": 134.92,
-          "t1": 139.08
+          "text": "One morning, very early, before the sun was up, I rose and found the shining dew on every buttercup; But my lazy little shadow, like an arrant sleepy-head, Had stayed at home behind me and was fast asleep in bed.",
+          "t0": 42.77,
+          "t1": 57.17
         }
       ]
     },
@@ -1770,277 +1339,6 @@
           "text": "And when lights begin to show Up from the town, I will mark which must be mine, And then start down!",
           "t0": 36.28,
           "t1": 42.94
-        }
-      ]
-    },
-    "p94": {
-      "audio": "p94.mp3",
-      "folio": 94,
-      "folios": [
-        94
-      ],
-      "strand": "literature",
-      "title": "My Shadow",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 57.17,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "I have a little shadow that goes in and out with me, And what can be the use of him is more than I can see.",
-          "t0": 0.92,
-          "t1": 7.62
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "He is very, very like me from the heels up to the head; And I see him jump before me, when I jump into my bed.",
-          "t0": 7.62,
-          "t1": 14.64
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "The funniest thing about him is the way he likes to grow, Not at all like proper children, which is always very slow; For he sometimes shoots up taller like an India-rubber ball, And he sometimes gets so little that there's none of him at all.",
-          "t0": 14.64,
-          "t1": 28.68
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "He hasn't got a notion of how children ought to play, And can only make a fool of me in every sort of way.",
-          "t0": 28.68,
-          "t1": 34.98
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "He stays so close beside me, he's a coward you can see; I'd think shame to stick to nursie as that shadow sticks to me!",
-          "t0": 34.98,
-          "t1": 42.47
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "One morning, very early, before the sun was up, I rose and found the shining dew on every buttercup; But my lazy little shadow, like an arrant sleepy-head, Had stayed at home behind me and was fast asleep in bed.",
-          "t0": 42.77,
-          "t1": 57.17
-        }
-      ]
-    },
-    "p80": {
-      "audio": "p80.mp3",
-      "folio": 80,
-      "folios": [
-        80,
-        81
-      ],
-      "strand": "literature",
-      "title": "Poseidon, Athena, and the Contest for Athens",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 130.56,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Earthquakes, shipwrecks, and storms at sea showed the moods of Poseidon, the Greek god of the ocean.",
-          "t0": 3.26,
-          "t1": 9.54
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Everyone knew his temper flared fast!",
-          "t0": 9.54,
-          "t1": 12.22
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Whenever anger gripped him, Poseidon hurled his trident, a spear with three prongs, and split cliffs in two.",
-          "t0": 12.22,
-          "t1": 19.24
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Fearing his rage, people often brought a calf to a temple by the shore to please him.",
-          "t0": 19.24,
-          "t1": 24.26
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Some days the gift calmed him, while other days his fury grew even worse.",
-          "t0": 24.26,
-          "t1": 28.96
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "In that time, King Cecrops ruled the kingdom of Attica and wanted a patron god for his capital city.",
-          "t0": 28.96,
-          "t1": 35.04
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "A patron god watches over a town and keeps its people out of harm's way.",
-          "t0": 35.04,
-          "t1": 39.3
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Cecrops called a contest on the hilltop above the houses.",
-          "t0": 39.3,
-          "t1": 42.88
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Whichever god gave people the most useful gift would win the honor of guarding the capital.",
-          "t0": 42.88,
-          "t1": 48.06
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Athena, goddess of wisdom, stepped up first.",
-          "t0": 48.06,
-          "t1": 51.58
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "She tapped the rocky slope with her spear, and an olive tree sprang toward the sky.",
-          "t0": 51.58,
-          "t1": 56.69
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Citizens saw that the tree gave fruit to eat, oil for lamps, wood for roofs, and shade in summer sun.",
-          "t0": 56.99,
-          "t1": 63.81
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Eager to beat Athena, Poseidon struck a boulder with his trident and raised a gushing spring of water.",
-          "t0": 63.81,
-          "t1": 69.63
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Thirsty townspeople hurried over to sip, then spat it right out!",
-          "t0": 69.63,
-          "t1": 73.69
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "The spring tasted as salty as ocean water, so nobody could drink it or water crops with it.",
-          "t0": 73.69,
-          "t1": 79.19
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "King Cecrops named Athena the winner of the contest.",
-          "t0": 79.19,
-          "t1": 82.73
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Thankful for the olive tree and its rich fruit, the people named their capital Athens after her.",
-          "t0": 82.73,
-          "t1": 88.09
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Losing made Poseidon burn with anger.",
-          "t0": 88.09,
-          "t1": 89.01
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "He slammed his trident against the ground and flooded the fields of Attica with seawater.",
-          "t0": 89.01,
-          "t1": 95.51
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Frightened citizens scrambled up a cliff to reach safety.",
-          "t0": 95.51,
-          "t1": 98.93
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Seeing their trouble from above, Zeus, king of the gods, came down from the sky to speak with Poseidon.",
-          "t0": 98.93,
-          "t1": 104.73
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "'Poseidon,'",
-          "t0": 104.73,
-          "t1": 105.57
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Zeus warned firmly.",
-          "t0": 105.57,
-          "t1": 107.41
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "'Making people fear you is no way to earn their love and respect.",
-          "t0": 107.41,
-          "t1": 111.05
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "You must treat them kindly.'",
-          "t0": 111.05,
-          "t1": 112.89
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Listening to Zeus, Poseidon called back the floodwaters at once.",
-          "t0": 113.19,
-          "t1": 117.27
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "To make up for his outburst, he shaped the horse for people to ride and work with.",
-          "t0": 117.27,
-          "t1": 122.37
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "Legends say Poseidon rode a horse himself across the ocean waves, where every hoof flashed in sunlight like white foam on a cresting sea.",
-          "t0": 122.37,
-          "t1": 130.56
         }
       ]
     },
@@ -2208,6 +1506,467 @@
         }
       ]
     },
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
+      "folios": [
+        6,
+        7
+      ],
+      "strand": "informational",
+      "title": "Babe Ruth: Baseball's Home-Run Legend",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 144.71,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Baseball has thrilled fans for more than a hundred years.",
+          "t0": 2.74,
+          "t1": 4.94
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "When a batter cracks the ball past the fence, crowds jump to their feet!",
+          "t0": 4.94,
+          "t1": 10.4
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "The hitter jogs around all four bases in one play to score a home run.",
+          "t0": 10.4,
+          "t1": 15.9
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Players who smash home runs quickly become the stars everyone wants to watch.",
+          "t0": 15.9,
+          "t1": 20.22
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "For fifty-three years, one slugger stood at the top of baseball's home-run chart.",
+          "t0": 20.22,
+          "t1": 24.8
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "His name was Babe Ruth.",
+          "t0": 24.8,
+          "t1": 26.86
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "George Herman Ruth was born on February 6, 1895, in Baltimore, Maryland.",
+          "t0": 26.86,
+          "t1": 30.6
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "As a boy, he often got into trouble around the docks near his home.",
+          "t0": 30.6,
+          "t1": 35.4
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "His parents sent him to a boys' school in Baltimore so teachers could guide him.",
+          "t0": 35.4,
+          "t1": 42.06
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "That school changed his life.",
+          "t0": 42.06,
+          "t1": 42.52
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "There, a kind mentor taught George how to catch, throw strikes, and swing a bat.",
+          "t0": 42.52,
+          "t1": 48.78
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Each day, he stayed on the dirt field until dusk.",
+          "t0": 48.78,
+          "t1": 51.72
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "By age nineteen, scouts heard about his gift for the game.",
+          "t0": 51.72,
+          "t1": 55.5
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "The owner of the Baltimore Orioles, a minor-league team, came to watch him play.",
+          "t0": 55.8,
+          "t1": 60.6
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Impressed by the boy's speed and aim, the owner signed him to a contract right away.",
+          "t0": 60.6,
+          "t1": 65.96
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Because Ruth looked so young beside older men, his teammates nicknamed him \"Babe.\"",
+          "t0": 65.96,
+          "t1": 70.4
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "The name stuck for life.",
+          "t0": 70.4,
+          "t1": 72.34
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Ruth entered the major leagues with the Boston Red Sox.",
+          "t0": 72.34,
+          "t1": 75.28
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "He threw so well that fans ranked him among the league's top pitchers.",
+          "t0": 75.28,
+          "t1": 79.82
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Still, crowds cheered loudest whenever he stepped up to bat.",
+          "t0": 79.82,
+          "t1": 83.1
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Because pitchers must rest their arms, Ruth could play only two or three games a week.",
+          "t0": 83.1,
+          "t1": 87.94
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Fans wished they could see him hit every day.",
+          "t0": 87.94,
+          "t1": 90.76
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "After the 1919 season, the New York Yankees bought Ruth's contract.",
+          "t0": 90.76,
+          "t1": 95.2
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "In New York, his manager moved him to the outfield so he could bat in every single game.",
+          "t0": 95.2,
+          "t1": 100.32
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Playing daily changed baseball forever.",
+          "t0": 100.32,
+          "t1": 102.68
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Ruth crushed records and posted a high batting average.",
+          "t0": 102.68,
+          "t1": 106.09
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "In 1920 alone, he blasted fifty-four home runs, more than any other player in the American League.",
+          "t0": 106.39,
+          "t1": 112.73
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "Over one million fans came to New York's ballpark that year to watch him swing.",
+          "t0": 112.73,
+          "t1": 117.33
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "Ruth spent his final season with the Boston Braves in 1935 before leaving the field.",
+          "t0": 117.33,
+          "t1": 122.47
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "Across his career, he hit 714 home runs, a mark that stood unbroken for decades.",
+          "t0": 122.47,
+          "t1": 128.43
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "Teammates recalled how eagerly he signed baseballs for kids outside the stadium gates before games.",
+          "t0": 128.43,
+          "t1": 133.85
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "Because his talent lifted baseball to new heights, voters elected Babe Ruth to the Baseball Hall of Fame in 1936.",
+          "t0": 133.85,
+          "t1": 140.79
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "His grit and joy for the game still inspire athletes today.",
+          "t0": 140.79,
+          "t1": 144.71
+        }
+      ]
+    },
+    "p80": {
+      "audio": "p80.mp3",
+      "folio": 80,
+      "folios": [
+        80,
+        81
+      ],
+      "strand": "literature",
+      "title": "Poseidon, Athena, and the Contest for Athens",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 144.54,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Earthquakes, shipwrecks, and storms at sea showed the moods of Poseidon, the Greek god of the ocean.",
+          "t0": 3.26,
+          "t1": 9.54
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Everyone knew his temper flared fast!",
+          "t0": 9.54,
+          "t1": 12.22
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Whenever anger gripped him, Poseidon hurled his trident, a spear with three prongs, and split cliffs in two.",
+          "t0": 12.22,
+          "t1": 19.24
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Fearing his rage, people often brought a calf to a temple by the shore to please him.",
+          "t0": 19.24,
+          "t1": 24.26
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Some days the gift calmed him, while other days his fury grew even worse.",
+          "t0": 24.26,
+          "t1": 28.96
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "In that time, King Cecrops ruled the kingdom of Attica and wanted a patron god for his capital city.",
+          "t0": 28.96,
+          "t1": 35.04
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "A patron god watches over a town and keeps its people out of harm's way.",
+          "t0": 35.04,
+          "t1": 39.3
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Cecrops called a contest on the hilltop above the houses.",
+          "t0": 39.3,
+          "t1": 42.88
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Whichever god gave people the most useful gift would win the honor of guarding the capital.",
+          "t0": 42.88,
+          "t1": 48.06
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Athena, goddess of wisdom, stepped up first.",
+          "t0": 48.06,
+          "t1": 51.58
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "She tapped the rocky slope with her spear, and an olive tree sprang toward the sky.",
+          "t0": 51.58,
+          "t1": 56.69
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Citizens saw that the tree gave fruit to eat, oil for lamps, wood for roofs, and shade in summer sun.",
+          "t0": 56.99,
+          "t1": 65.05
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Eager to beat Athena, Poseidon struck a boulder with his trident and raised a gushing spring of water.",
+          "t0": 65.05,
+          "t1": 72.01
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Thirsty townspeople hurried over to sip, then spat it right out!",
+          "t0": 72.01,
+          "t1": 78.53
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "The spring tasted as salty as ocean water, so nobody could drink it or water crops with it.",
+          "t0": 78.53,
+          "t1": 84.65
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "King Cecrops named Athena the winner of the contest.",
+          "t0": 84.65,
+          "t1": 87.81
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Thankful for the olive tree and its rich fruit, the people named their capital Athens after her.",
+          "t0": 87.81,
+          "t1": 94.95
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Losing made Poseidon burn with anger.",
+          "t0": 94.95,
+          "t1": 98.05
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "He slammed his trident against the ground and flooded the fields of Attica with seawater.",
+          "t0": 98.05,
+          "t1": 104.27
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Frightened citizens scrambled up a cliff to reach safety.",
+          "t0": 104.27,
+          "t1": 108.31
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Seeing their trouble from above, Zeus, king of the gods, came down from the sky to speak with Poseidon.",
+          "t0": 108.31,
+          "t1": 118.25
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "\"Poseidon,\"",
+          "t0": 118.25,
+          "t1": 118.85
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Zeus warned firmly.",
+          "t0": 118.85,
+          "t1": 120.83
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "\"Making people fear you is no way to earn their love and respect.",
+          "t0": 120.83,
+          "t1": 124.47
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "You must treat them kindly.\"",
+          "t0": 124.47,
+          "t1": 126.87
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Listening to Zeus, Poseidon called back the floodwaters at once.",
+          "t0": 127.17,
+          "t1": 131.25
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "To make up for his outburst, he shaped the horse for people to ride and work with.",
+          "t0": 131.25,
+          "t1": 136.35
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "Legends say Poseidon rode a horse himself across the ocean waves, where every hoof flashed in sunlight like white foam on a cresting sea.",
+          "t0": 136.35,
+          "t1": 144.54
+        }
+      ]
+    },
     "p110": {
       "audio": "p110.mp3",
       "folio": 110,
@@ -2220,246 +1979,487 @@
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 121.01,
+      "duration": 118.74,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
           "text": "Mary Lennox was an orphan sent from India to live at her uncle's house in England.",
-          "t0": 2.08,
-          "t1": 7.78
+          "t0": 2.46,
+          "t1": 7.5
         },
         {
           "idx": 2,
           "kind": "sentence",
           "text": "Inside a shuttered room of that manor stayed her cousin Colin, a boy who felt sure he was too sick to leave his bed.",
-          "t0": 7.78,
-          "t1": 15.42
+          "t0": 7.5,
+          "t1": 14.5
         },
         {
           "idx": 3,
           "kind": "sentence",
           "text": "One afternoon, after finding a locked garden behind climbing ivy, Mary ran indoors to share the news with Colin.",
-          "t0": 15.42,
-          "t1": 22.3
+          "t0": 14.5,
+          "t1": 21.62
         },
         {
           "idx": 4,
           "kind": "sentence",
           "text": "Colin leaned forward against his pillows.",
-          "t0": 22.3,
-          "t1": 24.5
+          "t0": 21.62,
+          "t1": 24.28
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "'A secret,' he whispered.",
-          "t0": 24.5,
-          "t1": 27.02
+          "text": "\"A secret,\" he whispered.",
+          "t0": 24.28,
+          "t1": 26.28
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "'What do you mean?",
-          "t0": 27.02,
-          "t1": 28.16
+          "text": "\"What do you mean?",
+          "t0": 26.28,
+          "t1": 27.76
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Tell me.'",
-          "t0": 28.16,
-          "t1": 28.94
+          "text": "Tell me.\"",
+          "t0": 27.76,
+          "t1": 28.56
         },
         {
           "idx": 8,
           "kind": "sentence",
           "text": "Mary's words tumbled out fast.",
-          "t0": 28.94,
-          "t1": 30.96
+          "t0": 28.56,
+          "t1": 31.06
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "'You see,' she panted, 'suppose nobody knew except us.",
-          "t0": 30.96,
-          "t1": 35.02
+          "text": "\"You see,\" she panted, \"suppose nobody knew except us.",
+          "t0": 31.06,
+          "t1": 35.3
         },
         {
           "idx": 10,
           "kind": "sentence",
           "text": "Suppose a wood door hid under the ivy, and we slipped through it and shut the latch behind us.",
-          "t0": 35.02,
-          "t1": 40.82
+          "t0": 35.3,
+          "t1": 40.66
         },
         {
           "idx": 11,
           "kind": "sentence",
           "text": "Nobody would guess anyone was inside.",
-          "t0": 40.82,
-          "t1": 42.68
+          "t0": 40.66,
+          "t1": 43.24
         },
         {
           "idx": 12,
           "kind": "sentence",
           "text": "We could call it our own garden and pretend we were missel thrushes nesting among the limbs.",
-          "t0": 42.68,
-          "t1": 49.42
+          "t0": 43.24,
+          "t1": 48.46
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "We could play there almost every day, dig beds, plant seeds, and coax the whole yard back to life.'",
-          "t0": 49.42,
-          "t1": 55.98
+          "text": "We could play there almost every day, dig beds, plant seeds, and coax the whole yard back to life.\"",
+          "t0": 48.46,
+          "t1": 54.88
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "'Is the garden dead?'",
-          "t0": 55.98,
-          "t1": 57.68
+          "text": "\"Is the garden dead?\"",
+          "t0": 54.88,
+          "t1": 56.46
         },
         {
           "idx": 15,
           "kind": "sentence",
           "text": "Colin cut in.",
-          "t0": 57.68,
-          "t1": 58.9
+          "t0": 56.46,
+          "t1": 57.79
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "'It soon will be if nobody tends it,'",
-          "t0": 59.2,
-          "t1": 61.42
+          "text": "\"It soon will be if nobody tends it,\"",
+          "t0": 58.09,
+          "t1": 60.91
         },
         {
           "idx": 17,
           "kind": "sentence",
           "text": "Mary answered.",
-          "t0": 61.42,
-          "t1": 62.74
+          "t0": 60.91,
+          "t1": 63.39
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "'The bulbs will keep living underground, though the rose vines need care.'",
-          "t0": 62.74,
-          "t1": 66.88
+          "text": "\"The bulbs will keep living underground, though the rose vines need care.\"",
+          "t0": 63.39,
+          "t1": 65.63
         },
         {
           "idx": 19,
           "kind": "sentence",
           "text": "Colin stopped her again, growing just as eager as Mary.",
-          "t0": 66.88,
-          "t1": 70.56
+          "t0": 65.63,
+          "t1": 69.23
         },
         {
           "idx": 20,
           "kind": "sentence",
-          "text": "'What are bulbs?' he asked.",
-          "t0": 70.56,
-          "t1": 72.44
+          "text": "\"What are bulbs?\" he asked.",
+          "t0": 69.23,
+          "t1": 70.69
         },
         {
           "idx": 21,
           "kind": "sentence",
-          "text": "'They grow into daffodils, lilies, and snowdrops,'",
-          "t0": 72.44,
-          "t1": 75.94
+          "text": "\"They grow into daffodils, lilies, and snowdrops,\"",
+          "t0": 70.69,
+          "t1": 74.47
         },
         {
           "idx": 22,
           "kind": "sentence",
           "text": "Mary said.",
-          "t0": 75.94,
-          "t1": 76.8
+          "t0": 74.47,
+          "t1": 75.31
         },
         {
           "idx": 23,
           "kind": "sentence",
-          "text": "'Under the earth, they are working right now, pushing green points upward because spring is coming.'",
-          "t0": 76.8,
-          "t1": 82.72
+          "text": "\"Under the earth, they are working right now, pushing green points upward because spring is coming.\"",
+          "t0": 75.31,
+          "t1": 81.17
         },
         {
           "idx": 24,
           "kind": "sentence",
-          "text": "'Is spring coming?'",
-          "t0": 82.72,
-          "t1": 84.06
+          "text": "\"Is spring coming?\"",
+          "t0": 81.17,
+          "t1": 82.41
         },
         {
           "idx": 25,
           "kind": "sentence",
           "text": "Colin asked softly.",
-          "t0": 84.06,
-          "t1": 85.4
+          "t0": 82.41,
+          "t1": 83.73
         },
         {
           "idx": 26,
           "kind": "sentence",
-          "text": "'What is it like?",
-          "t0": 85.4,
-          "t1": 86.76
+          "text": "\"What is it like?",
+          "t0": 83.73,
+          "t1": 85.05
         },
         {
           "idx": 27,
           "kind": "sentence",
-          "text": "You never see spring indoors when you stay sick.'",
-          "t0": 86.76,
-          "t1": 89.5
+          "text": "You never see spring indoors when you stay sick.\"",
+          "t0": 85.05,
+          "t1": 87.77
         },
         {
           "idx": 28,
           "kind": "sentence",
-          "text": "'Spring is sunlight shining on rain and rain falling on sunshine,'",
-          "t0": 89.5,
-          "t1": 93.96
+          "text": "\"Spring is sunlight shining on rain and rain falling on sunshine,\"",
+          "t0": 87.77,
+          "t1": 91.83
         },
         {
           "idx": 29,
           "kind": "sentence",
           "text": "Mary replied.",
-          "t0": 93.96,
-          "t1": 94.92
+          "t0": 91.83,
+          "t1": 92.73
         },
         {
           "idx": 30,
           "kind": "sentence",
-          "text": "'It is roots waking and stems pushing upward under the dirt.",
-          "t0": 94.92,
-          "t1": 98.62
+          "text": "\"It is roots waking and stems pushing upward under the dirt.",
+          "t0": 92.73,
+          "t1": 96.27
         },
         {
           "idx": 31,
           "kind": "sentence",
           "text": "If the garden stayed our secret and we went inside, we could watch leaves grow bigger each day and count how many rose bushes lived through winter.",
-          "t0": 98.62,
-          "t1": 106.54
+          "t0": 96.27,
+          "t1": 104.07
         },
         {
           "idx": 32,
           "kind": "sentence",
-          "text": "Do you not see how much better it feels when it belongs to us as a secret?'",
-          "t0": 106.54,
-          "t1": 110.58
+          "text": "Do you not see how much better it feels when it belongs to us as a secret?\"",
+          "t0": 104.07,
+          "t1": 108.29
         },
         {
           "idx": 33,
           "kind": "sentence",
           "text": "Colin dropped back onto his pillow with a bright, wondering expression on his face.",
-          "t0": 110.58,
-          "t1": 115.48
+          "t0": 108.29,
+          "t1": 113.21
         },
         {
           "idx": 34,
           "kind": "sentence",
           "text": "For the first time in months, his eyes shone with hope about the world outside his room.",
-          "t0": 115.78,
-          "t1": 121.01
+          "t0": 113.51,
+          "t1": 118.74
+        }
+      ]
+    },
+    "p64": {
+      "audio": "p64.mp3",
+      "folio": 64,
+      "folios": [
+        64,
+        65
+      ],
+      "strand": "literature",
+      "title": "Meeting the Cowardly Lion on the Yellow Brick Road",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 145.54,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Dorothy gazed at the lion standing beside the yellow brick road, for he was as big as a pony.",
+          "t0": 3.34,
+          "t1": 9.34
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "\"What makes you a coward?\" she asked in wonder.",
+          "t0": 9.34,
+          "t1": 12.94
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"It is a mystery,\" the Lion answered.",
+          "t0": 12.94,
+          "t1": 15.72
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "\"I guess I was born that way.",
+          "t0": 15.72,
+          "t1": 17.04
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Every animal in the woods expects me to act brave because everyone calls the lion the King of Beasts.",
+          "t0": 17.04,
+          "t1": 22.62
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Long ago, I learned that if I roared loudly, every living creature got scared and rushed out of my way.",
+          "t0": 22.62,
+          "t1": 32.0
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Whenever I meet a man, I feel terrified inside, yet I roar at him and he sprints away as fast as his legs will carry him.",
+          "t0": 32.0,
+          "t1": 39.28
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "If elephants, tigers, or bears had ever tried to fight me, I would have bolted myself!",
+          "t0": 39.28,
+          "t1": 45.12
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Instead, the moment they hear my roar, they scatter, and I gladly let them go.\"",
+          "t0": 45.12,
+          "t1": 49.88
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "\"That does not seem right,\" said the Scarecrow.",
+          "t0": 49.88,
+          "t1": 53.5
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "\"The King of Beasts should never live as a coward.\"",
+          "t0": 53.5,
+          "t1": 56.8
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "\"I know it,\" sighed the Lion, dabbing away a tear with his tail tip.",
+          "t0": 57.1,
+          "t1": 61.8
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "\"That fear brings sorrow and ruins my peace.",
+          "t0": 61.8,
+          "t1": 64.86
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Whenever danger nears, my heart starts thumping fast inside my ribs.\"",
+          "t0": 64.86,
+          "t1": 69.56
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "\"Maybe your heart is out of tune,\" guessed the Tin Woodman.",
+          "t0": 69.56,
+          "t1": 73.44
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "\"That might be true,\" replied the Lion.",
+          "t0": 73.44,
+          "t1": 76.4
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "\"In that case,\" the Tin Woodman went on, \"you should feel thankful, because a pounding chest proves you own a heart.",
+          "t0": 76.4,
+          "t1": 83.78
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Since I have none inside my chest, my heart can never ache.\"",
+          "t0": 83.78,
+          "t1": 87.9
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "\"Perhaps if I had no heart,\" the Lion mused, \"I would not feel like a coward.\"",
+          "t0": 87.9,
+          "t1": 93.04
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "\"Do you have brains?\" asked the Scarecrow.",
+          "t0": 93.04,
+          "t1": 95.56
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "\"I think so, though I have never looked,\" answered the Lion.",
+          "t0": 95.56,
+          "t1": 100.34
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "\"I am walking to the Great Oz to ask him for brains,\" the Scarecrow explained, \"because my head holds nothing but straw.\"",
+          "t0": 100.34,
+          "t1": 107.8
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "\"I plan to ask the Wizard for a heart,\" said the Tin Woodman.",
+          "t0": 107.8,
+          "t1": 112.21
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "\"And I hope he will send Toto and me back to our farm in Kansas,\" added Dorothy.",
+          "t0": 112.51,
+          "t1": 117.47
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "The Lion gazed ahead down the path.",
+          "t0": 117.47,
+          "t1": 119.65
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "\"Could Oz really grant me courage?\" he asked.",
+          "t0": 119.65,
+          "t1": 122.77
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "\"As easily as he can hand me brains,\" promised the Scarecrow.",
+          "t0": 122.77,
+          "t1": 126.75
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "\"Or give me a beating heart,\" echoed the Tin Woodman.",
+          "t0": 126.75,
+          "t1": 130.01
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "\"Or send us home to Kansas,\"",
+          "t0": 130.01,
+          "t1": 132.15
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "Dorothy agreed.",
+          "t0": 132.15,
+          "t1": 133.09
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "\"Then if none of you object, I shall travel beside you,\" declared the Lion, \"for living without a spark of courage feels unbearable.\"",
+          "t0": 133.09,
+          "t1": 141.31
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "Side by side, all four companions headed down the yellow road.",
+          "t0": 141.31,
+          "t1": 145.54
         }
       ]
     }
@@ -3130,254 +3130,6 @@
       }
     ]
   },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
-    "folios": [
-      6,
-      7
-    ],
-    "strand": "informational",
-    "title": "Babe Ruth: Baseball's Home-Run Legend",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 146.2,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Baseball has thrilled fans for more than a hundred years.",
-        "t0": 2.74,
-        "t1": 4.94
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "When a batter cracks the ball past the fence, crowds jump to their feet!",
-        "t0": 4.94,
-        "t1": 10.4
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "The hitter jogs around all four bases in one play to score a home run.",
-        "t0": 10.4,
-        "t1": 15.9
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Players who smash home runs quickly become the stars everyone wants to watch.",
-        "t0": 15.9,
-        "t1": 20.22
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "For fifty-three years, one slugger stood at the top of baseball's home-run chart.",
-        "t0": 20.22,
-        "t1": 24.8
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "His name was Babe Ruth.",
-        "t0": 24.8,
-        "t1": 26.86
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "George Herman Ruth was born on February 6, 1895, in Baltimore, Maryland.",
-        "t0": 26.86,
-        "t1": 30.6
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "As a boy, he often got into trouble around the docks near his home.",
-        "t0": 30.6,
-        "t1": 35.4
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "His parents sent him to a boys' school in Baltimore so teachers could guide him.",
-        "t0": 35.4,
-        "t1": 42.06
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "That school changed his life.",
-        "t0": 42.06,
-        "t1": 42.52
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "There, a kind mentor taught George how to catch, throw strikes, and swing a bat.",
-        "t0": 42.52,
-        "t1": 48.78
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Each day, he stayed on the dirt field until dusk.",
-        "t0": 48.78,
-        "t1": 51.72
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "By age nineteen, scouts heard about his gift for the game.",
-        "t0": 51.72,
-        "t1": 55.5
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "The owner of the Baltimore Orioles, a minor-league team, came to watch him play.",
-        "t0": 55.8,
-        "t1": 60.52
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Impressed by the boy's speed and aim, the owner signed him to a contract right away.",
-        "t0": 60.52,
-        "t1": 65.88
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Because Ruth looked so young beside older men, his teammates nicknamed him 'Babe.'",
-        "t0": 65.88,
-        "t1": 71.06
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "The name stuck for life.",
-        "t0": 71.06,
-        "t1": 72.74
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Ruth entered the major leagues with the Boston Red Sox.",
-        "t0": 72.74,
-        "t1": 76.04
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "He threw so well that fans ranked him among the league's top pitchers.",
-        "t0": 76.04,
-        "t1": 79.94
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Still, crowds cheered loudest whenever he stepped up to bat.",
-        "t0": 79.94,
-        "t1": 83.78
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Because pitchers must rest their arms, Ruth could play only two or three games a week.",
-        "t0": 83.78,
-        "t1": 88.82
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Fans wished they could see him hit every day.",
-        "t0": 88.82,
-        "t1": 91.84
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "After the 1919 season, the New York Yankees bought Ruth's contract.",
-        "t0": 91.84,
-        "t1": 96.26
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "In New York, his manager moved him to the outfield so he could bat in every single game.",
-        "t0": 96.26,
-        "t1": 101.4
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Playing daily changed baseball forever.",
-        "t0": 101.4,
-        "t1": 104.02
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Ruth crushed records and posted a high batting average.",
-        "t0": 104.02,
-        "t1": 107.58
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "In 1920 alone, he blasted fifty-four home runs, more than any other player in the American League.",
-        "t0": 107.88,
-        "t1": 114.22
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "Over one million fans came to New York's ballpark that year to watch him swing.",
-        "t0": 114.22,
-        "t1": 118.82
-      },
-      {
-        "idx": 29,
-        "kind": "sentence",
-        "text": "Ruth spent his final season with the Boston Braves in 1935 before leaving the field.",
-        "t0": 118.82,
-        "t1": 123.96
-      },
-      {
-        "idx": 30,
-        "kind": "sentence",
-        "text": "Across his career, he hit 714 home runs, a mark that stood unbroken for decades.",
-        "t0": 123.96,
-        "t1": 129.92
-      },
-      {
-        "idx": 31,
-        "kind": "sentence",
-        "text": "Teammates recalled how eagerly he signed baseballs for kids outside the stadium gates before games.",
-        "t0": 129.92,
-        "t1": 135.34
-      },
-      {
-        "idx": 32,
-        "kind": "sentence",
-        "text": "Because his talent lifted baseball to new heights, voters elected Babe Ruth to the Baseball Hall of Fame in 1936.",
-        "t0": 135.34,
-        "t1": 142.28
-      },
-      {
-        "idx": 33,
-        "kind": "sentence",
-        "text": "His grit and joy for the game still inspire athletes today.",
-        "t0": 142.28,
-        "t1": 146.2
-      }
-    ]
-  },
   "p58": {
     "audio": "p58.mp3",
     "folio": 58,
@@ -3975,244 +3727,61 @@
       }
     ]
   },
-  "p64": {
-    "audio": "p64.mp3",
-    "folio": 64,
+  "p94": {
+    "audio": "p94.mp3",
+    "folio": 94,
     "folios": [
-      64,
-      65
+      94
     ],
     "strand": "literature",
-    "title": "Meeting the Cowardly Lion on the Yellow Brick Road",
+    "title": "My Shadow",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 139.08,
+    "duration": 57.17,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Dorothy gazed at the lion standing beside the yellow brick road, for he was as big as a pony.",
-        "t0": 3.02,
-        "t1": 8.46
+        "text": "I have a little shadow that goes in and out with me, And what can be the use of him is more than I can see.",
+        "t0": 0.92,
+        "t1": 7.62
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "'What makes you a coward?' she asked in wonder.",
-        "t0": 8.46,
-        "t1": 11.5
+        "text": "He is very, very like me from the heels up to the head; And I see him jump before me, when I jump into my bed.",
+        "t0": 7.62,
+        "t1": 14.64
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "'It is a mystery,' the Lion answered.",
-        "t0": 11.5,
-        "t1": 14.24
+        "text": "The funniest thing about him is the way he likes to grow, Not at all like proper children, which is always very slow; For he sometimes shoots up taller like an India-rubber ball, And he sometimes gets so little that there's none of him at all.",
+        "t0": 14.64,
+        "t1": 28.68
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "'I guess I was born that way.",
-        "t0": 14.24,
-        "t1": 16.14
+        "text": "He hasn't got a notion of how children ought to play, And can only make a fool of me in every sort of way.",
+        "t0": 28.68,
+        "t1": 34.98
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Every animal in the woods expects me to act brave because everyone calls the lion the King of Beasts.",
-        "t0": 16.14,
-        "t1": 22.06
+        "text": "He stays so close beside me, he's a coward you can see; I'd think shame to stick to nursie as that shadow sticks to me!",
+        "t0": 34.98,
+        "t1": 42.47
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Long ago, I learned that if I roared loudly, every living creature got scared and rushed out of my way.",
-        "t0": 22.06,
-        "t1": 28.08
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Whenever I meet a man, I feel terrified inside, yet I roar at him and he sprints away as fast as his legs will carry him.",
-        "t0": 28.08,
-        "t1": 35.5
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "If elephants, tigers, or bears had ever tried to fight me, I would have bolted myself!",
-        "t0": 35.5,
-        "t1": 40.6
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Instead, the moment they hear my roar, they scatter, and I gladly let them go.'",
-        "t0": 40.6,
-        "t1": 45.42
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "'That does not seem right,' said the Scarecrow.",
-        "t0": 45.42,
-        "t1": 48.4
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "'The King of Beasts should never live as a coward.'",
-        "t0": 48.4,
-        "t1": 51.52
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "'I know it,' sighed the Lion, dabbing away a tear with his tail tip.",
-        "t0": 51.82,
-        "t1": 56.52
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "'That fear brings sorrow and ruins my peace.",
-        "t0": 56.52,
-        "t1": 59.46
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Whenever danger nears, my heart starts thumping fast inside my ribs.'",
-        "t0": 59.46,
-        "t1": 63.82
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "'Maybe your heart is out of tune,' guessed the Tin Woodman.",
-        "t0": 63.82,
-        "t1": 68.1
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "'That might be true,' replied the Lion.",
-        "t0": 68.1,
-        "t1": 70.46
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "'In that case,' the Tin Woodman went on, 'you should feel thankful, because a pounding chest proves you own a heart.",
-        "t0": 70.46,
-        "t1": 78.16
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Since I have none inside my chest, my heart can never ache.'",
-        "t0": 78.16,
-        "t1": 82.14
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "'Perhaps if I had no heart,' the Lion mused, 'I would not feel like a coward.'",
-        "t0": 82.14,
-        "t1": 87.38
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "'Do you have brains?' asked the Scarecrow.",
-        "t0": 87.38,
-        "t1": 90.54
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "'I think so, though I have never looked,' answered the Lion.",
-        "t0": 90.54,
-        "t1": 94.04
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "'I am walking to the Great Oz to ask him for brains,' the Scarecrow explained, 'because my head holds nothing but straw.'",
-        "t0": 94.04,
-        "t1": 101.98
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "'I plan to ask the Wizard for a heart,' said the Tin Woodman.",
-        "t0": 101.98,
-        "t1": 106.22
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "'And I hope he will send Toto and me back to our farm in Kansas,' added Dorothy.",
-        "t0": 106.52,
-        "t1": 111.38
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "The Lion gazed ahead down the path.",
-        "t0": 111.38,
-        "t1": 113.82
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "'Could Oz really grant me courage?' he asked.",
-        "t0": 113.82,
-        "t1": 116.3
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "'As easily as he can hand me brains,' promised the Scarecrow.",
-        "t0": 116.3,
-        "t1": 119.7
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "'Or give me a beating heart,' echoed the Tin Woodman.",
-        "t0": 119.7,
-        "t1": 124.06
-      },
-      {
-        "idx": 29,
-        "kind": "sentence",
-        "text": "'Or send us home to Kansas,'",
-        "t0": 124.06,
-        "t1": 126.08
-      },
-      {
-        "idx": 30,
-        "kind": "sentence",
-        "text": "Dorothy agreed.",
-        "t0": 126.08,
-        "t1": 127.0
-      },
-      {
-        "idx": 31,
-        "kind": "sentence",
-        "text": "'Then if none of you object, I shall travel beside you,' declared the Lion, 'for living without a spark of courage feels unbearable.'",
-        "t0": 127.0,
-        "t1": 134.92
-      },
-      {
-        "idx": 32,
-        "kind": "sentence",
-        "text": "Side by side, all four companions headed down the yellow road.",
-        "t0": 134.92,
-        "t1": 139.08
+        "text": "One morning, very early, before the sun was up, I rose and found the shining dew on every buttercup; But my lazy little shadow, like an arrant sleepy-head, Had stayed at home behind me and was fast asleep in bed.",
+        "t0": 42.77,
+        "t1": 57.17
       }
     ]
   },
@@ -4292,277 +3861,6 @@
         "text": "And when lights begin to show Up from the town, I will mark which must be mine, And then start down!",
         "t0": 36.28,
         "t1": 42.94
-      }
-    ]
-  },
-  "p94": {
-    "audio": "p94.mp3",
-    "folio": 94,
-    "folios": [
-      94
-    ],
-    "strand": "literature",
-    "title": "My Shadow",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 57.17,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "I have a little shadow that goes in and out with me, And what can be the use of him is more than I can see.",
-        "t0": 0.92,
-        "t1": 7.62
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "He is very, very like me from the heels up to the head; And I see him jump before me, when I jump into my bed.",
-        "t0": 7.62,
-        "t1": 14.64
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "The funniest thing about him is the way he likes to grow, Not at all like proper children, which is always very slow; For he sometimes shoots up taller like an India-rubber ball, And he sometimes gets so little that there's none of him at all.",
-        "t0": 14.64,
-        "t1": 28.68
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "He hasn't got a notion of how children ought to play, And can only make a fool of me in every sort of way.",
-        "t0": 28.68,
-        "t1": 34.98
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "He stays so close beside me, he's a coward you can see; I'd think shame to stick to nursie as that shadow sticks to me!",
-        "t0": 34.98,
-        "t1": 42.47
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "One morning, very early, before the sun was up, I rose and found the shining dew on every buttercup; But my lazy little shadow, like an arrant sleepy-head, Had stayed at home behind me and was fast asleep in bed.",
-        "t0": 42.77,
-        "t1": 57.17
-      }
-    ]
-  },
-  "p80": {
-    "audio": "p80.mp3",
-    "folio": 80,
-    "folios": [
-      80,
-      81
-    ],
-    "strand": "literature",
-    "title": "Poseidon, Athena, and the Contest for Athens",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 130.56,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Earthquakes, shipwrecks, and storms at sea showed the moods of Poseidon, the Greek god of the ocean.",
-        "t0": 3.26,
-        "t1": 9.54
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Everyone knew his temper flared fast!",
-        "t0": 9.54,
-        "t1": 12.22
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Whenever anger gripped him, Poseidon hurled his trident, a spear with three prongs, and split cliffs in two.",
-        "t0": 12.22,
-        "t1": 19.24
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Fearing his rage, people often brought a calf to a temple by the shore to please him.",
-        "t0": 19.24,
-        "t1": 24.26
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Some days the gift calmed him, while other days his fury grew even worse.",
-        "t0": 24.26,
-        "t1": 28.96
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "In that time, King Cecrops ruled the kingdom of Attica and wanted a patron god for his capital city.",
-        "t0": 28.96,
-        "t1": 35.04
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "A patron god watches over a town and keeps its people out of harm's way.",
-        "t0": 35.04,
-        "t1": 39.3
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Cecrops called a contest on the hilltop above the houses.",
-        "t0": 39.3,
-        "t1": 42.88
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Whichever god gave people the most useful gift would win the honor of guarding the capital.",
-        "t0": 42.88,
-        "t1": 48.06
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Athena, goddess of wisdom, stepped up first.",
-        "t0": 48.06,
-        "t1": 51.58
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "She tapped the rocky slope with her spear, and an olive tree sprang toward the sky.",
-        "t0": 51.58,
-        "t1": 56.69
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Citizens saw that the tree gave fruit to eat, oil for lamps, wood for roofs, and shade in summer sun.",
-        "t0": 56.99,
-        "t1": 63.81
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Eager to beat Athena, Poseidon struck a boulder with his trident and raised a gushing spring of water.",
-        "t0": 63.81,
-        "t1": 69.63
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Thirsty townspeople hurried over to sip, then spat it right out!",
-        "t0": 69.63,
-        "t1": 73.69
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "The spring tasted as salty as ocean water, so nobody could drink it or water crops with it.",
-        "t0": 73.69,
-        "t1": 79.19
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "King Cecrops named Athena the winner of the contest.",
-        "t0": 79.19,
-        "t1": 82.73
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Thankful for the olive tree and its rich fruit, the people named their capital Athens after her.",
-        "t0": 82.73,
-        "t1": 88.09
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Losing made Poseidon burn with anger.",
-        "t0": 88.09,
-        "t1": 89.01
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "He slammed his trident against the ground and flooded the fields of Attica with seawater.",
-        "t0": 89.01,
-        "t1": 95.51
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Frightened citizens scrambled up a cliff to reach safety.",
-        "t0": 95.51,
-        "t1": 98.93
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Seeing their trouble from above, Zeus, king of the gods, came down from the sky to speak with Poseidon.",
-        "t0": 98.93,
-        "t1": 104.73
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "'Poseidon,'",
-        "t0": 104.73,
-        "t1": 105.57
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Zeus warned firmly.",
-        "t0": 105.57,
-        "t1": 107.41
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "'Making people fear you is no way to earn their love and respect.",
-        "t0": 107.41,
-        "t1": 111.05
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "You must treat them kindly.'",
-        "t0": 111.05,
-        "t1": 112.89
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Listening to Zeus, Poseidon called back the floodwaters at once.",
-        "t0": 113.19,
-        "t1": 117.27
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "To make up for his outburst, he shaped the horse for people to ride and work with.",
-        "t0": 117.27,
-        "t1": 122.37
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "Legends say Poseidon rode a horse himself across the ocean waves, where every hoof flashed in sunlight like white foam on a cresting sea.",
-        "t0": 122.37,
-        "t1": 130.56
       }
     ]
   },
@@ -4730,6 +4028,467 @@
       }
     ]
   },
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
+    "folios": [
+      6,
+      7
+    ],
+    "strand": "informational",
+    "title": "Babe Ruth: Baseball's Home-Run Legend",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 144.71,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Baseball has thrilled fans for more than a hundred years.",
+        "t0": 2.74,
+        "t1": 4.94
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "When a batter cracks the ball past the fence, crowds jump to their feet!",
+        "t0": 4.94,
+        "t1": 10.4
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "The hitter jogs around all four bases in one play to score a home run.",
+        "t0": 10.4,
+        "t1": 15.9
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Players who smash home runs quickly become the stars everyone wants to watch.",
+        "t0": 15.9,
+        "t1": 20.22
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "For fifty-three years, one slugger stood at the top of baseball's home-run chart.",
+        "t0": 20.22,
+        "t1": 24.8
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "His name was Babe Ruth.",
+        "t0": 24.8,
+        "t1": 26.86
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "George Herman Ruth was born on February 6, 1895, in Baltimore, Maryland.",
+        "t0": 26.86,
+        "t1": 30.6
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "As a boy, he often got into trouble around the docks near his home.",
+        "t0": 30.6,
+        "t1": 35.4
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "His parents sent him to a boys' school in Baltimore so teachers could guide him.",
+        "t0": 35.4,
+        "t1": 42.06
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "That school changed his life.",
+        "t0": 42.06,
+        "t1": 42.52
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "There, a kind mentor taught George how to catch, throw strikes, and swing a bat.",
+        "t0": 42.52,
+        "t1": 48.78
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Each day, he stayed on the dirt field until dusk.",
+        "t0": 48.78,
+        "t1": 51.72
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "By age nineteen, scouts heard about his gift for the game.",
+        "t0": 51.72,
+        "t1": 55.5
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "The owner of the Baltimore Orioles, a minor-league team, came to watch him play.",
+        "t0": 55.8,
+        "t1": 60.6
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Impressed by the boy's speed and aim, the owner signed him to a contract right away.",
+        "t0": 60.6,
+        "t1": 65.96
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Because Ruth looked so young beside older men, his teammates nicknamed him \"Babe.\"",
+        "t0": 65.96,
+        "t1": 70.4
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "The name stuck for life.",
+        "t0": 70.4,
+        "t1": 72.34
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Ruth entered the major leagues with the Boston Red Sox.",
+        "t0": 72.34,
+        "t1": 75.28
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "He threw so well that fans ranked him among the league's top pitchers.",
+        "t0": 75.28,
+        "t1": 79.82
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Still, crowds cheered loudest whenever he stepped up to bat.",
+        "t0": 79.82,
+        "t1": 83.1
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Because pitchers must rest their arms, Ruth could play only two or three games a week.",
+        "t0": 83.1,
+        "t1": 87.94
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Fans wished they could see him hit every day.",
+        "t0": 87.94,
+        "t1": 90.76
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "After the 1919 season, the New York Yankees bought Ruth's contract.",
+        "t0": 90.76,
+        "t1": 95.2
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "In New York, his manager moved him to the outfield so he could bat in every single game.",
+        "t0": 95.2,
+        "t1": 100.32
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Playing daily changed baseball forever.",
+        "t0": 100.32,
+        "t1": 102.68
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Ruth crushed records and posted a high batting average.",
+        "t0": 102.68,
+        "t1": 106.09
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "In 1920 alone, he blasted fifty-four home runs, more than any other player in the American League.",
+        "t0": 106.39,
+        "t1": 112.73
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "Over one million fans came to New York's ballpark that year to watch him swing.",
+        "t0": 112.73,
+        "t1": 117.33
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "Ruth spent his final season with the Boston Braves in 1935 before leaving the field.",
+        "t0": 117.33,
+        "t1": 122.47
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "Across his career, he hit 714 home runs, a mark that stood unbroken for decades.",
+        "t0": 122.47,
+        "t1": 128.43
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "Teammates recalled how eagerly he signed baseballs for kids outside the stadium gates before games.",
+        "t0": 128.43,
+        "t1": 133.85
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "Because his talent lifted baseball to new heights, voters elected Babe Ruth to the Baseball Hall of Fame in 1936.",
+        "t0": 133.85,
+        "t1": 140.79
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "His grit and joy for the game still inspire athletes today.",
+        "t0": 140.79,
+        "t1": 144.71
+      }
+    ]
+  },
+  "p80": {
+    "audio": "p80.mp3",
+    "folio": 80,
+    "folios": [
+      80,
+      81
+    ],
+    "strand": "literature",
+    "title": "Poseidon, Athena, and the Contest for Athens",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 144.54,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Earthquakes, shipwrecks, and storms at sea showed the moods of Poseidon, the Greek god of the ocean.",
+        "t0": 3.26,
+        "t1": 9.54
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Everyone knew his temper flared fast!",
+        "t0": 9.54,
+        "t1": 12.22
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Whenever anger gripped him, Poseidon hurled his trident, a spear with three prongs, and split cliffs in two.",
+        "t0": 12.22,
+        "t1": 19.24
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Fearing his rage, people often brought a calf to a temple by the shore to please him.",
+        "t0": 19.24,
+        "t1": 24.26
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Some days the gift calmed him, while other days his fury grew even worse.",
+        "t0": 24.26,
+        "t1": 28.96
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "In that time, King Cecrops ruled the kingdom of Attica and wanted a patron god for his capital city.",
+        "t0": 28.96,
+        "t1": 35.04
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "A patron god watches over a town and keeps its people out of harm's way.",
+        "t0": 35.04,
+        "t1": 39.3
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Cecrops called a contest on the hilltop above the houses.",
+        "t0": 39.3,
+        "t1": 42.88
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Whichever god gave people the most useful gift would win the honor of guarding the capital.",
+        "t0": 42.88,
+        "t1": 48.06
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Athena, goddess of wisdom, stepped up first.",
+        "t0": 48.06,
+        "t1": 51.58
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "She tapped the rocky slope with her spear, and an olive tree sprang toward the sky.",
+        "t0": 51.58,
+        "t1": 56.69
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Citizens saw that the tree gave fruit to eat, oil for lamps, wood for roofs, and shade in summer sun.",
+        "t0": 56.99,
+        "t1": 65.05
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Eager to beat Athena, Poseidon struck a boulder with his trident and raised a gushing spring of water.",
+        "t0": 65.05,
+        "t1": 72.01
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Thirsty townspeople hurried over to sip, then spat it right out!",
+        "t0": 72.01,
+        "t1": 78.53
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "The spring tasted as salty as ocean water, so nobody could drink it or water crops with it.",
+        "t0": 78.53,
+        "t1": 84.65
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "King Cecrops named Athena the winner of the contest.",
+        "t0": 84.65,
+        "t1": 87.81
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Thankful for the olive tree and its rich fruit, the people named their capital Athens after her.",
+        "t0": 87.81,
+        "t1": 94.95
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Losing made Poseidon burn with anger.",
+        "t0": 94.95,
+        "t1": 98.05
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "He slammed his trident against the ground and flooded the fields of Attica with seawater.",
+        "t0": 98.05,
+        "t1": 104.27
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Frightened citizens scrambled up a cliff to reach safety.",
+        "t0": 104.27,
+        "t1": 108.31
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Seeing their trouble from above, Zeus, king of the gods, came down from the sky to speak with Poseidon.",
+        "t0": 108.31,
+        "t1": 118.25
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "\"Poseidon,\"",
+        "t0": 118.25,
+        "t1": 118.85
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Zeus warned firmly.",
+        "t0": 118.85,
+        "t1": 120.83
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "\"Making people fear you is no way to earn their love and respect.",
+        "t0": 120.83,
+        "t1": 124.47
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "You must treat them kindly.\"",
+        "t0": 124.47,
+        "t1": 126.87
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Listening to Zeus, Poseidon called back the floodwaters at once.",
+        "t0": 127.17,
+        "t1": 131.25
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "To make up for his outburst, he shaped the horse for people to ride and work with.",
+        "t0": 131.25,
+        "t1": 136.35
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "Legends say Poseidon rode a horse himself across the ocean waves, where every hoof flashed in sunlight like white foam on a cresting sea.",
+        "t0": 136.35,
+        "t1": 144.54
+      }
+    ]
+  },
   "p110": {
     "audio": "p110.mp3",
     "folio": 110,
@@ -4742,246 +4501,487 @@
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 121.01,
+    "duration": 118.74,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
         "text": "Mary Lennox was an orphan sent from India to live at her uncle's house in England.",
-        "t0": 2.08,
-        "t1": 7.78
+        "t0": 2.46,
+        "t1": 7.5
       },
       {
         "idx": 2,
         "kind": "sentence",
         "text": "Inside a shuttered room of that manor stayed her cousin Colin, a boy who felt sure he was too sick to leave his bed.",
-        "t0": 7.78,
-        "t1": 15.42
+        "t0": 7.5,
+        "t1": 14.5
       },
       {
         "idx": 3,
         "kind": "sentence",
         "text": "One afternoon, after finding a locked garden behind climbing ivy, Mary ran indoors to share the news with Colin.",
-        "t0": 15.42,
-        "t1": 22.3
+        "t0": 14.5,
+        "t1": 21.62
       },
       {
         "idx": 4,
         "kind": "sentence",
         "text": "Colin leaned forward against his pillows.",
-        "t0": 22.3,
-        "t1": 24.5
+        "t0": 21.62,
+        "t1": 24.28
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "'A secret,' he whispered.",
-        "t0": 24.5,
-        "t1": 27.02
+        "text": "\"A secret,\" he whispered.",
+        "t0": 24.28,
+        "t1": 26.28
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "'What do you mean?",
-        "t0": 27.02,
-        "t1": 28.16
+        "text": "\"What do you mean?",
+        "t0": 26.28,
+        "t1": 27.76
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Tell me.'",
-        "t0": 28.16,
-        "t1": 28.94
+        "text": "Tell me.\"",
+        "t0": 27.76,
+        "t1": 28.56
       },
       {
         "idx": 8,
         "kind": "sentence",
         "text": "Mary's words tumbled out fast.",
-        "t0": 28.94,
-        "t1": 30.96
+        "t0": 28.56,
+        "t1": 31.06
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "'You see,' she panted, 'suppose nobody knew except us.",
-        "t0": 30.96,
-        "t1": 35.02
+        "text": "\"You see,\" she panted, \"suppose nobody knew except us.",
+        "t0": 31.06,
+        "t1": 35.3
       },
       {
         "idx": 10,
         "kind": "sentence",
         "text": "Suppose a wood door hid under the ivy, and we slipped through it and shut the latch behind us.",
-        "t0": 35.02,
-        "t1": 40.82
+        "t0": 35.3,
+        "t1": 40.66
       },
       {
         "idx": 11,
         "kind": "sentence",
         "text": "Nobody would guess anyone was inside.",
-        "t0": 40.82,
-        "t1": 42.68
+        "t0": 40.66,
+        "t1": 43.24
       },
       {
         "idx": 12,
         "kind": "sentence",
         "text": "We could call it our own garden and pretend we were missel thrushes nesting among the limbs.",
-        "t0": 42.68,
-        "t1": 49.42
+        "t0": 43.24,
+        "t1": 48.46
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "We could play there almost every day, dig beds, plant seeds, and coax the whole yard back to life.'",
-        "t0": 49.42,
-        "t1": 55.98
+        "text": "We could play there almost every day, dig beds, plant seeds, and coax the whole yard back to life.\"",
+        "t0": 48.46,
+        "t1": 54.88
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "'Is the garden dead?'",
-        "t0": 55.98,
-        "t1": 57.68
+        "text": "\"Is the garden dead?\"",
+        "t0": 54.88,
+        "t1": 56.46
       },
       {
         "idx": 15,
         "kind": "sentence",
         "text": "Colin cut in.",
-        "t0": 57.68,
-        "t1": 58.9
+        "t0": 56.46,
+        "t1": 57.79
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "'It soon will be if nobody tends it,'",
-        "t0": 59.2,
-        "t1": 61.42
+        "text": "\"It soon will be if nobody tends it,\"",
+        "t0": 58.09,
+        "t1": 60.91
       },
       {
         "idx": 17,
         "kind": "sentence",
         "text": "Mary answered.",
-        "t0": 61.42,
-        "t1": 62.74
+        "t0": 60.91,
+        "t1": 63.39
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "'The bulbs will keep living underground, though the rose vines need care.'",
-        "t0": 62.74,
-        "t1": 66.88
+        "text": "\"The bulbs will keep living underground, though the rose vines need care.\"",
+        "t0": 63.39,
+        "t1": 65.63
       },
       {
         "idx": 19,
         "kind": "sentence",
         "text": "Colin stopped her again, growing just as eager as Mary.",
-        "t0": 66.88,
-        "t1": 70.56
+        "t0": 65.63,
+        "t1": 69.23
       },
       {
         "idx": 20,
         "kind": "sentence",
-        "text": "'What are bulbs?' he asked.",
-        "t0": 70.56,
-        "t1": 72.44
+        "text": "\"What are bulbs?\" he asked.",
+        "t0": 69.23,
+        "t1": 70.69
       },
       {
         "idx": 21,
         "kind": "sentence",
-        "text": "'They grow into daffodils, lilies, and snowdrops,'",
-        "t0": 72.44,
-        "t1": 75.94
+        "text": "\"They grow into daffodils, lilies, and snowdrops,\"",
+        "t0": 70.69,
+        "t1": 74.47
       },
       {
         "idx": 22,
         "kind": "sentence",
         "text": "Mary said.",
-        "t0": 75.94,
-        "t1": 76.8
+        "t0": 74.47,
+        "t1": 75.31
       },
       {
         "idx": 23,
         "kind": "sentence",
-        "text": "'Under the earth, they are working right now, pushing green points upward because spring is coming.'",
-        "t0": 76.8,
-        "t1": 82.72
+        "text": "\"Under the earth, they are working right now, pushing green points upward because spring is coming.\"",
+        "t0": 75.31,
+        "t1": 81.17
       },
       {
         "idx": 24,
         "kind": "sentence",
-        "text": "'Is spring coming?'",
-        "t0": 82.72,
-        "t1": 84.06
+        "text": "\"Is spring coming?\"",
+        "t0": 81.17,
+        "t1": 82.41
       },
       {
         "idx": 25,
         "kind": "sentence",
         "text": "Colin asked softly.",
-        "t0": 84.06,
-        "t1": 85.4
+        "t0": 82.41,
+        "t1": 83.73
       },
       {
         "idx": 26,
         "kind": "sentence",
-        "text": "'What is it like?",
-        "t0": 85.4,
-        "t1": 86.76
+        "text": "\"What is it like?",
+        "t0": 83.73,
+        "t1": 85.05
       },
       {
         "idx": 27,
         "kind": "sentence",
-        "text": "You never see spring indoors when you stay sick.'",
-        "t0": 86.76,
-        "t1": 89.5
+        "text": "You never see spring indoors when you stay sick.\"",
+        "t0": 85.05,
+        "t1": 87.77
       },
       {
         "idx": 28,
         "kind": "sentence",
-        "text": "'Spring is sunlight shining on rain and rain falling on sunshine,'",
-        "t0": 89.5,
-        "t1": 93.96
+        "text": "\"Spring is sunlight shining on rain and rain falling on sunshine,\"",
+        "t0": 87.77,
+        "t1": 91.83
       },
       {
         "idx": 29,
         "kind": "sentence",
         "text": "Mary replied.",
-        "t0": 93.96,
-        "t1": 94.92
+        "t0": 91.83,
+        "t1": 92.73
       },
       {
         "idx": 30,
         "kind": "sentence",
-        "text": "'It is roots waking and stems pushing upward under the dirt.",
-        "t0": 94.92,
-        "t1": 98.62
+        "text": "\"It is roots waking and stems pushing upward under the dirt.",
+        "t0": 92.73,
+        "t1": 96.27
       },
       {
         "idx": 31,
         "kind": "sentence",
         "text": "If the garden stayed our secret and we went inside, we could watch leaves grow bigger each day and count how many rose bushes lived through winter.",
-        "t0": 98.62,
-        "t1": 106.54
+        "t0": 96.27,
+        "t1": 104.07
       },
       {
         "idx": 32,
         "kind": "sentence",
-        "text": "Do you not see how much better it feels when it belongs to us as a secret?'",
-        "t0": 106.54,
-        "t1": 110.58
+        "text": "Do you not see how much better it feels when it belongs to us as a secret?\"",
+        "t0": 104.07,
+        "t1": 108.29
       },
       {
         "idx": 33,
         "kind": "sentence",
         "text": "Colin dropped back onto his pillow with a bright, wondering expression on his face.",
-        "t0": 110.58,
-        "t1": 115.48
+        "t0": 108.29,
+        "t1": 113.21
       },
       {
         "idx": 34,
         "kind": "sentence",
         "text": "For the first time in months, his eyes shone with hope about the world outside his room.",
-        "t0": 115.78,
-        "t1": 121.01
+        "t0": 113.51,
+        "t1": 118.74
+      }
+    ]
+  },
+  "p64": {
+    "audio": "p64.mp3",
+    "folio": 64,
+    "folios": [
+      64,
+      65
+    ],
+    "strand": "literature",
+    "title": "Meeting the Cowardly Lion on the Yellow Brick Road",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 145.54,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Dorothy gazed at the lion standing beside the yellow brick road, for he was as big as a pony.",
+        "t0": 3.34,
+        "t1": 9.34
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "\"What makes you a coward?\" she asked in wonder.",
+        "t0": 9.34,
+        "t1": 12.94
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"It is a mystery,\" the Lion answered.",
+        "t0": 12.94,
+        "t1": 15.72
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "\"I guess I was born that way.",
+        "t0": 15.72,
+        "t1": 17.04
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Every animal in the woods expects me to act brave because everyone calls the lion the King of Beasts.",
+        "t0": 17.04,
+        "t1": 22.62
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Long ago, I learned that if I roared loudly, every living creature got scared and rushed out of my way.",
+        "t0": 22.62,
+        "t1": 32.0
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Whenever I meet a man, I feel terrified inside, yet I roar at him and he sprints away as fast as his legs will carry him.",
+        "t0": 32.0,
+        "t1": 39.28
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "If elephants, tigers, or bears had ever tried to fight me, I would have bolted myself!",
+        "t0": 39.28,
+        "t1": 45.12
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Instead, the moment they hear my roar, they scatter, and I gladly let them go.\"",
+        "t0": 45.12,
+        "t1": 49.88
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "\"That does not seem right,\" said the Scarecrow.",
+        "t0": 49.88,
+        "t1": 53.5
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "\"The King of Beasts should never live as a coward.\"",
+        "t0": 53.5,
+        "t1": 56.8
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "\"I know it,\" sighed the Lion, dabbing away a tear with his tail tip.",
+        "t0": 57.1,
+        "t1": 61.8
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "\"That fear brings sorrow and ruins my peace.",
+        "t0": 61.8,
+        "t1": 64.86
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Whenever danger nears, my heart starts thumping fast inside my ribs.\"",
+        "t0": 64.86,
+        "t1": 69.56
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "\"Maybe your heart is out of tune,\" guessed the Tin Woodman.",
+        "t0": 69.56,
+        "t1": 73.44
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "\"That might be true,\" replied the Lion.",
+        "t0": 73.44,
+        "t1": 76.4
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "\"In that case,\" the Tin Woodman went on, \"you should feel thankful, because a pounding chest proves you own a heart.",
+        "t0": 76.4,
+        "t1": 83.78
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Since I have none inside my chest, my heart can never ache.\"",
+        "t0": 83.78,
+        "t1": 87.9
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "\"Perhaps if I had no heart,\" the Lion mused, \"I would not feel like a coward.\"",
+        "t0": 87.9,
+        "t1": 93.04
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "\"Do you have brains?\" asked the Scarecrow.",
+        "t0": 93.04,
+        "t1": 95.56
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "\"I think so, though I have never looked,\" answered the Lion.",
+        "t0": 95.56,
+        "t1": 100.34
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "\"I am walking to the Great Oz to ask him for brains,\" the Scarecrow explained, \"because my head holds nothing but straw.\"",
+        "t0": 100.34,
+        "t1": 107.8
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "\"I plan to ask the Wizard for a heart,\" said the Tin Woodman.",
+        "t0": 107.8,
+        "t1": 112.21
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "\"And I hope he will send Toto and me back to our farm in Kansas,\" added Dorothy.",
+        "t0": 112.51,
+        "t1": 117.47
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "The Lion gazed ahead down the path.",
+        "t0": 117.47,
+        "t1": 119.65
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "\"Could Oz really grant me courage?\" he asked.",
+        "t0": 119.65,
+        "t1": 122.77
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "\"As easily as he can hand me brains,\" promised the Scarecrow.",
+        "t0": 122.77,
+        "t1": 126.75
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "\"Or give me a beating heart,\" echoed the Tin Woodman.",
+        "t0": 126.75,
+        "t1": 130.01
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "\"Or send us home to Kansas,\"",
+        "t0": 130.01,
+        "t1": 132.15
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "Dorothy agreed.",
+        "t0": 132.15,
+        "t1": 133.09
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "\"Then if none of you object, I shall travel beside you,\" declared the Lion, \"for living without a spark of courage feels unbearable.\"",
+        "t0": 133.09,
+        "t1": 141.31
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "Side by side, all four companions headed down the yellow road.",
+        "t0": 141.31,
+        "t1": 145.54
       }
     ]
   }

@@ -1301,254 +1301,6 @@
         }
       ]
     },
-    "p70": {
-      "audio": "p70.mp3",
-      "folio": 70,
-      "folios": [
-        70,
-        71
-      ],
-      "strand": "informational",
-      "title": "How Cactus Plants Survive the Desert",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 103.47,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Deserts are some of the driest lands on Earth.",
-          "t0": 2.26,
-          "t1": 5.4
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Months pass between storms, and midday heat bakes the sand.",
-          "t0": 5.4,
-          "t1": 9.36
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Most forest plants would dry out in days.",
-          "t0": 9.36,
-          "t1": 12.2
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Cactus plants know how to thrive there.",
-          "t0": 12.2,
-          "t1": 14.82
-        },
-        {
-          "idx": 5,
-          "kind": "subhead",
-          "text": "Shallow Roots Under the Sand",
-          "t0": 14.82,
-          "t1": 16.96
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "When rain falls in a desert, the sun dries it fast.",
-          "t0": 16.96,
-          "t1": 20.64
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "A cactus does not grow one deep root.",
-          "t0": 20.64,
-          "t1": 23.16
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Instead, it spreads shallow roots just inches under the sand.",
-          "t0": 23.16,
-          "t1": 26.96
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Those roots stretch out like a net.",
-          "t0": 26.96,
-          "t1": 29.24
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "They soak up rain before the ground dries.",
-          "t0": 29.24,
-          "t1": 32.04
-        },
-        {
-          "idx": 11,
-          "kind": "subhead",
-          "text": "Storing Water in a Thick Stem",
-          "t0": 32.04,
-          "t1": 34.44
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Next, the roots pump rain up into the cactus trunk.",
-          "t0": 34.44,
-          "t1": 37.94
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Look at the cutaway view above.",
-          "t0": 37.94,
-          "t1": 39.86
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "The outer skin has pleated folds like an accordion.",
-          "t0": 39.86,
-          "t1": 42.9
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "After a storm, the pleats open wide.",
-          "t0": 42.9,
-          "t1": 45.6
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Water fills the sponge-like tissue inside, and the trunk swells.",
-          "t0": 45.6,
-          "t1": 49.52
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "A waxy coat covers the stem like a raincoat turned inside out.",
-          "t0": 49.52,
-          "t1": 53.46
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "That skin seals water inside during heat waves.",
-          "t0": 53.46,
-          "t1": 56.57
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Over dry months, the cactus sips its stored water bit by bit.",
-          "t0": 56.87,
-          "t1": 61.11
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Slowly the pleats fold back in.",
-          "t0": 61.11,
-          "t1": 63.51
-        },
-        {
-          "idx": 21,
-          "kind": "subhead",
-          "text": "Sharp Spines and Spring Nectar",
-          "t0": 63.51,
-          "t1": 66.03
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Wide leaves lose water into desert air.",
-          "t0": 66.03,
-          "t1": 69.37
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Instead of leaves, a cactus grows spines.",
-          "t0": 69.37,
-          "t1": 70.95
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Each spine does two jobs.",
-          "t0": 70.95,
-          "t1": 72.95
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "First, clusters of spines cast shade over the skin to beat the heat.",
-          "t0": 72.95,
-          "t1": 78.75
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Second, sharp spines guard the trunk.",
-          "t0": 78.75,
-          "t1": 80.11
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Hungry rabbits and deer stay away from the water stored inside.",
-          "t0": 80.11,
-          "t1": 85.41
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "In spring, flowers bloom along the top of a cactus.",
-          "t0": 85.41,
-          "t1": 89.15
-        },
-        {
-          "idx": 29,
-          "kind": "sentence",
-          "text": "Each blossom holds sweet nectar.",
-          "t0": 89.15,
-          "t1": 91.39
-        },
-        {
-          "idx": 30,
-          "kind": "sentence",
-          "text": "Bats sip nectar at night.",
-          "t0": 91.39,
-          "t1": 93.33
-        },
-        {
-          "idx": 31,
-          "kind": "sentence",
-          "text": "Bees and hummingbirds visit by day.",
-          "t0": 93.33,
-          "t1": 95.71
-        },
-        {
-          "idx": 32,
-          "kind": "sentence",
-          "text": "As these visitors move from bloom to bloom, they carry pollen.",
-          "t0": 95.71,
-          "t1": 99.67
-        },
-        {
-          "idx": 33,
-          "kind": "sentence",
-          "text": "That pollen helps new cactus seeds grow across the desert.",
-          "t0": 99.67,
-          "t1": 103.47
-        }
-      ]
-    },
     "p56": {
       "audio": "p56.mp3",
       "folio": 56,
@@ -1829,6 +1581,254 @@
           "text": "He never snooped inside the castle again.",
           "t0": 126.1,
           "t1": 128.88
+        }
+      ]
+    },
+    "p70": {
+      "audio": "p70.mp3",
+      "folio": 70,
+      "folios": [
+        70,
+        71
+      ],
+      "strand": "informational",
+      "title": "How Cactus Plants Survive the Desert",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 103.47,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Deserts are some of the driest lands on Earth.",
+          "t0": 2.26,
+          "t1": 5.4
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Months pass between storms, and midday heat bakes the sand.",
+          "t0": 5.4,
+          "t1": 9.36
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Most forest plants would dry out in days.",
+          "t0": 9.36,
+          "t1": 12.2
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Cactus plants know how to thrive there.",
+          "t0": 12.2,
+          "t1": 14.82
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "Shallow Roots Under the Sand",
+          "t0": 14.82,
+          "t1": 16.96
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "When rain falls in a desert, the sun dries it fast.",
+          "t0": 16.96,
+          "t1": 20.64
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "A cactus does not grow one deep root.",
+          "t0": 20.64,
+          "t1": 23.16
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Instead, it spreads shallow roots just inches under the sand.",
+          "t0": 23.16,
+          "t1": 26.96
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Those roots stretch out like a net.",
+          "t0": 26.96,
+          "t1": 29.24
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "They soak up rain before the ground dries.",
+          "t0": 29.24,
+          "t1": 32.04
+        },
+        {
+          "idx": 11,
+          "kind": "subhead",
+          "text": "Storing Water in a Thick Stem",
+          "t0": 32.04,
+          "t1": 34.44
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Next, the roots pump rain up into the cactus trunk.",
+          "t0": 34.44,
+          "t1": 37.94
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Look at the cutaway view above.",
+          "t0": 37.94,
+          "t1": 39.86
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "The outer skin has pleated folds like an accordion.",
+          "t0": 39.86,
+          "t1": 42.9
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "After a storm, the pleats open wide.",
+          "t0": 42.9,
+          "t1": 45.6
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Water fills the sponge-like tissue inside, and the trunk swells.",
+          "t0": 45.6,
+          "t1": 49.52
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "A waxy coat covers the stem like a raincoat turned inside out.",
+          "t0": 49.52,
+          "t1": 53.46
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "That skin seals water inside during heat waves.",
+          "t0": 53.46,
+          "t1": 56.57
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Over dry months, the cactus sips its stored water bit by bit.",
+          "t0": 56.87,
+          "t1": 61.11
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Slowly the pleats fold back in.",
+          "t0": 61.11,
+          "t1": 63.51
+        },
+        {
+          "idx": 21,
+          "kind": "subhead",
+          "text": "Sharp Spines and Spring Nectar",
+          "t0": 63.51,
+          "t1": 66.03
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Wide leaves lose water into desert air.",
+          "t0": 66.03,
+          "t1": 69.37
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Instead of leaves, a cactus grows spines.",
+          "t0": 69.37,
+          "t1": 70.95
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Each spine does two jobs.",
+          "t0": 70.95,
+          "t1": 72.95
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "First, clusters of spines cast shade over the skin to beat the heat.",
+          "t0": 72.95,
+          "t1": 78.75
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Second, sharp spines guard the trunk.",
+          "t0": 78.75,
+          "t1": 80.11
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Hungry rabbits and deer stay away from the water stored inside.",
+          "t0": 80.11,
+          "t1": 85.41
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "In spring, flowers bloom along the top of a cactus.",
+          "t0": 85.41,
+          "t1": 89.15
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "Each blossom holds sweet nectar.",
+          "t0": 89.15,
+          "t1": 91.39
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "Bats sip nectar at night.",
+          "t0": 91.39,
+          "t1": 93.33
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "Bees and hummingbirds visit by day.",
+          "t0": 93.33,
+          "t1": 95.71
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "As these visitors move from bloom to bloom, they carry pollen.",
+          "t0": 95.71,
+          "t1": 99.67
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "That pollen helps new cactus seeds grow across the desert.",
+          "t0": 99.67,
+          "t1": 103.47
         }
       ]
     },
@@ -3611,254 +3611,6 @@
       }
     ]
   },
-  "p70": {
-    "audio": "p70.mp3",
-    "folio": 70,
-    "folios": [
-      70,
-      71
-    ],
-    "strand": "informational",
-    "title": "How Cactus Plants Survive the Desert",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 103.47,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Deserts are some of the driest lands on Earth.",
-        "t0": 2.26,
-        "t1": 5.4
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Months pass between storms, and midday heat bakes the sand.",
-        "t0": 5.4,
-        "t1": 9.36
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Most forest plants would dry out in days.",
-        "t0": 9.36,
-        "t1": 12.2
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Cactus plants know how to thrive there.",
-        "t0": 12.2,
-        "t1": 14.82
-      },
-      {
-        "idx": 5,
-        "kind": "subhead",
-        "text": "Shallow Roots Under the Sand",
-        "t0": 14.82,
-        "t1": 16.96
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "When rain falls in a desert, the sun dries it fast.",
-        "t0": 16.96,
-        "t1": 20.64
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "A cactus does not grow one deep root.",
-        "t0": 20.64,
-        "t1": 23.16
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Instead, it spreads shallow roots just inches under the sand.",
-        "t0": 23.16,
-        "t1": 26.96
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Those roots stretch out like a net.",
-        "t0": 26.96,
-        "t1": 29.24
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "They soak up rain before the ground dries.",
-        "t0": 29.24,
-        "t1": 32.04
-      },
-      {
-        "idx": 11,
-        "kind": "subhead",
-        "text": "Storing Water in a Thick Stem",
-        "t0": 32.04,
-        "t1": 34.44
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Next, the roots pump rain up into the cactus trunk.",
-        "t0": 34.44,
-        "t1": 37.94
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Look at the cutaway view above.",
-        "t0": 37.94,
-        "t1": 39.86
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "The outer skin has pleated folds like an accordion.",
-        "t0": 39.86,
-        "t1": 42.9
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "After a storm, the pleats open wide.",
-        "t0": 42.9,
-        "t1": 45.6
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Water fills the sponge-like tissue inside, and the trunk swells.",
-        "t0": 45.6,
-        "t1": 49.52
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "A waxy coat covers the stem like a raincoat turned inside out.",
-        "t0": 49.52,
-        "t1": 53.46
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "That skin seals water inside during heat waves.",
-        "t0": 53.46,
-        "t1": 56.57
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Over dry months, the cactus sips its stored water bit by bit.",
-        "t0": 56.87,
-        "t1": 61.11
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Slowly the pleats fold back in.",
-        "t0": 61.11,
-        "t1": 63.51
-      },
-      {
-        "idx": 21,
-        "kind": "subhead",
-        "text": "Sharp Spines and Spring Nectar",
-        "t0": 63.51,
-        "t1": 66.03
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Wide leaves lose water into desert air.",
-        "t0": 66.03,
-        "t1": 69.37
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Instead of leaves, a cactus grows spines.",
-        "t0": 69.37,
-        "t1": 70.95
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Each spine does two jobs.",
-        "t0": 70.95,
-        "t1": 72.95
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "First, clusters of spines cast shade over the skin to beat the heat.",
-        "t0": 72.95,
-        "t1": 78.75
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Second, sharp spines guard the trunk.",
-        "t0": 78.75,
-        "t1": 80.11
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Hungry rabbits and deer stay away from the water stored inside.",
-        "t0": 80.11,
-        "t1": 85.41
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "In spring, flowers bloom along the top of a cactus.",
-        "t0": 85.41,
-        "t1": 89.15
-      },
-      {
-        "idx": 29,
-        "kind": "sentence",
-        "text": "Each blossom holds sweet nectar.",
-        "t0": 89.15,
-        "t1": 91.39
-      },
-      {
-        "idx": 30,
-        "kind": "sentence",
-        "text": "Bats sip nectar at night.",
-        "t0": 91.39,
-        "t1": 93.33
-      },
-      {
-        "idx": 31,
-        "kind": "sentence",
-        "text": "Bees and hummingbirds visit by day.",
-        "t0": 93.33,
-        "t1": 95.71
-      },
-      {
-        "idx": 32,
-        "kind": "sentence",
-        "text": "As these visitors move from bloom to bloom, they carry pollen.",
-        "t0": 95.71,
-        "t1": 99.67
-      },
-      {
-        "idx": 33,
-        "kind": "sentence",
-        "text": "That pollen helps new cactus seeds grow across the desert.",
-        "t0": 99.67,
-        "t1": 103.47
-      }
-    ]
-  },
   "p56": {
     "audio": "p56.mp3",
     "folio": 56,
@@ -4139,6 +3891,254 @@
         "text": "He never snooped inside the castle again.",
         "t0": 126.1,
         "t1": 128.88
+      }
+    ]
+  },
+  "p70": {
+    "audio": "p70.mp3",
+    "folio": 70,
+    "folios": [
+      70,
+      71
+    ],
+    "strand": "informational",
+    "title": "How Cactus Plants Survive the Desert",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 103.47,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Deserts are some of the driest lands on Earth.",
+        "t0": 2.26,
+        "t1": 5.4
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Months pass between storms, and midday heat bakes the sand.",
+        "t0": 5.4,
+        "t1": 9.36
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Most forest plants would dry out in days.",
+        "t0": 9.36,
+        "t1": 12.2
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Cactus plants know how to thrive there.",
+        "t0": 12.2,
+        "t1": 14.82
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "Shallow Roots Under the Sand",
+        "t0": 14.82,
+        "t1": 16.96
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "When rain falls in a desert, the sun dries it fast.",
+        "t0": 16.96,
+        "t1": 20.64
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "A cactus does not grow one deep root.",
+        "t0": 20.64,
+        "t1": 23.16
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Instead, it spreads shallow roots just inches under the sand.",
+        "t0": 23.16,
+        "t1": 26.96
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Those roots stretch out like a net.",
+        "t0": 26.96,
+        "t1": 29.24
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "They soak up rain before the ground dries.",
+        "t0": 29.24,
+        "t1": 32.04
+      },
+      {
+        "idx": 11,
+        "kind": "subhead",
+        "text": "Storing Water in a Thick Stem",
+        "t0": 32.04,
+        "t1": 34.44
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Next, the roots pump rain up into the cactus trunk.",
+        "t0": 34.44,
+        "t1": 37.94
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Look at the cutaway view above.",
+        "t0": 37.94,
+        "t1": 39.86
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "The outer skin has pleated folds like an accordion.",
+        "t0": 39.86,
+        "t1": 42.9
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "After a storm, the pleats open wide.",
+        "t0": 42.9,
+        "t1": 45.6
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Water fills the sponge-like tissue inside, and the trunk swells.",
+        "t0": 45.6,
+        "t1": 49.52
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "A waxy coat covers the stem like a raincoat turned inside out.",
+        "t0": 49.52,
+        "t1": 53.46
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "That skin seals water inside during heat waves.",
+        "t0": 53.46,
+        "t1": 56.57
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Over dry months, the cactus sips its stored water bit by bit.",
+        "t0": 56.87,
+        "t1": 61.11
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Slowly the pleats fold back in.",
+        "t0": 61.11,
+        "t1": 63.51
+      },
+      {
+        "idx": 21,
+        "kind": "subhead",
+        "text": "Sharp Spines and Spring Nectar",
+        "t0": 63.51,
+        "t1": 66.03
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Wide leaves lose water into desert air.",
+        "t0": 66.03,
+        "t1": 69.37
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Instead of leaves, a cactus grows spines.",
+        "t0": 69.37,
+        "t1": 70.95
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Each spine does two jobs.",
+        "t0": 70.95,
+        "t1": 72.95
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "First, clusters of spines cast shade over the skin to beat the heat.",
+        "t0": 72.95,
+        "t1": 78.75
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Second, sharp spines guard the trunk.",
+        "t0": 78.75,
+        "t1": 80.11
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Hungry rabbits and deer stay away from the water stored inside.",
+        "t0": 80.11,
+        "t1": 85.41
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "In spring, flowers bloom along the top of a cactus.",
+        "t0": 85.41,
+        "t1": 89.15
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "Each blossom holds sweet nectar.",
+        "t0": 89.15,
+        "t1": 91.39
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "Bats sip nectar at night.",
+        "t0": 91.39,
+        "t1": 93.33
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "Bees and hummingbirds visit by day.",
+        "t0": 93.33,
+        "t1": 95.71
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "As these visitors move from bloom to bloom, they carry pollen.",
+        "t0": 95.71,
+        "t1": 99.67
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "That pollen helps new cactus seeds grow across the desert.",
+        "t0": 99.67,
+        "t1": 103.47
       }
     ]
   },

@@ -332,7 +332,7 @@
             {
               "num": "Write",
               "stem": "Part B · Think & Write With Text Evidence: 5. Look at paragraph 7 on page 7. Why did the swallow feel warm after returning from the seamstress's house?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -419,7 +419,7 @@
             {
               "num": "Write",
               "stem": "Part B · Character Proof: 5. Name one trait that describes the swallow at the end of the story. Cite two actions from page 7 that prove it.",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -513,7 +513,7 @@
             {
               "num": "Write",
               "stem": "Part B · Connect the Moral to Real Life: 5. How could a student apply the central moral of this story at school or in a neighborhood?",
-              "lines": 2
+              "lines": 4
             }
           ]
         }
@@ -588,7 +588,7 @@
             {
               "num": "Write",
               "stem": "Part B · Reflection on Teamwork: 4. Why did BOTH the prince and the swallow need each other to help the town?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -750,27 +750,27 @@
           "items": [
             {
               "num": 1,
-              "html": "At sunset, the swallow ________ across the square toward the attic."
+              "html": "At sunset, the swallow ______ across the square toward the attic."
             },
             {
               "num": 2,
-              "html": "The young writer ________ the bright blue gem resting by his inkpot."
+              "html": "The young writer ______ the bright blue gem resting by his inkpot."
             },
             {
               "num": 3,
-              "html": "The prince gladly ________ away his gems to comfort others."
+              "html": "The prince gladly ______ away his gems to comfort others."
             },
             {
               "num": 4,
-              "html": "The bird ________ a flake of gold leaf to each cold doorway."
+              "html": "The bird ______ a flake of gold leaf to each cold doorway."
             },
             {
               "num": 5,
-              "html": "After helping the sick boy, the swallow ________ warm inside."
+              "html": "After helping the sick boy, the swallow ______ warm inside."
             },
             {
               "num": 6,
-              "html": "Even when snow arrived, the bird ________ watch on the prince's shoulder."
+              "html": "Even when snow arrived, the bird ______ watch on the prince's shoulder."
             }
           ]
         },
@@ -1000,22 +1000,22 @@
             {
               "stage": "1. Beginning (Characters, setting, and what they planned to do):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "2. Problem Seen (Who needed help, and what happened?):",
               "starter": "",
-              "lines": 2
+              "lines": 4
             },
             {
               "stage": "3. Kind Action + 1 Line of Quoted Dialogue (Use irregular past verbs):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "4. Warm Ending (How did the kind choice change both characters?):",
               "starter": "",
-              "lines": 2
+              "lines": 4
             }
           ]
         }
@@ -1264,7 +1264,7 @@
             {
               "num": "Write",
               "stem": "Unit 2 Launch Question: Write two questions you would investigate during an afternoon at an outdoor park science camp.",
-              "lines": 3
+              "lines": 4
             }
           ]
         }
@@ -1277,7 +1277,7 @@
       "page_type": "lesson",
       "strand": "foundational",
       "strand_label": "Reading: Foundational Skills",
-      "header": "Unit 2 · Word Study: Friendly Letter Parts & Abbreviations",
+      "header": "Unit 2 · Word Study: Friendly Letters, Abbreviations & Homophones",
       "title": "",
       "genre": "",
       "is_poem": false,
@@ -1290,9 +1290,9 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Five Parts of a Friendly Letter & Everyday Abbreviations",
+          "heading": "Friendly Letter Parts, Abbreviations & Common Homophones",
           "tag": "WORD STUDY TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> A <b>friendly letter</b> has five parts in order: <b>Heading (Date), Greeting, Body, Closing,</b> and <b>Signature</b>.<br/><strong>Step 2:</strong> An <b>abbreviation</b> is a shortened form of a word that usually ends with a period (<b>Aug.</b>, <b>St.</b>, <b>Ave.</b>, <b>Rd.</b>).<br/><strong>Step 3:</strong> Capitalize every month, street word, and day abbreviation just like the full proper noun.",
+          "intro": "<strong>Step 1:</strong> Use all 5 friendly letter parts in order (<b>Heading, Greeting, Body, Closing, Signature</b>) and capitalize abbreviations (<b>Aug., St., Ave., Rd.</b>).<br/><strong>Step 2:</strong> <b>Homophones</b> sound alike with different spellings and meanings (<b>write/right</b>, <b>to/too/two</b>, <b>there/their/they're</b>).",
           "headers": [
             "Part / Type",
             "Example",
@@ -1305,14 +1305,14 @@
               "When the letter was written and who receives it"
             ],
             [
-              "<b>Closing / Sign</b>",
-              "<b>Your brother,</b> / <b>Liam</b>",
-              "A warm goodbye and the writer's own name"
+              "<b>Abbreviations</b>",
+              "<b>Sept.</b>, <b>Oak Ave.</b>, <b>Cedar Rd.</b>",
+              "Short forms for months and street names"
             ],
             [
-              "<b>Abbreviations</b>",
-              "<b>Mon.</b>, <b>Aug.</b>, <b>Oak Ave.</b>",
-              "Short forms for days, months, and street names"
+              "<b>Homophones</b>",
+              "<b>write / right</b> · <b>their / there</b>",
+              "Sound-alike words checked by sentence meaning"
             ]
           ]
         },
@@ -1320,12 +1320,12 @@
           "type": "worked_example_card",
           "title": "KEY RULES & MODEL · MATCHING ABBREVIATIONS",
           "steps": [
-            "<b>Rule:</b> <i>August &rarr; <b>Aug.</b></i> &nbsp;|&nbsp; <i>Road &rarr; <b>Rd.</b></i> &nbsp;|&nbsp; <i>Street &rarr; <b>St.</b></i> &nbsp;|&nbsp; <i>Tuesday &rarr; <b>Tues.</b></i> (Note: <i>May, June, July</i> are already short!)"
+            "<b>Letter Watch:</b> <i>I will <b>write</b> the <b>right</b> address on Oak <b>Ave.</b> for <b>their</b> class!</i>"
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Practice — Answer items 1–5 about friendly letter parts and standard US abbreviations."
+          "text": "Practice — Answer items 1–5 about friendly letters, abbreviations, and common homophones."
         },
         {
           "type": "mc_questions",
@@ -1362,22 +1362,22 @@
             },
             {
               "num": 4,
-              "q": "In a friendly letter, where does the writer sign their own name?",
+              "q": "Choose the correct homophone: 'Please ______ your name neatly below the closing line.'",
               "options": [
-                "Beside the date at the top",
-                "On the line below the closing",
-                "Inside the first body sentence",
-                "Above the greeting line"
+                "right",
+                "write",
+                "rite",
+                "wright"
               ]
             },
             {
               "num": 5,
-              "q": "Which month abbreviation is written with a capital letter and a period?",
+              "q": "Choose the correct homophone: 'The campers packed ______ magnifying lenses before leaving.'",
               "options": [
-                "sept",
-                "Sept",
-                "Sept.",
-                "sep."
+                "there",
+                "they're",
+                "their",
+                "theirs"
               ]
             }
           ]
@@ -1544,7 +1544,7 @@
             {
               "num": "Write",
               "stem": "Part B · Think & Write With Text Evidence: 5. According to paragraph 4 on page 23, how did clover roots help the moss inside Liam's micro-habitat?",
-              "lines": 3
+              "lines": 5
             }
           ]
         }
@@ -1608,7 +1608,7 @@
             {
               "num": "Write",
               "stem": "Part B · Why Sketches Matter to Scientists: 4. Why was drawing a labeled sketch in his notebook a smart step for Liam during World in a Circle?",
-              "lines": 3
+              "lines": 4
             }
           ]
         }
@@ -1763,27 +1763,27 @@
           "items": [
             {
               "num": 1,
-              "html": "Date at top of Liam's camp note: ________________________"
+              "html": "Date at top of Liam's camp note: ______"
             },
             {
               "num": 2,
-              "html": "Place where the camp meadow sits: ________________________"
+              "html": "Place where the camp meadow sits: ______"
             },
             {
               "num": 3,
-              "html": "Greeting to Liam's brother: ________________________"
+              "html": "Greeting to Liam's brother: ______"
             },
             {
               "num": 4,
-              "html": "Closing before Liam's signature: ________________________"
+              "html": "Closing before Liam's signature: ______"
             },
             {
               "num": 5,
-              "html": "Greeting to an aunt named Nora: ________________________"
+              "html": "Greeting to an aunt named Nora: ______"
             },
             {
               "num": 6,
-              "html": "Friendly closing before saying goodbye: ________________________"
+              "html": "Friendly closing before saying goodbye: ______"
             }
           ]
         },
@@ -1969,27 +1969,27 @@
           "items": [
             {
               "num": 1,
-              "html": "We borrowed ________________ magnifying glass to study the moss."
+              "html": "We borrowed ______ magnifying glass to study the moss."
             },
             {
               "num": 2,
-              "html": "A single ________________ web stretched between two stems."
+              "html": "A single ______ web stretched between two stems."
             },
             {
               "num": 3,
-              "html": "All twelve ________________ notebooks lay open on the picnic table."
+              "html": "All twelve ______ notebooks lay open on the picnic table."
             },
             {
               "num": 4,
-              "html": "The ________________ wings buzzed above the sunny flowers."
+              "html": "The ______ wings buzzed above the sunny flowers."
             },
             {
               "num": 5,
-              "html": "The ________________ rain bottles stood neatly beside the fence."
+              "html": "The ______ rain bottles stood neatly beside the fence."
             },
             {
               "num": 6,
-              "html": "One ________________ roots helped hold moisture in the cool dirt."
+              "html": "One ______ roots helped hold moisture in the cool dirt."
             }
           ]
         },
@@ -2066,22 +2066,22 @@
             {
               "stage": "1. Date & Greeting (Month Day, Year + Dear ____,):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "2. Opening News (Where did you explore, and with whom?):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "3. Two Science Details (Include 1 singular 's and 1 plural s' possessive):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "4. Warm Closing & Signature (Your friend, + Name):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             }
           ]
         }
@@ -2603,7 +2603,7 @@
             {
               "num": "Write",
               "stem": "Part B · Think & Write With Text Evidence: 5. In paragraph 6 on page 37, what is 'intelligent disobedience,' and when does Buster use it?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -2690,7 +2690,7 @@
             {
               "num": "Write",
               "stem": "Part B · Dialogue Evidence: 5. How did Evan's understanding of Buster change from paragraph 3 to paragraph 8? Cite one action from the ending.",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -2784,7 +2784,7 @@
             {
               "num": "Write",
               "stem": "Part B · Public Safety Rule: 5. Imagine you meet a guide dog wearing a harness at a bus stop. Using Dad's rule on page 37, what should you do and why?",
-              "lines": 2
+              "lines": 4
             }
           ]
         }
@@ -2846,7 +2846,7 @@
             {
               "num": "Write",
               "stem": "Part B · Synthesize: 4. Why is the harness like an 'on/off switch' for a guide dog's workday?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -3008,27 +3008,27 @@
           "items": [
             {
               "num": 1,
-              "html": "Clara wiped the mud from her boots and warmed her ____________ inside."
+              "html": "Clara wiped the mud from her boots and warmed her ______ inside."
             },
             {
               "num": 2,
-              "html": "A group of ____________ waved to Clara outside the library door."
+              "html": "A group of ______ waved to Clara outside the library door."
             },
             {
               "num": 3,
-              "html": "Buster ignored two gray ____________ nibbling acorns by the trail."
+              "html": "Buster ignored two gray ______ nibbling acorns by the trail."
             },
             {
               "num": 4,
-              "html": "Six Canada ____________ waddled across the grass without bothering Buster."
+              "html": "Six Canada ______ waddled across the grass without bothering Buster."
             },
             {
               "num": 5,
-              "html": "Puppies chew rubber toys while their new ____________ grow in."
+              "html": "Puppies chew rubber toys while their new ______ grow in."
             },
             {
               "num": 6,
-              "html": "Two tiny ____________ hid inside the garden shed after sunset."
+              "html": "Two tiny ______ hid inside the garden shed after sunset."
             }
           ]
         },
@@ -3266,22 +3266,22 @@
             {
               "stage": "T · Topic Opinion (State clearly why working dogs help communities):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "E · Reason & Example 1 (Use a fact about guide dogs + 1 -ly adverb):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "E · Reason & Example 2 (Add a second way working dogs keep people safe):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "C · Restated Conclusion (Wrap up your opinion cleanly):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             }
           ]
         }
@@ -3661,7 +3661,7 @@
             {
               "num": "Write",
               "stem": "Part B · Cross-Text Connection (4 Points): 5. Compare Little Red Hen's neighbors (pp. 50–51) with the swallow in Unit 1 (pp. 6–7). How did their choices differ when someone asked for help?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -3803,7 +3803,7 @@
             {
               "num": "Write",
               "stem": "Unit 4 Launch Question: Write two sentences about how you make sure every guest feels comfortable at your table or in your classroom.",
-              "lines": 3
+              "lines": 4
             }
           ]
         }
@@ -4070,7 +4070,7 @@
             {
               "num": "Write",
               "stem": "Part B · Character Choice Proof: 5. In paragraph 8 on page 57, why did Stork fetch a wide wooden bowl for Fox AFTER he apologized?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -4137,7 +4137,7 @@
             {
               "num": "Write",
               "stem": "Part B · Empathy Reflection: 4. How did putting Fox in Stork's shoes work better than simply scolding him?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -4292,27 +4292,27 @@
           "items": [
             {
               "num": 1,
-              "html": "The clay pitcher's neck was ________________ than Fox's snout."
+              "html": "The clay pitcher's neck was ______ than Fox's snout."
             },
             {
               "num": 2,
-              "html": "Fox's stone plate was ________________ than a wooden soup bowl."
+              "html": "Fox's stone plate was ______ than a wooden soup bowl."
             },
             {
               "num": 3,
-              "html": "Stork acted ________________ than Fox during Dinner 1."
+              "html": "Stork acted ______ than Fox during Dinner 1."
             },
             {
               "num": 4,
-              "html": "Sharing the stew was the ________________ deed in the fable."
+              "html": "Sharing the stew was the ______ deed in the fable."
             },
             {
               "num": 5,
-              "html": "Of all three pots on the stove, the fish stew smelled the ________________."
+              "html": "Of all three pots on the stove, the fish stew smelled the ______."
             },
             {
               "num": 6,
-              "html": "Stork proved to be the ________________ host along the whole river."
+              "html": "Stork proved to be the ______ host along the whole river."
             }
           ]
         },
@@ -4545,22 +4545,22 @@
             {
               "stage": "T · Topic Opinion (State clearly why good manners matter every day):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "E · Reason & Example 1 (Cite Fox & Stork or a real home/school example):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "E · Reason & Example 2 (Use 1 comparative or superlative adjective):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "C · Restated Conclusion (Finish with a complete, strong sentence):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             }
           ]
         }
@@ -4809,7 +4809,7 @@
             {
               "num": "Write",
               "stem": "Unit 5 Launch Question: Write two everyday paper items from your classroom or home that can be recycled or reused.",
-              "lines": 3
+              "lines": 4
             }
           ]
         }
@@ -5088,7 +5088,7 @@
             {
               "num": "Write",
               "stem": "Part B · Think & Write With Text Evidence: 5. According to page 70, what are the THREE actions represented by the three chasing arrows of the recycling loop?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -5175,7 +5175,7 @@
             {
               "num": "Write",
               "stem": "Part B · Troubleshooting a Missed Step: 5. Suppose a student only put ONE layer of newspaper on the mold instead of three. Predict what would happen in Step 4 and explain why.",
-              "lines": 3
+              "lines": 5
             }
           ]
         }
@@ -5269,7 +5269,7 @@
             {
               "num": "Write",
               "stem": "Part B · Connect Both Parts: 5. How does making a newspaper bowl at home connect to the recycling message on page 70?",
-              "lines": 2
+              "lines": 4
             }
           ]
         }
@@ -5344,7 +5344,7 @@
             {
               "num": "Write",
               "stem": "Part B · Explain a Key Tip: 4. Why is wiping extra paste drips off each strip with two fingers helpful during Step 3?",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -5506,27 +5506,27 @@
           "items": [
             {
               "num": 1,
-              "html": "Our school art club ____________ saved fifty cereal boxes this month."
+              "html": "Our school art club ______ saved fifty cereal boxes this month."
             },
             {
               "num": 2,
-              "html": "All twenty students ____________ wrapped their molds in plastic."
+              "html": "All twenty students ______ wrapped their molds in plastic."
             },
             {
               "num": 3,
-              "html": "Yesterday the paste ____________ thickened before recess began."
+              "html": "Yesterday the paste ______ thickened before recess began."
             },
             {
               "num": 4,
-              "html": "Check whether the paper shell ____________ completely dry before lifting."
+              "html": "Check whether the paper shell ______ completely dry before lifting."
             },
             {
               "num": 5,
-              "html": "That painted bowl ____________ bright beside the pencil cup."
+              "html": "That painted bowl ______ bright beside the pencil cup."
             },
             {
               "num": 6,
-              "html": "Torn newspaper edges ____________ smoother than scissor cuts."
+              "html": "Torn newspaper edges ______ smoother than scissor cuts."
             }
           ]
         },
@@ -5760,22 +5760,22 @@
             {
               "stage": "T · Goal & Supplies (What will you make, and what materials are needed?):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "E · Steps 1 & 2 (Use First, Next, and a Before/When time clause):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "E · Steps 3 & 4 (Use exact craft verbs + has/have or a linking verb):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "C · Useful Finish (How can someone use this recycled craft?):",
               "starter": "",
-              "lines": 2
+              "lines": 4
             }
           ]
         }
@@ -6160,8 +6160,8 @@
       "art_caption": "",
       "key_words": [
         [
-          "stanza",
-          "a grouped set of lines inside a poem"
+          "fern",
+          "a leafy woodland plant with feathery green fronds"
         ],
         [
           "scent",
@@ -6412,7 +6412,7 @@
             {
               "num": "Write",
               "stem": "Part B · Poetry Preference With Evidence: 4. Which poem on pages 86–87 was more fun to read aloud? Explain your choice using one poetic feature (rhythm, rhyme, imagery, or repetition).",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -6567,27 +6567,27 @@
           "items": [
             {
               "num": 1,
-              "html": "High in the oak, a woodpecker ________________ a steady beat on the branch."
+              "html": "High in the oak, a woodpecker ______ a steady beat on the branch."
             },
             {
               "num": 2,
-              "html": "We breathed in the ________________ scent of damp cedar and pine."
+              "html": "We breathed in the ______ scent of damp cedar and pine."
             },
             {
               "num": 3,
-              "html": "The little turtle ________________ onto the smooth puddle rocks."
+              "html": "The little turtle ______ onto the smooth puddle rocks."
             },
             {
               "num": 4,
-              "html": "At noon, we bit into ________________ red apples on the trail bench."
+              "html": "At noon, we bit into ______ red apples on the trail bench."
             },
             {
               "num": 5,
-              "html": "A ________________ breeze brushed our ears beneath the dark cloud."
+              "html": "A ______ breeze brushed our ears beneath the dark cloud."
             },
             {
               "num": 6,
-              "html": "A chipmunk ________________ across the mossy log with an acorn."
+              "html": "A chipmunk ______ across the mossy log with an acorn."
             }
           ]
         },
@@ -6789,22 +6789,22 @@
             {
               "stage": "1. Beginning (Start with a time/place phrase + who hiked the trail):",
               "starter": "",
-              "lines": 2
+              "lines": 3
             },
             {
               "stage": "2. Sights & Sounds (Include 2 vivid verbs and 1 sound/sight detail):",
               "starter": "",
-              "lines": 2
+              "lines": 4
             },
             {
               "stage": "3. Smell, Touch, or Taste + Woodland Animal Encounter:",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "4. Memorable Ending (How did the walk make you feel?):",
               "starter": "",
-              "lines": 2
+              "lines": 4
             }
           ]
         }
@@ -7041,8 +7041,8 @@
       "art_caption": "",
       "key_words": [
         [
-          "inventor",
-          "a person who designs and builds a useful new device"
+          "loops",
+          "curved wire circles shaped to hold soft cloth"
         ],
         [
           "frame",
@@ -7182,7 +7182,7 @@
             {
               "num": "Write",
               "stem": "Part B · Inventor Process Proof (4 Points): 5. Describe two ways Chester Greenwood tested and improved his earmuffs between 1873 and 1877.",
-              "lines": 3
+              "lines": 6
             }
           ]
         }
@@ -7442,7 +7442,7 @@
             {
               "num": "Write",
               "stem": "Part B · Cross-Text Synthesis (4 Points): 5. Compare how desert camels beat extreme heat (pp. 102–103) with how Chester Greenwood beat extreme cold (pp. 98–99). Give one adaptation for the camel and one invention detail for Chester.",
-              "lines": 3
+              "lines": 5
             }
           ]
         }
@@ -7645,7 +7645,7 @@
             {
               "num": "Write",
               "stem": "1. Draft Two Possible Hooks for Your Assigned Topic: 1. Write a question hook OR a vivid scene hook that grabs your reader's attention right away.",
-              "lines": 3
+              "lines": 5
             }
           ]
         },
@@ -7709,12 +7709,12 @@
             {
               "stage": "E · Reason 1 + Specific Example (Use First, / For example,):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "E · Reason 2 + Specific Example (Use In addition, / Also,):",
               "starter": "",
-              "lines": 3
+              "lines": 4
             },
             {
               "stage": "C · Restated Conclusion (Wrap up in fresh words with Clearly, / For these reasons,):",
@@ -7791,7 +7791,7 @@
             {
               "num": "Write",
               "stem": "1. Upgrade One Plain Sentence From Your Draft: 1. Choose one sentence from page 109 and rewrite it here with a vivid action verb, exact modifier, or time clause.",
-              "lines": 3
+              "lines": 6
             }
           ]
         },
@@ -7801,7 +7801,7 @@
             {
               "num": "Write",
               "stem": "2. Fix Spellings or Grammar Notes From Your Teacher Box: 2. Practice writing any corrected words, irregular plurals, or punctuation fixes before writing your final copy on page 111.",
-              "lines": 3
+              "lines": 5
             }
           ]
         }
