@@ -1,0 +1,540 @@
+{
+  "slug": "the-magic-finger",
+  "novel_title": "The Magic Finger",
+  "voice": "Aoede",
+  "engine": "gemini-native-tts-24khz-pcm",
+  "units": {
+    "1": {
+      "unit": 1,
+      "chapters": "Part 1 · Scene 1",
+      "title": "The Farm Next Door & Mrs. Winter's Cat Whiskers",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "The_Magic_Finger_Story_So_Far_U01.mp3",
+      "story_so_far_dur": 32.211,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Magic Finger, by Roald Dahl. Unit 1, Part 1 · Scene 1: The Farm Next Door & Mrs. Winter's Cat Whiskers.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 11.08
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "An eight-year-old girl lives next to Philip and William Gregg.",
+          "is_body": true,
+          "t0": 11.08,
+          "t1": 15.92
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "They are nice boys, except they hunt birds with Mr.",
+          "is_body": true,
+          "t0": 15.92,
+          "t1": 20.46
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Gregg each week (pp. 1–5)!",
+          "is_body": true,
+          "t0": 20.46,
+          "t1": 23.16
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "First, the girl tells what took place when mean Mrs.",
+          "is_body": true,
+          "t0": 23.16,
+          "t1": 28.02
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Winter called her stupid in class (pp. 7–15).",
+          "is_body": true,
+          "t0": 28.02,
+          "t1": 32.211
+        }
+      ],
+      "story_words_mp3": "The_Magic_Finger_Story_Words_U01.mp3",
+      "story_words_dur": 59.011,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Magic Finger, Unit 1 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.08
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "almost everything",
+          "text": "almost everything — Mr. Gregg is kind in most ways, except for shooting birds (p. 2).",
+          "t0": 6.08,
+          "t1": 13.88
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "cross",
+          "text": "cross — A British word for mad or upset (p. 6).",
+          "t0": 13.88,
+          "t1": 18.52
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "put the Magic Finger on",
+          "text": "put the Magic Finger on — Point her finger in anger so magic hits someone (p. 6).",
+          "t0": 18.52,
+          "t1": 25.82
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "can't help it",
+          "text": "can't help it — Cannot hold it back; the flash jumps out on its own (p. 7).",
+          "t0": 25.82,
+          "t1": 33.0
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "see red",
+          "text": "see red — Feel sudden hot anger right before magic fires (p. 10).",
+          "t0": 33.0,
+          "t1": 39.48
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "tingle",
+          "text": "tingle — Feel a sharp buzz in the tip of her right finger (p. 11).",
+          "t0": 39.48,
+          "t1": 45.54
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "whiskers",
+          "text": "whiskers — Long stiff cat hairs that grow on Mrs. Winter's face (p. 12)!",
+          "t0": 45.54,
+          "t1": 52.04
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "bushy tail",
+          "text": "bushy tail — A big furry tail that grows out of Mrs. Winter's skirt (p. 14)!",
+          "t0": 52.04,
+          "t1": 59.011
+        }
+      ]
+    },
+    "2": {
+      "unit": 2,
+      "chapters": "Part 2 · Scene 2",
+      "title": "Seeing Red, Sixteen Wild Ducks & Growing Tiny Wings!",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "The_Magic_Finger_Story_So_Far_U02.mp3",
+      "story_so_far_dur": 41.571,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Magic Finger, by Roald Dahl. Unit 2, Part 2 · Scene 2: Seeing Red, Sixteen Wild Ducks & Growing Tiny Wings!.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.96
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Back on the farm, Mr.",
+          "is_body": true,
+          "t0": 9.96,
+          "t1": 12.32
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Gregg and his boys walk past carrying a dead baby deer, and laugh when the crying girl begs them to stop!",
+          "is_body": true,
+          "t0": 12.32,
+          "t1": 20.84
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "She sees red and zaps all of them with her Magic Finger (pp. 17–20).",
+          "is_body": true,
+          "t0": 20.84,
+          "t1": 26.44
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "That evening Mr.",
+          "is_body": true,
+          "t0": 26.44,
+          "t1": 27.28
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Gregg shoots sixteen wild ducks, until four strange ducks circle overhead, and next morning the Greggs wake up shrunk to the size of birds with wings instead of arms (pp. 21–32)!",
+          "is_body": true,
+          "t0": 27.28,
+          "t1": 41.571
+        }
+      ],
+      "story_words_mp3": "The_Magic_Finger_Story_Words_U02.mp3",
+      "story_words_dur": 64.731,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Magic Finger, Unit 2 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.76
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "roe deer",
+          "text": "roe deer — A gentle small forest deer that Mr. Gregg and the boys shoot (p. 17).",
+          "t0": 5.76,
+          "t1": 12.58
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "beastly",
+          "text": "beastly — A British slang word meaning cruel, awful, and unkind (p. 18).",
+          "t0": 12.58,
+          "t1": 19.4
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "Mind your own business!",
+          "text": "Mind your own business! — Mr. Gregg's rude reply telling the caring girl to stay out of it (p. 18).",
+          "t0": 19.4,
+          "t1": 27.72
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "missed all four",
+          "text": "missed all four — Strange sign: sharp-shooting Mr. Gregg fires four times and misses every duck (p. 23)!",
+          "t0": 27.72,
+          "t1": 36.16
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "telephone Note",
+          "text": "telephone Note — Explains how our 1st-person narrator knows what happened inside the house (p. 25)!",
+          "t0": 36.16,
+          "t1": 45.2
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "shrunk",
+          "text": "shrunk — Grown tiny overnight, no taller than a large wild duck (p. 27)!",
+          "t0": 45.2,
+          "t1": 52.34
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "flapping",
+          "text": "flapping — Beating feathered wings up and down to lift off the ground (p. 30).",
+          "t0": 52.34,
+          "t1": 58.34
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "perched",
+          "text": "perched — Landed and balanced lightly high on a tall tree branch (p. 31).",
+          "t0": 58.34,
+          "t1": 64.731
+        }
+      ]
+    },
+    "3": {
+      "unit": 3,
+      "chapters": "Part 3 · Scene 3",
+      "title": "Building a Twig Nest & Four Giant Ducks With Guns!",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "The_Magic_Finger_Story_So_Far_U03.mp3",
+      "story_so_far_dur": 41.251,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Magic Finger, by Roald Dahl. Unit 3, Part 3 · Scene 3: Building a Twig Nest & Four Giant Ducks With Guns!.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 11.0
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "The flying game stops fast when the tiny Greggs look down!",
+          "is_body": true,
+          "t0": 11.0,
+          "t1": 16.2
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Walking right into their house are the four wild ducks, now as tall as grown men, with human arms and hands instead of wings (pp. 33–36)!",
+          "is_body": true,
+          "t0": 16.2,
+          "t1": 26.22
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Locked out as dark storm clouds gather, Mr.",
+          "is_body": true,
+          "t0": 26.22,
+          "t1": 29.88
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Gregg has to build a giant twig nest high in an oak tree, search for food without hands, and face the ducks carrying his own guns below (pp. 37–48)!",
+          "is_body": true,
+          "t0": 29.88,
+          "t1": 41.251
+        }
+      ],
+      "story_words_mp3": "The_Magic_Finger_Story_Words_U03.mp3",
+      "story_words_dur": 84.691,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Magic Finger, Unit 3 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.9
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "swapped places",
+          "text": "swapped places — The Greggs got the ducks' wings, and the four ducks got the Greggs' arms and house (p. 34)!",
+          "t0": 6.9,
+          "t1": 18.3
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "twigs",
+          "text": "twigs — Thin dry sticks carried one by one in their mouths to weave a bird nest (p. 38).",
+          "t0": 18.3,
+          "t1": 27.74
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "lined with feathers",
+          "text": "lined with feathers — Softened inside the scratchy stick nest so the children can sit (p. 39).",
+          "t0": 27.74,
+          "t1": 36.68
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "minced up",
+          "text": "minced up — British cooking word for chopped into tiny bits, like 'worm burgers' (p. 41)!",
+          "t0": 36.68,
+          "t1": 46.12
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "slugs and worms",
+          "text": "slugs and worms — Slimy garden bugs Mrs. Gregg refuses to eat even with wings (p. 41)!",
+          "t0": 46.12,
+          "t1": 54.46
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "pecked",
+          "text": "pecked — Ate raw apples off the ground with their mouths because they had no hands (p. 43).",
+          "t0": 54.46,
+          "t1": 65.02
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "gale",
+          "text": "gale — Fierce night wind and rain rocking the high tree nest wildly (p. 45).",
+          "t0": 65.02,
+          "t1": 72.48
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "holding the guns",
+          "text": "holding the guns — At dawn, three giant ducks aim Mr. Gregg's own shotguns straight up at the nest (p. 48)!",
+          "t0": 72.48,
+          "t1": 84.691
+        }
+      ]
+    },
+    "4": {
+      "unit": 4,
+      "chapters": "Part 4 · Scene 4",
+      "title": "A Solemn Promise, Smashing the Guns & 'Mr. Egg'!",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "The_Magic_Finger_Story_So_Far_U04.mp3",
+      "story_so_far_dur": 28.731,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Magic Finger, by Roald Dahl. Unit 4, Part 4 · Scene 4: A Solemn Promise, Smashing the Guns & 'Mr. Egg'!.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 6.6
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Looking up at the nest, the tallest duck asks how Mr.",
+          "is_body": true,
+          "t0": 6.6,
+          "t1": 10.76
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Gregg likes staring down his own gun, especially after shooting sixteen ducks yesterday, including six young children (pp. 49–52)!",
+          "is_body": true,
+          "t0": 10.76,
+          "t1": 18.56
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Mr.",
+          "is_body": true,
+          "t0": 18.56,
+          "t1": 19.68
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Gregg promises with all his heart never to shoot another creature again, and instantly the magic breaks!",
+          "is_body": true,
+          "t0": 19.68,
+          "t1": 24.9
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Does he keep his word when his normal hands return (pp. 53–64)?",
+          "is_body": true,
+          "t0": 24.9,
+          "t1": 28.731
+        }
+      ],
+      "story_words_mp3": "The_Magic_Finger_Story_Words_U04.mp3",
+      "story_words_dur": 71.811,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "The Magic Finger, Unit 4 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.36
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "six of my children",
+          "text": "six of my children — The mother duck reveals six of yesterday's sixteen dead ducks were her own babies (p. 51).",
+          "t0": 5.36,
+          "t1": 14.46
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "upon my honour",
+          "text": "upon my honour — A serious British promise meaning 'I swear truthfully and will never break my word' (p. 53).",
+          "t0": 14.46,
+          "t1": 22.74
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "spell was broken",
+          "text": "spell was broken — The moment Mr. Gregg truly repents, the Greggs turn human-sized again (p. 54)!",
+          "t0": 22.74,
+          "t1": 30.46
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "sledgehammer",
+          "text": "sledgehammer — A heavy iron hammer Mr. Gregg uses to smash all three shotguns into tiny pieces (p. 57)!",
+          "t0": 30.46,
+          "t1": 38.98
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "graveyard",
+          "text": "graveyard — A flower-covered resting spot the Greggs dig for the sixteen ducks (p. 58).",
+          "t0": 38.98,
+          "t1": 45.46
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "Mr. Egg",
+          "text": "Mr. Egg — Mr. Gregg drops 'Gr' to honor his feathered friends forever as the Egg family (p. 60)!",
+          "t0": 45.46,
+          "t1": 53.52
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "queer story",
+          "text": "queer story — In 1960s British books, 'queer' simply meant strange, odd, and hard to believe (p. 61).",
+          "t0": 53.52,
+          "t1": 62.64
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "bang! bang! in the distance",
+          "text": "bang! bang! in the distance — Gunshots from Jim Cooper's family make the girl's finger start tingling all over again (p. 63)!",
+          "t0": 62.64,
+          "t1": 71.811
+        }
+      ]
+    }
+  }
+}

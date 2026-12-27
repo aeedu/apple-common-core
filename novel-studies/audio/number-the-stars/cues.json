@@ -1,0 +1,1089 @@
+{
+  "slug": "number-the-stars",
+  "novel_title": "Number the Stars",
+  "voice": "Aoede",
+  "engine": "gemini-native-tts-24khz-pcm",
+  "units": {
+    "1": {
+      "unit": 1,
+      "chapters": "Chapters 1–2",
+      "title": "Corner Soldiers, Fairy Tales & King Christian X",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Number_the_Stars_Story_So_Far_U01.mp3",
+      "story_so_far_dur": 35.051,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, by Lois Lowry. Unit 1, Chapters 1–2: Corner Soldiers, Fairy Tales & King Christian X.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 10.38
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Young Annemarie and her friend Ellen race down the walk.",
+          "is_body": true,
+          "t0": 10.38,
+          "t1": 15.68
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Suddenly two tall guards shout 'Halte!' (pp. 1–4).",
+          "is_body": true,
+          "t0": 15.68,
+          "t1": 20.08
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Little Kirsti swats the guard's hand!",
+          "is_body": true,
+          "t0": 20.08,
+          "t1": 23.7
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "At home, the moms hide a secret paper (p. 7).",
+          "is_body": true,
+          "t0": 23.7,
+          "t1": 28.04
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Later Papa tells of brave King Christian and lost sister Lise (pp. 12–17).",
+          "is_body": true,
+          "t0": 28.04,
+          "t1": 35.051
+        }
+      ],
+      "story_words_mp3": "Number_the_Stars_Story_Words_U01.mp3",
+      "story_words_dur": 88.251,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, Unit 1 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.1
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "lanky",
+          "text": "lanky — Tall, thin, and long-legged like runner Annemarie (p. 1).",
+          "t0": 6.1,
+          "t1": 13.02
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "stocky",
+          "text": "stocky — Short and solidly built, contrasting Ellen with Annemarie (p. 1).",
+          "t0": 13.02,
+          "t1": 20.24
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "contempt",
+          "text": "contempt — Strong dislike and zero respect toward a cruel bully or harsh ruler (p. 3).",
+          "t0": 20.24,
+          "t1": 28.04
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "Resistance",
+          "text": "Resistance — Brave underground Danes who printed secret papers and fought Nazi rule (pp. 7–8).",
+          "t0": 28.04,
+          "t1": 36.6
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "sabotage",
+          "text": "sabotage — Breaking tracks and shops so Nazi troops could not use them (p. 8).",
+          "t0": 36.6,
+          "t1": 44.16
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "errand",
+          "text": "errand — A quick neighborhood trip, such as buying a button after school (p. 10).",
+          "t0": 44.16,
+          "t1": 51.5
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "King Christian X",
+          "text": "King Christian X — Denmark's real king who rode through the city daily with zero armed guards (pp. 12–14).",
+          "t0": 51.5,
+          "t1": 61.42
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "All of Denmark is his bodyguard",
+          "text": "All of Denmark is his bodyguard — Famous proud answer proving every Dane would risk life to protect their king (p. 14).",
+          "t0": 61.42,
+          "t1": 71.98
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "intricate",
+          "text": "intricate — Made with many fine, fine details, like Lise's wedding dress (p. 16).",
+          "t0": 71.98,
+          "t1": 79.92
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "trousseau",
+          "text": "trousseau — Clothes and linens saved in a trunk for a young woman's wedding (p. 16).",
+          "t0": 79.92,
+          "t1": 88.251
+        }
+      ]
+    },
+    "2": {
+      "unit": 2,
+      "chapters": "Chapters 3–5",
+      "title": "Closed Button Shops, Rosh Hashanah & The Midnight Knock",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Number_the_Stars_Story_So_Far_U02.mp3",
+      "story_so_far_dur": 31.611,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, by Lois Lowry. Unit 2, Chapters 3–5: Closed Button Shops, Rosh Hashanah & The Midnight Knock.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.1
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Cold days bring scarce food and green fish shoes for Kirsti (p. 28).",
+          "is_body": true,
+          "t0": 9.1,
+          "t1": 13.68
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Soon Mrs.",
+          "is_body": true,
+          "t0": 13.68,
+          "t1": 15.84
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Hirsch's shop is shut with a lock and a swastika sign (p. 20).",
+          "is_body": true,
+          "t0": 15.84,
+          "t1": 19.64
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "That night, Peter warns that guards are taking Jewish homes!",
+          "is_body": true,
+          "t0": 19.64,
+          "t1": 25.68
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Ellen poses as 'Lise.'",
+          "is_body": true,
+          "t0": 25.68,
+          "t1": 27.82
+        },
+        {
+          "idx": 6,
+          "kind": "body",
+          "text": "At 4:00 a.m. loud boots pound on the door (pp. 35–45).",
+          "is_body": true,
+          "t0": 27.82,
+          "t1": 31.611
+        }
+      ],
+      "story_words_mp3": "Number_the_Stars_Story_Words_U02.mp3",
+      "story_words_dur": 104.491,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, Unit 2 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.78
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "unruly",
+          "text": "unruly — Hard to keep neat or under control, like Kirsti's curls and temper (p. 20).",
+          "t0": 6.78,
+          "t1": 16.06
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "swastika",
+          "text": "swastika — The hooked cross emblem of Nazi Germany painted on closed Jewish shops (p. 21).",
+          "t0": 16.06,
+          "t1": 26.04
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "torment",
+          "text": "torment — To bully, harass, or cause cruel suffering to innocent people (p. 24).",
+          "t0": 26.04,
+          "t1": 35.42
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "fish shoes",
+          "text": "fish shoes — Stiff green shoes made of real dried fish skin when leather ran out (p. 28).",
+          "t0": 35.42,
+          "t1": 44.98
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "synagogue & Rosh Hashanah",
+          "text": "synagogue & Rosh Hashanah — Jewish house of worship and the autumn Jewish New Year holiday (pp. 31, 35).",
+          "t0": 44.98,
+          "t1": 56.48
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "relocate",
+          "text": "relocate — Nazi cover word for arresting Jewish families and shipping them away (p. 36).",
+          "t0": 56.48,
+          "t1": 66.34
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "Star of David",
+          "text": "Star of David — Six-pointed gold star pendant Ellen wears to honor her Jewish faith (p. 45).",
+          "t0": 66.34,
+          "t1": 75.44
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "imperious",
+          "text": "imperious — Bossy, cold, and commanding, like the German guard in the bedroom (p. 39).",
+          "t0": 75.44,
+          "t1": 85.42
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "contentedly",
+          "text": "contentedly — Sleeping peacefully without knowing danger is in the room (p. 45).",
+          "t0": 85.42,
+          "t1": 94.04
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "imprint",
+          "text": "imprint — The star-shaped mark pressed deep into Annemarie's palm (p. 49).",
+          "t0": 94.04,
+          "t1": 104.491
+        }
+      ]
+    },
+    "3": {
+      "unit": 3,
+      "chapters": "Chapters 6–8",
+      "title": "Secret Code Words, The Sea Meadow & Great-Aunt Birte",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Number_the_Stars_Story_So_Far_U03.mp3",
+      "story_so_far_dur": 40.331,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, by Lois Lowry. Unit 3, Chapters 6–8: Secret Code Words, The Sea Meadow & Great-Aunt Birte.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 11.06
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "After the night search, Papa calls Henrik in code.",
+          "is_body": true,
+          "t0": 11.06,
+          "t1": 15.82
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "He says Mama will bring 'one carton of cigarettes' (p. 53)!",
+          "is_body": true,
+          "t0": 15.82,
+          "t1": 20.78
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "On the train, Mama stays calm and fools a guard (pp. 55–57).",
+          "is_body": true,
+          "t0": 20.78,
+          "t1": 27.14
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "At Henrik's sunny sea farm, Ellen sees free Sweden across the water (p. 63).",
+          "is_body": true,
+          "t0": 27.14,
+          "t1": 34.16
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Then Henrik names a wake for an Aunt Birte no one knows (p. 72)!",
+          "is_body": true,
+          "t0": 34.16,
+          "t1": 40.331
+        }
+      ],
+      "story_words_mp3": "Number_the_Stars_Story_Words_U03.mp3",
+      "story_words_dur": 93.422,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, Unit 3 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.46
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "tentatively",
+          "text": "tentatively — Slowly and softly when unsure whether it is safe (p. 50).",
+          "t0": 6.46,
+          "t1": 13.86
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "carton of cigarettes",
+          "text": "carton of cigarettes — Papa's phone code telling Henrik that Mama is bringing Ellen to escape (p. 53).",
+          "t0": 13.86,
+          "t1": 23.84
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "exasperated",
+          "text": "exasperated — Frustrated and out of patience with Kirsti's loud chatter on the train (p. 57).",
+          "t0": 23.84,
+          "t1": 33.06
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "distorted",
+          "text": "distorted — Twisted out of normal shape, like Lise's crooked baby snapshot (p. 55).",
+          "t0": 33.06,
+          "t1": 41.72
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "awe",
+          "text": "awe — Quiet wonder as Ellen sees the wide ocean and free Sweden for the first time (p. 61).",
+          "t0": 41.72,
+          "t1": 50.14
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "gnarled",
+          "text": "gnarled — Twisted and knobby with age, like the old apple trees in the meadow (p. 60).",
+          "t0": 50.14,
+          "t1": 59.66
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "appliqued",
+          "text": "appliqued — Decorated with stitched cloth shapes on a cozy farmhouse quilt (p. 60).",
+          "t0": 59.66,
+          "t1": 67.98
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "relish",
+          "text": "relish — To enjoy something deeply, like real farm cream, butter, and oatmeal (p. 67).",
+          "t0": 67.98,
+          "t1": 77.68
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "ruefully",
+          "text": "ruefully — With a sad half-smile over how war changed peaceful farm nights (p. 70).",
+          "t0": 77.68,
+          "t1": 86.331
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "specter",
+          "text": "specter — A ghostly shadow of war hanging even over a sunny country meadow (p. 69).",
+          "t0": 86.651,
+          "t1": 93.422
+        }
+      ]
+    },
+    "4": {
+      "unit": 4,
+      "chapters": "Chapters 9–11",
+      "title": "\"Why Are You Lying?\", Psalm 147 & The Casket Secret",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Number_the_Stars_Story_So_Far_U04.mp3",
+      "story_so_far_dur": 45.611,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, by Lois Lowry. Unit 4, Chapters 9–11: \"Why Are You Lying?\", Psalm 147 & The Casket Secret.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 12.04
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In the barn, Annemarie asks Henrik why he made up Aunt Birte.",
+          "is_body": true,
+          "t0": 12.04,
+          "t1": 18.56
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "He says it is easier to be brave when we do not know all the risk (p. 76).",
+          "is_body": true,
+          "t0": 18.56,
+          "t1": 26.18
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "That night, quiet guests sit near a closed box (pp. 80–82).",
+          "is_body": true,
+          "t0": 26.18,
+          "t1": 32.96
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Guards rush in, yet Mama scares them off with a smart 'typhus' lie.",
+          "is_body": true,
+          "t0": 32.96,
+          "t1": 38.74
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Then Peter hands out warm coats and drops for the baby (pp. 85–91)!",
+          "is_body": true,
+          "t0": 38.74,
+          "t1": 45.611
+        }
+      ],
+      "story_words_mp3": "Number_the_Stars_Story_Words_U04.mp3",
+      "story_words_dur": 86.051,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, Unit 4 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.0
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "deftly",
+          "text": "deftly — Quickly and skillfully, like Henrik milking his cow Blossom (p. 74).",
+          "t0": 6.0,
+          "t1": 13.46
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "hearse",
+          "text": "hearse — A dark wake vehicle used to carry a closed box to the farmhouse (p. 79).",
+          "t0": 13.46,
+          "t1": 21.18
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "mourning",
+          "text": "mourning — Quiet sorrow shown for someone who has died (p. 79).",
+          "t0": 21.18,
+          "t1": 27.46
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "surge",
+          "text": "surge — A sudden wave of memory or fear rising inside one's chest (p. 82).",
+          "t0": 27.46,
+          "t1": 34.58
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "condescending",
+          "text": "condescending — Looking down on others as inferior, like the sneering guard (p. 84).",
+          "t0": 34.58,
+          "t1": 42.66
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "typhus",
+          "text": "typhus — Deadly fast-spreading fever Mama names so the Nazi guard backs away fast (p. 85)!",
+          "t0": 42.66,
+          "t1": 50.98
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "Psalm 147: 'numbers the stars'",
+          "text": "Psalm 147: 'numbers the stars' — Bible verse Peter reads aloud, inspiring the novel's title (pp. 86–87).",
+          "t0": 50.98,
+          "t1": 61.76
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "rummage",
+          "text": "rummage — To search deeply inside the box for folded coats and sweaters (p. 89).",
+          "t0": 61.76,
+          "t1": 69.12
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "protruding",
+          "text": "protruding — Sticking outward, like Peter's coat sleeves on Mr. Rosen (p. 89).",
+          "t0": 69.12,
+          "t1": 76.38
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "sources of pride",
+          "text": "sources of pride — Inner dignity that stays unbroken even when homes and wealth are stolen (pp. 93–94).",
+          "t0": 76.38,
+          "t1": 86.051
+        }
+      ]
+    },
+    "5": {
+      "unit": 5,
+      "chapters": "Chapters 12–14",
+      "title": "Mama's Broken Ankle, The Dropped Packet & The Dark Path",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Number_the_Stars_Story_So_Far_U05.mp3",
+      "story_so_far_dur": 35.571,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, by Lois Lowry. Unit 5, Chapters 12–14: Mama's Broken Ankle, The Dropped Packet & The Dark Path.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 10.12
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "At dawn, Mama is still not back from the path!",
+          "is_body": true,
+          "t0": 10.12,
+          "t1": 13.24
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Annemarie spots her crawling back with a hurt ankle (pp. 102–104).",
+          "is_body": true,
+          "t0": 13.24,
+          "t1": 20.06
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "By the steps lies a white packet that Mr.",
+          "is_body": true,
+          "t0": 20.06,
+          "t1": 22.2
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Rosen dropped.",
+          "is_body": true,
+          "t0": 22.2,
+          "t1": 25.06
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Mama hides it under bread and cheese in a basket.",
+          "is_body": true,
+          "t0": 25.06,
+          "t1": 28.88
+        },
+        {
+          "idx": 6,
+          "kind": "body",
+          "text": "Annemarie runs through the dark woods until four guards and two dogs block her way (pp. 106–112)!",
+          "is_body": true,
+          "t0": 28.88,
+          "t1": 35.571
+        }
+      ],
+      "story_words_mp3": "Number_the_Stars_Story_Words_U05.mp3",
+      "story_words_dur": 79.451,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, Unit 5 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.96
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "gnarled root",
+          "text": "gnarled root — Twisted tree root on the dark path that broke Mama's ankle (p. 101).",
+          "t0": 5.96,
+          "t1": 13.3
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "gleam",
+          "text": "gleam — Faint pale dawn light slowly brightening the farmhouse window (p. 98).",
+          "t0": 13.3,
+          "t1": 20.94
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "falter",
+          "text": "falter — To stumble weakly from sharp pain while trying to walk (p. 101).",
+          "t0": 20.94,
+          "t1": 26.5
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "stricken",
+          "text": "stricken — White-faced with shock when Mama sees the dropped packet on the grass (p. 103).",
+          "t0": 26.5,
+          "t1": 34.44
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "Mr. Rosen's packet",
+          "text": "Mr. Rosen's packet — Key Free Dane packet Henrik's boat cannot safely sail without (pp. 102–104).",
+          "t0": 34.44,
+          "t1": 43.8
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "donned",
+          "text": "donned — Quickly put on her warm sweater and jacket before running out (p. 106).",
+          "t0": 43.8,
+          "t1": 49.58
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "vivid",
+          "text": "vivid — Clear and bright in her memory, like bedtime tales told to Kirsti (p. 107).",
+          "t0": 49.58,
+          "t1": 55.42
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "brusque",
+          "text": "brusque — Short, gruff, and sharp-spoken, like the growling fairy-tale wolf (p. 110).",
+          "t0": 55.42,
+          "t1": 65.16
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "prolong",
+          "text": "prolong — To stretch a bedtime story longer by adding playful details (p. 107).",
+          "t0": 65.16,
+          "t1": 72.18
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "taut",
+          "text": "taut — Pulled tight with tension, like the leashes on the two German dogs (p. 112).",
+          "t0": 72.18,
+          "t1": 79.451
+        }
+      ]
+    },
+    "6": {
+      "unit": 6,
+      "chapters": "Chapters 15–16",
+      "title": "\"My Dogs Smell Meat!\" & The Handkerchief Secret",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Number_the_Stars_Story_So_Far_U06.mp3",
+      "story_so_far_dur": 35.371,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, by Lois Lowry. Unit 6, Chapters 15–16: \"My Dogs Smell Meat!\" & The Handkerchief Secret.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.1
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Four guards and two big dogs stop Annemarie on the dark path.",
+          "is_body": true,
+          "t0": 9.1,
+          "t1": 14.08
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Scared stiff, she acts like whiny little Kirsti bringing Henrik his cheese lunch (pp. 114–117)!",
+          "is_body": true,
+          "t0": 14.08,
+          "t1": 20.26
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Mad to find just a plain white cloth, the guard tosses it down and lets her go.",
+          "is_body": true,
+          "t0": 20.26,
+          "t1": 25.76
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "She runs to the boat in time (pp. 118–119).",
+          "is_body": true,
+          "t0": 25.76,
+          "t1": 28.68
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "That night, Henrik shares the smart secret in that cloth (pp. 123–127)!",
+          "is_body": true,
+          "t0": 28.68,
+          "t1": 35.371
+        }
+      ],
+      "story_words_mp3": "Number_the_Stars_Story_Words_U06.mp3",
+      "story_words_dur": 84.411,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, Unit 6 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.94
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "insolently",
+          "text": "insolently — With bold disrespect, like the guard slicing her bread and apple (p. 116).",
+          "t0": 5.94,
+          "t1": 13.76
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "implore",
+          "text": "implore — To beg earnestly, as Annemarie silently begs herself not to cry in fear (p. 116).",
+          "t0": 13.76,
+          "t1": 22.04
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "strident",
+          "text": "strident — Harsh, loud, and grating, like the guard's angry command (p. 117).",
+          "t0": 22.04,
+          "t1": 29.9
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "caustic",
+          "text": "caustic — Biting and sarcastic in tone when mocking Henrik (p. 118).",
+          "t0": 29.9,
+          "t1": 36.02
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "consumed",
+          "text": "consumed — Completely filled with fear while trying to look like silly Kirsti (p. 115).",
+          "t0": 36.02,
+          "t1": 43.62
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "war-weary",
+          "text": "war-weary — Tired by years of danger and tension under war rule (p. 122).",
+          "t0": 43.62,
+          "t1": 50.84
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "false bottom",
+          "text": "false bottom — Hidden room under wooden deck boards where families lay silent (p. 124).",
+          "t0": 50.84,
+          "t1": 58.32
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "concealed",
+          "text": "concealed — Tucked completely out of sight beneath the boat's fish deck (p. 124).",
+          "t0": 58.32,
+          "t1": 64.9
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "rabbit blood & cocaine",
+          "text": "rabbit blood & cocaine — Real Swedish powder that attracted Nazi dogs, then numbed their noses completely (p. 126)!",
+          "t0": 64.9,
+          "t1": 74.98
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "sanctuary",
+          "text": "sanctuary — A safe refuge across the water in free Sweden where the Rosens wait (p. 127).",
+          "t0": 74.98,
+          "t1": 84.411
+        }
+      ]
+    },
+    "7": {
+      "unit": 7,
+      "chapters": "Chapter 17 & Afterword",
+      "title": "Peace Flags, Peter's Sacrifice & True History Behind the Story",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Number_the_Stars_Story_So_Far_U07.mp3",
+      "story_so_far_dur": 34.491,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, by Lois Lowry. Unit 7, Chapter 17 & Afterword: Peace Flags, Peter's Sacrifice & True History Behind the Story.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 10.04
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Two years pass.",
+          "is_body": true,
+          "t0": 10.04,
+          "t1": 12.38
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "In May 1945, bells ring out and red-and-white flags wave.",
+          "is_body": true,
+          "t0": 12.38,
+          "t1": 15.66
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "The war is over (pp. 128–129)!",
+          "is_body": true,
+          "t0": 15.66,
+          "t1": 18.1
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Yet peace brings sad news too.",
+          "is_body": true,
+          "t0": 18.1,
+          "t1": 20.52
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Brave Peter died, and Papa shares that Lise died helping the Free Danes (pp. 129–131).",
+          "is_body": true,
+          "t0": 20.52,
+          "t1": 26.64
+        },
+        {
+          "idx": 6,
+          "kind": "body",
+          "text": "Annemarie asks Papa to fix Ellen's gold Star so she can wear it with pride until Ellen comes home (pp. 131–137).",
+          "is_body": true,
+          "t0": 26.64,
+          "t1": 34.491
+        }
+      ],
+      "story_words_mp3": "Number_the_Stars_Story_Words_U07.mp3",
+      "story_words_dur": 84.891,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Number the Stars, Unit 7 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.84
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "Liberation",
+          "text": "Liberation — Joyous spring day German forces surrendered and Denmark became free (p. 128).",
+          "t0": 5.84,
+          "t1": 14.2
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "devastating",
+          "text": "devastating — Causing deep heartbreak, like the news of Peter's execution (p. 129).",
+          "t0": 14.2,
+          "t1": 21.8
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "bleak",
+          "text": "bleak — Cold, bare, and joyless during the final hungry war winters (p. 129).",
+          "t0": 21.8,
+          "t1": 29.72
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "raid",
+          "text": "raid — Sudden military attack on a secret Free Dane meeting room (p. 130).",
+          "t0": 29.72,
+          "t1": 36.5
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "simply and proudly",
+          "text": "simply and proudly — How Peter asked to be buried beside Lise before his execution (p. 130).",
+          "t0": 36.5,
+          "t1": 44.48
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "7,000+ Danish Jews rescued",
+          "text": "7,000+ Danish Jews rescued — Nearly the entire Jewish people of Denmark was sailed safely to Sweden (p. 135).",
+          "t0": 44.48,
+          "t1": 53.18
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "Kim Malthe-Bruun",
+          "text": "Kim Malthe-Bruun — Twenty-one-year-old Danish Free Dane fighter who inspired Peter (p. 136).",
+          "t0": 53.18,
+          "t1": 62.0
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "permeated",
+          "text": "permeated — Spread quietly through every caring neighbor's heart across Denmark (p. 137).",
+          "t0": 62.0,
+          "t1": 70.6
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "integrity",
+          "text": "integrity — Doing what is morally right even at great personal risk (p. 137).",
+          "t0": 70.6,
+          "t1": 76.14
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "idealistic",
+          "text": "idealistic — Guided by noble hopes for justice, peace, and human brotherhood (p. 137).",
+          "t0": 76.14,
+          "t1": 84.891
+        }
+      ]
+    }
+  }
+}

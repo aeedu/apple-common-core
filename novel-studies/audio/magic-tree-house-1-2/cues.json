@@ -1,0 +1,864 @@
+{
+  "slug": "magic-tree-house-1-2",
+  "novel_title": "Magic Tree House: Books 1 & 2",
+  "voice": "Aoede",
+  "engine": "gemini-native-tts-24khz-pcm",
+  "units": {
+    "1": {
+      "unit": 1,
+      "chapters": "Book 1 · Chapters 1–3",
+      "title": "Understanding the Adventure: Into the Dinosaur World",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Magic_Tree_House_Books_1_and_2_Story_So_Far_U01.mp3",
+      "story_so_far_dur": 35.811,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, by Mary Pope Osborne. Unit 1, Book 1 · Chapters 1–3: Understanding the Adventure: Into the Dinosaur World.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 13.02
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In Frog Creek Woods, Annie finds a long rope ladder up a tall oak tree (p. 3).",
+          "is_body": true,
+          "t0": 13.02,
+          "t1": 21.16
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Inside sit stacks of books!",
+          "is_body": true,
+          "t0": 21.16,
+          "t1": 24.32
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Jack points at a flying Pteranodon picture and makes a wish (p. 10).",
+          "is_body": true,
+          "t0": 24.32,
+          "t1": 29.82
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Wild wind spins the tree house back 65 million years (pp. 13–19)!",
+          "is_body": true,
+          "t0": 29.82,
+          "t1": 35.811
+        }
+      ],
+      "story_words_mp3": "Magic_Tree_House_Books_1_and_2_Story_Words_U01.mp3",
+      "story_words_dur": 58.291,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, Unit 1 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 9.46
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "pretend",
+          "text": "pretend — Made up in play, not real (Ch. 1, p. 1).",
+          "t0": 9.46,
+          "t1": 17.06
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "rope ladder",
+          "text": "rope ladder — Long rope steps hung from a tall tree (Ch. 1, p. 3).",
+          "t0": 17.06,
+          "t1": 25.06
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "bookmarks",
+          "text": "bookmarks — Thin strips put inside book pages (Ch. 2, p. 8).",
+          "t0": 25.06,
+          "t1": 32.44
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "Pteranodon",
+          "text": "Pteranodon — A big flyer with wide wings and a head crest (Ch. 2, p. 10).",
+          "t0": 32.44,
+          "t1": 41.34
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "glider",
+          "text": "glider — Wide wings that float smooth on the wind (Ch. 2, p. 11).",
+          "t0": 41.34,
+          "t1": 49.96
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "Cretaceous",
+          "text": "Cretaceous — The old time 65 million years ago (Ch. 3, p. 19).",
+          "t0": 49.96,
+          "t1": 58.291
+        }
+      ]
+    },
+    "2": {
+      "unit": 2,
+      "chapters": "Book 1 · Chapters 4–5",
+      "title": "Imagination & Critical Thinking: Henry, Triceratops & Gold",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Magic_Tree_House_Books_1_and_2_Story_So_Far_U02.mp3",
+      "story_so_far_dur": 46.091,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, by Mary Pope Osborne. Unit 2, Book 1 · Chapters 4–5: Imagination & Critical Thinking: Henry, Triceratops & Gold.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 17.28
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Bold Annie climbs down, strokes the soft Pteranodon, and names him Henry (pp. 22–25).",
+          "is_body": true,
+          "t0": 17.28,
+          "t1": 26.42
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Careful Jack writes science facts in his notebook!",
+          "is_body": true,
+          "t0": 26.42,
+          "t1": 32.36
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Soon a huge three-horned Triceratops chews white tree flowers, and Jack spots a shiny gold 'M' medallion in the grass (pp. 30–34)!",
+          "is_body": true,
+          "t0": 32.36,
+          "t1": 46.091
+        }
+      ],
+      "story_words_mp3": "Magic_Tree_House_Books_1_and_2_Story_Words_U02.mp3",
+      "story_words_dur": 64.291,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, Unit 2 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 10.72
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "crest",
+          "text": "crest — A long bony point on Henry's head (Ch. 4, p. 22).",
+          "t0": 10.72,
+          "t1": 19.04
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "fuzzy",
+          "text": "fuzzy — Soft with short fine fur, not scales (Ch. 4, p. 24).",
+          "t0": 19.04,
+          "t1": 28.16
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "stroked",
+          "text": "stroked — Petted gently with an open hand (Ch. 4, p. 24).",
+          "t0": 28.16,
+          "t1": 36.5
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "Triceratops",
+          "text": "Triceratops — A big three-horned beast that ate plants (Ch. 5, p. 30).",
+          "t0": 36.5,
+          "t1": 46.36
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "magnolia",
+          "text": "magnolia — An old tree with big white blooms (Ch. 5, p. 32).",
+          "t0": 46.36,
+          "t1": 55.06
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "medallion",
+          "text": "medallion — A round gold coin marked with an M (Ch. 5, p. 34).",
+          "t0": 55.06,
+          "t1": 64.291
+        }
+      ]
+    },
+    "3": {
+      "unit": 3,
+      "chapters": "Book 1 · Chapters 6–8",
+      "title": "Dinosaur Discovery: Prehistoric Animals & Giant Danger",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Magic_Tree_House_Books_1_and_2_Story_So_Far_U03.mp3",
+      "story_so_far_dur": 41.931,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, by Mary Pope Osborne. Unit 3, Book 1 · Chapters 6–8: Dinosaur Discovery: Prehistoric Animals & Giant Danger.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 14.2
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In the valley, duck-billed Anatosaurus mothers guard mud nests full of babies (pp. 36–39).",
+          "is_body": true,
+          "t0": 14.2,
+          "t1": 22.42
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Jack feeds a honking mother flowers to calm her.",
+          "is_body": true,
+          "t0": 22.42,
+          "t1": 26.98
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Suddenly every dinosaur runs from a giant Tyrannosaurus rex!",
+          "is_body": true,
+          "t0": 26.98,
+          "t1": 32.64
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Jack runs back for his missing book, and the T-Rex steps right between him and the tree (pp. 43–53)!",
+          "is_body": true,
+          "t0": 32.64,
+          "t1": 41.931
+        }
+      ],
+      "story_words_mp3": "Magic_Tree_House_Books_1_and_2_Story_Words_U03.mp3",
+      "story_words_dur": 62.011,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, Unit 3 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 9.92
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "Anatosaurus",
+          "text": "Anatosaurus — A flat-billed mom beast by mud nests (Ch. 6, p. 38).",
+          "t0": 9.92,
+          "t1": 18.2
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "colony",
+          "text": "colony — One big herd with nests side by side (Ch. 6, p. 38).",
+          "t0": 18.2,
+          "t1": 26.18
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "bellowing",
+          "text": "bellowing — Making a loud, deep honk or roar (Ch. 6, p. 39).",
+          "t0": 26.18,
+          "t1": 34.6
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "panic",
+          "text": "panic — Fast fear that makes it hard to think (Ch. 7, p. 45).",
+          "t0": 34.6,
+          "t1": 42.62
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "Coast is clear!",
+          "text": "Coast is clear! — No threat is near, so it is safe to go (Ch. 8, p. 48).",
+          "t0": 42.62,
+          "t1": 52.26
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "Tyrannosaurus rex",
+          "text": "Tyrannosaurus rex — A huge meat eater with long sharp teeth (Ch. 7, p. 43).",
+          "t0": 52.26,
+          "t1": 62.011
+        }
+      ]
+    },
+    "4": {
+      "unit": 4,
+      "chapters": "Book 1 · Chapters 9–10",
+      "title": "Ending & Reflection: Sky Rescue & Home Before Dark",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Magic_Tree_House_Books_1_and_2_Story_So_Far_U04.mp3",
+      "story_so_far_dur": 36.931,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, by Mary Pope Osborne. Unit 4, Book 1 · Chapters 9–10: Ending & Reflection: Sky Rescue & Home Before Dark.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 12.32
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Trapped by the roaring T-Rex, Jack sees Henry glide down beside him (pp. 55–57)!",
+          "is_body": true,
+          "t0": 12.32,
+          "t1": 18.72
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Jack flies high on Henry's back to the oak tree and wishes on the Frog Creek picture (pp. 58–61).",
+          "is_body": true,
+          "t0": 18.72,
+          "t1": 27.56
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Back home, no time has passed, and the real gold 'M' medallion sits in Jack's pocket (pp. 64–68)!",
+          "is_body": true,
+          "t0": 27.56,
+          "t1": 36.931
+        }
+      ],
+      "story_words_mp3": "Magic_Tree_House_Books_1_and_2_Story_Words_U04.mp3",
+      "story_words_dur": 54.571,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, Unit 4 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 8.22
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "coasted",
+          "text": "coasted — Flew down smooth and slow on wide wings (Ch. 9, p. 56).",
+          "t0": 8.22,
+          "t1": 16.04
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "teetered",
+          "text": "teetered — Tipped left and right to keep balance (Ch. 9, p. 57).",
+          "t0": 16.04,
+          "t1": 23.14
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "stammered",
+          "text": "stammered — Spoke in short, fast words out of fear (Ch. 9, p. 60).",
+          "t0": 23.14,
+          "t1": 31.12
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "dazed",
+          "text": "dazed — Felt dizzy right after the fast spin (Ch. 10, p. 63).",
+          "t0": 31.12,
+          "t1": 38.12
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "No time had passed!",
+          "text": "No time had passed! — At home, it is the same time they left (Ch. 10, p. 64)!",
+          "t0": 38.12,
+          "t1": 46.96
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "teased",
+          "text": "teased — Joked in a warm, fun way with Jack (Ch. 10, p. 67).",
+          "t0": 46.96,
+          "t1": 54.571
+        }
+      ]
+    },
+    "5": {
+      "unit": 5,
+      "chapters": "Book 2 · Chapters 1–3",
+      "title": "Entering the Medieval World: Dawn Spin & The Black Knight",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Magic_Tree_House_Books_1_and_2_Story_So_Far_U05.mp3",
+      "story_so_far_dur": 36.491,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, by Mary Pope Osborne. Unit 5, Book 2 · Chapters 1–3: Entering the Medieval World: Dawn Spin & The Black Knight.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 12.14
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "At 5:30 a.m. dawn, Jack and Annie sneak back to the oak tree house with a flashlight (pp. 1–5).",
+          "is_body": true,
+          "t0": 12.14,
+          "t1": 21.1
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "A blue leather bookmark sits inside a book about castles!",
+          "is_body": true,
+          "t0": 21.1,
+          "t1": 24.92
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Annie points at a knight on a black horse and wishes (pp. 7–9).",
+          "is_body": true,
+          "t0": 24.92,
+          "t1": 30.18
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Soon they land in chilly fog outside a giant medieval stone castle (pp. 11–20)!",
+          "is_body": true,
+          "t0": 30.18,
+          "t1": 36.491
+        }
+      ],
+      "story_words_mp3": "Magic_Tree_House_Books_1_and_2_Story_Words_U05.mp3",
+      "story_words_dur": 59.491,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, Unit 5 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 9.28
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "dawn",
+          "text": "dawn — Early morning right as the sun begins to rise (Ch. 1, p. 3).",
+          "t0": 9.28,
+          "t1": 17.32
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "Middle Ages",
+          "text": "Middle Ages — The old days of kings, knights, and stone walls (Ch. 2, p. 10).",
+          "t0": 17.32,
+          "t1": 27.48
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "knight",
+          "text": "knight — A brave man in steel gear on a big horse (Ch. 2, p. 9).",
+          "t0": 27.48,
+          "t1": 35.24
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "whinnied",
+          "text": "whinnied — Made a loud horse call in the cold fog (Ch. 2, p. 12).",
+          "t0": 35.24,
+          "t1": 43.26
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "moat",
+          "text": "moat — Deep water all around a castle wall (Ch. 3, p. 17).",
+          "t0": 43.26,
+          "t1": 50.74
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "drawbridge",
+          "text": "drawbridge — A wood bridge pulled up or down over water (Ch. 3, p. 16).",
+          "t0": 50.74,
+          "t1": 59.491
+        }
+      ]
+    },
+    "6": {
+      "unit": 6,
+      "chapters": "Book 2 · Chapters 4–6",
+      "title": "Exploring a Medieval Castle: Great Hall, Armory & Dungeon!",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Magic_Tree_House_Books_1_and_2_Story_So_Far_U06.mp3",
+      "story_so_far_dur": 36.171,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, by Mary Pope Osborne. Unit 6, Book 2 · Chapters 4–6: Exploring a Medieval Castle: Great Hall, Armory & Dungeon!.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 12.58
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Horns blow a loud fanfare!",
+          "is_body": true,
+          "t0": 12.58,
+          "t1": 15.24
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Jack and Annie cross the courtyard past the hawk house and peek into the noisy Great Hall feast (pp. 21–26).",
+          "is_body": true,
+          "t0": 15.24,
+          "t1": 22.0
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Spotted by a pie boy, they dash down a stone passage into the armory, where a heavy helmet crashes and three guards march them down to the dark dungeon (pp. 28–38)!",
+          "is_body": true,
+          "t0": 22.0,
+          "t1": 36.171
+        }
+      ],
+      "story_words_mp3": "Magic_Tree_House_Books_1_and_2_Story_Words_U06.mp3",
+      "story_words_dur": 67.131,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, Unit 6 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 8.7
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "fanfare",
+          "text": "fanfare — A loud horn call at the start of a feast (Ch. 4, p. 21).",
+          "t0": 8.7,
+          "t1": 17.06
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "courtyard",
+          "text": "courtyard — An open yard inside high stone walls (Ch. 4, p. 22).",
+          "t0": 17.06,
+          "t1": 25.0
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "hawk house",
+          "text": "hawk house — A house inside the yard for hunting birds (Ch. 4, p. 23).",
+          "t0": 25.0,
+          "t1": 33.4
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "great hall",
+          "text": "great hall — A huge room where guests ate big feasts (Ch. 4, p. 25).",
+          "t0": 33.4,
+          "t1": 41.9
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "passage",
+          "text": "passage — A stone hall going from room to room (Ch. 5, p. 28).",
+          "t0": 41.9,
+          "t1": 49.8
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "armory",
+          "text": "armory — A room full of shields, swords, and steel hats (Ch. 5, p. 29).",
+          "t0": 49.8,
+          "t1": 58.96
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "dungeon",
+          "text": "dungeon — A dark cell deep under the stone floor (Ch. 6, p. 37).",
+          "t0": 58.96,
+          "t1": 67.131
+        }
+      ]
+    },
+    "7": {
+      "unit": 7,
+      "chapters": "Book 2 · Chapters 7–8",
+      "title": "Inside the Armory & Castle People: Flashlight Magic & Moat Splash!",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Magic_Tree_House_Books_1_and_2_Story_So_Far_U07.mp3",
+      "story_so_far_dur": 41.771,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, by Mary Pope Osborne. Unit 7, Book 2 · Chapters 7–8: Inside the Armory & Castle People: Flashlight Magic & Moat Splash!.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 14.08
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In the dark dungeon, brave Annie clicks on Jack's modern flashlight and yells that it is a magic wand (pp. 40–42)!",
+          "is_body": true,
+          "t0": 14.08,
+          "t1": 24.08
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "The frightened guards drop flat!",
+          "is_body": true,
+          "t0": 24.08,
+          "t1": 26.84
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Using Jack's castle map, they crawl through a secret passage, and plunge through a trapdoor straight into the freezing moat, where the Black Knight waits on shore (pp. 44–52)!",
+          "is_body": true,
+          "t0": 26.84,
+          "t1": 41.771
+        }
+      ],
+      "story_words_mp3": "Magic_Tree_House_Books_1_and_2_Story_Words_U07.mp3",
+      "story_words_dur": 66.691,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, Unit 7 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 9.06
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "plate armor",
+          "text": "plate armor — Thick steel plates worn to guard a knight (Ch. 5, p. 29).",
+          "t0": 9.06,
+          "t1": 17.64
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "helmet",
+          "text": "helmet — A hard steel hat that kept a knight's head safe (Ch. 5, p. 30).",
+          "t0": 17.64,
+          "t1": 26.42
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "crossbow",
+          "text": "crossbow — A big strong bow made to shoot fast (Ch. 5, p. 29).",
+          "t0": 26.42,
+          "t1": 33.9
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "torch",
+          "text": "torch — A stick with fire on top for light (Ch. 7, p. 39).",
+          "t0": 33.9,
+          "t1": 41.16
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "secret passage",
+          "text": "secret passage — A secret hall hid behind a stone wall (Ch. 7, p. 44).",
+          "t0": 41.16,
+          "t1": 49.6
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "trapdoor",
+          "text": "trapdoor — A small wood door set flat in the floor (Ch. 8, p. 46).",
+          "t0": 49.6,
+          "t1": 57.78
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "precipice",
+          "text": "precipice — A high, steep drop right above deep water (Ch. 8, p. 47).",
+          "t0": 57.78,
+          "t1": 66.691
+        }
+      ]
+    },
+    "8": {
+      "unit": 8,
+      "chapters": "Book 2 · Chapters 9–10",
+      "title": "Vocabulary in Action: Moonlight Rescue, Word Parts & One Mystery Solved!",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Magic_Tree_House_Books_1_and_2_Story_So_Far_U08.mp3",
+      "story_so_far_dur": 40.731,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, by Mary Pope Osborne. Unit 8, Book 2 · Chapters 9–10: Vocabulary in Action: Moonlight Rescue, Word Parts & One Mystery Solved!.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 15.42
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Without a word, the kind Black Knight kneels, lifts Annie and Jack onto his warhorse, and rides them safely through the moonlight to the tall oak tree (pp. 53–58)!",
+          "is_body": true,
+          "t0": 15.42,
+          "t1": 29.4
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Home at dawn, Jack places the blue leather 'M' bookmark beside the gold 'M' medallion, one mystery is solved (pp. 61–67)!",
+          "is_body": true,
+          "t0": 29.4,
+          "t1": 40.731
+        }
+      ],
+      "story_words_mp3": "Magic_Tree_House_Books_1_and_2_Story_Words_U08.mp3",
+      "story_words_dur": 52.131,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Magic Tree House: Books 1 & 2, Unit 8 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 8.74
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "dismounted",
+          "text": "dismounted — Got down off the back of a horse (Ch. 9, p. 54).",
+          "t0": 8.74,
+          "t1": 16.54
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "bowed",
+          "text": "bowed — Bent his head low to be kind (Ch. 9, p. 54).",
+          "t0": 16.54,
+          "t1": 22.76
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "cantered",
+          "text": "cantered — Ran smooth and fast on four legs (Ch. 9, p. 56).",
+          "t0": 22.76,
+          "t1": 29.94
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "shivered",
+          "text": "shivered — Shook in the cold wind and wet clothes (Ch. 9, p. 59).",
+          "t0": 29.94,
+          "t1": 37.72
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "ancient",
+          "text": "ancient — From old days very long ago (Ch. 10, p. 65).",
+          "t0": 37.72,
+          "t1": 44.42
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "mystery solved",
+          "text": "mystery solved — Seeing how two clues match up (Ch. 10, p. 65).",
+          "t0": 44.42,
+          "t1": 52.131
+        }
+      ]
+    }
+  }
+}
