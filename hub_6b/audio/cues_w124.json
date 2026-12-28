@@ -2558,16 +2558,6 @@
       "text": "Unit 4. Ocean Highways · The Gulf Stream & Ancient Sea Voyagers. Decode marine and directional prefixes and roots (circum-, mar-, sub-). Map cause-and-effect currents and problem-solution turtle conservation. 1. Write one human habit near beaches or oceans that affects marine animals, and one way towns can help.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u5_opener": {
-      "audio": "u5_opener.mp3",
-      "unit_num": 5,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 28.53,
-      "text": "Unit 5. Reading the Sky · Cloud Towers, Weather Fronts & Polar Lights. Decode Latin and Greek atmospheric roots (cirr, strat, cumul, auror). Interpret a 3-level cloud altitude table, contrast warm/cold fronts, and trace aurora physics. 1. Write one question you have about how storm clouds build or why the northern lights glow in different colors.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u6_opener": {
       "audio": "u6_opener.mp3",
       "unit_num": 6,
@@ -2576,6 +2566,16 @@
       "rate": "+0%",
       "duration": 28.69,
       "text": "Unit 6. Fleeting Gold & Soaring Wings · Classic Lyric Poetry. Interpret extended metaphors, poetic allusions, and traditional proverbs/adages. Analyze Robert Frost's AABBCCDD couplets and Langston Hughes's XAXA parallel metaphors. 1. Write one brief, beautiful moment in nature (such as sunrise or spring blossoms) and one dream or goal you hold closely.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "unit_num": 5,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 28.53,
+      "text": "Unit 5. Reading the Sky · Cloud Towers, Weather Fronts & Polar Lights. Decode Latin and Greek atmospheric roots (cirr, strat, cumul, auror). Interpret a 3-level cloud altitude table, contrast warm/cold fronts, and trace aurora physics. 1. Write one question you have about how storm clouds build or why the northern lights glow in different colors.",
       "source_mode": "gemini_aoede_natural_v32"
     }
   },

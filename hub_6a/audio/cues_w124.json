@@ -4,6 +4,205 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
+    "p10": {
+      "audio": "p10.mp3",
+      "folio": 10,
+      "folios": [
+        10,
+        11
+      ],
+      "strand": "informational",
+      "title": "Carved From Pine and Fire: Chesapeake Bay Log Canoes",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 132.86,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Stretching nearly two hundred miles along Maryland and Virginia lies the Chesapeake Bay.",
+          "t0": 1.54,
+          "t1": 4.24
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "It is the largest estuary in the United States.",
+          "t0": 4.24,
+          "t1": 5.02
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Freshwater runoff from more than one hundred rivers mixes there with Atlantic tides.",
+          "t0": 5.02,
+          "t1": 8.66
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Beds of oysters and crabs thrive throughout the bay.",
+          "t0": 8.66,
+          "t1": 9.94
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "For over three centuries, one vessel shaped life along its creeks and oyster bars: the Chesapeake log canoe.",
+          "t0": 9.94,
+          "t1": 12.62
+        },
+        {
+          "idx": 6,
+          "kind": "subhead",
+          "text": "Learning From Powhatan Master Builders",
+          "t0": 12.62,
+          "t1": 13.72
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Before European vessels reached Virginia, Powhatan (pow-HAT-uhn) builders carved canoes from pine or cypress trunks.",
+          "t0": 13.72,
+          "t1": 16.94
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Working without saws, builders laid glowing coals down a fallen tree trunk.",
+          "t0": 16.94,
+          "t1": 17.44
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Clay packed along the rim kept the fire steady and even.",
+          "t0": 17.44,
+          "t1": 20.24
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "As heat softened the wood grain, workers scraped away char with oyster shells and stone adzes to hollow troughs.",
+          "t0": 20.24,
+          "t1": 20.68
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Settlers soon noticed that English rowboats stuck on sandbars.",
+          "t0": 20.68,
+          "t1": 23.0
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Sleek Powhatan canoes glided smoothly across just twelve inches of water.",
+          "t0": 23.0,
+          "t1": 25.2
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Smoke drifted across marshes while craftsmen shaped logs beside the water.",
+          "t0": 25.2,
+          "t1": 66.6
+        },
+        {
+          "idx": 14,
+          "kind": "subhead",
+          "text": "Joining Five Logs and Racing Under Tall Sails",
+          "t0": 66.9,
+          "t1": 69.8
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "When massive pines grew scarce in the 1800s, bay boatbuilders devised a practical plan.",
+          "t0": 69.8,
+          "t1": 75.66
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "They bolted three to five shaped pine logs side by side around a thick center keel log.",
+          "t0": 75.66,
+          "t1": 79.8
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Then they carved graceful points at both ends.",
+          "t0": 79.8,
+          "t1": 83.82
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "A drop-down centerboard kept the hull steady in channel water and lifted over shallow flats.",
+          "t0": 83.82,
+          "t1": 89.18
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Fitted with triangle sails, log canoes carried fishermen out at dawn to gather oysters and haul crab traps.",
+          "t0": 89.18,
+          "t1": 95.4
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Every afternoon, crews raced home to dock markets so their catch sold first.",
+          "t0": 95.4,
+          "t1": 100.0
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Sailors coiled hemp ropes neatly along the deck after docking.",
+          "t0": 100.0,
+          "t1": 103.76
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Motor workboats slowly took over winter fishing after the 1920s.",
+          "t0": 103.76,
+          "t1": 107.9
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Still, proud Maryland towns refused to let these historic boats disappear.",
+          "t0": 107.9,
+          "t1": 112.5
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Families passed carved hulls down through generations and patched pine planks each spring.",
+          "t0": 112.5,
+          "t1": 117.6
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Every summer weekend today, twenty vintage log canoes, some over a hundred years old, still race across bay rivers.",
+          "t0": 117.6,
+          "t1": 124.84
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Spectators cheer from chase boats as sailors climb onto twelve-foot wooden outriggers, balancing above spray to keep sails upright.",
+          "t0": 125.14,
+          "t1": 132.86
+        }
+      ]
+    },
     "p26": {
       "audio": "p26.mp3",
       "folio": 26,
@@ -615,205 +814,6 @@
         }
       ]
     },
-    "p10": {
-      "audio": "p10.mp3",
-      "folio": 10,
-      "folios": [
-        10,
-        11
-      ],
-      "strand": "informational",
-      "title": "Carved From Pine and Fire: Chesapeake Bay Log Canoes",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 132.86,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Stretching nearly two hundred miles along Maryland and Virginia lies the Chesapeake Bay.",
-          "t0": 1.54,
-          "t1": 4.24
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "It is the largest estuary in the United States.",
-          "t0": 4.24,
-          "t1": 5.02
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Freshwater runoff from more than one hundred rivers mixes there with Atlantic tides.",
-          "t0": 5.02,
-          "t1": 8.66
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Beds of oysters and crabs thrive throughout the bay.",
-          "t0": 8.66,
-          "t1": 9.94
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "For over three centuries, one vessel shaped life along its creeks and oyster bars: the Chesapeake log canoe.",
-          "t0": 9.94,
-          "t1": 12.62
-        },
-        {
-          "idx": 6,
-          "kind": "subhead",
-          "text": "Learning From Powhatan Master Builders",
-          "t0": 12.62,
-          "t1": 13.72
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Before European vessels reached Virginia, Powhatan (pow-HAT-uhn) builders carved canoes from pine or cypress trunks.",
-          "t0": 13.72,
-          "t1": 16.94
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Working without saws, builders laid glowing coals down a fallen tree trunk.",
-          "t0": 16.94,
-          "t1": 17.44
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Clay packed along the rim kept the fire steady and even.",
-          "t0": 17.44,
-          "t1": 20.24
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "As heat softened the wood grain, workers scraped away char with oyster shells and stone adzes to hollow troughs.",
-          "t0": 20.24,
-          "t1": 20.68
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Settlers soon noticed that English rowboats stuck on sandbars.",
-          "t0": 20.68,
-          "t1": 23.0
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Sleek Powhatan canoes glided smoothly across just twelve inches of water.",
-          "t0": 23.0,
-          "t1": 25.2
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Smoke drifted across marshes while craftsmen shaped logs beside the water.",
-          "t0": 25.2,
-          "t1": 66.6
-        },
-        {
-          "idx": 14,
-          "kind": "subhead",
-          "text": "Joining Five Logs and Racing Under Tall Sails",
-          "t0": 66.9,
-          "t1": 69.8
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "When massive pines grew scarce in the 1800s, bay boatbuilders devised a practical plan.",
-          "t0": 69.8,
-          "t1": 75.66
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "They bolted three to five shaped pine logs side by side around a thick center keel log.",
-          "t0": 75.66,
-          "t1": 79.8
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Then they carved graceful points at both ends.",
-          "t0": 79.8,
-          "t1": 83.82
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "A drop-down centerboard kept the hull steady in channel water and lifted over shallow flats.",
-          "t0": 83.82,
-          "t1": 89.18
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Fitted with triangle sails, log canoes carried fishermen out at dawn to gather oysters and haul crab traps.",
-          "t0": 89.18,
-          "t1": 95.4
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Every afternoon, crews raced home to dock markets so their catch sold first.",
-          "t0": 95.4,
-          "t1": 100.0
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Sailors coiled hemp ropes neatly along the deck after docking.",
-          "t0": 100.0,
-          "t1": 103.76
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Motor workboats slowly took over winter fishing after the 1920s.",
-          "t0": 103.76,
-          "t1": 107.9
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Still, proud Maryland towns refused to let these historic boats disappear.",
-          "t0": 107.9,
-          "t1": 112.5
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Families passed carved hulls down through generations and patched pine planks each spring.",
-          "t0": 112.5,
-          "t1": 117.6
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Every summer weekend today, twenty vintage log canoes, some over a hundred years old, still race across bay rivers.",
-          "t0": 117.6,
-          "t1": 124.84
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Spectators cheer from chase boats as sailors climb onto twelve-foot wooden outriggers, balancing above spray to keep sails upright.",
-          "t0": 125.14,
-          "t1": 132.86
-        }
-      ]
-    },
     "p40": {
       "audio": "p40.mp3",
       "folio": 40,
@@ -1010,212 +1010,6 @@
           "text": "That wise precedent proved presidents serve the people, never rule as kings.",
           "t0": 96.12,
           "t1": 101.18
-        }
-      ]
-    },
-    "p44": {
-      "audio": "p44.mp3",
-      "folio": 44,
-      "folios": [
-        44,
-        45
-      ],
-      "strand": "informational",
-      "title": "Thirteen Stars on Silk: Testing the Betsy Ross Flag Legend",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 143.67,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Picture a sunny sewing shop in Philadelphia in May 1776.",
-          "t0": 4.2,
-          "t1": 8.8
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "General George Washington and two leaders step inside holding a pencil sketch of a flag with six-pointed stars.",
-          "t0": 8.8,
-          "t1": 15.64
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Smiling, shop owner Betsy Ross folds a sheet of paper and snips a neater five-pointed star with one cut of her shears.",
-          "t0": 15.64,
-          "t1": 23.38
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Millions of Americans love that famous scene.",
-          "t0": 23.38,
-          "t1": 26.42
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Still, history detectives ask an honest question: how much of that flag legend is set in stone?",
-          "t0": 26.42,
-          "t1": 32.76
-        },
-        {
-          "idx": 6,
-          "kind": "subhead",
-          "text": "A Brave Philadelphia Shop Owner",
-          "t0": 32.76,
-          "t1": 35.14
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The real Betsy Ross was born Elizabeth Griscom on January 1, 1752.",
-          "t0": 35.14,
-          "t1": 38.42
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "City books prove she lived a bold life.",
-          "t0": 38.42,
-          "t1": 41.3
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Growing up with sixteen brothers and sisters, she trained as a skilled upholsterer.",
-          "t0": 41.3,
-          "t1": 48.32
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "She sewed fine drapes, bed covers, and camp tents.",
-          "t0": 48.32,
-          "t1": 51.78
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "With her husband John Ross, she opened a busy shop on Arch Street.",
-          "t0": 51.78,
-          "t1": 55.84
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Sadly, John died on guard duty early in the war.",
-          "t0": 55.84,
-          "t1": 59.56
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Betsy kept the shop running by herself and even packed musket cartridges for patriot troops.",
-          "t0": 59.86,
-          "t1": 65.18
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Pennsylvania Navy pay books from May 1777 prove without doubt that Betsy Ross sewed big ship flags in the war.",
-          "t0": 65.18,
-          "t1": 71.84
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Customers ordered ship pennants, flags, and canvas awnings from her counter.",
-          "t0": 71.84,
-          "t1": 76.3
-        },
-        {
-          "idx": 16,
-          "kind": "subhead",
-          "text": "How Historians Weigh Family Memory Against Written Proof",
-          "t0": 76.3,
-          "t1": 80.34
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Why, then, do teachers ask if she made the very first Stars and Stripes for George Washington?",
-          "t0": 80.34,
-          "t1": 85.5
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "No book or newspaper printed that tale until 1870, almost one hundred years after 1776.",
-          "t0": 85.5,
-          "t1": 92.08
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "That spring, Betsy's grandson William Canby gave a public talk in Philadelphia.",
-          "t0": 92.08,
-          "t1": 96.74
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "To back up his tale, Canby shared signed affidavits from aunts and cousins.",
-          "t0": 96.74,
-          "t1": 101.26
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "They all recalled old Betsy telling about Washington's visit around her tea table.",
-          "t0": 101.26,
-          "t1": 105.86
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Relatives preserved family stories across generations before historians recorded them.",
-          "t0": 105.86,
-          "t1": 111.32
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Next, historians examined eighteenth-century archival letters and legislative notebooks.",
-          "t0": 111.32,
-          "t1": 116.16
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Continental Congress did not enact its official Flag Act until June 14, 1777.",
-          "t0": 116.16,
-          "t1": 121.61
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "No 1776 receipt, bill, or flag committee record names Arch Street.",
-          "t0": 121.91,
-          "t1": 126.35
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Another delegate, Francis Hopkinson, actually submitted Congress an invoice in 1780 for designing the national flag.",
-          "t0": 126.35,
-          "t1": 133.09
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Even without documentary evidence of that first sketch, Betsy Ross endures as an inspiring symbol of the enterprising craftswomen whose dedication helped establish an independent republic.",
-          "t0": 133.09,
-          "t1": 143.67
         }
       ]
     },
@@ -1554,202 +1348,209 @@
         }
       ]
     },
-    "p66": {
-      "audio": "p66.mp3",
-      "folio": 66,
+    "p44": {
+      "audio": "p44.mp3",
+      "folio": 44,
       "folios": [
-        66,
-        67
+        44,
+        45
       ],
-      "strand": "literature",
-      "title": "How Brave Chipmunk Earned Her Back Stripes",
+      "strand": "informational",
+      "title": "Thirteen Stars on Silk: Testing the Betsy Ross Flag Legend",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 139.59,
+      "duration": 143.67,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Many moons ago in Iroquois storytelling, endless dark night blanketed the northern woods.",
-          "t0": 3.04,
-          "t1": 9.0
+          "text": "Picture a sunny sewing shop in Philadelphia in May 1776.",
+          "t0": 4.2,
+          "t1": 8.8
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Owls and bats navigated shadows easily, yet deer tripped over logs, squirrels lost acorns, and songbirds shivered on branches without seeing morning light.",
-          "t0": 9.0,
-          "t1": 19.42
+          "text": "General George Washington and two leaders step inside holding a pencil sketch of a flag with six-pointed stars.",
+          "t0": 8.8,
+          "t1": 15.64
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Green shoots struggled to sprout in the chill gloom.",
-          "t0": 19.42,
-          "t1": 22.86
+          "text": "Smiling, shop owner Betsy Ross folds a sheet of paper and snips a neater five-pointed star with one cut of her shears.",
+          "t0": 15.64,
+          "t1": 23.38
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Finally all forest animals gathered in a grass clearing to decide whether Earth should stay dark forever or welcome daytime.",
-          "t0": 22.86,
-          "t1": 30.56
+          "text": "Millions of Americans love that famous scene.",
+          "t0": 23.38,
+          "t1": 26.42
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Chipmunks gathered acorns by feel beneath leaves while shadows lingered.",
-          "t0": 30.56,
-          "t1": 35.34
+          "text": "Still, history detectives ask an honest question: how much of that flag legend is set in stone?",
+          "t0": 26.42,
+          "t1": 32.76
         },
         {
           "idx": 6,
-          "kind": "sentence",
-          "text": "Bear stood up on his hind legs first.",
-          "t0": 35.34,
-          "t1": 37.92
+          "kind": "subhead",
+          "text": "A Brave Philadelphia Shop Owner",
+          "t0": 32.76,
+          "t1": 35.14
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Speaking with loud authority, Bear expected to get his own way in every council vote.",
-          "t0": 37.92,
-          "t1": 43.36
+          "text": "The real Betsy Ross was born Elizabeth Griscom on January 1, 1752.",
+          "t0": 35.14,
+          "t1": 38.42
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "\"Darkness is best for sleeping and hunting unseen!\" boomed Bear, slapping his chest.",
-          "t0": 43.36,
-          "t1": 49.28
+          "text": "City books prove she lived a bold life.",
+          "t0": 38.42,
+          "t1": 41.3
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "\"No creature rivals my strength, so night rules these woods forever.\"",
-          "t0": 49.28,
-          "t1": 54.04
+          "text": "Growing up with sixteen brothers and sisters, she trained as a skilled upholsterer.",
+          "t0": 41.3,
+          "t1": 48.32
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Smaller animals shrank back until Chipmunk hopped onto a pine stump.",
-          "t0": 54.04,
-          "t1": 58.48
+          "text": "She sewed fine drapes, bed covers, and camp tents.",
+          "t0": 48.32,
+          "t1": 51.78
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "\"Wait, friends!\" called Chipmunk clearly.",
-          "t0": 58.48,
-          "t1": 61.58
+          "text": "With her husband John Ross, she opened a busy shop on Arch Street.",
+          "t0": 51.78,
+          "t1": 55.84
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "\"Think how sunlight melts frozen creeks and helps berries grow so every family eats.",
-          "t0": 61.58,
-          "t1": 67.15
+          "text": "Sadly, John died on guard duty early in the war.",
+          "t0": 55.84,
+          "t1": 59.56
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Let us ask for day and night to share the sky in fair turns.\"",
-          "t0": 67.45,
-          "t1": 71.61
+          "text": "Betsy kept the shop running by herself and even packed musket cartridges for patriot troops.",
+          "t0": 59.86,
+          "t1": 65.18
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "Furious that the tiniest voice in the meadow dared challenge him, Bear roared at the top of his lungs: \"Darkness stays!",
-          "t0": 71.61,
-          "t1": 78.69
+          "text": "Pennsylvania Navy pay books from May 1777 prove without doubt that Betsy Ross sewed big ship flags in the war.",
+          "t0": 65.18,
+          "t1": 71.84
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "Always dark, always dark!\"",
-          "t0": 78.69,
-          "t1": 81.03
+          "text": "Customers ordered ship pennants, flags, and canvas awnings from her counter.",
+          "t0": 71.84,
+          "t1": 76.3
         },
         {
           "idx": 16,
-          "kind": "sentence",
-          "text": "Standing firm, Chipmunk chanted right back in a steady rhythm: \"Light will come!",
-          "t0": 81.03,
-          "t1": 86.95
+          "kind": "subhead",
+          "text": "How Historians Weigh Family Memory Against Written Proof",
+          "t0": 76.3,
+          "t1": 80.34
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "Day and night, light will come!\"",
-          "t0": 86.95,
-          "t1": 89.09
+          "text": "Why, then, do teachers ask if she made the very first Stars and Stripes for George Washington?",
+          "t0": 80.34,
+          "t1": 85.5
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "Hour after hour their two songs echoed across the hills.",
-          "t0": 89.09,
-          "t1": 93.03
+          "text": "No book or newspaper printed that tale until 1870, almost one hundred years after 1776.",
+          "t0": 85.5,
+          "t1": 92.08
         },
         {
           "idx": 19,
           "kind": "sentence",
-          "text": "Encouraging chirps from wrens and warblers cheered the tiny singer on.",
-          "t0": 93.03,
-          "t1": 98.55
+          "text": "That spring, Betsy's grandson William Canby gave a public talk in Philadelphia.",
+          "t0": 92.08,
+          "t1": 96.74
         },
         {
           "idx": 20,
           "kind": "sentence",
-          "text": "Bear's throat grew scratchy from shouting in fury, while Chipmunk paced her breath without missing a beat.",
-          "t0": 98.55,
-          "t1": 104.63
+          "text": "To back up his tale, Canby shared signed affidavits from aunts and cousins.",
+          "t0": 96.74,
+          "t1": 101.26
         },
         {
           "idx": 21,
           "kind": "sentence",
-          "text": "Suddenly a rim of amber-and-gold light spilled over the eastern ridge!",
-          "t0": 104.63,
-          "t1": 109.75
+          "text": "They all recalled old Betsy telling about Washington's visit around her tea table.",
+          "t0": 101.26,
+          "t1": 105.86
         },
         {
           "idx": 22,
           "kind": "sentence",
-          "text": "Birds sang in wonder as sunbeams illuminated the forest for the very first time.",
-          "t0": 109.75,
-          "t1": 115.03
+          "text": "Relatives preserved family stories across generations before historians recorded them.",
+          "t0": 105.86,
+          "t1": 111.32
         },
         {
           "idx": 23,
           "kind": "sentence",
-          "text": "Stung by losing before the council, Bear swiped his paw across the stump to catch the singer.",
-          "t0": 115.03,
-          "t1": 120.87
+          "text": "Next, historians examined eighteenth-century archival letters and legislative notebooks.",
+          "t0": 111.32,
+          "t1": 116.16
         },
         {
           "idx": 24,
           "kind": "sentence",
-          "text": "Chipmunk dove toward her hole under an oak root and escaped by a whisker, though Bear's claws brushed lightly down her back.",
-          "t0": 120.87,
-          "t1": 128.05
+          "text": "Continental Congress did not enact its official Flag Act until June 14, 1777.",
+          "t0": 116.16,
+          "t1": 121.61
         },
         {
           "idx": 25,
           "kind": "sentence",
-          "text": "From that sunrise onward, every chipmunk wears dark-and-light streaks down her back like a badge of courage.",
-          "t0": 128.35,
-          "t1": 135.11
+          "text": "No 1776 receipt, bill, or flag committee record names Arch Street.",
+          "t0": 121.91,
+          "t1": 126.35
         },
         {
           "idx": 26,
           "kind": "sentence",
-          "text": "Sunlight warmed meadow grass as songbirds welcomed daybreak together.",
-          "t0": 135.11,
-          "t1": 139.59
+          "text": "Another delegate, Francis Hopkinson, actually submitted Congress an invoice in 1780 for designing the national flag.",
+          "t0": 126.35,
+          "t1": 133.09
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Even without documentary evidence of that first sketch, Betsy Ross endures as an inspiring symbol of the enterprising craftswomen whose dedication helped establish an independent republic.",
+          "t0": 133.09,
+          "t1": 143.67
         }
       ]
     },
@@ -1995,6 +1796,376 @@
         }
       ]
     },
+    "p66": {
+      "audio": "p66.mp3",
+      "folio": 66,
+      "folios": [
+        66,
+        67
+      ],
+      "strand": "literature",
+      "title": "How Brave Chipmunk Earned Her Back Stripes",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 139.59,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Many moons ago in Iroquois storytelling, endless dark night blanketed the northern woods.",
+          "t0": 3.04,
+          "t1": 9.0
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Owls and bats navigated shadows easily, yet deer tripped over logs, squirrels lost acorns, and songbirds shivered on branches without seeing morning light.",
+          "t0": 9.0,
+          "t1": 19.42
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Green shoots struggled to sprout in the chill gloom.",
+          "t0": 19.42,
+          "t1": 22.86
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Finally all forest animals gathered in a grass clearing to decide whether Earth should stay dark forever or welcome daytime.",
+          "t0": 22.86,
+          "t1": 30.56
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Chipmunks gathered acorns by feel beneath leaves while shadows lingered.",
+          "t0": 30.56,
+          "t1": 35.34
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Bear stood up on his hind legs first.",
+          "t0": 35.34,
+          "t1": 37.92
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Speaking with loud authority, Bear expected to get his own way in every council vote.",
+          "t0": 37.92,
+          "t1": 43.36
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "\"Darkness is best for sleeping and hunting unseen!\" boomed Bear, slapping his chest.",
+          "t0": 43.36,
+          "t1": 49.28
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "\"No creature rivals my strength, so night rules these woods forever.\"",
+          "t0": 49.28,
+          "t1": 54.04
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Smaller animals shrank back until Chipmunk hopped onto a pine stump.",
+          "t0": 54.04,
+          "t1": 58.48
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "\"Wait, friends!\" called Chipmunk clearly.",
+          "t0": 58.48,
+          "t1": 61.58
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "\"Think how sunlight melts frozen creeks and helps berries grow so every family eats.",
+          "t0": 61.58,
+          "t1": 67.15
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Let us ask for day and night to share the sky in fair turns.\"",
+          "t0": 67.45,
+          "t1": 71.61
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Furious that the tiniest voice in the meadow dared challenge him, Bear roared at the top of his lungs: \"Darkness stays!",
+          "t0": 71.61,
+          "t1": 78.69
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Always dark, always dark!\"",
+          "t0": 78.69,
+          "t1": 81.03
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Standing firm, Chipmunk chanted right back in a steady rhythm: \"Light will come!",
+          "t0": 81.03,
+          "t1": 86.95
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Day and night, light will come!\"",
+          "t0": 86.95,
+          "t1": 89.09
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Hour after hour their two songs echoed across the hills.",
+          "t0": 89.09,
+          "t1": 93.03
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Encouraging chirps from wrens and warblers cheered the tiny singer on.",
+          "t0": 93.03,
+          "t1": 98.55
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Bear's throat grew scratchy from shouting in fury, while Chipmunk paced her breath without missing a beat.",
+          "t0": 98.55,
+          "t1": 104.63
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Suddenly a rim of amber-and-gold light spilled over the eastern ridge!",
+          "t0": 104.63,
+          "t1": 109.75
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Birds sang in wonder as sunbeams illuminated the forest for the very first time.",
+          "t0": 109.75,
+          "t1": 115.03
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Stung by losing before the council, Bear swiped his paw across the stump to catch the singer.",
+          "t0": 115.03,
+          "t1": 120.87
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Chipmunk dove toward her hole under an oak root and escaped by a whisker, though Bear's claws brushed lightly down her back.",
+          "t0": 120.87,
+          "t1": 128.05
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "From that sunrise onward, every chipmunk wears dark-and-light streaks down her back like a badge of courage.",
+          "t0": 128.35,
+          "t1": 135.11
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Sunlight warmed meadow grass as songbirds welcomed daybreak together.",
+          "t0": 135.11,
+          "t1": 139.59
+        }
+      ]
+    },
+    "p82": {
+      "audio": "p82.mp3",
+      "folio": 82,
+      "folios": [
+        82,
+        83
+      ],
+      "strand": "informational",
+      "title": "America's River of Grass: Protecting the Florida Everglades",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 154.59,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Across southern Florida stretches an expanse that resembles an endless pasture at first glance.",
+          "t0": 4.06,
+          "t1": 9.8
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Dip a canoe paddle beneath the grass blades, however, and you feel water gliding south toward the sea.",
+          "t0": 9.8,
+          "t1": 15.74
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "The Everglades is not a still swamp at all.",
+          "t0": 15.74,
+          "t1": 19.08
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "It is a fifty-mile-wide, six-inch-deep river creeping from Lake Okeechobee to Florida Bay at one hundred feet per hour.",
+          "t0": 19.08,
+          "t1": 27.36
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "In 1947, writer Marjory Stoneman Douglas named this rare subtropical wetland America's \"river of grass.\"",
+          "t0": 27.36,
+          "t1": 33.28
+        },
+        {
+          "idx": 6,
+          "kind": "subhead",
+          "text": "Nine Connected Habitats and Rare Neighbors",
+          "t0": 33.28,
+          "t1": 36.3
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Designated a national park in 1947, the Everglades links nine habitats into one water filter.",
+          "t0": 36.3,
+          "t1": 42.74
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Sawgrass prairies, tree islands, cypress woods, and mangrove coasts shelter wildlife.",
+          "t0": 42.74,
+          "t1": 48.78
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "South Florida is the only spot on Earth where freshwater alligators and saltwater crocodiles swim side by side.",
+          "t0": 48.78,
+          "t1": 55.52
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "During dry winter months, alligators excavate mud pools with their tails.",
+          "t0": 55.52,
+          "t1": 59.82
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Those \"gator holes\" keep fish, turtles, and wading storks alive until summer rain returns.",
+          "t0": 59.82,
+          "t1": 66.75
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Manatees graze seagrass in coastal bays, while panthers roam pine hills.",
+          "t0": 67.05,
+          "t1": 73.41
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Herons waded among reeds hunting minnows and frogs at sunrise.",
+          "t0": 73.41,
+          "t1": 78.71
+        },
+        {
+          "idx": 14,
+          "kind": "subhead",
+          "text": "Fixing Old Canals to Save Water",
+          "t0": 78.71,
+          "t1": 81.57
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "One hundred years ago, builders did not see how Florida towns and birds counted on that slow water.",
+          "t0": 81.57,
+          "t1": 90.11
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Crews dug over one thousand miles of canals and dirt walls to dry out half the marsh for farms and highways.",
+          "t0": 90.11,
+          "t1": 98.97
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "East-West highways also acted like dams blocking southern water flow.",
+          "t0": 98.97,
+          "t1": 104.79
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Cut off from clean flow, wading-bird flocks shrank by ninety percent, saltwater crept into wells, and dozens of native animals grew threatened or endangered.",
+          "t0": 104.79,
+          "t1": 119.39
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Engineers measured water levels at gauging stations across the marsh.",
+          "t0": 119.39,
+          "t1": 123.75
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Today environmental engineers and biologists lead the biggest marsh restoration project in history.",
+          "t0": 123.75,
+          "t1": 131.95
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Filling obsolete drainage canals and lifting miles of the Tamiami Trail highway onto elevated concrete skyway bridges lets clean water glide south again.",
+          "t0": 131.95,
+          "t1": 146.35
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "That innovative solution guards both wild sawgrass marshes and underground drinking aquifers for nine million residents.",
+          "t0": 146.35,
+          "t1": 154.59
+        }
+      ]
+    },
     "p78": {
       "audio": "p78.mp3",
       "folio": 78,
@@ -2194,174 +2365,132 @@
         }
       ]
     },
-    "p82": {
-      "audio": "p82.mp3",
-      "folio": 82,
+    "p110": {
+      "audio": "p110.mp3",
+      "folio": 110,
       "folios": [
-        82,
-        83
+        110,
+        111
       ],
       "strand": "informational",
-      "title": "America's River of Grass: Protecting the Florida Everglades",
+      "title": "Islands Born From Ocean Fire: Hawaii's Volcano Chain",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 154.59,
+      "duration": 104.93,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Across southern Florida stretches an expanse that resembles an endless pasture at first glance.",
-          "t0": 4.06,
-          "t1": 9.8
+          "text": "Spread across fifteen hundred miles of ocean, the Hawaiian Islands curve on a map like an emerald necklace.",
+          "t0": 3.6,
+          "t1": 10.16
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Dip a canoe paddle beneath the grass blades, however, and you feel water gliding south toward the sea.",
-          "t0": 9.8,
-          "t1": 15.74
+          "text": "Unlike islands broken off from continents, every island in our fiftieth state rose straight up from the sea floor three miles below the waves.",
+          "t0": 10.16,
+          "t1": 18.72
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "The Everglades is not a still swamp at all.",
-          "t0": 15.74,
-          "t1": 19.08
+          "text": "Volcanic cones built the chain across millions of years.",
+          "t0": 18.72,
+          "t1": 22.26
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "It is a fifty-mile-wide, six-inch-deep river creeping from Lake Okeechobee to Florida Bay at one hundred feet per hour.",
-          "t0": 19.08,
-          "t1": 27.36
+          "text": "Earth's crust is split into shifting tectonic plates.",
+          "t0": 22.26,
+          "t1": 25.96
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "In 1947, writer Marjory Stoneman Douglas named this rare subtropical wetland America's \"river of grass.\"",
-          "t0": 27.36,
-          "t1": 33.28
+          "text": "Those rock slabs slide inch by inch across a hot layer below.",
+          "t0": 25.96,
+          "t1": 29.9
         },
         {
           "idx": 6,
-          "kind": "subhead",
-          "text": "Nine Connected Habitats and Rare Neighbors",
-          "t0": 33.28,
-          "t1": 36.3
+          "kind": "sentence",
+          "text": "Under Hawaii burns a steady plume of heat called a hot spot.",
+          "t0": 29.9,
+          "t1": 32.84
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Designated a national park in 1947, the Everglades links nine habitats into one water filter.",
-          "t0": 36.3,
-          "t1": 42.74
+          "text": "While that plume stays in one spot, melted rock called magma pushes up through the Pacific Plate and pours out on the sea floor as red lava.",
+          "t0": 32.84,
+          "t1": 41.92
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Sawgrass prairies, tree islands, cypress woods, and mangrove coasts shelter wildlife.",
-          "t0": 42.74,
-          "t1": 48.78
+          "text": "Layer stacks upon layer until a volcanic summit breaks above the waves.",
+          "t0": 41.92,
+          "t1": 46.34
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "South Florida is the only spot on Earth where freshwater alligators and saltwater crocodiles swim side by side.",
-          "t0": 48.78,
-          "t1": 55.52
+          "text": "Basalt lava cooled into ridges along the ocean floor across millennia.",
+          "t0": 46.34,
+          "t1": 50.8
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "During dry winter months, alligators excavate mud pools with their tails.",
-          "t0": 55.52,
-          "t1": 59.82
+          "text": "All the while, the sea plate glides northwest like a conveyor belt at three inches each year, roughly as fast as your fingernails grow.",
+          "t0": 50.8,
+          "t1": 58.63
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Those \"gator holes\" keep fish, turtles, and wading storks alive until summer rain returns.",
-          "t0": 59.82,
-          "t1": 66.75
+          "text": "Bit by bit, it moves older islands off the fire plume, leaving room for the next island to rise behind it.",
+          "t0": 58.93,
+          "t1": 66.19
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "Manatees graze seagrass in coastal bays, while panthers roam pine hills.",
-          "t0": 67.05,
-          "t1": 73.41
+          "text": "That explains why the islands line up in age order from oldest in the northwest to youngest in the southeast.",
+          "t0": 66.19,
+          "t1": 72.85
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Herons waded among reeds hunting minnows and frogs at sunrise.",
-          "t0": 73.41,
-          "t1": 78.71
+          "text": "Cut off from rising magma, cones on Kauai and Oahu turned dormant eons ago.",
+          "t0": 72.85,
+          "t1": 78.29
         },
         {
           "idx": 14,
-          "kind": "subhead",
-          "text": "Fixing Old Canals to Save Water",
-          "t0": 78.71,
-          "t1": 81.57
+          "kind": "sentence",
+          "text": "Across centuries of trade-wind rain, waterfalls weathered volcanic basalt into fertile soil filled with palms, tree ferns, and waterfalls.",
+          "t0": 78.29,
+          "t1": 87.65
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "One hundred years ago, builders did not see how Florida towns and birds counted on that slow water.",
-          "t0": 81.57,
-          "t1": 90.11
+          "text": "Back on Hawaii's southeastern island, active vents like Kilauea (kee-low-AY-uh) still pour glowing rock into steaming surf today, while a submarine volcano nearby builds the next Hawaiian island.",
+          "t0": 87.65,
+          "t1": 100.21
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "Crews dug over one thousand miles of canals and dirt walls to dry out half the marsh for farms and highways.",
-          "t0": 90.11,
-          "t1": 98.97
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "East-West highways also acted like dams blocking southern water flow.",
-          "t0": 98.97,
-          "t1": 104.79
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Cut off from clean flow, wading-bird flocks shrank by ninety percent, saltwater crept into wells, and dozens of native animals grew threatened or endangered.",
-          "t0": 104.79,
-          "t1": 119.39
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Engineers measured water levels at gauging stations across the marsh.",
-          "t0": 119.39,
-          "t1": 123.75
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Today environmental engineers and biologists lead the biggest marsh restoration project in history.",
-          "t0": 123.75,
-          "t1": 131.95
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Filling obsolete drainage canals and lifting miles of the Tamiami Trail highway onto elevated concrete skyway bridges lets clean water glide south again.",
-          "t0": 131.95,
-          "t1": 146.35
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "That innovative solution guards both wild sawgrass marshes and underground drinking aquifers for nine million residents.",
-          "t0": 146.35,
-          "t1": 154.59
+          "text": "Waves carved sea cliffs along coasts where volcanoes ceased erupting.",
+          "t0": 100.21,
+          "t1": 104.93
         }
       ]
     },
@@ -2521,148 +2650,9 @@
           "t1": 113.67
         }
       ]
-    },
-    "p110": {
-      "audio": "p110.mp3",
-      "folio": 110,
-      "folios": [
-        110,
-        111
-      ],
-      "strand": "informational",
-      "title": "Islands Born From Ocean Fire: Hawaii's Volcano Chain",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 104.93,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Spread across fifteen hundred miles of ocean, the Hawaiian Islands curve on a map like an emerald necklace.",
-          "t0": 3.6,
-          "t1": 10.16
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Unlike islands broken off from continents, every island in our fiftieth state rose straight up from the sea floor three miles below the waves.",
-          "t0": 10.16,
-          "t1": 18.72
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Volcanic cones built the chain across millions of years.",
-          "t0": 18.72,
-          "t1": 22.26
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Earth's crust is split into shifting tectonic plates.",
-          "t0": 22.26,
-          "t1": 25.96
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Those rock slabs slide inch by inch across a hot layer below.",
-          "t0": 25.96,
-          "t1": 29.9
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Under Hawaii burns a steady plume of heat called a hot spot.",
-          "t0": 29.9,
-          "t1": 32.84
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "While that plume stays in one spot, melted rock called magma pushes up through the Pacific Plate and pours out on the sea floor as red lava.",
-          "t0": 32.84,
-          "t1": 41.92
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Layer stacks upon layer until a volcanic summit breaks above the waves.",
-          "t0": 41.92,
-          "t1": 46.34
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Basalt lava cooled into ridges along the ocean floor across millennia.",
-          "t0": 46.34,
-          "t1": 50.8
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "All the while, the sea plate glides northwest like a conveyor belt at three inches each year, roughly as fast as your fingernails grow.",
-          "t0": 50.8,
-          "t1": 58.63
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Bit by bit, it moves older islands off the fire plume, leaving room for the next island to rise behind it.",
-          "t0": 58.93,
-          "t1": 66.19
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "That explains why the islands line up in age order from oldest in the northwest to youngest in the southeast.",
-          "t0": 66.19,
-          "t1": 72.85
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Cut off from rising magma, cones on Kauai and Oahu turned dormant eons ago.",
-          "t0": 72.85,
-          "t1": 78.29
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Across centuries of trade-wind rain, waterfalls weathered volcanic basalt into fertile soil filled with palms, tree ferns, and waterfalls.",
-          "t0": 78.29,
-          "t1": 87.65
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Back on Hawaii's southeastern island, active vents like Kilauea (kee-low-AY-uh) still pour glowing rock into steaming surf today, while a submarine volcano nearby builds the next Hawaiian island.",
-          "t0": 87.65,
-          "t1": 100.21
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Waves carved sea cliffs along coasts where volcanoes ceased erupting.",
-          "t0": 100.21,
-          "t1": 104.93
-        }
-      ]
     }
   },
   "openers": {
-    "u1_opener": {
-      "audio": "u1_opener.mp3",
-      "unit_num": 1,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 26.22,
-      "text": "Unit 1. Harbor Beacons & Bay Timber · Living American Symbols. Use contrast and cause-and-effect context clues to unlock unfamiliar historical vocabulary. Identify two main ideas, evaluate an author's claim, and trace chronological engineering. Name one historic monument, bridge, or traditional craft you admire and explain what it stands for in one complete sentence.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u2_opener": {
       "audio": "u2_opener.mp3",
       "unit_num": 2,
@@ -2673,14 +2663,14 @@
       "text": "Unit 2. Hammers, Axes & Tall-Tale Grit · American Frontier Folklore. Interpret bold tall-tale hyperbole and vivid frontier idioms in context. Separate tall-tale exaggeration from historical reality and compare two folk heroes. Write one playful exaggeration (hyperbole) describing a super-cold winter morning or a super-heavy backpack.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u3_opener": {
-      "audio": "u3_opener.mp3",
-      "unit_num": 3,
+    "u1_opener": {
+      "audio": "u1_opener.mp3",
+      "unit_num": 1,
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 24.75,
-      "text": "Unit 3. Founders, Flags & Proof · Testing Early American History. Decode civic and historical words built from classical roots (dem, gov, leg, cent). Separate Founding myths from documented precedents, affidavits, and dated records. Name two kinds of written primary-source proof (such as letters or receipts) that help historians verify past events.",
+      "duration": 26.22,
+      "text": "Unit 1. Harbor Beacons & Bay Timber · Living American Symbols. Use contrast and cause-and-effect context clues to unlock unfamiliar historical vocabulary. Identify two main ideas, evaluate an author's claim, and trace chronological engineering. Name one historic monument, bridge, or traditional craft you admire and explain what it stands for in one complete sentence.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u4_opener": {
@@ -2691,6 +2681,16 @@
       "rate": "+0%",
       "duration": 22.43,
       "text": "Unit 4. Council Fires & Woodland Stripes · Native Origin Myths. Distinguish nuanced character-trait pairs (proud vs. boastful, firm vs. domineering). Trace how character flaws and quiet courage drive two Indigenous woodland origin myths. Describe one time when calm persistence worked better than loud bragging to solve a disagreement.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "unit_num": 3,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 24.75,
+      "text": "Unit 3. Founders, Flags & Proof · Testing Early American History. Decode civic and historical words built from classical roots (dem, gov, leg, cent). Separate Founding myths from documented precedents, affidavits, and dated records. Name two kinds of written primary-source proof (such as letters or receipts) that help historians verify past events.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u5_opener": {
@@ -2713,6 +2713,205 @@
       "text": "Unit 6. Winter Hush & Southern Sun · Classic Lyric Poetry. Analyze alliteration, consonance, personification, and ABABCC / XAXA stanza forms. Compare seasonal tone and imagery in Henry Wadsworth Longfellow and Paul Laurence Dunbar. Write one vivid sentence personifying either winter snow or a summer rainstorm as if it had human feelings.",
       "source_mode": "gemini_aoede_natural_v32"
     }
+  },
+  "p10": {
+    "audio": "p10.mp3",
+    "folio": 10,
+    "folios": [
+      10,
+      11
+    ],
+    "strand": "informational",
+    "title": "Carved From Pine and Fire: Chesapeake Bay Log Canoes",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 132.86,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Stretching nearly two hundred miles along Maryland and Virginia lies the Chesapeake Bay.",
+        "t0": 1.54,
+        "t1": 4.24
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "It is the largest estuary in the United States.",
+        "t0": 4.24,
+        "t1": 5.02
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Freshwater runoff from more than one hundred rivers mixes there with Atlantic tides.",
+        "t0": 5.02,
+        "t1": 8.66
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Beds of oysters and crabs thrive throughout the bay.",
+        "t0": 8.66,
+        "t1": 9.94
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "For over three centuries, one vessel shaped life along its creeks and oyster bars: the Chesapeake log canoe.",
+        "t0": 9.94,
+        "t1": 12.62
+      },
+      {
+        "idx": 6,
+        "kind": "subhead",
+        "text": "Learning From Powhatan Master Builders",
+        "t0": 12.62,
+        "t1": 13.72
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Before European vessels reached Virginia, Powhatan (pow-HAT-uhn) builders carved canoes from pine or cypress trunks.",
+        "t0": 13.72,
+        "t1": 16.94
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Working without saws, builders laid glowing coals down a fallen tree trunk.",
+        "t0": 16.94,
+        "t1": 17.44
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Clay packed along the rim kept the fire steady and even.",
+        "t0": 17.44,
+        "t1": 20.24
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "As heat softened the wood grain, workers scraped away char with oyster shells and stone adzes to hollow troughs.",
+        "t0": 20.24,
+        "t1": 20.68
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Settlers soon noticed that English rowboats stuck on sandbars.",
+        "t0": 20.68,
+        "t1": 23.0
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Sleek Powhatan canoes glided smoothly across just twelve inches of water.",
+        "t0": 23.0,
+        "t1": 25.2
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Smoke drifted across marshes while craftsmen shaped logs beside the water.",
+        "t0": 25.2,
+        "t1": 66.6
+      },
+      {
+        "idx": 14,
+        "kind": "subhead",
+        "text": "Joining Five Logs and Racing Under Tall Sails",
+        "t0": 66.9,
+        "t1": 69.8
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "When massive pines grew scarce in the 1800s, bay boatbuilders devised a practical plan.",
+        "t0": 69.8,
+        "t1": 75.66
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "They bolted three to five shaped pine logs side by side around a thick center keel log.",
+        "t0": 75.66,
+        "t1": 79.8
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Then they carved graceful points at both ends.",
+        "t0": 79.8,
+        "t1": 83.82
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "A drop-down centerboard kept the hull steady in channel water and lifted over shallow flats.",
+        "t0": 83.82,
+        "t1": 89.18
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Fitted with triangle sails, log canoes carried fishermen out at dawn to gather oysters and haul crab traps.",
+        "t0": 89.18,
+        "t1": 95.4
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Every afternoon, crews raced home to dock markets so their catch sold first.",
+        "t0": 95.4,
+        "t1": 100.0
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Sailors coiled hemp ropes neatly along the deck after docking.",
+        "t0": 100.0,
+        "t1": 103.76
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Motor workboats slowly took over winter fishing after the 1920s.",
+        "t0": 103.76,
+        "t1": 107.9
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Still, proud Maryland towns refused to let these historic boats disappear.",
+        "t0": 107.9,
+        "t1": 112.5
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Families passed carved hulls down through generations and patched pine planks each spring.",
+        "t0": 112.5,
+        "t1": 117.6
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Every summer weekend today, twenty vintage log canoes, some over a hundred years old, still race across bay rivers.",
+        "t0": 117.6,
+        "t1": 124.84
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Spectators cheer from chase boats as sailors climb onto twelve-foot wooden outriggers, balancing above spray to keep sails upright.",
+        "t0": 125.14,
+        "t1": 132.86
+      }
+    ]
   },
   "p26": {
     "audio": "p26.mp3",
@@ -3325,205 +3524,6 @@
       }
     ]
   },
-  "p10": {
-    "audio": "p10.mp3",
-    "folio": 10,
-    "folios": [
-      10,
-      11
-    ],
-    "strand": "informational",
-    "title": "Carved From Pine and Fire: Chesapeake Bay Log Canoes",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 132.86,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Stretching nearly two hundred miles along Maryland and Virginia lies the Chesapeake Bay.",
-        "t0": 1.54,
-        "t1": 4.24
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "It is the largest estuary in the United States.",
-        "t0": 4.24,
-        "t1": 5.02
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Freshwater runoff from more than one hundred rivers mixes there with Atlantic tides.",
-        "t0": 5.02,
-        "t1": 8.66
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Beds of oysters and crabs thrive throughout the bay.",
-        "t0": 8.66,
-        "t1": 9.94
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "For over three centuries, one vessel shaped life along its creeks and oyster bars: the Chesapeake log canoe.",
-        "t0": 9.94,
-        "t1": 12.62
-      },
-      {
-        "idx": 6,
-        "kind": "subhead",
-        "text": "Learning From Powhatan Master Builders",
-        "t0": 12.62,
-        "t1": 13.72
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Before European vessels reached Virginia, Powhatan (pow-HAT-uhn) builders carved canoes from pine or cypress trunks.",
-        "t0": 13.72,
-        "t1": 16.94
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Working without saws, builders laid glowing coals down a fallen tree trunk.",
-        "t0": 16.94,
-        "t1": 17.44
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Clay packed along the rim kept the fire steady and even.",
-        "t0": 17.44,
-        "t1": 20.24
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "As heat softened the wood grain, workers scraped away char with oyster shells and stone adzes to hollow troughs.",
-        "t0": 20.24,
-        "t1": 20.68
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Settlers soon noticed that English rowboats stuck on sandbars.",
-        "t0": 20.68,
-        "t1": 23.0
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Sleek Powhatan canoes glided smoothly across just twelve inches of water.",
-        "t0": 23.0,
-        "t1": 25.2
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Smoke drifted across marshes while craftsmen shaped logs beside the water.",
-        "t0": 25.2,
-        "t1": 66.6
-      },
-      {
-        "idx": 14,
-        "kind": "subhead",
-        "text": "Joining Five Logs and Racing Under Tall Sails",
-        "t0": 66.9,
-        "t1": 69.8
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "When massive pines grew scarce in the 1800s, bay boatbuilders devised a practical plan.",
-        "t0": 69.8,
-        "t1": 75.66
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "They bolted three to five shaped pine logs side by side around a thick center keel log.",
-        "t0": 75.66,
-        "t1": 79.8
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Then they carved graceful points at both ends.",
-        "t0": 79.8,
-        "t1": 83.82
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "A drop-down centerboard kept the hull steady in channel water and lifted over shallow flats.",
-        "t0": 83.82,
-        "t1": 89.18
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Fitted with triangle sails, log canoes carried fishermen out at dawn to gather oysters and haul crab traps.",
-        "t0": 89.18,
-        "t1": 95.4
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Every afternoon, crews raced home to dock markets so their catch sold first.",
-        "t0": 95.4,
-        "t1": 100.0
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Sailors coiled hemp ropes neatly along the deck after docking.",
-        "t0": 100.0,
-        "t1": 103.76
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Motor workboats slowly took over winter fishing after the 1920s.",
-        "t0": 103.76,
-        "t1": 107.9
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Still, proud Maryland towns refused to let these historic boats disappear.",
-        "t0": 107.9,
-        "t1": 112.5
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Families passed carved hulls down through generations and patched pine planks each spring.",
-        "t0": 112.5,
-        "t1": 117.6
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Every summer weekend today, twenty vintage log canoes, some over a hundred years old, still race across bay rivers.",
-        "t0": 117.6,
-        "t1": 124.84
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Spectators cheer from chase boats as sailors climb onto twelve-foot wooden outriggers, balancing above spray to keep sails upright.",
-        "t0": 125.14,
-        "t1": 132.86
-      }
-    ]
-  },
   "p40": {
     "audio": "p40.mp3",
     "folio": 40,
@@ -3720,212 +3720,6 @@
         "text": "That wise precedent proved presidents serve the people, never rule as kings.",
         "t0": 96.12,
         "t1": 101.18
-      }
-    ]
-  },
-  "p44": {
-    "audio": "p44.mp3",
-    "folio": 44,
-    "folios": [
-      44,
-      45
-    ],
-    "strand": "informational",
-    "title": "Thirteen Stars on Silk: Testing the Betsy Ross Flag Legend",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 143.67,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Picture a sunny sewing shop in Philadelphia in May 1776.",
-        "t0": 4.2,
-        "t1": 8.8
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "General George Washington and two leaders step inside holding a pencil sketch of a flag with six-pointed stars.",
-        "t0": 8.8,
-        "t1": 15.64
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Smiling, shop owner Betsy Ross folds a sheet of paper and snips a neater five-pointed star with one cut of her shears.",
-        "t0": 15.64,
-        "t1": 23.38
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Millions of Americans love that famous scene.",
-        "t0": 23.38,
-        "t1": 26.42
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Still, history detectives ask an honest question: how much of that flag legend is set in stone?",
-        "t0": 26.42,
-        "t1": 32.76
-      },
-      {
-        "idx": 6,
-        "kind": "subhead",
-        "text": "A Brave Philadelphia Shop Owner",
-        "t0": 32.76,
-        "t1": 35.14
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The real Betsy Ross was born Elizabeth Griscom on January 1, 1752.",
-        "t0": 35.14,
-        "t1": 38.42
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "City books prove she lived a bold life.",
-        "t0": 38.42,
-        "t1": 41.3
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Growing up with sixteen brothers and sisters, she trained as a skilled upholsterer.",
-        "t0": 41.3,
-        "t1": 48.32
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "She sewed fine drapes, bed covers, and camp tents.",
-        "t0": 48.32,
-        "t1": 51.78
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "With her husband John Ross, she opened a busy shop on Arch Street.",
-        "t0": 51.78,
-        "t1": 55.84
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Sadly, John died on guard duty early in the war.",
-        "t0": 55.84,
-        "t1": 59.56
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Betsy kept the shop running by herself and even packed musket cartridges for patriot troops.",
-        "t0": 59.86,
-        "t1": 65.18
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Pennsylvania Navy pay books from May 1777 prove without doubt that Betsy Ross sewed big ship flags in the war.",
-        "t0": 65.18,
-        "t1": 71.84
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Customers ordered ship pennants, flags, and canvas awnings from her counter.",
-        "t0": 71.84,
-        "t1": 76.3
-      },
-      {
-        "idx": 16,
-        "kind": "subhead",
-        "text": "How Historians Weigh Family Memory Against Written Proof",
-        "t0": 76.3,
-        "t1": 80.34
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Why, then, do teachers ask if she made the very first Stars and Stripes for George Washington?",
-        "t0": 80.34,
-        "t1": 85.5
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "No book or newspaper printed that tale until 1870, almost one hundred years after 1776.",
-        "t0": 85.5,
-        "t1": 92.08
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "That spring, Betsy's grandson William Canby gave a public talk in Philadelphia.",
-        "t0": 92.08,
-        "t1": 96.74
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "To back up his tale, Canby shared signed affidavits from aunts and cousins.",
-        "t0": 96.74,
-        "t1": 101.26
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "They all recalled old Betsy telling about Washington's visit around her tea table.",
-        "t0": 101.26,
-        "t1": 105.86
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Relatives preserved family stories across generations before historians recorded them.",
-        "t0": 105.86,
-        "t1": 111.32
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Next, historians examined eighteenth-century archival letters and legislative notebooks.",
-        "t0": 111.32,
-        "t1": 116.16
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Continental Congress did not enact its official Flag Act until June 14, 1777.",
-        "t0": 116.16,
-        "t1": 121.61
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "No 1776 receipt, bill, or flag committee record names Arch Street.",
-        "t0": 121.91,
-        "t1": 126.35
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Another delegate, Francis Hopkinson, actually submitted Congress an invoice in 1780 for designing the national flag.",
-        "t0": 126.35,
-        "t1": 133.09
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Even without documentary evidence of that first sketch, Betsy Ross endures as an inspiring symbol of the enterprising craftswomen whose dedication helped establish an independent republic.",
-        "t0": 133.09,
-        "t1": 143.67
       }
     ]
   },
@@ -4264,202 +4058,209 @@
       }
     ]
   },
-  "p66": {
-    "audio": "p66.mp3",
-    "folio": 66,
+  "p44": {
+    "audio": "p44.mp3",
+    "folio": 44,
     "folios": [
-      66,
-      67
+      44,
+      45
     ],
-    "strand": "literature",
-    "title": "How Brave Chipmunk Earned Her Back Stripes",
+    "strand": "informational",
+    "title": "Thirteen Stars on Silk: Testing the Betsy Ross Flag Legend",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 139.59,
+    "duration": 143.67,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Many moons ago in Iroquois storytelling, endless dark night blanketed the northern woods.",
-        "t0": 3.04,
-        "t1": 9.0
+        "text": "Picture a sunny sewing shop in Philadelphia in May 1776.",
+        "t0": 4.2,
+        "t1": 8.8
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Owls and bats navigated shadows easily, yet deer tripped over logs, squirrels lost acorns, and songbirds shivered on branches without seeing morning light.",
-        "t0": 9.0,
-        "t1": 19.42
+        "text": "General George Washington and two leaders step inside holding a pencil sketch of a flag with six-pointed stars.",
+        "t0": 8.8,
+        "t1": 15.64
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Green shoots struggled to sprout in the chill gloom.",
-        "t0": 19.42,
-        "t1": 22.86
+        "text": "Smiling, shop owner Betsy Ross folds a sheet of paper and snips a neater five-pointed star with one cut of her shears.",
+        "t0": 15.64,
+        "t1": 23.38
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Finally all forest animals gathered in a grass clearing to decide whether Earth should stay dark forever or welcome daytime.",
-        "t0": 22.86,
-        "t1": 30.56
+        "text": "Millions of Americans love that famous scene.",
+        "t0": 23.38,
+        "t1": 26.42
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Chipmunks gathered acorns by feel beneath leaves while shadows lingered.",
-        "t0": 30.56,
-        "t1": 35.34
+        "text": "Still, history detectives ask an honest question: how much of that flag legend is set in stone?",
+        "t0": 26.42,
+        "t1": 32.76
       },
       {
         "idx": 6,
-        "kind": "sentence",
-        "text": "Bear stood up on his hind legs first.",
-        "t0": 35.34,
-        "t1": 37.92
+        "kind": "subhead",
+        "text": "A Brave Philadelphia Shop Owner",
+        "t0": 32.76,
+        "t1": 35.14
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Speaking with loud authority, Bear expected to get his own way in every council vote.",
-        "t0": 37.92,
-        "t1": 43.36
+        "text": "The real Betsy Ross was born Elizabeth Griscom on January 1, 1752.",
+        "t0": 35.14,
+        "t1": 38.42
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "\"Darkness is best for sleeping and hunting unseen!\" boomed Bear, slapping his chest.",
-        "t0": 43.36,
-        "t1": 49.28
+        "text": "City books prove she lived a bold life.",
+        "t0": 38.42,
+        "t1": 41.3
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "\"No creature rivals my strength, so night rules these woods forever.\"",
-        "t0": 49.28,
-        "t1": 54.04
+        "text": "Growing up with sixteen brothers and sisters, she trained as a skilled upholsterer.",
+        "t0": 41.3,
+        "t1": 48.32
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Smaller animals shrank back until Chipmunk hopped onto a pine stump.",
-        "t0": 54.04,
-        "t1": 58.48
+        "text": "She sewed fine drapes, bed covers, and camp tents.",
+        "t0": 48.32,
+        "t1": 51.78
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "\"Wait, friends!\" called Chipmunk clearly.",
-        "t0": 58.48,
-        "t1": 61.58
+        "text": "With her husband John Ross, she opened a busy shop on Arch Street.",
+        "t0": 51.78,
+        "t1": 55.84
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "\"Think how sunlight melts frozen creeks and helps berries grow so every family eats.",
-        "t0": 61.58,
-        "t1": 67.15
+        "text": "Sadly, John died on guard duty early in the war.",
+        "t0": 55.84,
+        "t1": 59.56
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Let us ask for day and night to share the sky in fair turns.\"",
-        "t0": 67.45,
-        "t1": 71.61
+        "text": "Betsy kept the shop running by herself and even packed musket cartridges for patriot troops.",
+        "t0": 59.86,
+        "t1": 65.18
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "Furious that the tiniest voice in the meadow dared challenge him, Bear roared at the top of his lungs: \"Darkness stays!",
-        "t0": 71.61,
-        "t1": 78.69
+        "text": "Pennsylvania Navy pay books from May 1777 prove without doubt that Betsy Ross sewed big ship flags in the war.",
+        "t0": 65.18,
+        "t1": 71.84
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "Always dark, always dark!\"",
-        "t0": 78.69,
-        "t1": 81.03
+        "text": "Customers ordered ship pennants, flags, and canvas awnings from her counter.",
+        "t0": 71.84,
+        "t1": 76.3
       },
       {
         "idx": 16,
-        "kind": "sentence",
-        "text": "Standing firm, Chipmunk chanted right back in a steady rhythm: \"Light will come!",
-        "t0": 81.03,
-        "t1": 86.95
+        "kind": "subhead",
+        "text": "How Historians Weigh Family Memory Against Written Proof",
+        "t0": 76.3,
+        "t1": 80.34
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "Day and night, light will come!\"",
-        "t0": 86.95,
-        "t1": 89.09
+        "text": "Why, then, do teachers ask if she made the very first Stars and Stripes for George Washington?",
+        "t0": 80.34,
+        "t1": 85.5
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "Hour after hour their two songs echoed across the hills.",
-        "t0": 89.09,
-        "t1": 93.03
+        "text": "No book or newspaper printed that tale until 1870, almost one hundred years after 1776.",
+        "t0": 85.5,
+        "t1": 92.08
       },
       {
         "idx": 19,
         "kind": "sentence",
-        "text": "Encouraging chirps from wrens and warblers cheered the tiny singer on.",
-        "t0": 93.03,
-        "t1": 98.55
+        "text": "That spring, Betsy's grandson William Canby gave a public talk in Philadelphia.",
+        "t0": 92.08,
+        "t1": 96.74
       },
       {
         "idx": 20,
         "kind": "sentence",
-        "text": "Bear's throat grew scratchy from shouting in fury, while Chipmunk paced her breath without missing a beat.",
-        "t0": 98.55,
-        "t1": 104.63
+        "text": "To back up his tale, Canby shared signed affidavits from aunts and cousins.",
+        "t0": 96.74,
+        "t1": 101.26
       },
       {
         "idx": 21,
         "kind": "sentence",
-        "text": "Suddenly a rim of amber-and-gold light spilled over the eastern ridge!",
-        "t0": 104.63,
-        "t1": 109.75
+        "text": "They all recalled old Betsy telling about Washington's visit around her tea table.",
+        "t0": 101.26,
+        "t1": 105.86
       },
       {
         "idx": 22,
         "kind": "sentence",
-        "text": "Birds sang in wonder as sunbeams illuminated the forest for the very first time.",
-        "t0": 109.75,
-        "t1": 115.03
+        "text": "Relatives preserved family stories across generations before historians recorded them.",
+        "t0": 105.86,
+        "t1": 111.32
       },
       {
         "idx": 23,
         "kind": "sentence",
-        "text": "Stung by losing before the council, Bear swiped his paw across the stump to catch the singer.",
-        "t0": 115.03,
-        "t1": 120.87
+        "text": "Next, historians examined eighteenth-century archival letters and legislative notebooks.",
+        "t0": 111.32,
+        "t1": 116.16
       },
       {
         "idx": 24,
         "kind": "sentence",
-        "text": "Chipmunk dove toward her hole under an oak root and escaped by a whisker, though Bear's claws brushed lightly down her back.",
-        "t0": 120.87,
-        "t1": 128.05
+        "text": "Continental Congress did not enact its official Flag Act until June 14, 1777.",
+        "t0": 116.16,
+        "t1": 121.61
       },
       {
         "idx": 25,
         "kind": "sentence",
-        "text": "From that sunrise onward, every chipmunk wears dark-and-light streaks down her back like a badge of courage.",
-        "t0": 128.35,
-        "t1": 135.11
+        "text": "No 1776 receipt, bill, or flag committee record names Arch Street.",
+        "t0": 121.91,
+        "t1": 126.35
       },
       {
         "idx": 26,
         "kind": "sentence",
-        "text": "Sunlight warmed meadow grass as songbirds welcomed daybreak together.",
-        "t0": 135.11,
-        "t1": 139.59
+        "text": "Another delegate, Francis Hopkinson, actually submitted Congress an invoice in 1780 for designing the national flag.",
+        "t0": 126.35,
+        "t1": 133.09
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Even without documentary evidence of that first sketch, Betsy Ross endures as an inspiring symbol of the enterprising craftswomen whose dedication helped establish an independent republic.",
+        "t0": 133.09,
+        "t1": 143.67
       }
     ]
   },
@@ -4705,6 +4506,376 @@
       }
     ]
   },
+  "p66": {
+    "audio": "p66.mp3",
+    "folio": 66,
+    "folios": [
+      66,
+      67
+    ],
+    "strand": "literature",
+    "title": "How Brave Chipmunk Earned Her Back Stripes",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 139.59,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Many moons ago in Iroquois storytelling, endless dark night blanketed the northern woods.",
+        "t0": 3.04,
+        "t1": 9.0
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Owls and bats navigated shadows easily, yet deer tripped over logs, squirrels lost acorns, and songbirds shivered on branches without seeing morning light.",
+        "t0": 9.0,
+        "t1": 19.42
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Green shoots struggled to sprout in the chill gloom.",
+        "t0": 19.42,
+        "t1": 22.86
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Finally all forest animals gathered in a grass clearing to decide whether Earth should stay dark forever or welcome daytime.",
+        "t0": 22.86,
+        "t1": 30.56
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Chipmunks gathered acorns by feel beneath leaves while shadows lingered.",
+        "t0": 30.56,
+        "t1": 35.34
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Bear stood up on his hind legs first.",
+        "t0": 35.34,
+        "t1": 37.92
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Speaking with loud authority, Bear expected to get his own way in every council vote.",
+        "t0": 37.92,
+        "t1": 43.36
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "\"Darkness is best for sleeping and hunting unseen!\" boomed Bear, slapping his chest.",
+        "t0": 43.36,
+        "t1": 49.28
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "\"No creature rivals my strength, so night rules these woods forever.\"",
+        "t0": 49.28,
+        "t1": 54.04
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Smaller animals shrank back until Chipmunk hopped onto a pine stump.",
+        "t0": 54.04,
+        "t1": 58.48
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "\"Wait, friends!\" called Chipmunk clearly.",
+        "t0": 58.48,
+        "t1": 61.58
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "\"Think how sunlight melts frozen creeks and helps berries grow so every family eats.",
+        "t0": 61.58,
+        "t1": 67.15
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Let us ask for day and night to share the sky in fair turns.\"",
+        "t0": 67.45,
+        "t1": 71.61
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Furious that the tiniest voice in the meadow dared challenge him, Bear roared at the top of his lungs: \"Darkness stays!",
+        "t0": 71.61,
+        "t1": 78.69
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Always dark, always dark!\"",
+        "t0": 78.69,
+        "t1": 81.03
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Standing firm, Chipmunk chanted right back in a steady rhythm: \"Light will come!",
+        "t0": 81.03,
+        "t1": 86.95
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Day and night, light will come!\"",
+        "t0": 86.95,
+        "t1": 89.09
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Hour after hour their two songs echoed across the hills.",
+        "t0": 89.09,
+        "t1": 93.03
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Encouraging chirps from wrens and warblers cheered the tiny singer on.",
+        "t0": 93.03,
+        "t1": 98.55
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Bear's throat grew scratchy from shouting in fury, while Chipmunk paced her breath without missing a beat.",
+        "t0": 98.55,
+        "t1": 104.63
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Suddenly a rim of amber-and-gold light spilled over the eastern ridge!",
+        "t0": 104.63,
+        "t1": 109.75
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Birds sang in wonder as sunbeams illuminated the forest for the very first time.",
+        "t0": 109.75,
+        "t1": 115.03
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Stung by losing before the council, Bear swiped his paw across the stump to catch the singer.",
+        "t0": 115.03,
+        "t1": 120.87
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Chipmunk dove toward her hole under an oak root and escaped by a whisker, though Bear's claws brushed lightly down her back.",
+        "t0": 120.87,
+        "t1": 128.05
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "From that sunrise onward, every chipmunk wears dark-and-light streaks down her back like a badge of courage.",
+        "t0": 128.35,
+        "t1": 135.11
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Sunlight warmed meadow grass as songbirds welcomed daybreak together.",
+        "t0": 135.11,
+        "t1": 139.59
+      }
+    ]
+  },
+  "p82": {
+    "audio": "p82.mp3",
+    "folio": 82,
+    "folios": [
+      82,
+      83
+    ],
+    "strand": "informational",
+    "title": "America's River of Grass: Protecting the Florida Everglades",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 154.59,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Across southern Florida stretches an expanse that resembles an endless pasture at first glance.",
+        "t0": 4.06,
+        "t1": 9.8
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Dip a canoe paddle beneath the grass blades, however, and you feel water gliding south toward the sea.",
+        "t0": 9.8,
+        "t1": 15.74
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "The Everglades is not a still swamp at all.",
+        "t0": 15.74,
+        "t1": 19.08
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "It is a fifty-mile-wide, six-inch-deep river creeping from Lake Okeechobee to Florida Bay at one hundred feet per hour.",
+        "t0": 19.08,
+        "t1": 27.36
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "In 1947, writer Marjory Stoneman Douglas named this rare subtropical wetland America's \"river of grass.\"",
+        "t0": 27.36,
+        "t1": 33.28
+      },
+      {
+        "idx": 6,
+        "kind": "subhead",
+        "text": "Nine Connected Habitats and Rare Neighbors",
+        "t0": 33.28,
+        "t1": 36.3
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Designated a national park in 1947, the Everglades links nine habitats into one water filter.",
+        "t0": 36.3,
+        "t1": 42.74
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Sawgrass prairies, tree islands, cypress woods, and mangrove coasts shelter wildlife.",
+        "t0": 42.74,
+        "t1": 48.78
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "South Florida is the only spot on Earth where freshwater alligators and saltwater crocodiles swim side by side.",
+        "t0": 48.78,
+        "t1": 55.52
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "During dry winter months, alligators excavate mud pools with their tails.",
+        "t0": 55.52,
+        "t1": 59.82
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Those \"gator holes\" keep fish, turtles, and wading storks alive until summer rain returns.",
+        "t0": 59.82,
+        "t1": 66.75
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Manatees graze seagrass in coastal bays, while panthers roam pine hills.",
+        "t0": 67.05,
+        "t1": 73.41
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Herons waded among reeds hunting minnows and frogs at sunrise.",
+        "t0": 73.41,
+        "t1": 78.71
+      },
+      {
+        "idx": 14,
+        "kind": "subhead",
+        "text": "Fixing Old Canals to Save Water",
+        "t0": 78.71,
+        "t1": 81.57
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "One hundred years ago, builders did not see how Florida towns and birds counted on that slow water.",
+        "t0": 81.57,
+        "t1": 90.11
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Crews dug over one thousand miles of canals and dirt walls to dry out half the marsh for farms and highways.",
+        "t0": 90.11,
+        "t1": 98.97
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "East-West highways also acted like dams blocking southern water flow.",
+        "t0": 98.97,
+        "t1": 104.79
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Cut off from clean flow, wading-bird flocks shrank by ninety percent, saltwater crept into wells, and dozens of native animals grew threatened or endangered.",
+        "t0": 104.79,
+        "t1": 119.39
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Engineers measured water levels at gauging stations across the marsh.",
+        "t0": 119.39,
+        "t1": 123.75
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Today environmental engineers and biologists lead the biggest marsh restoration project in history.",
+        "t0": 123.75,
+        "t1": 131.95
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Filling obsolete drainage canals and lifting miles of the Tamiami Trail highway onto elevated concrete skyway bridges lets clean water glide south again.",
+        "t0": 131.95,
+        "t1": 146.35
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "That innovative solution guards both wild sawgrass marshes and underground drinking aquifers for nine million residents.",
+        "t0": 146.35,
+        "t1": 154.59
+      }
+    ]
+  },
   "p78": {
     "audio": "p78.mp3",
     "folio": 78,
@@ -4904,174 +5075,132 @@
       }
     ]
   },
-  "p82": {
-    "audio": "p82.mp3",
-    "folio": 82,
+  "p110": {
+    "audio": "p110.mp3",
+    "folio": 110,
     "folios": [
-      82,
-      83
+      110,
+      111
     ],
     "strand": "informational",
-    "title": "America's River of Grass: Protecting the Florida Everglades",
+    "title": "Islands Born From Ocean Fire: Hawaii's Volcano Chain",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 154.59,
+    "duration": 104.93,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Across southern Florida stretches an expanse that resembles an endless pasture at first glance.",
-        "t0": 4.06,
-        "t1": 9.8
+        "text": "Spread across fifteen hundred miles of ocean, the Hawaiian Islands curve on a map like an emerald necklace.",
+        "t0": 3.6,
+        "t1": 10.16
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Dip a canoe paddle beneath the grass blades, however, and you feel water gliding south toward the sea.",
-        "t0": 9.8,
-        "t1": 15.74
+        "text": "Unlike islands broken off from continents, every island in our fiftieth state rose straight up from the sea floor three miles below the waves.",
+        "t0": 10.16,
+        "t1": 18.72
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "The Everglades is not a still swamp at all.",
-        "t0": 15.74,
-        "t1": 19.08
+        "text": "Volcanic cones built the chain across millions of years.",
+        "t0": 18.72,
+        "t1": 22.26
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "It is a fifty-mile-wide, six-inch-deep river creeping from Lake Okeechobee to Florida Bay at one hundred feet per hour.",
-        "t0": 19.08,
-        "t1": 27.36
+        "text": "Earth's crust is split into shifting tectonic plates.",
+        "t0": 22.26,
+        "t1": 25.96
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "In 1947, writer Marjory Stoneman Douglas named this rare subtropical wetland America's \"river of grass.\"",
-        "t0": 27.36,
-        "t1": 33.28
+        "text": "Those rock slabs slide inch by inch across a hot layer below.",
+        "t0": 25.96,
+        "t1": 29.9
       },
       {
         "idx": 6,
-        "kind": "subhead",
-        "text": "Nine Connected Habitats and Rare Neighbors",
-        "t0": 33.28,
-        "t1": 36.3
+        "kind": "sentence",
+        "text": "Under Hawaii burns a steady plume of heat called a hot spot.",
+        "t0": 29.9,
+        "t1": 32.84
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Designated a national park in 1947, the Everglades links nine habitats into one water filter.",
-        "t0": 36.3,
-        "t1": 42.74
+        "text": "While that plume stays in one spot, melted rock called magma pushes up through the Pacific Plate and pours out on the sea floor as red lava.",
+        "t0": 32.84,
+        "t1": 41.92
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Sawgrass prairies, tree islands, cypress woods, and mangrove coasts shelter wildlife.",
-        "t0": 42.74,
-        "t1": 48.78
+        "text": "Layer stacks upon layer until a volcanic summit breaks above the waves.",
+        "t0": 41.92,
+        "t1": 46.34
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "South Florida is the only spot on Earth where freshwater alligators and saltwater crocodiles swim side by side.",
-        "t0": 48.78,
-        "t1": 55.52
+        "text": "Basalt lava cooled into ridges along the ocean floor across millennia.",
+        "t0": 46.34,
+        "t1": 50.8
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "During dry winter months, alligators excavate mud pools with their tails.",
-        "t0": 55.52,
-        "t1": 59.82
+        "text": "All the while, the sea plate glides northwest like a conveyor belt at three inches each year, roughly as fast as your fingernails grow.",
+        "t0": 50.8,
+        "t1": 58.63
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Those \"gator holes\" keep fish, turtles, and wading storks alive until summer rain returns.",
-        "t0": 59.82,
-        "t1": 66.75
+        "text": "Bit by bit, it moves older islands off the fire plume, leaving room for the next island to rise behind it.",
+        "t0": 58.93,
+        "t1": 66.19
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "Manatees graze seagrass in coastal bays, while panthers roam pine hills.",
-        "t0": 67.05,
-        "t1": 73.41
+        "text": "That explains why the islands line up in age order from oldest in the northwest to youngest in the southeast.",
+        "t0": 66.19,
+        "t1": 72.85
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Herons waded among reeds hunting minnows and frogs at sunrise.",
-        "t0": 73.41,
-        "t1": 78.71
+        "text": "Cut off from rising magma, cones on Kauai and Oahu turned dormant eons ago.",
+        "t0": 72.85,
+        "t1": 78.29
       },
       {
         "idx": 14,
-        "kind": "subhead",
-        "text": "Fixing Old Canals to Save Water",
-        "t0": 78.71,
-        "t1": 81.57
+        "kind": "sentence",
+        "text": "Across centuries of trade-wind rain, waterfalls weathered volcanic basalt into fertile soil filled with palms, tree ferns, and waterfalls.",
+        "t0": 78.29,
+        "t1": 87.65
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "One hundred years ago, builders did not see how Florida towns and birds counted on that slow water.",
-        "t0": 81.57,
-        "t1": 90.11
+        "text": "Back on Hawaii's southeastern island, active vents like Kilauea (kee-low-AY-uh) still pour glowing rock into steaming surf today, while a submarine volcano nearby builds the next Hawaiian island.",
+        "t0": 87.65,
+        "t1": 100.21
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "Crews dug over one thousand miles of canals and dirt walls to dry out half the marsh for farms and highways.",
-        "t0": 90.11,
-        "t1": 98.97
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "East-West highways also acted like dams blocking southern water flow.",
-        "t0": 98.97,
-        "t1": 104.79
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Cut off from clean flow, wading-bird flocks shrank by ninety percent, saltwater crept into wells, and dozens of native animals grew threatened or endangered.",
-        "t0": 104.79,
-        "t1": 119.39
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Engineers measured water levels at gauging stations across the marsh.",
-        "t0": 119.39,
-        "t1": 123.75
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Today environmental engineers and biologists lead the biggest marsh restoration project in history.",
-        "t0": 123.75,
-        "t1": 131.95
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Filling obsolete drainage canals and lifting miles of the Tamiami Trail highway onto elevated concrete skyway bridges lets clean water glide south again.",
-        "t0": 131.95,
-        "t1": 146.35
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "That innovative solution guards both wild sawgrass marshes and underground drinking aquifers for nine million residents.",
-        "t0": 146.35,
-        "t1": 154.59
+        "text": "Waves carved sea cliffs along coasts where volcanoes ceased erupting.",
+        "t0": 100.21,
+        "t1": 104.93
       }
     ]
   },
@@ -5229,135 +5358,6 @@
         "text": "Together, over three million preserved fossils help scientists map the exact climate, plants, and food webs of Ice Age California today.",
         "t0": 105.51,
         "t1": 113.67
-      }
-    ]
-  },
-  "p110": {
-    "audio": "p110.mp3",
-    "folio": 110,
-    "folios": [
-      110,
-      111
-    ],
-    "strand": "informational",
-    "title": "Islands Born From Ocean Fire: Hawaii's Volcano Chain",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 104.93,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Spread across fifteen hundred miles of ocean, the Hawaiian Islands curve on a map like an emerald necklace.",
-        "t0": 3.6,
-        "t1": 10.16
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Unlike islands broken off from continents, every island in our fiftieth state rose straight up from the sea floor three miles below the waves.",
-        "t0": 10.16,
-        "t1": 18.72
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Volcanic cones built the chain across millions of years.",
-        "t0": 18.72,
-        "t1": 22.26
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Earth's crust is split into shifting tectonic plates.",
-        "t0": 22.26,
-        "t1": 25.96
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Those rock slabs slide inch by inch across a hot layer below.",
-        "t0": 25.96,
-        "t1": 29.9
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Under Hawaii burns a steady plume of heat called a hot spot.",
-        "t0": 29.9,
-        "t1": 32.84
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "While that plume stays in one spot, melted rock called magma pushes up through the Pacific Plate and pours out on the sea floor as red lava.",
-        "t0": 32.84,
-        "t1": 41.92
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Layer stacks upon layer until a volcanic summit breaks above the waves.",
-        "t0": 41.92,
-        "t1": 46.34
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Basalt lava cooled into ridges along the ocean floor across millennia.",
-        "t0": 46.34,
-        "t1": 50.8
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "All the while, the sea plate glides northwest like a conveyor belt at three inches each year, roughly as fast as your fingernails grow.",
-        "t0": 50.8,
-        "t1": 58.63
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Bit by bit, it moves older islands off the fire plume, leaving room for the next island to rise behind it.",
-        "t0": 58.93,
-        "t1": 66.19
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "That explains why the islands line up in age order from oldest in the northwest to youngest in the southeast.",
-        "t0": 66.19,
-        "t1": 72.85
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Cut off from rising magma, cones on Kauai and Oahu turned dormant eons ago.",
-        "t0": 72.85,
-        "t1": 78.29
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Across centuries of trade-wind rain, waterfalls weathered volcanic basalt into fertile soil filled with palms, tree ferns, and waterfalls.",
-        "t0": 78.29,
-        "t1": 87.65
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Back on Hawaii's southeastern island, active vents like Kilauea (kee-low-AY-uh) still pour glowing rock into steaming surf today, while a submarine volcano nearby builds the next Hawaiian island.",
-        "t0": 87.65,
-        "t1": 100.21
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Waves carved sea cliffs along coasts where volcanoes ceased erupting.",
-        "t0": 100.21,
-        "t1": 104.93
       }
     ]
   }

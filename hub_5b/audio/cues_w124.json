@@ -339,212 +339,6 @@
         }
       ]
     },
-    "p24": {
-      "audio": "p24.mp3",
-      "folio": 24,
-      "folios": [
-        24,
-        25
-      ],
-      "strand": "informational",
-      "title": "The Bald Eagle: Back From the Brink",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 146.41,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "With snow-white head feathers, yellow eyes, and wings spanning nearly seven feet, the bald eagle is America's most recognizable bird.",
-          "t0": 2.68,
-          "t1": 11.48
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Founders picked this hunter as the national emblem in 1782.",
-          "t0": 11.48,
-          "t1": 15.98
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Today its proud image shines on coins, flags, and government seals.",
-          "t0": 15.98,
-          "t1": 20.94
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Long ago, hundreds of thousands of bald eagles nested along rivers and lakes across North America.",
-          "t0": 20.94,
-          "t1": 28.6
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "By 1963, however, biologists counted only 417 nesting pairs across all forty-eight states.",
-          "t0": 28.6,
-          "t1": 34.24
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Lookouts counted soaring pairs from cliffs overlooking bays and river bends.",
-          "t0": 34.24,
-          "t1": 40.24
-        },
-        {
-          "idx": 7,
-          "kind": "subhead",
-          "text": "How a Farm Spray Hurt Eagle Eggs",
-          "t0": 40.24,
-          "t1": 42.8
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Clearing riverside timber and careless hunting reduced eagle numbers early on.",
-          "t0": 42.8,
-          "t1": 47.1
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "After World War II, an unseen farm poison nearly wiped out the rest.",
-          "t0": 47.1,
-          "t1": 51.8
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Farmers sprayed millions of pounds of a bug-killing pesticide called DDT over crops.",
-          "t0": 51.8,
-          "t1": 59.4
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Heavy spring rain washed DDT off the soil into streams.",
-          "t0": 59.4,
-          "t1": 62.02
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Water plants and minnows soaked up the poison along the food chain, and larger fish ate those minnows.",
-          "t0": 62.02,
-          "t1": 68.84
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "When eagles caught poisoned river fish, the chemical did not kill adult birds right away.",
-          "t0": 69.14,
-          "t1": 74.96
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Instead, mother eagles laid eggs with shells as thin as paper.",
-          "t0": 74.96,
-          "t1": 79.38
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Those shells crushed inside nests before chicks could ever hatch.",
-          "t0": 79.38,
-          "t1": 83.64
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Streams carried soil runoff past farms into lakes where eagles hunted.",
-          "t0": 83.64,
-          "t1": 88.12
-        },
-        {
-          "idx": 17,
-          "kind": "subhead",
-          "text": "Strong Laws and an Amazing Comeback",
-          "t0": 88.12,
-          "t1": 91.0
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Concerned citizens, school classes, and researchers acted quickly to rescue the national bird.",
-          "t0": 91.0,
-          "t1": 97.22
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "In 1972, the United States banned DDT farm spraying across the whole country.",
-          "t0": 97.22,
-          "t1": 102.62
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "One year later, Congress passed the Endangered Species Act.",
-          "t0": 102.62,
-          "t1": 106.58
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "That landmark law guarded nesting timber, halted eagle hunting, and restored polluted rivers.",
-          "t0": 106.58,
-          "t1": 113.0
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Wildlife workers even raised chicks in park sanctuaries and released them beside lakes.",
-          "t0": 113.0,
-          "t1": 118.54
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Volunteers counted nests from canoes along rivers and sheltered bays.",
-          "t0": 118.54,
-          "t1": 123.02
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Decade by decade, the bald eagle bounced back.",
-          "t0": 123.02,
-          "t1": 126.4
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Passing four thousand pairs in the mid-1990s and nearly ten thousand nesting pairs by 2007, the bald eagle safely left the endangered list.",
-          "t0": 126.4,
-          "t1": 135.56
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Clean streams let trout and perch return, giving parents safe food for chicks each spring.",
-          "t0": 135.86,
-          "t1": 141.44
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Their recovery proved that clean water and smart laws can rescue wild habitat.",
-          "t0": 141.44,
-          "t1": 146.41
-        }
-      ]
-    },
     "p06": {
       "audio": "p06.mp3",
       "folio": 6,
@@ -748,6 +542,212 @@
           "text": "Warmth lingered around the hearth even after thunder rolled past the hills.",
           "t0": 141.87,
           "t1": 147.04
+        }
+      ]
+    },
+    "p24": {
+      "audio": "p24.mp3",
+      "folio": 24,
+      "folios": [
+        24,
+        25
+      ],
+      "strand": "informational",
+      "title": "The Bald Eagle: Back From the Brink",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 146.41,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "With snow-white head feathers, yellow eyes, and wings spanning nearly seven feet, the bald eagle is America's most recognizable bird.",
+          "t0": 2.68,
+          "t1": 11.48
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Founders picked this hunter as the national emblem in 1782.",
+          "t0": 11.48,
+          "t1": 15.98
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Today its proud image shines on coins, flags, and government seals.",
+          "t0": 15.98,
+          "t1": 20.94
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Long ago, hundreds of thousands of bald eagles nested along rivers and lakes across North America.",
+          "t0": 20.94,
+          "t1": 28.6
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "By 1963, however, biologists counted only 417 nesting pairs across all forty-eight states.",
+          "t0": 28.6,
+          "t1": 34.24
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Lookouts counted soaring pairs from cliffs overlooking bays and river bends.",
+          "t0": 34.24,
+          "t1": 40.24
+        },
+        {
+          "idx": 7,
+          "kind": "subhead",
+          "text": "How a Farm Spray Hurt Eagle Eggs",
+          "t0": 40.24,
+          "t1": 42.8
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Clearing riverside timber and careless hunting reduced eagle numbers early on.",
+          "t0": 42.8,
+          "t1": 47.1
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "After World War II, an unseen farm poison nearly wiped out the rest.",
+          "t0": 47.1,
+          "t1": 51.8
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Farmers sprayed millions of pounds of a bug-killing pesticide called DDT over crops.",
+          "t0": 51.8,
+          "t1": 59.4
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Heavy spring rain washed DDT off the soil into streams.",
+          "t0": 59.4,
+          "t1": 62.02
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Water plants and minnows soaked up the poison along the food chain, and larger fish ate those minnows.",
+          "t0": 62.02,
+          "t1": 68.84
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "When eagles caught poisoned river fish, the chemical did not kill adult birds right away.",
+          "t0": 69.14,
+          "t1": 74.96
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Instead, mother eagles laid eggs with shells as thin as paper.",
+          "t0": 74.96,
+          "t1": 79.38
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Those shells crushed inside nests before chicks could ever hatch.",
+          "t0": 79.38,
+          "t1": 83.64
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Streams carried soil runoff past farms into lakes where eagles hunted.",
+          "t0": 83.64,
+          "t1": 88.12
+        },
+        {
+          "idx": 17,
+          "kind": "subhead",
+          "text": "Strong Laws and an Amazing Comeback",
+          "t0": 88.12,
+          "t1": 91.0
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Concerned citizens, school classes, and researchers acted quickly to rescue the national bird.",
+          "t0": 91.0,
+          "t1": 97.22
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "In 1972, the United States banned DDT farm spraying across the whole country.",
+          "t0": 97.22,
+          "t1": 102.62
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "One year later, Congress passed the Endangered Species Act.",
+          "t0": 102.62,
+          "t1": 106.58
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "That landmark law guarded nesting timber, halted eagle hunting, and restored polluted rivers.",
+          "t0": 106.58,
+          "t1": 113.0
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Wildlife workers even raised chicks in park sanctuaries and released them beside lakes.",
+          "t0": 113.0,
+          "t1": 118.54
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Volunteers counted nests from canoes along rivers and sheltered bays.",
+          "t0": 118.54,
+          "t1": 123.02
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Decade by decade, the bald eagle bounced back.",
+          "t0": 123.02,
+          "t1": 126.4
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Passing four thousand pairs in the mid-1990s and nearly ten thousand nesting pairs by 2007, the bald eagle safely left the endangered list.",
+          "t0": 126.4,
+          "t1": 135.56
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Clean streams let trout and perch return, giving parents safe food for chicks each spring.",
+          "t0": 135.86,
+          "t1": 141.44
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Their recovery proved that clean water and smart laws can rescue wild habitat.",
+          "t0": 141.44,
+          "t1": 146.41
         }
       ]
     },
@@ -2572,16 +2572,6 @@
       "text": "Unit 4. Pond Balance & Steel Helpers · Ecology & Rescue Robotics. Read print and digital dictionary entries, respelling pronunciation guides, and syllable stress. Analyze problem-and-solution structure across an invasive-species article and a robotics feature. Write one dangerous job where a remote-controlled robot could help human firefighters stay safe.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u5_opener": {
-      "audio": "u5_opener.mp3",
-      "unit_num": 5,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 25.3,
-      "text": "Unit 5. Harbors of Music & Honor · World Culture & Classic Legend. Rank shades of meaning across loyalty and hospitality synonyms (acquaintance -> faithful ally; promise -> solemn vow). Map nonfiction description structure in Rio de Janeiro and moral turning points in Damon and Pythias. Write one promise between friends that takes real effort or honesty to keep.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u6_opener": {
       "audio": "u6_opener.mp3",
       "unit_num": 6,
@@ -2590,6 +2580,16 @@
       "rate": "+0%",
       "duration": 23.84,
       "text": "Unit 6. Flights of Song & Wing · Classic Lyric Poetry & Editing. Compare parallel AABB stanzas in Longfellow with XAXA close-observation similes in Dickinson. Explain the figurative wisdom behind common idioms, adages, and proverbs. Write one kind compliment or encouraging sentence someone once shared with you that you still remember.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "unit_num": 5,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 25.3,
+      "text": "Unit 5. Harbors of Music & Honor · World Culture & Classic Legend. Rank shades of meaning across loyalty and hospitality synonyms (acquaintance -> faithful ally; promise -> solemn vow). Map nonfiction description structure in Rio de Janeiro and moral turning points in Damon and Pythias. Write one promise between friends that takes real effort or honesty to keep.",
       "source_mode": "gemini_aoede_natural_v32"
     }
   },
@@ -2928,212 +2928,6 @@
       }
     ]
   },
-  "p24": {
-    "audio": "p24.mp3",
-    "folio": 24,
-    "folios": [
-      24,
-      25
-    ],
-    "strand": "informational",
-    "title": "The Bald Eagle: Back From the Brink",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 146.41,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "With snow-white head feathers, yellow eyes, and wings spanning nearly seven feet, the bald eagle is America's most recognizable bird.",
-        "t0": 2.68,
-        "t1": 11.48
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Founders picked this hunter as the national emblem in 1782.",
-        "t0": 11.48,
-        "t1": 15.98
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Today its proud image shines on coins, flags, and government seals.",
-        "t0": 15.98,
-        "t1": 20.94
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Long ago, hundreds of thousands of bald eagles nested along rivers and lakes across North America.",
-        "t0": 20.94,
-        "t1": 28.6
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "By 1963, however, biologists counted only 417 nesting pairs across all forty-eight states.",
-        "t0": 28.6,
-        "t1": 34.24
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Lookouts counted soaring pairs from cliffs overlooking bays and river bends.",
-        "t0": 34.24,
-        "t1": 40.24
-      },
-      {
-        "idx": 7,
-        "kind": "subhead",
-        "text": "How a Farm Spray Hurt Eagle Eggs",
-        "t0": 40.24,
-        "t1": 42.8
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Clearing riverside timber and careless hunting reduced eagle numbers early on.",
-        "t0": 42.8,
-        "t1": 47.1
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "After World War II, an unseen farm poison nearly wiped out the rest.",
-        "t0": 47.1,
-        "t1": 51.8
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Farmers sprayed millions of pounds of a bug-killing pesticide called DDT over crops.",
-        "t0": 51.8,
-        "t1": 59.4
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Heavy spring rain washed DDT off the soil into streams.",
-        "t0": 59.4,
-        "t1": 62.02
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Water plants and minnows soaked up the poison along the food chain, and larger fish ate those minnows.",
-        "t0": 62.02,
-        "t1": 68.84
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "When eagles caught poisoned river fish, the chemical did not kill adult birds right away.",
-        "t0": 69.14,
-        "t1": 74.96
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Instead, mother eagles laid eggs with shells as thin as paper.",
-        "t0": 74.96,
-        "t1": 79.38
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Those shells crushed inside nests before chicks could ever hatch.",
-        "t0": 79.38,
-        "t1": 83.64
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Streams carried soil runoff past farms into lakes where eagles hunted.",
-        "t0": 83.64,
-        "t1": 88.12
-      },
-      {
-        "idx": 17,
-        "kind": "subhead",
-        "text": "Strong Laws and an Amazing Comeback",
-        "t0": 88.12,
-        "t1": 91.0
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Concerned citizens, school classes, and researchers acted quickly to rescue the national bird.",
-        "t0": 91.0,
-        "t1": 97.22
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "In 1972, the United States banned DDT farm spraying across the whole country.",
-        "t0": 97.22,
-        "t1": 102.62
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "One year later, Congress passed the Endangered Species Act.",
-        "t0": 102.62,
-        "t1": 106.58
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "That landmark law guarded nesting timber, halted eagle hunting, and restored polluted rivers.",
-        "t0": 106.58,
-        "t1": 113.0
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Wildlife workers even raised chicks in park sanctuaries and released them beside lakes.",
-        "t0": 113.0,
-        "t1": 118.54
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Volunteers counted nests from canoes along rivers and sheltered bays.",
-        "t0": 118.54,
-        "t1": 123.02
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Decade by decade, the bald eagle bounced back.",
-        "t0": 123.02,
-        "t1": 126.4
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Passing four thousand pairs in the mid-1990s and nearly ten thousand nesting pairs by 2007, the bald eagle safely left the endangered list.",
-        "t0": 126.4,
-        "t1": 135.56
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Clean streams let trout and perch return, giving parents safe food for chicks each spring.",
-        "t0": 135.86,
-        "t1": 141.44
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Their recovery proved that clean water and smart laws can rescue wild habitat.",
-        "t0": 141.44,
-        "t1": 146.41
-      }
-    ]
-  },
   "p06": {
     "audio": "p06.mp3",
     "folio": 6,
@@ -3337,6 +3131,212 @@
         "text": "Warmth lingered around the hearth even after thunder rolled past the hills.",
         "t0": 141.87,
         "t1": 147.04
+      }
+    ]
+  },
+  "p24": {
+    "audio": "p24.mp3",
+    "folio": 24,
+    "folios": [
+      24,
+      25
+    ],
+    "strand": "informational",
+    "title": "The Bald Eagle: Back From the Brink",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 146.41,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "With snow-white head feathers, yellow eyes, and wings spanning nearly seven feet, the bald eagle is America's most recognizable bird.",
+        "t0": 2.68,
+        "t1": 11.48
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Founders picked this hunter as the national emblem in 1782.",
+        "t0": 11.48,
+        "t1": 15.98
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Today its proud image shines on coins, flags, and government seals.",
+        "t0": 15.98,
+        "t1": 20.94
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Long ago, hundreds of thousands of bald eagles nested along rivers and lakes across North America.",
+        "t0": 20.94,
+        "t1": 28.6
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "By 1963, however, biologists counted only 417 nesting pairs across all forty-eight states.",
+        "t0": 28.6,
+        "t1": 34.24
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Lookouts counted soaring pairs from cliffs overlooking bays and river bends.",
+        "t0": 34.24,
+        "t1": 40.24
+      },
+      {
+        "idx": 7,
+        "kind": "subhead",
+        "text": "How a Farm Spray Hurt Eagle Eggs",
+        "t0": 40.24,
+        "t1": 42.8
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Clearing riverside timber and careless hunting reduced eagle numbers early on.",
+        "t0": 42.8,
+        "t1": 47.1
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "After World War II, an unseen farm poison nearly wiped out the rest.",
+        "t0": 47.1,
+        "t1": 51.8
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Farmers sprayed millions of pounds of a bug-killing pesticide called DDT over crops.",
+        "t0": 51.8,
+        "t1": 59.4
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Heavy spring rain washed DDT off the soil into streams.",
+        "t0": 59.4,
+        "t1": 62.02
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Water plants and minnows soaked up the poison along the food chain, and larger fish ate those minnows.",
+        "t0": 62.02,
+        "t1": 68.84
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "When eagles caught poisoned river fish, the chemical did not kill adult birds right away.",
+        "t0": 69.14,
+        "t1": 74.96
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Instead, mother eagles laid eggs with shells as thin as paper.",
+        "t0": 74.96,
+        "t1": 79.38
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Those shells crushed inside nests before chicks could ever hatch.",
+        "t0": 79.38,
+        "t1": 83.64
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Streams carried soil runoff past farms into lakes where eagles hunted.",
+        "t0": 83.64,
+        "t1": 88.12
+      },
+      {
+        "idx": 17,
+        "kind": "subhead",
+        "text": "Strong Laws and an Amazing Comeback",
+        "t0": 88.12,
+        "t1": 91.0
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Concerned citizens, school classes, and researchers acted quickly to rescue the national bird.",
+        "t0": 91.0,
+        "t1": 97.22
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "In 1972, the United States banned DDT farm spraying across the whole country.",
+        "t0": 97.22,
+        "t1": 102.62
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "One year later, Congress passed the Endangered Species Act.",
+        "t0": 102.62,
+        "t1": 106.58
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "That landmark law guarded nesting timber, halted eagle hunting, and restored polluted rivers.",
+        "t0": 106.58,
+        "t1": 113.0
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Wildlife workers even raised chicks in park sanctuaries and released them beside lakes.",
+        "t0": 113.0,
+        "t1": 118.54
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Volunteers counted nests from canoes along rivers and sheltered bays.",
+        "t0": 118.54,
+        "t1": 123.02
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Decade by decade, the bald eagle bounced back.",
+        "t0": 123.02,
+        "t1": 126.4
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Passing four thousand pairs in the mid-1990s and nearly ten thousand nesting pairs by 2007, the bald eagle safely left the endangered list.",
+        "t0": 126.4,
+        "t1": 135.56
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Clean streams let trout and perch return, giving parents safe food for chicks each spring.",
+        "t0": 135.86,
+        "t1": 141.44
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Their recovery proved that clean water and smart laws can rescue wild habitat.",
+        "t0": 141.44,
+        "t1": 146.41
       }
     ]
   },

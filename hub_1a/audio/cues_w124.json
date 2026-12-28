@@ -90,92 +90,6 @@
         }
       ]
     },
-    "p22": {
-      "audio": "p22.mp3",
-      "folio": 22,
-      "folios": [
-        22
-      ],
-      "strand": "informational",
-      "title": "Green Trees Give Us Clean Air",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 31.08,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Look at the trees along our street.",
-          "t0": 2.3,
-          "t1": 4.74
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Trees work for people and animals every day.",
-          "t0": 4.74,
-          "t1": 7.82
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Their leaves make shade on summer afternoons.",
-          "t0": 7.82,
-          "t1": 10.98
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Families sit under the branches to rest.",
-          "t0": 10.98,
-          "t1": 13.74
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Trees also help us breathe air.",
-          "t0": 13.74,
-          "t1": 16.02
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Leaves take in dust and send out air for us.",
-          "t0": 16.02,
-          "t1": 19.16
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Roots hold the soil in place when rain falls.",
-          "t0": 19.16,
-          "t1": 22.36
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Birds build nests in the branches.",
-          "t0": 22.36,
-          "t1": 24.78
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Squirrels eat nuts and seeds from the tree.",
-          "t0": 24.78,
-          "t1": 27.68
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "When we plant a tree, we help the Earth.",
-          "t0": 27.68,
-          "t1": 31.08
-        }
-      ]
-    },
     "p20": {
       "audio": "p20.mp3",
       "folio": 20,
@@ -369,89 +283,89 @@
         }
       ]
     },
-    "p36": {
-      "audio": "p36.mp3",
-      "folio": 36,
+    "p22": {
+      "audio": "p22.mp3",
+      "folio": 22,
       "folios": [
-        36
+        22
       ],
       "strand": "informational",
-      "title": "Reading the Boat Cove Map",
+      "title": "Green Trees Give Us Clean Air",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 30.26,
+      "duration": 31.08,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Welcome to Boat Cove Camp by the lake.",
-          "t0": 1.8,
-          "t1": 4.42
+          "text": "Look at the trees along our street.",
+          "t0": 2.3,
+          "t1": 4.74
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Our camp map shows every road and trail.",
-          "t0": 4.42,
-          "t1": 7.3
+          "text": "Trees work for people and animals every day.",
+          "t0": 4.74,
+          "t1": 7.82
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Check the compass in the corner before you walk.",
-          "t0": 7.3,
-          "t1": 10.02
+          "text": "Their leaves make shade on summer afternoons.",
+          "t0": 7.82,
+          "t1": 10.98
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "North is at the top, and south is at the bottom.",
-          "t0": 10.02,
-          "t1": 13.34
+          "text": "Families sit under the branches to rest.",
+          "t0": 10.98,
+          "t1": 13.74
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Start at the cabins on the west side.",
-          "t0": 13.34,
-          "t1": 15.78
+          "text": "Trees also help us breathe air.",
+          "t0": 13.74,
+          "t1": 16.02
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Follow the dirt path east to reach the dock.",
-          "t0": 15.78,
-          "t1": 18.6
+          "text": "Leaves take in dust and send out air for us.",
+          "t0": 16.02,
+          "t1": 19.16
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Rowboats float on the water there.",
-          "t0": 18.6,
-          "t1": 20.88
+          "text": "Roots hold the soil in place when rain falls.",
+          "t0": 19.16,
+          "t1": 22.36
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Walk north from the dock to visit the snack post.",
-          "t0": 20.88,
-          "t1": 24.0
+          "text": "Birds build nests in the branches.",
+          "t0": 22.36,
+          "t1": 24.78
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Campers eat toast and juice at the tables.",
-          "t0": 24.0,
-          "t1": 26.62
+          "text": "Squirrels eat nuts and seeds from the tree.",
+          "t0": 24.78,
+          "t1": 27.68
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "South of the cabins sits a stone fire ring for songs.",
-          "t0": 26.62,
-          "t1": 30.26
+          "text": "When we plant a tree, we help the Earth.",
+          "t0": 27.68,
+          "t1": 31.08
         }
       ]
     },
@@ -545,6 +459,92 @@
           "text": "Sharing turns a stone into a feast.",
           "t0": 30.18,
           "t1": 32.95
+        }
+      ]
+    },
+    "p36": {
+      "audio": "p36.mp3",
+      "folio": 36,
+      "folios": [
+        36
+      ],
+      "strand": "informational",
+      "title": "Reading the Boat Cove Map",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 30.26,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Welcome to Boat Cove Camp by the lake.",
+          "t0": 1.8,
+          "t1": 4.42
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Our camp map shows every road and trail.",
+          "t0": 4.42,
+          "t1": 7.3
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Check the compass in the corner before you walk.",
+          "t0": 7.3,
+          "t1": 10.02
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "North is at the top, and south is at the bottom.",
+          "t0": 10.02,
+          "t1": 13.34
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Start at the cabins on the west side.",
+          "t0": 13.34,
+          "t1": 15.78
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Follow the dirt path east to reach the dock.",
+          "t0": 15.78,
+          "t1": 18.6
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Rowboats float on the water there.",
+          "t0": 18.6,
+          "t1": 20.88
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Walk north from the dock to visit the snack post.",
+          "t0": 20.88,
+          "t1": 24.0
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Campers eat toast and juice at the tables.",
+          "t0": 24.0,
+          "t1": 26.62
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "South of the cabins sits a stone fire ring for songs.",
+          "t0": 26.62,
+          "t1": 30.26
         }
       ]
     },
@@ -799,89 +799,96 @@
         }
       ]
     },
-    "p80": {
-      "audio": "p80.mp3",
-      "folio": 80,
+    "p66": {
+      "audio": "p66.mp3",
+      "folio": 66,
       "folios": [
-        80
+        66
       ],
-      "strand": "literature",
-      "title": "The Squirrel in the Purple Coat",
+      "strand": "informational",
+      "title": "George Washington Carver Helps Farm Gardens",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 29.3,
+      "duration": 33.74,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "In the woods lives a squirrel named Pip.",
-          "t0": 1.94,
-          "t1": 4.8
+          "text": "George Carver loves plants as a boy.",
+          "t0": 3.06,
+          "t1": 5.7
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Pip wears a purple coat over his fur.",
-          "t0": 4.8,
-          "t1": 7.24
+          "text": "Neighbors call him the plant helper.",
+          "t0": 5.7,
+          "t1": 8.18
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Each morning, he brushes his tail before lunch.",
-          "t0": 7.24,
-          "t1": 10.38
+          "text": "He cares for flowers in his yard.",
+          "t0": 8.18,
+          "t1": 10.34
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Then he fills his pockets with nuts.",
-          "t0": 10.38,
-          "t1": 12.82
+          "text": "He studies at school and becomes a teacher.",
+          "t0": 10.34,
+          "t1": 13.54
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "\"Hello, Pip,\" chirps a bird on a fern.",
-          "t0": 12.82,
-          "t1": 15.6
+          "text": "Farmers in the South grow cotton in the dirt each year.",
+          "t0": 13.54,
+          "t1": 16.86
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "\"My wings feel cold in this wind!\"",
-          "t0": 15.6,
-          "t1": 18.18
+          "text": "Soon the soil wears out.",
+          "t0": 16.86,
+          "t1": 19.06
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Pip opens his door inside the oak tree.",
-          "t0": 18.18,
-          "t1": 20.72
+          "text": "Carver rides a wagon to visit farms.",
+          "t0": 19.06,
+          "t1": 21.62
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "He pulls out a scarf of wool.",
-          "t0": 20.72,
-          "t1": 22.72
+          "text": "He teaches farmers to plant peanuts and corn.",
+          "t0": 21.62,
+          "t1": 24.72
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "The bird puts on the scarf and sings on a branch.",
-          "t0": 22.72,
-          "t1": 25.98
+          "text": "Those crops put food into the dirt.",
+          "t0": 24.72,
+          "t1": 27.18
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Pip buttons up his coat and pours two cups of tea.",
-          "t0": 25.98,
-          "t1": 29.3
+          "text": "Carver makes soap, ink, and oil from peanuts.",
+          "t0": 27.18,
+          "t1": 30.94
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "His ideas help farms across the land.",
+          "t0": 30.94,
+          "t1": 33.74
         }
       ]
     },
@@ -985,96 +992,89 @@
         }
       ]
     },
-    "p66": {
-      "audio": "p66.mp3",
-      "folio": 66,
+    "p80": {
+      "audio": "p80.mp3",
+      "folio": 80,
       "folios": [
-        66
+        80
       ],
-      "strand": "informational",
-      "title": "George Washington Carver Helps Farm Gardens",
+      "strand": "literature",
+      "title": "The Squirrel in the Purple Coat",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 33.74,
+      "duration": 29.3,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "George Carver loves plants as a boy.",
-          "t0": 3.06,
-          "t1": 5.7
+          "text": "In the woods lives a squirrel named Pip.",
+          "t0": 1.94,
+          "t1": 4.8
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Neighbors call him the plant helper.",
-          "t0": 5.7,
-          "t1": 8.18
+          "text": "Pip wears a purple coat over his fur.",
+          "t0": 4.8,
+          "t1": 7.24
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "He cares for flowers in his yard.",
-          "t0": 8.18,
-          "t1": 10.34
+          "text": "Each morning, he brushes his tail before lunch.",
+          "t0": 7.24,
+          "t1": 10.38
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "He studies at school and becomes a teacher.",
-          "t0": 10.34,
-          "t1": 13.54
+          "text": "Then he fills his pockets with nuts.",
+          "t0": 10.38,
+          "t1": 12.82
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Farmers in the South grow cotton in the dirt each year.",
-          "t0": 13.54,
-          "t1": 16.86
+          "text": "\"Hello, Pip,\" chirps a bird on a fern.",
+          "t0": 12.82,
+          "t1": 15.6
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Soon the soil wears out.",
-          "t0": 16.86,
-          "t1": 19.06
+          "text": "\"My wings feel cold in this wind!\"",
+          "t0": 15.6,
+          "t1": 18.18
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Carver rides a wagon to visit farms.",
-          "t0": 19.06,
-          "t1": 21.62
+          "text": "Pip opens his door inside the oak tree.",
+          "t0": 18.18,
+          "t1": 20.72
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "He teaches farmers to plant peanuts and corn.",
-          "t0": 21.62,
-          "t1": 24.72
+          "text": "He pulls out a scarf of wool.",
+          "t0": 20.72,
+          "t1": 22.72
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Those crops put food into the dirt.",
-          "t0": 24.72,
-          "t1": 27.18
+          "text": "The bird puts on the scarf and sings on a branch.",
+          "t0": 22.72,
+          "t1": 25.98
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Carver makes soap, ink, and oil from peanuts.",
-          "t0": 27.18,
-          "t1": 30.94
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "His ideas help farms across the land.",
-          "t0": 30.94,
-          "t1": 33.74
+          "text": "Pip buttons up his coat and pours two cups of tea.",
+          "t0": 25.98,
+          "t1": 29.3
         }
       ]
     },
@@ -1492,92 +1492,6 @@
       }
     ]
   },
-  "p22": {
-    "audio": "p22.mp3",
-    "folio": 22,
-    "folios": [
-      22
-    ],
-    "strand": "informational",
-    "title": "Green Trees Give Us Clean Air",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 31.08,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Look at the trees along our street.",
-        "t0": 2.3,
-        "t1": 4.74
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Trees work for people and animals every day.",
-        "t0": 4.74,
-        "t1": 7.82
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Their leaves make shade on summer afternoons.",
-        "t0": 7.82,
-        "t1": 10.98
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Families sit under the branches to rest.",
-        "t0": 10.98,
-        "t1": 13.74
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Trees also help us breathe air.",
-        "t0": 13.74,
-        "t1": 16.02
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Leaves take in dust and send out air for us.",
-        "t0": 16.02,
-        "t1": 19.16
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Roots hold the soil in place when rain falls.",
-        "t0": 19.16,
-        "t1": 22.36
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Birds build nests in the branches.",
-        "t0": 22.36,
-        "t1": 24.78
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Squirrels eat nuts and seeds from the tree.",
-        "t0": 24.78,
-        "t1": 27.68
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "When we plant a tree, we help the Earth.",
-        "t0": 27.68,
-        "t1": 31.08
-      }
-    ]
-  },
   "p20": {
     "audio": "p20.mp3",
     "folio": 20,
@@ -1771,89 +1685,89 @@
       }
     ]
   },
-  "p36": {
-    "audio": "p36.mp3",
-    "folio": 36,
+  "p22": {
+    "audio": "p22.mp3",
+    "folio": 22,
     "folios": [
-      36
+      22
     ],
     "strand": "informational",
-    "title": "Reading the Boat Cove Map",
+    "title": "Green Trees Give Us Clean Air",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 30.26,
+    "duration": 31.08,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Welcome to Boat Cove Camp by the lake.",
-        "t0": 1.8,
-        "t1": 4.42
+        "text": "Look at the trees along our street.",
+        "t0": 2.3,
+        "t1": 4.74
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Our camp map shows every road and trail.",
-        "t0": 4.42,
-        "t1": 7.3
+        "text": "Trees work for people and animals every day.",
+        "t0": 4.74,
+        "t1": 7.82
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Check the compass in the corner before you walk.",
-        "t0": 7.3,
-        "t1": 10.02
+        "text": "Their leaves make shade on summer afternoons.",
+        "t0": 7.82,
+        "t1": 10.98
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "North is at the top, and south is at the bottom.",
-        "t0": 10.02,
-        "t1": 13.34
+        "text": "Families sit under the branches to rest.",
+        "t0": 10.98,
+        "t1": 13.74
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Start at the cabins on the west side.",
-        "t0": 13.34,
-        "t1": 15.78
+        "text": "Trees also help us breathe air.",
+        "t0": 13.74,
+        "t1": 16.02
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Follow the dirt path east to reach the dock.",
-        "t0": 15.78,
-        "t1": 18.6
+        "text": "Leaves take in dust and send out air for us.",
+        "t0": 16.02,
+        "t1": 19.16
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Rowboats float on the water there.",
-        "t0": 18.6,
-        "t1": 20.88
+        "text": "Roots hold the soil in place when rain falls.",
+        "t0": 19.16,
+        "t1": 22.36
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Walk north from the dock to visit the snack post.",
-        "t0": 20.88,
-        "t1": 24.0
+        "text": "Birds build nests in the branches.",
+        "t0": 22.36,
+        "t1": 24.78
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Campers eat toast and juice at the tables.",
-        "t0": 24.0,
-        "t1": 26.62
+        "text": "Squirrels eat nuts and seeds from the tree.",
+        "t0": 24.78,
+        "t1": 27.68
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "South of the cabins sits a stone fire ring for songs.",
-        "t0": 26.62,
-        "t1": 30.26
+        "text": "When we plant a tree, we help the Earth.",
+        "t0": 27.68,
+        "t1": 31.08
       }
     ]
   },
@@ -1947,6 +1861,92 @@
         "text": "Sharing turns a stone into a feast.",
         "t0": 30.18,
         "t1": 32.95
+      }
+    ]
+  },
+  "p36": {
+    "audio": "p36.mp3",
+    "folio": 36,
+    "folios": [
+      36
+    ],
+    "strand": "informational",
+    "title": "Reading the Boat Cove Map",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 30.26,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Welcome to Boat Cove Camp by the lake.",
+        "t0": 1.8,
+        "t1": 4.42
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Our camp map shows every road and trail.",
+        "t0": 4.42,
+        "t1": 7.3
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Check the compass in the corner before you walk.",
+        "t0": 7.3,
+        "t1": 10.02
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "North is at the top, and south is at the bottom.",
+        "t0": 10.02,
+        "t1": 13.34
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Start at the cabins on the west side.",
+        "t0": 13.34,
+        "t1": 15.78
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Follow the dirt path east to reach the dock.",
+        "t0": 15.78,
+        "t1": 18.6
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Rowboats float on the water there.",
+        "t0": 18.6,
+        "t1": 20.88
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Walk north from the dock to visit the snack post.",
+        "t0": 20.88,
+        "t1": 24.0
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Campers eat toast and juice at the tables.",
+        "t0": 24.0,
+        "t1": 26.62
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "South of the cabins sits a stone fire ring for songs.",
+        "t0": 26.62,
+        "t1": 30.26
       }
     ]
   },
@@ -2201,89 +2201,96 @@
       }
     ]
   },
-  "p80": {
-    "audio": "p80.mp3",
-    "folio": 80,
+  "p66": {
+    "audio": "p66.mp3",
+    "folio": 66,
     "folios": [
-      80
+      66
     ],
-    "strand": "literature",
-    "title": "The Squirrel in the Purple Coat",
+    "strand": "informational",
+    "title": "George Washington Carver Helps Farm Gardens",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 29.3,
+    "duration": 33.74,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "In the woods lives a squirrel named Pip.",
-        "t0": 1.94,
-        "t1": 4.8
+        "text": "George Carver loves plants as a boy.",
+        "t0": 3.06,
+        "t1": 5.7
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Pip wears a purple coat over his fur.",
-        "t0": 4.8,
-        "t1": 7.24
+        "text": "Neighbors call him the plant helper.",
+        "t0": 5.7,
+        "t1": 8.18
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Each morning, he brushes his tail before lunch.",
-        "t0": 7.24,
-        "t1": 10.38
+        "text": "He cares for flowers in his yard.",
+        "t0": 8.18,
+        "t1": 10.34
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Then he fills his pockets with nuts.",
-        "t0": 10.38,
-        "t1": 12.82
+        "text": "He studies at school and becomes a teacher.",
+        "t0": 10.34,
+        "t1": 13.54
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "\"Hello, Pip,\" chirps a bird on a fern.",
-        "t0": 12.82,
-        "t1": 15.6
+        "text": "Farmers in the South grow cotton in the dirt each year.",
+        "t0": 13.54,
+        "t1": 16.86
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "\"My wings feel cold in this wind!\"",
-        "t0": 15.6,
-        "t1": 18.18
+        "text": "Soon the soil wears out.",
+        "t0": 16.86,
+        "t1": 19.06
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Pip opens his door inside the oak tree.",
-        "t0": 18.18,
-        "t1": 20.72
+        "text": "Carver rides a wagon to visit farms.",
+        "t0": 19.06,
+        "t1": 21.62
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "He pulls out a scarf of wool.",
-        "t0": 20.72,
-        "t1": 22.72
+        "text": "He teaches farmers to plant peanuts and corn.",
+        "t0": 21.62,
+        "t1": 24.72
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "The bird puts on the scarf and sings on a branch.",
-        "t0": 22.72,
-        "t1": 25.98
+        "text": "Those crops put food into the dirt.",
+        "t0": 24.72,
+        "t1": 27.18
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Pip buttons up his coat and pours two cups of tea.",
-        "t0": 25.98,
-        "t1": 29.3
+        "text": "Carver makes soap, ink, and oil from peanuts.",
+        "t0": 27.18,
+        "t1": 30.94
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "His ideas help farms across the land.",
+        "t0": 30.94,
+        "t1": 33.74
       }
     ]
   },
@@ -2387,96 +2394,89 @@
       }
     ]
   },
-  "p66": {
-    "audio": "p66.mp3",
-    "folio": 66,
+  "p80": {
+    "audio": "p80.mp3",
+    "folio": 80,
     "folios": [
-      66
+      80
     ],
-    "strand": "informational",
-    "title": "George Washington Carver Helps Farm Gardens",
+    "strand": "literature",
+    "title": "The Squirrel in the Purple Coat",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 33.74,
+    "duration": 29.3,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "George Carver loves plants as a boy.",
-        "t0": 3.06,
-        "t1": 5.7
+        "text": "In the woods lives a squirrel named Pip.",
+        "t0": 1.94,
+        "t1": 4.8
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Neighbors call him the plant helper.",
-        "t0": 5.7,
-        "t1": 8.18
+        "text": "Pip wears a purple coat over his fur.",
+        "t0": 4.8,
+        "t1": 7.24
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "He cares for flowers in his yard.",
-        "t0": 8.18,
-        "t1": 10.34
+        "text": "Each morning, he brushes his tail before lunch.",
+        "t0": 7.24,
+        "t1": 10.38
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "He studies at school and becomes a teacher.",
-        "t0": 10.34,
-        "t1": 13.54
+        "text": "Then he fills his pockets with nuts.",
+        "t0": 10.38,
+        "t1": 12.82
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Farmers in the South grow cotton in the dirt each year.",
-        "t0": 13.54,
-        "t1": 16.86
+        "text": "\"Hello, Pip,\" chirps a bird on a fern.",
+        "t0": 12.82,
+        "t1": 15.6
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Soon the soil wears out.",
-        "t0": 16.86,
-        "t1": 19.06
+        "text": "\"My wings feel cold in this wind!\"",
+        "t0": 15.6,
+        "t1": 18.18
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Carver rides a wagon to visit farms.",
-        "t0": 19.06,
-        "t1": 21.62
+        "text": "Pip opens his door inside the oak tree.",
+        "t0": 18.18,
+        "t1": 20.72
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "He teaches farmers to plant peanuts and corn.",
-        "t0": 21.62,
-        "t1": 24.72
+        "text": "He pulls out a scarf of wool.",
+        "t0": 20.72,
+        "t1": 22.72
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Those crops put food into the dirt.",
-        "t0": 24.72,
-        "t1": 27.18
+        "text": "The bird puts on the scarf and sings on a branch.",
+        "t0": 22.72,
+        "t1": 25.98
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Carver makes soap, ink, and oil from peanuts.",
-        "t0": 27.18,
-        "t1": 30.94
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "His ideas help farms across the land.",
-        "t0": 30.94,
-        "t1": 33.74
+        "text": "Pip buttons up his coat and pours two cups of tea.",
+        "t0": 25.98,
+        "t1": 29.3
       }
     ]
   },

@@ -4,177 +4,6 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
-    "p40": {
-      "audio": "p40.mp3",
-      "folio": 40,
-      "folios": [
-        40,
-        41
-      ],
-      "strand": "informational",
-      "title": "Sequoyah Builds a Written Alphabet",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 119.19,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "subhead",
-          "text": "Twelve Years That Changed History",
-          "t0": 2.62,
-          "t1": 5.02
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "One man finished in twelve years a gift that might have taken another nation centuries.",
-          "t0": 5.02,
-          "t1": 10.68
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "In 1821, a Native American craftsman named Sequoyah completed the Cherokee syllabary.",
-          "t0": 10.68,
-          "t1": 15.14
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "His code linked written marks to the spoken sounds of the Cherokee language.",
-          "t0": 15.14,
-          "t1": 21.62
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Thanks to his work, Cherokee families could read and write in their own tongue for the first time.",
-          "t0": 21.62,
-          "t1": 27.32
-        },
-        {
-          "idx": 6,
-          "kind": "subhead",
-          "text": "Inspired by Talking Leaves",
-          "t0": 27.32,
-          "t1": 29.76
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Sequoyah spoke more than one language, yet Cherokee lived only in speech.",
-          "t0": 29.76,
-          "t1": 32.6
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "While serving in the army, he watched other soldiers trade marks on paper.",
-          "t0": 32.6,
-          "t1": 39.22
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Those pages let soldiers mail letters home and read camp orders from leaders.",
-          "t0": 39.22,
-          "t1": 44.0
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Sequoyah saw how paper could carry a voice across miles, so he made up his mind to build a writing system for the Cherokee people.",
-          "t0": 44.0,
-          "t1": 51.5
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Many neighbors laughed when he first began, calling the written pages talking leaves, yet Sequoyah kept working at his cabin desk.",
-          "t0": 51.5,
-          "t1": 59.64
-        },
-        {
-          "idx": 12,
-          "kind": "subhead",
-          "text": "Eighty-Six Sound Symbols",
-          "t0": 59.64,
-          "t1": 61.75
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "In 1809, Sequoyah began listening to every beat in spoken Cherokee.",
-          "t0": 62.05,
-          "t1": 67.29
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "At first he tried drawing a sign for each whole word, but thousands of signs were too hard to remember.",
-          "t0": 67.29,
-          "t1": 73.35
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Next he switched to signs for spoken syllables.",
-          "t0": 73.35,
-          "t1": 76.65
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "After twelve years of steady effort, he finished eighty-six sound symbols: six vowels, the consonant s, and consonant-vowel pairs.",
-          "t0": 76.65,
-          "t1": 85.35
-        },
-        {
-          "idx": 17,
-          "kind": "subhead",
-          "text": "Books, Newspapers, and Giant Redwoods",
-          "t0": 85.35,
-          "t1": 88.79
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "When Sequoyah shared his chart in 1821, thousands of Cherokee learners picked it up within days.",
-          "t0": 88.79,
-          "t1": 95.09
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Soon the Cherokee Nation printed its first newspaper along with books and school lessons.",
-          "t0": 95.09,
-          "t1": 98.53
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Today, schools in the Cherokee Nations of Oklahoma and North Carolina still teach Sequoyah's syllabary.",
-          "t0": 98.53,
-          "t1": 106.61
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Out in California, Sequoia National Park honors his memory with two kinds of giant redwood trees named after him.",
-          "t0": 106.61,
-          "t1": 113.37
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Like those tall trees, his written language still stands strong more than two hundred years later.",
-          "t0": 113.37,
-          "t1": 119.19
-        }
-      ]
-    },
     "p22": {
       "audio": "p22.mp3",
       "folio": 22,
@@ -378,6 +207,383 @@
           "text": "Over millions of years, vertebrates have learned to adapt to almost every place on Earth.",
           "t0": 118.69,
           "t1": 123.81
+        }
+      ]
+    },
+    "p40": {
+      "audio": "p40.mp3",
+      "folio": 40,
+      "folios": [
+        40,
+        41
+      ],
+      "strand": "informational",
+      "title": "Sequoyah Builds a Written Alphabet",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 119.19,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "Twelve Years That Changed History",
+          "t0": 2.62,
+          "t1": 5.02
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "One man finished in twelve years a gift that might have taken another nation centuries.",
+          "t0": 5.02,
+          "t1": 10.68
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "In 1821, a Native American craftsman named Sequoyah completed the Cherokee syllabary.",
+          "t0": 10.68,
+          "t1": 15.14
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "His code linked written marks to the spoken sounds of the Cherokee language.",
+          "t0": 15.14,
+          "t1": 21.62
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Thanks to his work, Cherokee families could read and write in their own tongue for the first time.",
+          "t0": 21.62,
+          "t1": 27.32
+        },
+        {
+          "idx": 6,
+          "kind": "subhead",
+          "text": "Inspired by Talking Leaves",
+          "t0": 27.32,
+          "t1": 29.76
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Sequoyah spoke more than one language, yet Cherokee lived only in speech.",
+          "t0": 29.76,
+          "t1": 32.6
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "While serving in the army, he watched other soldiers trade marks on paper.",
+          "t0": 32.6,
+          "t1": 39.22
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Those pages let soldiers mail letters home and read camp orders from leaders.",
+          "t0": 39.22,
+          "t1": 44.0
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Sequoyah saw how paper could carry a voice across miles, so he made up his mind to build a writing system for the Cherokee people.",
+          "t0": 44.0,
+          "t1": 51.5
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Many neighbors laughed when he first began, calling the written pages talking leaves, yet Sequoyah kept working at his cabin desk.",
+          "t0": 51.5,
+          "t1": 59.64
+        },
+        {
+          "idx": 12,
+          "kind": "subhead",
+          "text": "Eighty-Six Sound Symbols",
+          "t0": 59.64,
+          "t1": 61.75
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "In 1809, Sequoyah began listening to every beat in spoken Cherokee.",
+          "t0": 62.05,
+          "t1": 67.29
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "At first he tried drawing a sign for each whole word, but thousands of signs were too hard to remember.",
+          "t0": 67.29,
+          "t1": 73.35
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Next he switched to signs for spoken syllables.",
+          "t0": 73.35,
+          "t1": 76.65
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "After twelve years of steady effort, he finished eighty-six sound symbols: six vowels, the consonant s, and consonant-vowel pairs.",
+          "t0": 76.65,
+          "t1": 85.35
+        },
+        {
+          "idx": 17,
+          "kind": "subhead",
+          "text": "Books, Newspapers, and Giant Redwoods",
+          "t0": 85.35,
+          "t1": 88.79
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "When Sequoyah shared his chart in 1821, thousands of Cherokee learners picked it up within days.",
+          "t0": 88.79,
+          "t1": 95.09
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Soon the Cherokee Nation printed its first newspaper along with books and school lessons.",
+          "t0": 95.09,
+          "t1": 98.53
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Today, schools in the Cherokee Nations of Oklahoma and North Carolina still teach Sequoyah's syllabary.",
+          "t0": 98.53,
+          "t1": 106.61
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Out in California, Sequoia National Park honors his memory with two kinds of giant redwood trees named after him.",
+          "t0": 106.61,
+          "t1": 113.37
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Like those tall trees, his written language still stands strong more than two hundred years later.",
+          "t0": 113.37,
+          "t1": 119.19
+        }
+      ]
+    },
+    "p26": {
+      "audio": "p26.mp3",
+      "folio": 26,
+      "folios": [
+        26,
+        27
+      ],
+      "strand": "informational",
+      "title": "Spineless Wonders: Animals Without Backbones",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 130.47,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "Living Without a Spine",
+          "t0": 3.34,
+          "t1": 5.14
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Stop and imagine how you would move if you had no spine or ribs inside your back.",
+          "t0": 5.14,
+          "t1": 10.4
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Animals that lack a backbone are called invertebrates.",
+          "t0": 10.4,
+          "t1": 13.92
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Some of the best-known invertebrates in nature are arthropods, ocean sponges, and earthworms.",
+          "t0": 13.92,
+          "t1": 20.32
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "Arthropods Wear Outer Armor",
+          "t0": 20.32,
+          "t1": 22.5
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Arthropods make up the biggest group of invertebrates in the world.",
+          "t0": 22.5,
+          "t1": 26.72
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Insects, spiders, centipedes, and lobsters all belong to this huge family.",
+          "t0": 26.72,
+          "t1": 32.4
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Look closely at an ant or a lobster and you will see its body divided into sections called segments.",
+          "t0": 32.4,
+          "t1": 38.7
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Arthropods also walk on jointed legs that bend and fold just like human knees and elbows.",
+          "t0": 38.7,
+          "t1": 44.4
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Instead of bones inside, each arthropod wears a tough outer shell called an exoskeleton.",
+          "t0": 44.4,
+          "t1": 50.0
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "That shell works like a suit of armor and keeps the soft body inside safe from harm.",
+          "t0": 50.0,
+          "t1": 55.64
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "As a young arthropod grows bigger, it sheds its old shell and grows a fresh one to fit its new size.",
+          "t0": 55.64,
+          "t1": 62.26
+        },
+        {
+          "idx": 13,
+          "kind": "subhead",
+          "text": "Ocean Sponges and Medicine Clues",
+          "t0": 62.26,
+          "t1": 64.84
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Ocean sponges are another kind of invertebrate, and they form one of the sea's smallest animal groups.",
+          "t0": 65.14,
+          "t1": 70.88
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "A sponge has no legs or fins, so it stays fixed to one spot on a reef for its whole life.",
+          "t0": 70.88,
+          "t1": 76.64
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "It takes food out of seawater through hollow tubes filled with openings called pores.",
+          "t0": 76.64,
+          "t1": 80.88
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Sponges do not have many enemies, yet they still guard themselves well.",
+          "t0": 80.88,
+          "t1": 85.18
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "A sponge can send toxins into the water around it to stop attackers.",
+          "t0": 85.18,
+          "t1": 89.08
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Scientists have even found ways to turn some sponge toxins into medicines for people.",
+          "t0": 89.08,
+          "t1": 94.08
+        },
+        {
+          "idx": 20,
+          "kind": "subhead",
+          "text": "Earthworms and Earth's 98 Percent Majority",
+          "t0": 94.08,
+          "t1": 97.34
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Have you ever spotted earthworms wiggling on wet sidewalks after a rainstorm?",
+          "t0": 97.34,
+          "t1": 101.74
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "An earthworm has no arms, no legs, and no eyes.",
+          "t0": 101.74,
+          "t1": 105.34
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Instead, its body is made of many ring-like segments.",
+          "t0": 105.34,
+          "t1": 108.7
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "The number of segments an earthworm grows depends on how much it eats.",
+          "t0": 108.7,
+          "t1": 112.66
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Worms that eat plenty of food build more segments, while worms with less food have fewer.",
+          "t0": 112.66,
+          "t1": 118.05
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Earthworms eat dead leaves in the dirt, and their waste helps garden plants grow strong.",
+          "t0": 118.35,
+          "t1": 123.19
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
+          "t0": 123.19,
+          "t1": 130.47
         }
       ]
     },
@@ -626,212 +832,6 @@
           "text": "Once a fresh seed sprouts, the life cycle rolls on again.",
           "t0": 133.95,
           "t1": 137.83
-        }
-      ]
-    },
-    "p26": {
-      "audio": "p26.mp3",
-      "folio": 26,
-      "folios": [
-        26,
-        27
-      ],
-      "strand": "informational",
-      "title": "Spineless Wonders: Animals Without Backbones",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 130.47,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "subhead",
-          "text": "Living Without a Spine",
-          "t0": 3.34,
-          "t1": 5.14
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Stop and imagine how you would move if you had no spine or ribs inside your back.",
-          "t0": 5.14,
-          "t1": 10.4
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Animals that lack a backbone are called invertebrates.",
-          "t0": 10.4,
-          "t1": 13.92
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Some of the best-known invertebrates in nature are arthropods, ocean sponges, and earthworms.",
-          "t0": 13.92,
-          "t1": 20.32
-        },
-        {
-          "idx": 5,
-          "kind": "subhead",
-          "text": "Arthropods Wear Outer Armor",
-          "t0": 20.32,
-          "t1": 22.5
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Arthropods make up the biggest group of invertebrates in the world.",
-          "t0": 22.5,
-          "t1": 26.72
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Insects, spiders, centipedes, and lobsters all belong to this huge family.",
-          "t0": 26.72,
-          "t1": 32.4
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Look closely at an ant or a lobster and you will see its body divided into sections called segments.",
-          "t0": 32.4,
-          "t1": 38.7
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Arthropods also walk on jointed legs that bend and fold just like human knees and elbows.",
-          "t0": 38.7,
-          "t1": 44.4
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Instead of bones inside, each arthropod wears a tough outer shell called an exoskeleton.",
-          "t0": 44.4,
-          "t1": 50.0
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "That shell works like a suit of armor and keeps the soft body inside safe from harm.",
-          "t0": 50.0,
-          "t1": 55.64
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "As a young arthropod grows bigger, it sheds its old shell and grows a fresh one to fit its new size.",
-          "t0": 55.64,
-          "t1": 62.26
-        },
-        {
-          "idx": 13,
-          "kind": "subhead",
-          "text": "Ocean Sponges and Medicine Clues",
-          "t0": 62.26,
-          "t1": 64.84
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Ocean sponges are another kind of invertebrate, and they form one of the sea's smallest animal groups.",
-          "t0": 65.14,
-          "t1": 70.88
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "A sponge has no legs or fins, so it stays fixed to one spot on a reef for its whole life.",
-          "t0": 70.88,
-          "t1": 76.64
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "It takes food out of seawater through hollow tubes filled with openings called pores.",
-          "t0": 76.64,
-          "t1": 80.88
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Sponges do not have many enemies, yet they still guard themselves well.",
-          "t0": 80.88,
-          "t1": 85.18
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "A sponge can send toxins into the water around it to stop attackers.",
-          "t0": 85.18,
-          "t1": 89.08
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Scientists have even found ways to turn some sponge toxins into medicines for people.",
-          "t0": 89.08,
-          "t1": 94.08
-        },
-        {
-          "idx": 20,
-          "kind": "subhead",
-          "text": "Earthworms and Earth's 98 Percent Majority",
-          "t0": 94.08,
-          "t1": 97.34
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Have you ever spotted earthworms wiggling on wet sidewalks after a rainstorm?",
-          "t0": 97.34,
-          "t1": 101.74
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "An earthworm has no arms, no legs, and no eyes.",
-          "t0": 101.74,
-          "t1": 105.34
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Instead, its body is made of many ring-like segments.",
-          "t0": 105.34,
-          "t1": 108.7
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "The number of segments an earthworm grows depends on how much it eats.",
-          "t0": 108.7,
-          "t1": 112.66
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Worms that eat plenty of food build more segments, while worms with less food have fewer.",
-          "t0": 112.66,
-          "t1": 118.05
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Earthworms eat dead leaves in the dirt, and their waste helps garden plants grow strong.",
-          "t0": 118.35,
-          "t1": 123.19
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
-          "t0": 123.19,
-          "t1": 130.47
         }
       ]
     },
@@ -2030,16 +2030,6 @@
       "text": "Unit 3. Sequoyah's Talking Leaves · American History Biography. Build historical nouns and adjectives with suffixes -ment, -tion, and -able. Trace how Sequoyah invented the 86-symbol Cherokee syllabary (1809–1821). Write 2 complete sentences about one important message or story you would want preserved in writing forever.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u4_opener": {
-      "audio": "u4_opener.mp3",
-      "unit_num": 4,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 22.04,
-      "text": "Unit 4. Sally Ride Reaches Orbit · American Space Pioneers. Use dictionary guide words and Greek space roots (astro, naut). Analyze author's purpose, subheadings, and cause-and-effect in Sally Ride's life. Write 2 complete sentences about what you would want to observe or test first from space orbit.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u5_opener": {
       "audio": "u5_opener.mp3",
       "unit_num": 5,
@@ -2048,6 +2038,16 @@
       "rate": "+0%",
       "duration": 22.67,
       "text": "Unit 5. Carving Four Presidents at Mount Rushmore · National Landmarks. Navigate digital website tabs, hyperlinks, sidebars, and photo captions. Distinguish facts from opinions and synthesize Mount Rushmore's 14-year build. Write 2 complete sentences naming a historical landmark you have visited or hope to visit one day.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "unit_num": 4,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 22.04,
+      "text": "Unit 4. Sally Ride Reaches Orbit · American Space Pioneers. Use dictionary guide words and Greek space roots (astro, naut). Analyze author's purpose, subheadings, and cause-and-effect in Sally Ride's life. Write 2 complete sentences about what you would want to observe or test first from space orbit.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u6_opener": {
@@ -2060,177 +2060,6 @@
       "text": "Unit 6. Cinderella & Abadeja · Comparing World Fairytales. Distinguish shades of feeling and cultural vocabulary in world folktales. Compare character point of view and themes across France's Cinderella and the Philippines' Abadeja. Write 2 complete sentences naming one fairytale or folktale you know and the lesson it teaches.",
       "source_mode": "gemini_aoede_natural_v32"
     }
-  },
-  "p40": {
-    "audio": "p40.mp3",
-    "folio": 40,
-    "folios": [
-      40,
-      41
-    ],
-    "strand": "informational",
-    "title": "Sequoyah Builds a Written Alphabet",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 119.19,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "subhead",
-        "text": "Twelve Years That Changed History",
-        "t0": 2.62,
-        "t1": 5.02
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "One man finished in twelve years a gift that might have taken another nation centuries.",
-        "t0": 5.02,
-        "t1": 10.68
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "In 1821, a Native American craftsman named Sequoyah completed the Cherokee syllabary.",
-        "t0": 10.68,
-        "t1": 15.14
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "His code linked written marks to the spoken sounds of the Cherokee language.",
-        "t0": 15.14,
-        "t1": 21.62
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Thanks to his work, Cherokee families could read and write in their own tongue for the first time.",
-        "t0": 21.62,
-        "t1": 27.32
-      },
-      {
-        "idx": 6,
-        "kind": "subhead",
-        "text": "Inspired by Talking Leaves",
-        "t0": 27.32,
-        "t1": 29.76
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Sequoyah spoke more than one language, yet Cherokee lived only in speech.",
-        "t0": 29.76,
-        "t1": 32.6
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "While serving in the army, he watched other soldiers trade marks on paper.",
-        "t0": 32.6,
-        "t1": 39.22
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Those pages let soldiers mail letters home and read camp orders from leaders.",
-        "t0": 39.22,
-        "t1": 44.0
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Sequoyah saw how paper could carry a voice across miles, so he made up his mind to build a writing system for the Cherokee people.",
-        "t0": 44.0,
-        "t1": 51.5
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Many neighbors laughed when he first began, calling the written pages talking leaves, yet Sequoyah kept working at his cabin desk.",
-        "t0": 51.5,
-        "t1": 59.64
-      },
-      {
-        "idx": 12,
-        "kind": "subhead",
-        "text": "Eighty-Six Sound Symbols",
-        "t0": 59.64,
-        "t1": 61.75
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "In 1809, Sequoyah began listening to every beat in spoken Cherokee.",
-        "t0": 62.05,
-        "t1": 67.29
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "At first he tried drawing a sign for each whole word, but thousands of signs were too hard to remember.",
-        "t0": 67.29,
-        "t1": 73.35
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Next he switched to signs for spoken syllables.",
-        "t0": 73.35,
-        "t1": 76.65
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "After twelve years of steady effort, he finished eighty-six sound symbols: six vowels, the consonant s, and consonant-vowel pairs.",
-        "t0": 76.65,
-        "t1": 85.35
-      },
-      {
-        "idx": 17,
-        "kind": "subhead",
-        "text": "Books, Newspapers, and Giant Redwoods",
-        "t0": 85.35,
-        "t1": 88.79
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "When Sequoyah shared his chart in 1821, thousands of Cherokee learners picked it up within days.",
-        "t0": 88.79,
-        "t1": 95.09
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Soon the Cherokee Nation printed its first newspaper along with books and school lessons.",
-        "t0": 95.09,
-        "t1": 98.53
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Today, schools in the Cherokee Nations of Oklahoma and North Carolina still teach Sequoyah's syllabary.",
-        "t0": 98.53,
-        "t1": 106.61
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Out in California, Sequoia National Park honors his memory with two kinds of giant redwood trees named after him.",
-        "t0": 106.61,
-        "t1": 113.37
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Like those tall trees, his written language still stands strong more than two hundred years later.",
-        "t0": 113.37,
-        "t1": 119.19
-      }
-    ]
   },
   "p22": {
     "audio": "p22.mp3",
@@ -2435,6 +2264,383 @@
         "text": "Over millions of years, vertebrates have learned to adapt to almost every place on Earth.",
         "t0": 118.69,
         "t1": 123.81
+      }
+    ]
+  },
+  "p40": {
+    "audio": "p40.mp3",
+    "folio": 40,
+    "folios": [
+      40,
+      41
+    ],
+    "strand": "informational",
+    "title": "Sequoyah Builds a Written Alphabet",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 119.19,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "Twelve Years That Changed History",
+        "t0": 2.62,
+        "t1": 5.02
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "One man finished in twelve years a gift that might have taken another nation centuries.",
+        "t0": 5.02,
+        "t1": 10.68
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "In 1821, a Native American craftsman named Sequoyah completed the Cherokee syllabary.",
+        "t0": 10.68,
+        "t1": 15.14
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "His code linked written marks to the spoken sounds of the Cherokee language.",
+        "t0": 15.14,
+        "t1": 21.62
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Thanks to his work, Cherokee families could read and write in their own tongue for the first time.",
+        "t0": 21.62,
+        "t1": 27.32
+      },
+      {
+        "idx": 6,
+        "kind": "subhead",
+        "text": "Inspired by Talking Leaves",
+        "t0": 27.32,
+        "t1": 29.76
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Sequoyah spoke more than one language, yet Cherokee lived only in speech.",
+        "t0": 29.76,
+        "t1": 32.6
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "While serving in the army, he watched other soldiers trade marks on paper.",
+        "t0": 32.6,
+        "t1": 39.22
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Those pages let soldiers mail letters home and read camp orders from leaders.",
+        "t0": 39.22,
+        "t1": 44.0
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Sequoyah saw how paper could carry a voice across miles, so he made up his mind to build a writing system for the Cherokee people.",
+        "t0": 44.0,
+        "t1": 51.5
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Many neighbors laughed when he first began, calling the written pages talking leaves, yet Sequoyah kept working at his cabin desk.",
+        "t0": 51.5,
+        "t1": 59.64
+      },
+      {
+        "idx": 12,
+        "kind": "subhead",
+        "text": "Eighty-Six Sound Symbols",
+        "t0": 59.64,
+        "t1": 61.75
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "In 1809, Sequoyah began listening to every beat in spoken Cherokee.",
+        "t0": 62.05,
+        "t1": 67.29
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "At first he tried drawing a sign for each whole word, but thousands of signs were too hard to remember.",
+        "t0": 67.29,
+        "t1": 73.35
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Next he switched to signs for spoken syllables.",
+        "t0": 73.35,
+        "t1": 76.65
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "After twelve years of steady effort, he finished eighty-six sound symbols: six vowels, the consonant s, and consonant-vowel pairs.",
+        "t0": 76.65,
+        "t1": 85.35
+      },
+      {
+        "idx": 17,
+        "kind": "subhead",
+        "text": "Books, Newspapers, and Giant Redwoods",
+        "t0": 85.35,
+        "t1": 88.79
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "When Sequoyah shared his chart in 1821, thousands of Cherokee learners picked it up within days.",
+        "t0": 88.79,
+        "t1": 95.09
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Soon the Cherokee Nation printed its first newspaper along with books and school lessons.",
+        "t0": 95.09,
+        "t1": 98.53
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Today, schools in the Cherokee Nations of Oklahoma and North Carolina still teach Sequoyah's syllabary.",
+        "t0": 98.53,
+        "t1": 106.61
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Out in California, Sequoia National Park honors his memory with two kinds of giant redwood trees named after him.",
+        "t0": 106.61,
+        "t1": 113.37
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Like those tall trees, his written language still stands strong more than two hundred years later.",
+        "t0": 113.37,
+        "t1": 119.19
+      }
+    ]
+  },
+  "p26": {
+    "audio": "p26.mp3",
+    "folio": 26,
+    "folios": [
+      26,
+      27
+    ],
+    "strand": "informational",
+    "title": "Spineless Wonders: Animals Without Backbones",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 130.47,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "Living Without a Spine",
+        "t0": 3.34,
+        "t1": 5.14
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Stop and imagine how you would move if you had no spine or ribs inside your back.",
+        "t0": 5.14,
+        "t1": 10.4
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Animals that lack a backbone are called invertebrates.",
+        "t0": 10.4,
+        "t1": 13.92
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Some of the best-known invertebrates in nature are arthropods, ocean sponges, and earthworms.",
+        "t0": 13.92,
+        "t1": 20.32
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "Arthropods Wear Outer Armor",
+        "t0": 20.32,
+        "t1": 22.5
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Arthropods make up the biggest group of invertebrates in the world.",
+        "t0": 22.5,
+        "t1": 26.72
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Insects, spiders, centipedes, and lobsters all belong to this huge family.",
+        "t0": 26.72,
+        "t1": 32.4
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Look closely at an ant or a lobster and you will see its body divided into sections called segments.",
+        "t0": 32.4,
+        "t1": 38.7
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Arthropods also walk on jointed legs that bend and fold just like human knees and elbows.",
+        "t0": 38.7,
+        "t1": 44.4
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Instead of bones inside, each arthropod wears a tough outer shell called an exoskeleton.",
+        "t0": 44.4,
+        "t1": 50.0
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "That shell works like a suit of armor and keeps the soft body inside safe from harm.",
+        "t0": 50.0,
+        "t1": 55.64
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "As a young arthropod grows bigger, it sheds its old shell and grows a fresh one to fit its new size.",
+        "t0": 55.64,
+        "t1": 62.26
+      },
+      {
+        "idx": 13,
+        "kind": "subhead",
+        "text": "Ocean Sponges and Medicine Clues",
+        "t0": 62.26,
+        "t1": 64.84
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Ocean sponges are another kind of invertebrate, and they form one of the sea's smallest animal groups.",
+        "t0": 65.14,
+        "t1": 70.88
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "A sponge has no legs or fins, so it stays fixed to one spot on a reef for its whole life.",
+        "t0": 70.88,
+        "t1": 76.64
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "It takes food out of seawater through hollow tubes filled with openings called pores.",
+        "t0": 76.64,
+        "t1": 80.88
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Sponges do not have many enemies, yet they still guard themselves well.",
+        "t0": 80.88,
+        "t1": 85.18
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "A sponge can send toxins into the water around it to stop attackers.",
+        "t0": 85.18,
+        "t1": 89.08
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Scientists have even found ways to turn some sponge toxins into medicines for people.",
+        "t0": 89.08,
+        "t1": 94.08
+      },
+      {
+        "idx": 20,
+        "kind": "subhead",
+        "text": "Earthworms and Earth's 98 Percent Majority",
+        "t0": 94.08,
+        "t1": 97.34
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Have you ever spotted earthworms wiggling on wet sidewalks after a rainstorm?",
+        "t0": 97.34,
+        "t1": 101.74
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "An earthworm has no arms, no legs, and no eyes.",
+        "t0": 101.74,
+        "t1": 105.34
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Instead, its body is made of many ring-like segments.",
+        "t0": 105.34,
+        "t1": 108.7
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "The number of segments an earthworm grows depends on how much it eats.",
+        "t0": 108.7,
+        "t1": 112.66
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Worms that eat plenty of food build more segments, while worms with less food have fewer.",
+        "t0": 112.66,
+        "t1": 118.05
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Earthworms eat dead leaves in the dirt, and their waste helps garden plants grow strong.",
+        "t0": 118.35,
+        "t1": 123.19
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
+        "t0": 123.19,
+        "t1": 130.47
       }
     ]
   },
@@ -2683,212 +2889,6 @@
         "text": "Once a fresh seed sprouts, the life cycle rolls on again.",
         "t0": 133.95,
         "t1": 137.83
-      }
-    ]
-  },
-  "p26": {
-    "audio": "p26.mp3",
-    "folio": 26,
-    "folios": [
-      26,
-      27
-    ],
-    "strand": "informational",
-    "title": "Spineless Wonders: Animals Without Backbones",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 130.47,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "subhead",
-        "text": "Living Without a Spine",
-        "t0": 3.34,
-        "t1": 5.14
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Stop and imagine how you would move if you had no spine or ribs inside your back.",
-        "t0": 5.14,
-        "t1": 10.4
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Animals that lack a backbone are called invertebrates.",
-        "t0": 10.4,
-        "t1": 13.92
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Some of the best-known invertebrates in nature are arthropods, ocean sponges, and earthworms.",
-        "t0": 13.92,
-        "t1": 20.32
-      },
-      {
-        "idx": 5,
-        "kind": "subhead",
-        "text": "Arthropods Wear Outer Armor",
-        "t0": 20.32,
-        "t1": 22.5
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Arthropods make up the biggest group of invertebrates in the world.",
-        "t0": 22.5,
-        "t1": 26.72
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Insects, spiders, centipedes, and lobsters all belong to this huge family.",
-        "t0": 26.72,
-        "t1": 32.4
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Look closely at an ant or a lobster and you will see its body divided into sections called segments.",
-        "t0": 32.4,
-        "t1": 38.7
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Arthropods also walk on jointed legs that bend and fold just like human knees and elbows.",
-        "t0": 38.7,
-        "t1": 44.4
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Instead of bones inside, each arthropod wears a tough outer shell called an exoskeleton.",
-        "t0": 44.4,
-        "t1": 50.0
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "That shell works like a suit of armor and keeps the soft body inside safe from harm.",
-        "t0": 50.0,
-        "t1": 55.64
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "As a young arthropod grows bigger, it sheds its old shell and grows a fresh one to fit its new size.",
-        "t0": 55.64,
-        "t1": 62.26
-      },
-      {
-        "idx": 13,
-        "kind": "subhead",
-        "text": "Ocean Sponges and Medicine Clues",
-        "t0": 62.26,
-        "t1": 64.84
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Ocean sponges are another kind of invertebrate, and they form one of the sea's smallest animal groups.",
-        "t0": 65.14,
-        "t1": 70.88
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "A sponge has no legs or fins, so it stays fixed to one spot on a reef for its whole life.",
-        "t0": 70.88,
-        "t1": 76.64
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "It takes food out of seawater through hollow tubes filled with openings called pores.",
-        "t0": 76.64,
-        "t1": 80.88
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Sponges do not have many enemies, yet they still guard themselves well.",
-        "t0": 80.88,
-        "t1": 85.18
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "A sponge can send toxins into the water around it to stop attackers.",
-        "t0": 85.18,
-        "t1": 89.08
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Scientists have even found ways to turn some sponge toxins into medicines for people.",
-        "t0": 89.08,
-        "t1": 94.08
-      },
-      {
-        "idx": 20,
-        "kind": "subhead",
-        "text": "Earthworms and Earth's 98 Percent Majority",
-        "t0": 94.08,
-        "t1": 97.34
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Have you ever spotted earthworms wiggling on wet sidewalks after a rainstorm?",
-        "t0": 97.34,
-        "t1": 101.74
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "An earthworm has no arms, no legs, and no eyes.",
-        "t0": 101.74,
-        "t1": 105.34
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Instead, its body is made of many ring-like segments.",
-        "t0": 105.34,
-        "t1": 108.7
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "The number of segments an earthworm grows depends on how much it eats.",
-        "t0": 108.7,
-        "t1": 112.66
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Worms that eat plenty of food build more segments, while worms with less food have fewer.",
-        "t0": 112.66,
-        "t1": 118.05
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Earthworms eat dead leaves in the dirt, and their waste helps garden plants grow strong.",
-        "t0": 118.35,
-        "t1": 123.19
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
-        "t0": 123.19,
-        "t1": 130.47
       }
     ]
   },
