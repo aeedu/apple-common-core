@@ -381,212 +381,6 @@
         }
       ]
     },
-    "p26": {
-      "audio": "p26.mp3",
-      "folio": 26,
-      "folios": [
-        26,
-        27
-      ],
-      "strand": "informational",
-      "title": "Spineless Wonders: Animals Without Backbones",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 130.47,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "subhead",
-          "text": "Living Without a Spine",
-          "t0": 3.34,
-          "t1": 5.14
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Stop and imagine how you would move if you had no spine or ribs inside your back.",
-          "t0": 5.14,
-          "t1": 10.4
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Animals that lack a backbone are called invertebrates.",
-          "t0": 10.4,
-          "t1": 13.92
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Some of the best-known invertebrates in nature are arthropods, ocean sponges, and earthworms.",
-          "t0": 13.92,
-          "t1": 20.32
-        },
-        {
-          "idx": 5,
-          "kind": "subhead",
-          "text": "Arthropods Wear Outer Armor",
-          "t0": 20.32,
-          "t1": 22.5
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Arthropods make up the biggest group of invertebrates in the world.",
-          "t0": 22.5,
-          "t1": 26.72
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Insects, spiders, centipedes, and lobsters all belong to this huge family.",
-          "t0": 26.72,
-          "t1": 32.4
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Look closely at an ant or a lobster and you will see its body divided into sections called segments.",
-          "t0": 32.4,
-          "t1": 38.7
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Arthropods also walk on jointed legs that bend and fold just like human knees and elbows.",
-          "t0": 38.7,
-          "t1": 44.4
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Instead of bones inside, each arthropod wears a tough outer shell called an exoskeleton.",
-          "t0": 44.4,
-          "t1": 50.0
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "That shell works like a suit of armor and keeps the soft body inside safe from harm.",
-          "t0": 50.0,
-          "t1": 55.64
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "As a young arthropod grows bigger, it sheds its old shell and grows a fresh one to fit its new size.",
-          "t0": 55.64,
-          "t1": 62.26
-        },
-        {
-          "idx": 13,
-          "kind": "subhead",
-          "text": "Ocean Sponges and Medicine Clues",
-          "t0": 62.26,
-          "t1": 64.84
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Ocean sponges are another kind of invertebrate, and they form one of the sea's smallest animal groups.",
-          "t0": 65.14,
-          "t1": 70.88
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "A sponge has no legs or fins, so it stays fixed to one spot on a reef for its whole life.",
-          "t0": 70.88,
-          "t1": 76.64
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "It takes food out of seawater through hollow tubes filled with openings called pores.",
-          "t0": 76.64,
-          "t1": 80.88
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Sponges do not have many enemies, yet they still guard themselves well.",
-          "t0": 80.88,
-          "t1": 85.18
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "A sponge can send toxins into the water around it to stop attackers.",
-          "t0": 85.18,
-          "t1": 89.08
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Scientists have even found ways to turn some sponge toxins into medicines for people.",
-          "t0": 89.08,
-          "t1": 94.08
-        },
-        {
-          "idx": 20,
-          "kind": "subhead",
-          "text": "Earthworms and Earth's 98 Percent Majority",
-          "t0": 94.08,
-          "t1": 97.34
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Have you ever spotted earthworms wiggling on wet sidewalks after a rainstorm?",
-          "t0": 97.34,
-          "t1": 101.74
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "An earthworm has no arms, no legs, and no eyes.",
-          "t0": 101.74,
-          "t1": 105.34
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Instead, its body is made of many ring-like segments.",
-          "t0": 105.34,
-          "t1": 108.7
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "The number of segments an earthworm grows depends on how much it eats.",
-          "t0": 108.7,
-          "t1": 112.66
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Worms that eat plenty of food build more segments, while worms with less food have fewer.",
-          "t0": 112.66,
-          "t1": 118.05
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Earthworms eat dead leaves in the dirt, and their waste helps garden plants grow strong.",
-          "t0": 118.35,
-          "t1": 123.19
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
-          "t0": 123.19,
-          "t1": 130.47
-        }
-      ]
-    },
     "p06": {
       "audio": "p06.mp3",
       "folio": 6,
@@ -832,6 +626,212 @@
           "text": "Once a fresh seed sprouts, the life cycle rolls on again.",
           "t0": 133.95,
           "t1": 137.83
+        }
+      ]
+    },
+    "p26": {
+      "audio": "p26.mp3",
+      "folio": 26,
+      "folios": [
+        26,
+        27
+      ],
+      "strand": "informational",
+      "title": "Spineless Wonders: Animals Without Backbones",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 130.47,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "Living Without a Spine",
+          "t0": 3.34,
+          "t1": 5.14
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Stop and imagine how you would move if you had no spine or ribs inside your back.",
+          "t0": 5.14,
+          "t1": 10.4
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Animals that lack a backbone are called invertebrates.",
+          "t0": 10.4,
+          "t1": 13.92
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Some of the best-known invertebrates in nature are arthropods, ocean sponges, and earthworms.",
+          "t0": 13.92,
+          "t1": 20.32
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "Arthropods Wear Outer Armor",
+          "t0": 20.32,
+          "t1": 22.5
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Arthropods make up the biggest group of invertebrates in the world.",
+          "t0": 22.5,
+          "t1": 26.72
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Insects, spiders, centipedes, and lobsters all belong to this huge family.",
+          "t0": 26.72,
+          "t1": 32.4
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Look closely at an ant or a lobster and you will see its body divided into sections called segments.",
+          "t0": 32.4,
+          "t1": 38.7
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Arthropods also walk on jointed legs that bend and fold just like human knees and elbows.",
+          "t0": 38.7,
+          "t1": 44.4
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Instead of bones inside, each arthropod wears a tough outer shell called an exoskeleton.",
+          "t0": 44.4,
+          "t1": 50.0
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "That shell works like a suit of armor and keeps the soft body inside safe from harm.",
+          "t0": 50.0,
+          "t1": 55.64
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "As a young arthropod grows bigger, it sheds its old shell and grows a fresh one to fit its new size.",
+          "t0": 55.64,
+          "t1": 62.26
+        },
+        {
+          "idx": 13,
+          "kind": "subhead",
+          "text": "Ocean Sponges and Medicine Clues",
+          "t0": 62.26,
+          "t1": 64.84
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Ocean sponges are another kind of invertebrate, and they form one of the sea's smallest animal groups.",
+          "t0": 65.14,
+          "t1": 70.88
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "A sponge has no legs or fins, so it stays fixed to one spot on a reef for its whole life.",
+          "t0": 70.88,
+          "t1": 76.64
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "It takes food out of seawater through hollow tubes filled with openings called pores.",
+          "t0": 76.64,
+          "t1": 80.88
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Sponges do not have many enemies, yet they still guard themselves well.",
+          "t0": 80.88,
+          "t1": 85.18
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "A sponge can send toxins into the water around it to stop attackers.",
+          "t0": 85.18,
+          "t1": 89.08
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Scientists have even found ways to turn some sponge toxins into medicines for people.",
+          "t0": 89.08,
+          "t1": 94.08
+        },
+        {
+          "idx": 20,
+          "kind": "subhead",
+          "text": "Earthworms and Earth's 98 Percent Majority",
+          "t0": 94.08,
+          "t1": 97.34
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Have you ever spotted earthworms wiggling on wet sidewalks after a rainstorm?",
+          "t0": 97.34,
+          "t1": 101.74
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "An earthworm has no arms, no legs, and no eyes.",
+          "t0": 101.74,
+          "t1": 105.34
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Instead, its body is made of many ring-like segments.",
+          "t0": 105.34,
+          "t1": 108.7
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "The number of segments an earthworm grows depends on how much it eats.",
+          "t0": 108.7,
+          "t1": 112.66
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Worms that eat plenty of food build more segments, while worms with less food have fewer.",
+          "t0": 112.66,
+          "t1": 118.05
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Earthworms eat dead leaves in the dirt, and their waste helps garden plants grow strong.",
+          "t0": 118.35,
+          "t1": 123.19
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
+          "t0": 123.19,
+          "t1": 130.47
         }
       ]
     },
@@ -1562,6 +1562,149 @@
         }
       ]
     },
+    "p94": {
+      "audio": "p94.mp3",
+      "folio": 94,
+      "folios": [
+        94,
+        95
+      ],
+      "strand": "literature",
+      "title": "Abadeja and the Enchanted Chicken",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 100.87,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "In a village in the Philippines lived a girl named Abadeja whose father wed again after her mother died.",
+          "t0": 2.28,
+          "t1": 8.34
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Her stepmother disliked Abadeja's calm ways and gave her tasks no person could finish.",
+          "t0": 8.34,
+          "t1": 13.86
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "One day she handed Abadeja a black cloth and a white cloth and ordered her to wash them in the creek until their colors traded places.",
+          "t0": 13.86,
+          "t1": 21.58
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Abadeja scrubbed by the bank until her hands grew sore, yet the colors stayed the same.",
+          "t0": 21.58,
+          "t1": 26.98
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Just then a kind spirit stepped out of the trees, washed both cloths clean, and gave Abadeja a pet chicken to keep her company.",
+          "t0": 26.98,
+          "t1": 34.98
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Weeks later, the stepmother grew jealous and cooked the bird for supper, leaving Abadeja heartbroken over losing her friend.",
+          "t0": 34.98,
+          "t1": 42.06
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The spirit came back to comfort her and whispered, \"Plant the feet of the chicken in the forest.\"",
+          "t0": 42.06,
+          "t1": 47.68
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Abadeja made a garden in a woods clearing and buried them there.",
+          "t0": 47.68,
+          "t1": 51.79
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Overnight, tall trees sprouted and hung with silk dresses and rings of gold.",
+          "t0": 52.09,
+          "t1": 56.71
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "One afternoon, a prince walked through the woods and found the grove of treasure trees.",
+          "t0": 56.71,
+          "t1": 61.45
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "He picked a ring from a branch and slipped it onto his finger, yet the band clamped shut and would not budge.",
+          "t0": 61.45,
+          "t1": 67.55
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Healers from across the island tried oil and soap, but the ring stayed stuck.",
+          "t0": 67.55,
+          "t1": 71.99
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "At last the prince had a dream telling him that only the girl who planted the grove could slip the ring free.",
+          "t0": 71.99,
+          "t1": 77.91
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Guards brought women from every town to the courtyard, yet none could move the ring.",
+          "t0": 77.91,
+          "t1": 82.65
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "When the prince reached Abadeja's house, her stepmother hid her behind the stove.",
+          "t0": 82.65,
+          "t1": 87.07
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Hearing her father call, Abadeja stepped out into the yard.",
+          "t0": 87.07,
+          "t1": 90.85
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "The moment her hand touched the band, the ring slid off with ease.",
+          "t0": 90.85,
+          "t1": 94.75
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Seeing her honesty and grace, the prince asked Abadeja to marry him, and she pardoned her stepmother.",
+          "t0": 94.75,
+          "t1": 100.87
+        }
+      ]
+    },
     "p106": {
       "audio": "p106.mp3",
       "folio": 106,
@@ -1852,149 +1995,6 @@
           "text": "Later she broke one more barrier by serving as the first Hispanic director of NASA's Johnson Space Center.",
           "t0": 89.9,
           "t1": 96.02
-        }
-      ]
-    },
-    "p94": {
-      "audio": "p94.mp3",
-      "folio": 94,
-      "folios": [
-        94,
-        95
-      ],
-      "strand": "literature",
-      "title": "Abadeja and the Enchanted Chicken",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 100.87,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "In a village in the Philippines lived a girl named Abadeja whose father wed again after her mother died.",
-          "t0": 2.28,
-          "t1": 8.34
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Her stepmother disliked Abadeja's calm ways and gave her tasks no person could finish.",
-          "t0": 8.34,
-          "t1": 13.86
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "One day she handed Abadeja a black cloth and a white cloth and ordered her to wash them in the creek until their colors traded places.",
-          "t0": 13.86,
-          "t1": 21.58
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Abadeja scrubbed by the bank until her hands grew sore, yet the colors stayed the same.",
-          "t0": 21.58,
-          "t1": 26.98
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Just then a kind spirit stepped out of the trees, washed both cloths clean, and gave Abadeja a pet chicken to keep her company.",
-          "t0": 26.98,
-          "t1": 34.98
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Weeks later, the stepmother grew jealous and cooked the bird for supper, leaving Abadeja heartbroken over losing her friend.",
-          "t0": 34.98,
-          "t1": 42.06
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The spirit came back to comfort her and whispered, \"Plant the feet of the chicken in the forest.\"",
-          "t0": 42.06,
-          "t1": 47.68
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Abadeja made a garden in a woods clearing and buried them there.",
-          "t0": 47.68,
-          "t1": 51.79
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Overnight, tall trees sprouted and hung with silk dresses and rings of gold.",
-          "t0": 52.09,
-          "t1": 56.71
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "One afternoon, a prince walked through the woods and found the grove of treasure trees.",
-          "t0": 56.71,
-          "t1": 61.45
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "He picked a ring from a branch and slipped it onto his finger, yet the band clamped shut and would not budge.",
-          "t0": 61.45,
-          "t1": 67.55
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Healers from across the island tried oil and soap, but the ring stayed stuck.",
-          "t0": 67.55,
-          "t1": 71.99
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "At last the prince had a dream telling him that only the girl who planted the grove could slip the ring free.",
-          "t0": 71.99,
-          "t1": 77.91
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Guards brought women from every town to the courtyard, yet none could move the ring.",
-          "t0": 77.91,
-          "t1": 82.65
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "When the prince reached Abadeja's house, her stepmother hid her behind the stove.",
-          "t0": 82.65,
-          "t1": 87.07
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Hearing her father call, Abadeja stepped out into the yard.",
-          "t0": 87.07,
-          "t1": 90.85
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "The moment her hand touched the band, the ring slid off with ease.",
-          "t0": 90.85,
-          "t1": 94.75
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Seeing her honesty and grace, the prince asked Abadeja to marry him, and she pardoned her stepmother.",
-          "t0": 94.75,
-          "t1": 100.87
         }
       ]
     }
@@ -2438,212 +2438,6 @@
       }
     ]
   },
-  "p26": {
-    "audio": "p26.mp3",
-    "folio": 26,
-    "folios": [
-      26,
-      27
-    ],
-    "strand": "informational",
-    "title": "Spineless Wonders: Animals Without Backbones",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 130.47,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "subhead",
-        "text": "Living Without a Spine",
-        "t0": 3.34,
-        "t1": 5.14
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Stop and imagine how you would move if you had no spine or ribs inside your back.",
-        "t0": 5.14,
-        "t1": 10.4
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Animals that lack a backbone are called invertebrates.",
-        "t0": 10.4,
-        "t1": 13.92
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Some of the best-known invertebrates in nature are arthropods, ocean sponges, and earthworms.",
-        "t0": 13.92,
-        "t1": 20.32
-      },
-      {
-        "idx": 5,
-        "kind": "subhead",
-        "text": "Arthropods Wear Outer Armor",
-        "t0": 20.32,
-        "t1": 22.5
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Arthropods make up the biggest group of invertebrates in the world.",
-        "t0": 22.5,
-        "t1": 26.72
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Insects, spiders, centipedes, and lobsters all belong to this huge family.",
-        "t0": 26.72,
-        "t1": 32.4
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Look closely at an ant or a lobster and you will see its body divided into sections called segments.",
-        "t0": 32.4,
-        "t1": 38.7
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Arthropods also walk on jointed legs that bend and fold just like human knees and elbows.",
-        "t0": 38.7,
-        "t1": 44.4
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Instead of bones inside, each arthropod wears a tough outer shell called an exoskeleton.",
-        "t0": 44.4,
-        "t1": 50.0
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "That shell works like a suit of armor and keeps the soft body inside safe from harm.",
-        "t0": 50.0,
-        "t1": 55.64
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "As a young arthropod grows bigger, it sheds its old shell and grows a fresh one to fit its new size.",
-        "t0": 55.64,
-        "t1": 62.26
-      },
-      {
-        "idx": 13,
-        "kind": "subhead",
-        "text": "Ocean Sponges and Medicine Clues",
-        "t0": 62.26,
-        "t1": 64.84
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Ocean sponges are another kind of invertebrate, and they form one of the sea's smallest animal groups.",
-        "t0": 65.14,
-        "t1": 70.88
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "A sponge has no legs or fins, so it stays fixed to one spot on a reef for its whole life.",
-        "t0": 70.88,
-        "t1": 76.64
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "It takes food out of seawater through hollow tubes filled with openings called pores.",
-        "t0": 76.64,
-        "t1": 80.88
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Sponges do not have many enemies, yet they still guard themselves well.",
-        "t0": 80.88,
-        "t1": 85.18
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "A sponge can send toxins into the water around it to stop attackers.",
-        "t0": 85.18,
-        "t1": 89.08
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Scientists have even found ways to turn some sponge toxins into medicines for people.",
-        "t0": 89.08,
-        "t1": 94.08
-      },
-      {
-        "idx": 20,
-        "kind": "subhead",
-        "text": "Earthworms and Earth's 98 Percent Majority",
-        "t0": 94.08,
-        "t1": 97.34
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Have you ever spotted earthworms wiggling on wet sidewalks after a rainstorm?",
-        "t0": 97.34,
-        "t1": 101.74
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "An earthworm has no arms, no legs, and no eyes.",
-        "t0": 101.74,
-        "t1": 105.34
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Instead, its body is made of many ring-like segments.",
-        "t0": 105.34,
-        "t1": 108.7
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "The number of segments an earthworm grows depends on how much it eats.",
-        "t0": 108.7,
-        "t1": 112.66
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Worms that eat plenty of food build more segments, while worms with less food have fewer.",
-        "t0": 112.66,
-        "t1": 118.05
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Earthworms eat dead leaves in the dirt, and their waste helps garden plants grow strong.",
-        "t0": 118.35,
-        "t1": 123.19
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
-        "t0": 123.19,
-        "t1": 130.47
-      }
-    ]
-  },
   "p06": {
     "audio": "p06.mp3",
     "folio": 6,
@@ -2889,6 +2683,212 @@
         "text": "Once a fresh seed sprouts, the life cycle rolls on again.",
         "t0": 133.95,
         "t1": 137.83
+      }
+    ]
+  },
+  "p26": {
+    "audio": "p26.mp3",
+    "folio": 26,
+    "folios": [
+      26,
+      27
+    ],
+    "strand": "informational",
+    "title": "Spineless Wonders: Animals Without Backbones",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 130.47,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "Living Without a Spine",
+        "t0": 3.34,
+        "t1": 5.14
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Stop and imagine how you would move if you had no spine or ribs inside your back.",
+        "t0": 5.14,
+        "t1": 10.4
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Animals that lack a backbone are called invertebrates.",
+        "t0": 10.4,
+        "t1": 13.92
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Some of the best-known invertebrates in nature are arthropods, ocean sponges, and earthworms.",
+        "t0": 13.92,
+        "t1": 20.32
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "Arthropods Wear Outer Armor",
+        "t0": 20.32,
+        "t1": 22.5
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Arthropods make up the biggest group of invertebrates in the world.",
+        "t0": 22.5,
+        "t1": 26.72
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Insects, spiders, centipedes, and lobsters all belong to this huge family.",
+        "t0": 26.72,
+        "t1": 32.4
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Look closely at an ant or a lobster and you will see its body divided into sections called segments.",
+        "t0": 32.4,
+        "t1": 38.7
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Arthropods also walk on jointed legs that bend and fold just like human knees and elbows.",
+        "t0": 38.7,
+        "t1": 44.4
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Instead of bones inside, each arthropod wears a tough outer shell called an exoskeleton.",
+        "t0": 44.4,
+        "t1": 50.0
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "That shell works like a suit of armor and keeps the soft body inside safe from harm.",
+        "t0": 50.0,
+        "t1": 55.64
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "As a young arthropod grows bigger, it sheds its old shell and grows a fresh one to fit its new size.",
+        "t0": 55.64,
+        "t1": 62.26
+      },
+      {
+        "idx": 13,
+        "kind": "subhead",
+        "text": "Ocean Sponges and Medicine Clues",
+        "t0": 62.26,
+        "t1": 64.84
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Ocean sponges are another kind of invertebrate, and they form one of the sea's smallest animal groups.",
+        "t0": 65.14,
+        "t1": 70.88
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "A sponge has no legs or fins, so it stays fixed to one spot on a reef for its whole life.",
+        "t0": 70.88,
+        "t1": 76.64
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "It takes food out of seawater through hollow tubes filled with openings called pores.",
+        "t0": 76.64,
+        "t1": 80.88
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Sponges do not have many enemies, yet they still guard themselves well.",
+        "t0": 80.88,
+        "t1": 85.18
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "A sponge can send toxins into the water around it to stop attackers.",
+        "t0": 85.18,
+        "t1": 89.08
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Scientists have even found ways to turn some sponge toxins into medicines for people.",
+        "t0": 89.08,
+        "t1": 94.08
+      },
+      {
+        "idx": 20,
+        "kind": "subhead",
+        "text": "Earthworms and Earth's 98 Percent Majority",
+        "t0": 94.08,
+        "t1": 97.34
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Have you ever spotted earthworms wiggling on wet sidewalks after a rainstorm?",
+        "t0": 97.34,
+        "t1": 101.74
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "An earthworm has no arms, no legs, and no eyes.",
+        "t0": 101.74,
+        "t1": 105.34
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Instead, its body is made of many ring-like segments.",
+        "t0": 105.34,
+        "t1": 108.7
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "The number of segments an earthworm grows depends on how much it eats.",
+        "t0": 108.7,
+        "t1": 112.66
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Worms that eat plenty of food build more segments, while worms with less food have fewer.",
+        "t0": 112.66,
+        "t1": 118.05
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Earthworms eat dead leaves in the dirt, and their waste helps garden plants grow strong.",
+        "t0": 118.35,
+        "t1": 123.19
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
+        "t0": 123.19,
+        "t1": 130.47
       }
     ]
   },
@@ -3619,6 +3619,149 @@
       }
     ]
   },
+  "p94": {
+    "audio": "p94.mp3",
+    "folio": 94,
+    "folios": [
+      94,
+      95
+    ],
+    "strand": "literature",
+    "title": "Abadeja and the Enchanted Chicken",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 100.87,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "In a village in the Philippines lived a girl named Abadeja whose father wed again after her mother died.",
+        "t0": 2.28,
+        "t1": 8.34
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Her stepmother disliked Abadeja's calm ways and gave her tasks no person could finish.",
+        "t0": 8.34,
+        "t1": 13.86
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "One day she handed Abadeja a black cloth and a white cloth and ordered her to wash them in the creek until their colors traded places.",
+        "t0": 13.86,
+        "t1": 21.58
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Abadeja scrubbed by the bank until her hands grew sore, yet the colors stayed the same.",
+        "t0": 21.58,
+        "t1": 26.98
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Just then a kind spirit stepped out of the trees, washed both cloths clean, and gave Abadeja a pet chicken to keep her company.",
+        "t0": 26.98,
+        "t1": 34.98
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Weeks later, the stepmother grew jealous and cooked the bird for supper, leaving Abadeja heartbroken over losing her friend.",
+        "t0": 34.98,
+        "t1": 42.06
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The spirit came back to comfort her and whispered, \"Plant the feet of the chicken in the forest.\"",
+        "t0": 42.06,
+        "t1": 47.68
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Abadeja made a garden in a woods clearing and buried them there.",
+        "t0": 47.68,
+        "t1": 51.79
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Overnight, tall trees sprouted and hung with silk dresses and rings of gold.",
+        "t0": 52.09,
+        "t1": 56.71
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "One afternoon, a prince walked through the woods and found the grove of treasure trees.",
+        "t0": 56.71,
+        "t1": 61.45
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "He picked a ring from a branch and slipped it onto his finger, yet the band clamped shut and would not budge.",
+        "t0": 61.45,
+        "t1": 67.55
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Healers from across the island tried oil and soap, but the ring stayed stuck.",
+        "t0": 67.55,
+        "t1": 71.99
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "At last the prince had a dream telling him that only the girl who planted the grove could slip the ring free.",
+        "t0": 71.99,
+        "t1": 77.91
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Guards brought women from every town to the courtyard, yet none could move the ring.",
+        "t0": 77.91,
+        "t1": 82.65
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "When the prince reached Abadeja's house, her stepmother hid her behind the stove.",
+        "t0": 82.65,
+        "t1": 87.07
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Hearing her father call, Abadeja stepped out into the yard.",
+        "t0": 87.07,
+        "t1": 90.85
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "The moment her hand touched the band, the ring slid off with ease.",
+        "t0": 90.85,
+        "t1": 94.75
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Seeing her honesty and grace, the prince asked Abadeja to marry him, and she pardoned her stepmother.",
+        "t0": 94.75,
+        "t1": 100.87
+      }
+    ]
+  },
   "p106": {
     "audio": "p106.mp3",
     "folio": 106,
@@ -3909,149 +4052,6 @@
         "text": "Later she broke one more barrier by serving as the first Hispanic director of NASA's Johnson Space Center.",
         "t0": 89.9,
         "t1": 96.02
-      }
-    ]
-  },
-  "p94": {
-    "audio": "p94.mp3",
-    "folio": 94,
-    "folios": [
-      94,
-      95
-    ],
-    "strand": "literature",
-    "title": "Abadeja and the Enchanted Chicken",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 100.87,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "In a village in the Philippines lived a girl named Abadeja whose father wed again after her mother died.",
-        "t0": 2.28,
-        "t1": 8.34
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Her stepmother disliked Abadeja's calm ways and gave her tasks no person could finish.",
-        "t0": 8.34,
-        "t1": 13.86
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "One day she handed Abadeja a black cloth and a white cloth and ordered her to wash them in the creek until their colors traded places.",
-        "t0": 13.86,
-        "t1": 21.58
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Abadeja scrubbed by the bank until her hands grew sore, yet the colors stayed the same.",
-        "t0": 21.58,
-        "t1": 26.98
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Just then a kind spirit stepped out of the trees, washed both cloths clean, and gave Abadeja a pet chicken to keep her company.",
-        "t0": 26.98,
-        "t1": 34.98
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Weeks later, the stepmother grew jealous and cooked the bird for supper, leaving Abadeja heartbroken over losing her friend.",
-        "t0": 34.98,
-        "t1": 42.06
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The spirit came back to comfort her and whispered, \"Plant the feet of the chicken in the forest.\"",
-        "t0": 42.06,
-        "t1": 47.68
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Abadeja made a garden in a woods clearing and buried them there.",
-        "t0": 47.68,
-        "t1": 51.79
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Overnight, tall trees sprouted and hung with silk dresses and rings of gold.",
-        "t0": 52.09,
-        "t1": 56.71
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "One afternoon, a prince walked through the woods and found the grove of treasure trees.",
-        "t0": 56.71,
-        "t1": 61.45
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "He picked a ring from a branch and slipped it onto his finger, yet the band clamped shut and would not budge.",
-        "t0": 61.45,
-        "t1": 67.55
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Healers from across the island tried oil and soap, but the ring stayed stuck.",
-        "t0": 67.55,
-        "t1": 71.99
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "At last the prince had a dream telling him that only the girl who planted the grove could slip the ring free.",
-        "t0": 71.99,
-        "t1": 77.91
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Guards brought women from every town to the courtyard, yet none could move the ring.",
-        "t0": 77.91,
-        "t1": 82.65
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "When the prince reached Abadeja's house, her stepmother hid her behind the stove.",
-        "t0": 82.65,
-        "t1": 87.07
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Hearing her father call, Abadeja stepped out into the yard.",
-        "t0": 87.07,
-        "t1": 90.85
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "The moment her hand touched the band, the ring slid off with ease.",
-        "t0": 90.85,
-        "t1": 94.75
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Seeing her honesty and grace, the prince asked Abadeja to marry him, and she pardoned her stepmother.",
-        "t0": 94.75,
-        "t1": 100.87
       }
     ]
   }

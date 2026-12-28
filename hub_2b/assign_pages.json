@@ -447,27 +447,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Folktale Comparison Matrix · Two Uninvited Visitors — Compare Scrapefoot (pages 6–7) with the classic Goldilocks tale."
-        },
-        {
-          "type": "science_stages_matrix",
-          "title": "Scrapefoot at the Castle vs. Goldilocks at the Cottage",
-          "stages": [
-            {
-              "stage": "Bears' Home",
-              "example": "Scrapefoot (Unit 1): A strong stone castle deep in the woods. | Classic Goldilocks Tale: A cozy wooden cottage in the forest."
-            },
-            {
-              "stage": "1. Visitor & Bowls",
-              "clue": "Compare Scrapefoot (Unit 1) and Classic Goldilocks Tale",
-              "lines": 2
-            },
-            {
-              "stage": "2. Chairs, Beds & Exit",
-              "clue": "Compare Scrapefoot (Unit 1) and Classic Goldilocks Tale",
-              "lines": 2
-            }
-          ]
+          "text": "Folktale Venn Diagram · Two Uninvited Visitors — Compare Scrapefoot (pages 6–7) with the classic Goldilocks tale."
         }
       ]
     },
@@ -7494,7 +7474,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Compare Two Aesop Fables (3 Points): 11. How did BOTH Fox (Unit 3, pages 36–37) and the shepherd boy (page 98) hurt themselves by playing tricks?",
+              "stem": "Part D · Compare Two Aesop Fables (3 Points): 11. How did both Fox (Unit 3, pages 36–37) and the shepherd boy (page 98) hurt themselves by playing tricks?",
               "lines": 4
             }
           ]
@@ -7816,13 +7796,13 @@
             {
               "label": "5. Cool Fall Flight",
               "example": "",
-              "starter": "When fall days grow cool, monarchs",
+              "starter": "",
               "lines": 3
             },
             {
               "label": "6. Southern Woods",
               "example": "",
-              "starter": "Thousands of monarchs cluster on",
+              "starter": "",
               "lines": 3
             }
           ]

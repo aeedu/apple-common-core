@@ -587,7 +587,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Reflection on Teamwork: 4. Why did BOTH the prince and the swallow need each other to help the town?",
+              "stem": "Part B · Reflection on Teamwork: 4. Why did both the prince and the swallow need each other to help the town?",
               "lines": 6
             }
           ]
@@ -1585,19 +1585,19 @@
             {
               "label": "1. Creatures Inside Liam's Hoop (p. 22)",
               "example": "",
-              "starter": "Through his lens, Liam spotted",
+              "starter": "",
               "lines": 2
             },
             {
               "label": "2. How Plants & Bugs Depend on Each Other (p. 23)",
               "example": "",
-              "starter": "Inside the micro-habitat, clover roots",
+              "starter": "",
               "lines": 2
             },
             {
               "label": "3. Shade vs. Sun Discovery (p. 23)",
               "example": "",
-              "starter": "Circles under oak trees held",
+              "starter": "",
               "lines": 2
             }
           ]
@@ -3168,6 +3168,16 @@
               ]
             }
           ]
+        },
+        {
+          "type": "sentence_doctor",
+          "items": [
+            {
+              "num": "Write",
+              "stem": "Part B · Quick Apply: Write one sentence about a guide dog using one describing adjective and one -ly how-adverb.",
+              "lines": 2
+            }
+          ]
         }
       ]
     },
@@ -4104,32 +4114,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Dinner 1 vs. Dinner 2 Comparison Matrix — Compare Fox's dinner (p. 56) with Stork's dinner (p. 57) to see how the mirrored twist teaches empathy."
-        },
-        {
-          "type": "science_stages_matrix",
-          "title": "Mirrored Dinners in 'The Fox and the Tall Stork'",
-          "stages": [
-            {
-              "stage": "Dish Served (Model)",
-              "example": "Dinner 1 · Fox's Cottage (p. 56): Broth poured onto flat, shallow stone plates. | Dinner 2 · Stork's Cottage (p. 57): Hot stew poured into tall clay pitchers with narrow necks."
-            },
-            {
-              "stage": "1. Guest's Struggle",
-              "clue": "Compare Dinner 1 · Fox's Cottage (p. 56) and Dinner 2 · Stork's Cottage (p. 57)",
-              "lines": 2
-            },
-            {
-              "stage": "2. Host's Goal",
-              "clue": "Compare Dinner 1 · Fox's Cottage (p. 56) and Dinner 2 · Stork's Cottage (p. 57)",
-              "lines": 2
-            },
-            {
-              "stage": "3. Ending Result",
-              "clue": "Compare Dinner 1 · Fox's Cottage (p. 56) and Dinner 2 · Stork's Cottage (p. 57)",
-              "lines": 2
-            }
-          ]
+          "text": "Part A · Dinner 1 vs. Dinner 2 Venn Diagram — Compare Fox's dinner (p. 56) with Stork's dinner (p. 57) to see how the mirrored twist teaches empathy."
         },
         {
           "type": "sentence_doctor",
@@ -6964,7 +6949,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Unit 6 Poetry Check: 7. How do BOTH poems on pages 86–87 add a playful surprise at the end?",
+              "stem": "Unit 6 Poetry Check: 7. How do both poems on pages 86–87 add a playful surprise at the end?",
               "lines": 2
             }
           ]

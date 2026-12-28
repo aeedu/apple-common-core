@@ -887,184 +887,6 @@
         }
       ]
     },
-    "p66": {
-      "audio": "p66.mp3",
-      "folio": 66,
-      "folios": [
-        66,
-        67
-      ],
-      "strand": "informational",
-      "title": "Atlas to the Rescue: Robots Built to Save Lives",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 116.22,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "When an earthquake cracks a bridge or smoke fills a factory, firefighters face a tough problem.",
-          "t0": 3.4,
-          "t1": 9.46
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Rushing inside right away could cost them their lives.",
-          "t0": 9.46,
-          "t1": 12.9
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "What if a steel helper stepped into danger ahead of them?",
-          "t0": 12.9,
-          "t1": 16.5
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "It could test floors, shut off gas pipes, and force blocked doors.",
-          "t0": 16.5,
-          "t1": 21.24
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Engineers in Massachusetts built a six-foot humanoid rescue robot named Atlas for that exact job.",
-          "t0": 21.24,
-          "t1": 27.38
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Designers tested joints in laboratories before bringing prototypes outdoors.",
-          "t0": 27.38,
-          "t1": 31.94
-        },
-        {
-          "idx": 7,
-          "kind": "subhead",
-          "text": "Two Legs, Laser Eyes, and Quick Balance",
-          "t0": 31.94,
-          "t1": 35.14
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Robots on wheels roll smoothly down hospital halls.",
-          "t0": 35.14,
-          "t1": 38.74
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "On broken stairs or piles of bricks, however, wheels get stuck in seconds.",
-          "t0": 38.74,
-          "t1": 43.66
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Remember that buildings, ladders, and fire valves are all built to fit human hands and feet.",
-          "t0": 43.66,
-          "t1": 49.54
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "For that reason, makers gave Atlas two legs, twenty-eight moving joints, and gripping hands.",
-          "t0": 49.54,
-          "t1": 55.94
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Atlas can climb steps, turn door handles, and hold hoses.",
-          "t0": 55.94,
-          "t1": 60.08
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Inside its head spin laser sensors and twin cameras.",
-          "t0": 60.08,
-          "t1": 63.67
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Thirty times each second, those eyes map rough rubble on the floor.",
-          "t0": 63.97,
-          "t1": 68.01
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Even if a falling board bumps its shoulder, quick computers shift Atlas's feet so it catches its balance like a skilled skater.",
-          "t0": 68.01,
-          "t1": 74.75
-        },
-        {
-          "idx": 16,
-          "kind": "subhead",
-          "text": "Humans and Robots Working as One Team",
-          "t0": 74.75,
-          "t1": 77.29
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Atlas does not make choices all by itself.",
-          "t0": 77.29,
-          "t1": 80.03
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "During rescue tests, human pilots sit safely outside the smoke watching bright video screens to guide Atlas remotely.",
-          "t0": 80.03,
-          "t1": 86.51
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "On outdoor practice courses, engineers stack tilted concrete blocks and leaking water pipes so pilots can rehearse tricky rescue moves before real storms strike.",
-          "t0": 86.51,
-          "t1": 95.59
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "With simple button clicks, pilots tell the robot to lift fallen wood beams, turn red water valves, or carry first-aid kits to trapped workers.",
-          "t0": 95.59,
-          "t1": 103.49
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Machines will never replace courageous firefighters.",
-          "t0": 103.49,
-          "t1": 106.49
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Instead, they lend a hand during the riskiest minutes so every rescuer returns safely.",
-          "t0": 106.49,
-          "t1": 111.63
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Operators practiced steering the robot through doorways, stairs, and smoke.",
-          "t0": 111.63,
-          "t1": 116.22
-        }
-      ]
-    },
     "p62": {
       "audio": "p62.mp3",
       "folio": 62,
@@ -1247,6 +1069,184 @@
           "text": "Making one responsible phone call protects the whole pond ecosystem.",
           "t0": 117.97,
           "t1": 122.25
+        }
+      ]
+    },
+    "p66": {
+      "audio": "p66.mp3",
+      "folio": 66,
+      "folios": [
+        66,
+        67
+      ],
+      "strand": "informational",
+      "title": "Atlas to the Rescue: Robots Built to Save Lives",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 116.22,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "When an earthquake cracks a bridge or smoke fills a factory, firefighters face a tough problem.",
+          "t0": 3.4,
+          "t1": 9.46
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Rushing inside right away could cost them their lives.",
+          "t0": 9.46,
+          "t1": 12.9
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "What if a steel helper stepped into danger ahead of them?",
+          "t0": 12.9,
+          "t1": 16.5
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "It could test floors, shut off gas pipes, and force blocked doors.",
+          "t0": 16.5,
+          "t1": 21.24
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Engineers in Massachusetts built a six-foot humanoid rescue robot named Atlas for that exact job.",
+          "t0": 21.24,
+          "t1": 27.38
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Designers tested joints in laboratories before bringing prototypes outdoors.",
+          "t0": 27.38,
+          "t1": 31.94
+        },
+        {
+          "idx": 7,
+          "kind": "subhead",
+          "text": "Two Legs, Laser Eyes, and Quick Balance",
+          "t0": 31.94,
+          "t1": 35.14
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Robots on wheels roll smoothly down hospital halls.",
+          "t0": 35.14,
+          "t1": 38.74
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "On broken stairs or piles of bricks, however, wheels get stuck in seconds.",
+          "t0": 38.74,
+          "t1": 43.66
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Remember that buildings, ladders, and fire valves are all built to fit human hands and feet.",
+          "t0": 43.66,
+          "t1": 49.54
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "For that reason, makers gave Atlas two legs, twenty-eight moving joints, and gripping hands.",
+          "t0": 49.54,
+          "t1": 55.94
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Atlas can climb steps, turn door handles, and hold hoses.",
+          "t0": 55.94,
+          "t1": 60.08
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Inside its head spin laser sensors and twin cameras.",
+          "t0": 60.08,
+          "t1": 63.67
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Thirty times each second, those eyes map rough rubble on the floor.",
+          "t0": 63.97,
+          "t1": 68.01
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Even if a falling board bumps its shoulder, quick computers shift Atlas's feet so it catches its balance like a skilled skater.",
+          "t0": 68.01,
+          "t1": 74.75
+        },
+        {
+          "idx": 16,
+          "kind": "subhead",
+          "text": "Humans and Robots Working as One Team",
+          "t0": 74.75,
+          "t1": 77.29
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Atlas does not make choices all by itself.",
+          "t0": 77.29,
+          "t1": 80.03
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "During rescue tests, human pilots sit safely outside the smoke watching bright video screens to guide Atlas remotely.",
+          "t0": 80.03,
+          "t1": 86.51
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "On outdoor practice courses, engineers stack tilted concrete blocks and leaking water pipes so pilots can rehearse tricky rescue moves before real storms strike.",
+          "t0": 86.51,
+          "t1": 95.59
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "With simple button clicks, pilots tell the robot to lift fallen wood beams, turn red water valves, or carry first-aid kits to trapped workers.",
+          "t0": 95.59,
+          "t1": 103.49
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Machines will never replace courageous firefighters.",
+          "t0": 103.49,
+          "t1": 106.49
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Instead, they lend a hand during the riskiest minutes so every rescuer returns safely.",
+          "t0": 106.49,
+          "t1": 111.63
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Operators practiced steering the robot through doorways, stairs, and smoke.",
+          "t0": 111.63,
+          "t1": 116.22
         }
       ]
     },
@@ -1569,6 +1569,106 @@
         }
       ]
     },
+    "p94": {
+      "audio": "p94.mp3",
+      "folio": 94,
+      "folios": [
+        94
+      ],
+      "strand": "literature",
+      "title": "The Arrow and the Song",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 32.86,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "I shot an arrow into the air,",
+          "t0": 1.6,
+          "t1": 4.1
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "It fell to earth, I knew not where;",
+          "t0": 4.1,
+          "t1": 6.82
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "For, so swiftly it flew, the sight",
+          "t0": 6.82,
+          "t1": 9.18
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Could not follow it in its flight.",
+          "t0": 9.18,
+          "t1": 11.68
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "I breathed a song into the air,",
+          "t0": 11.68,
+          "t1": 14.0
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "It fell to earth, I knew not where;",
+          "t0": 14.0,
+          "t1": 16.84
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "For who has sight so keen and strong,",
+          "t0": 16.84,
+          "t1": 19.9
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "That it can follow the flight of song?",
+          "t0": 19.9,
+          "t1": 22.02
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Long, long afterward, in an oak",
+          "t0": 22.02,
+          "t1": 24.52
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "I found the arrow, still unbroke;",
+          "t0": 24.52,
+          "t1": 27.62
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "And the song, from beginning to end,",
+          "t0": 27.62,
+          "t1": 30.5
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "I found again in the heart of a friend.",
+          "t0": 30.5,
+          "t1": 32.86
+        }
+      ]
+    },
     "p78": {
       "audio": "p78.mp3",
       "folio": 78,
@@ -1744,106 +1844,6 @@
           "text": "Whether neighbors play soccer along Copacabana Beach, share black-bean stew, or march side by side, Rio shows that music and teamwork form a city's soul.",
           "t0": 115.78,
           "t1": 125.08
-        }
-      ]
-    },
-    "p94": {
-      "audio": "p94.mp3",
-      "folio": 94,
-      "folios": [
-        94
-      ],
-      "strand": "literature",
-      "title": "The Arrow and the Song",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 32.86,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "I shot an arrow into the air,",
-          "t0": 1.6,
-          "t1": 4.1
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "It fell to earth, I knew not where;",
-          "t0": 4.1,
-          "t1": 6.82
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "For, so swiftly it flew, the sight",
-          "t0": 6.82,
-          "t1": 9.18
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Could not follow it in its flight.",
-          "t0": 9.18,
-          "t1": 11.68
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "I breathed a song into the air,",
-          "t0": 11.68,
-          "t1": 14.0
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "It fell to earth, I knew not where;",
-          "t0": 14.0,
-          "t1": 16.84
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "For who has sight so keen and strong,",
-          "t0": 16.84,
-          "t1": 19.9
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "That it can follow the flight of song?",
-          "t0": 19.9,
-          "t1": 22.02
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Long, long afterward, in an oak",
-          "t0": 22.02,
-          "t1": 24.52
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "I found the arrow, still unbroke;",
-          "t0": 24.52,
-          "t1": 27.62
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "And the song, from beginning to end,",
-          "t0": 27.62,
-          "t1": 30.5
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "I found again in the heart of a friend.",
-          "t0": 30.5,
-          "t1": 32.86
         }
       ]
     },
@@ -3476,184 +3476,6 @@
       }
     ]
   },
-  "p66": {
-    "audio": "p66.mp3",
-    "folio": 66,
-    "folios": [
-      66,
-      67
-    ],
-    "strand": "informational",
-    "title": "Atlas to the Rescue: Robots Built to Save Lives",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 116.22,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "When an earthquake cracks a bridge or smoke fills a factory, firefighters face a tough problem.",
-        "t0": 3.4,
-        "t1": 9.46
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Rushing inside right away could cost them their lives.",
-        "t0": 9.46,
-        "t1": 12.9
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "What if a steel helper stepped into danger ahead of them?",
-        "t0": 12.9,
-        "t1": 16.5
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "It could test floors, shut off gas pipes, and force blocked doors.",
-        "t0": 16.5,
-        "t1": 21.24
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Engineers in Massachusetts built a six-foot humanoid rescue robot named Atlas for that exact job.",
-        "t0": 21.24,
-        "t1": 27.38
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Designers tested joints in laboratories before bringing prototypes outdoors.",
-        "t0": 27.38,
-        "t1": 31.94
-      },
-      {
-        "idx": 7,
-        "kind": "subhead",
-        "text": "Two Legs, Laser Eyes, and Quick Balance",
-        "t0": 31.94,
-        "t1": 35.14
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Robots on wheels roll smoothly down hospital halls.",
-        "t0": 35.14,
-        "t1": 38.74
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "On broken stairs or piles of bricks, however, wheels get stuck in seconds.",
-        "t0": 38.74,
-        "t1": 43.66
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Remember that buildings, ladders, and fire valves are all built to fit human hands and feet.",
-        "t0": 43.66,
-        "t1": 49.54
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "For that reason, makers gave Atlas two legs, twenty-eight moving joints, and gripping hands.",
-        "t0": 49.54,
-        "t1": 55.94
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Atlas can climb steps, turn door handles, and hold hoses.",
-        "t0": 55.94,
-        "t1": 60.08
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Inside its head spin laser sensors and twin cameras.",
-        "t0": 60.08,
-        "t1": 63.67
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Thirty times each second, those eyes map rough rubble on the floor.",
-        "t0": 63.97,
-        "t1": 68.01
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Even if a falling board bumps its shoulder, quick computers shift Atlas's feet so it catches its balance like a skilled skater.",
-        "t0": 68.01,
-        "t1": 74.75
-      },
-      {
-        "idx": 16,
-        "kind": "subhead",
-        "text": "Humans and Robots Working as One Team",
-        "t0": 74.75,
-        "t1": 77.29
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Atlas does not make choices all by itself.",
-        "t0": 77.29,
-        "t1": 80.03
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "During rescue tests, human pilots sit safely outside the smoke watching bright video screens to guide Atlas remotely.",
-        "t0": 80.03,
-        "t1": 86.51
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "On outdoor practice courses, engineers stack tilted concrete blocks and leaking water pipes so pilots can rehearse tricky rescue moves before real storms strike.",
-        "t0": 86.51,
-        "t1": 95.59
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "With simple button clicks, pilots tell the robot to lift fallen wood beams, turn red water valves, or carry first-aid kits to trapped workers.",
-        "t0": 95.59,
-        "t1": 103.49
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Machines will never replace courageous firefighters.",
-        "t0": 103.49,
-        "t1": 106.49
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Instead, they lend a hand during the riskiest minutes so every rescuer returns safely.",
-        "t0": 106.49,
-        "t1": 111.63
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Operators practiced steering the robot through doorways, stairs, and smoke.",
-        "t0": 111.63,
-        "t1": 116.22
-      }
-    ]
-  },
   "p62": {
     "audio": "p62.mp3",
     "folio": 62,
@@ -3836,6 +3658,184 @@
         "text": "Making one responsible phone call protects the whole pond ecosystem.",
         "t0": 117.97,
         "t1": 122.25
+      }
+    ]
+  },
+  "p66": {
+    "audio": "p66.mp3",
+    "folio": 66,
+    "folios": [
+      66,
+      67
+    ],
+    "strand": "informational",
+    "title": "Atlas to the Rescue: Robots Built to Save Lives",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 116.22,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "When an earthquake cracks a bridge or smoke fills a factory, firefighters face a tough problem.",
+        "t0": 3.4,
+        "t1": 9.46
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Rushing inside right away could cost them their lives.",
+        "t0": 9.46,
+        "t1": 12.9
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "What if a steel helper stepped into danger ahead of them?",
+        "t0": 12.9,
+        "t1": 16.5
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "It could test floors, shut off gas pipes, and force blocked doors.",
+        "t0": 16.5,
+        "t1": 21.24
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Engineers in Massachusetts built a six-foot humanoid rescue robot named Atlas for that exact job.",
+        "t0": 21.24,
+        "t1": 27.38
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Designers tested joints in laboratories before bringing prototypes outdoors.",
+        "t0": 27.38,
+        "t1": 31.94
+      },
+      {
+        "idx": 7,
+        "kind": "subhead",
+        "text": "Two Legs, Laser Eyes, and Quick Balance",
+        "t0": 31.94,
+        "t1": 35.14
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Robots on wheels roll smoothly down hospital halls.",
+        "t0": 35.14,
+        "t1": 38.74
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "On broken stairs or piles of bricks, however, wheels get stuck in seconds.",
+        "t0": 38.74,
+        "t1": 43.66
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Remember that buildings, ladders, and fire valves are all built to fit human hands and feet.",
+        "t0": 43.66,
+        "t1": 49.54
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "For that reason, makers gave Atlas two legs, twenty-eight moving joints, and gripping hands.",
+        "t0": 49.54,
+        "t1": 55.94
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Atlas can climb steps, turn door handles, and hold hoses.",
+        "t0": 55.94,
+        "t1": 60.08
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Inside its head spin laser sensors and twin cameras.",
+        "t0": 60.08,
+        "t1": 63.67
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Thirty times each second, those eyes map rough rubble on the floor.",
+        "t0": 63.97,
+        "t1": 68.01
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Even if a falling board bumps its shoulder, quick computers shift Atlas's feet so it catches its balance like a skilled skater.",
+        "t0": 68.01,
+        "t1": 74.75
+      },
+      {
+        "idx": 16,
+        "kind": "subhead",
+        "text": "Humans and Robots Working as One Team",
+        "t0": 74.75,
+        "t1": 77.29
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Atlas does not make choices all by itself.",
+        "t0": 77.29,
+        "t1": 80.03
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "During rescue tests, human pilots sit safely outside the smoke watching bright video screens to guide Atlas remotely.",
+        "t0": 80.03,
+        "t1": 86.51
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "On outdoor practice courses, engineers stack tilted concrete blocks and leaking water pipes so pilots can rehearse tricky rescue moves before real storms strike.",
+        "t0": 86.51,
+        "t1": 95.59
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "With simple button clicks, pilots tell the robot to lift fallen wood beams, turn red water valves, or carry first-aid kits to trapped workers.",
+        "t0": 95.59,
+        "t1": 103.49
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Machines will never replace courageous firefighters.",
+        "t0": 103.49,
+        "t1": 106.49
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Instead, they lend a hand during the riskiest minutes so every rescuer returns safely.",
+        "t0": 106.49,
+        "t1": 111.63
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Operators practiced steering the robot through doorways, stairs, and smoke.",
+        "t0": 111.63,
+        "t1": 116.22
       }
     ]
   },
@@ -4158,6 +4158,106 @@
       }
     ]
   },
+  "p94": {
+    "audio": "p94.mp3",
+    "folio": 94,
+    "folios": [
+      94
+    ],
+    "strand": "literature",
+    "title": "The Arrow and the Song",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 32.86,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "I shot an arrow into the air,",
+        "t0": 1.6,
+        "t1": 4.1
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "It fell to earth, I knew not where;",
+        "t0": 4.1,
+        "t1": 6.82
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "For, so swiftly it flew, the sight",
+        "t0": 6.82,
+        "t1": 9.18
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Could not follow it in its flight.",
+        "t0": 9.18,
+        "t1": 11.68
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "I breathed a song into the air,",
+        "t0": 11.68,
+        "t1": 14.0
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "It fell to earth, I knew not where;",
+        "t0": 14.0,
+        "t1": 16.84
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "For who has sight so keen and strong,",
+        "t0": 16.84,
+        "t1": 19.9
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "That it can follow the flight of song?",
+        "t0": 19.9,
+        "t1": 22.02
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Long, long afterward, in an oak",
+        "t0": 22.02,
+        "t1": 24.52
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "I found the arrow, still unbroke;",
+        "t0": 24.52,
+        "t1": 27.62
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "And the song, from beginning to end,",
+        "t0": 27.62,
+        "t1": 30.5
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "I found again in the heart of a friend.",
+        "t0": 30.5,
+        "t1": 32.86
+      }
+    ]
+  },
   "p78": {
     "audio": "p78.mp3",
     "folio": 78,
@@ -4333,106 +4433,6 @@
         "text": "Whether neighbors play soccer along Copacabana Beach, share black-bean stew, or march side by side, Rio shows that music and teamwork form a city's soul.",
         "t0": 115.78,
         "t1": 125.08
-      }
-    ]
-  },
-  "p94": {
-    "audio": "p94.mp3",
-    "folio": 94,
-    "folios": [
-      94
-    ],
-    "strand": "literature",
-    "title": "The Arrow and the Song",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 32.86,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "I shot an arrow into the air,",
-        "t0": 1.6,
-        "t1": 4.1
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "It fell to earth, I knew not where;",
-        "t0": 4.1,
-        "t1": 6.82
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "For, so swiftly it flew, the sight",
-        "t0": 6.82,
-        "t1": 9.18
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Could not follow it in its flight.",
-        "t0": 9.18,
-        "t1": 11.68
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "I breathed a song into the air,",
-        "t0": 11.68,
-        "t1": 14.0
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "It fell to earth, I knew not where;",
-        "t0": 14.0,
-        "t1": 16.84
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "For who has sight so keen and strong,",
-        "t0": 16.84,
-        "t1": 19.9
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "That it can follow the flight of song?",
-        "t0": 19.9,
-        "t1": 22.02
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Long, long afterward, in an oak",
-        "t0": 22.02,
-        "t1": 24.52
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "I found the arrow, still unbroke;",
-        "t0": 24.52,
-        "t1": 27.62
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "And the song, from beginning to end,",
-        "t0": 27.62,
-        "t1": 30.5
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "I found again in the heart of a friend.",
-        "t0": 30.5,
-        "t1": 32.86
       }
     ]
   },

@@ -4,6 +4,113 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
+      "folios": [
+        6
+      ],
+      "strand": "literature",
+      "title": "Baker Rosa's Big Red Soup Pot",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 41.57,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Every Saturday, Baker Rosa cooked soup inside her kitchen next door.",
+          "t0": 2.22,
+          "t1": 6.56
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Toby and Ella walked past her window.",
+          "t0": 6.56,
+          "t1": 9.0
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "They smelled carrots, corn, and peas.",
+          "t0": 9.0,
+          "t1": 11.54
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "\"What is inside your pot, Baker Rosa?\"",
+          "t0": 11.54,
+          "t1": 13.44
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Toby asked with a smile.",
+          "t0": 13.44,
+          "t1": 15.86
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Baker Rosa always liked sharing dinner with neighbors on her street.",
+          "t0": 15.86,
+          "t1": 19.6
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "\"Step onto the porch and taste some,\" she answered.",
+          "t0": 19.6,
+          "t1": 22.8
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "She filled two bowls with a spoon and handed each visitor a roll.",
+          "t0": 22.8,
+          "t1": 26.58
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Toby and Ella tasted the soup.",
+          "t0": 26.58,
+          "t1": 29.0
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "They also carried a jar home for Mom and Dad.",
+          "t0": 29.0,
+          "t1": 31.48
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Later that afternoon, the children wanted to thank Baker Rosa.",
+          "t0": 31.48,
+          "t1": 35.18
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "They painted a wood spoon rest and tied a bow on top.",
+          "t0": 35.18,
+          "t1": 38.5
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "\"Thank you for your treat,\" they cheered at her door.",
+          "t0": 38.5,
+          "t1": 41.57
+        }
+      ]
+    },
     "p08": {
       "audio": "p08.mp3",
       "folio": 8,
@@ -115,241 +222,6 @@
           "text": "Your fruit bowl starts with help from me!",
           "t0": 43.78,
           "t1": 46.811
-        }
-      ]
-    },
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
-      "folios": [
-        6
-      ],
-      "strand": "literature",
-      "title": "Baker Rosa's Big Red Soup Pot",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 41.57,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Every Saturday, Baker Rosa cooked soup inside her kitchen next door.",
-          "t0": 2.22,
-          "t1": 6.56
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Toby and Ella walked past her window.",
-          "t0": 6.56,
-          "t1": 9.0
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "They smelled carrots, corn, and peas.",
-          "t0": 9.0,
-          "t1": 11.54
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "\"What is inside your pot, Baker Rosa?\"",
-          "t0": 11.54,
-          "t1": 13.44
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Toby asked with a smile.",
-          "t0": 13.44,
-          "t1": 15.86
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Baker Rosa always liked sharing dinner with neighbors on her street.",
-          "t0": 15.86,
-          "t1": 19.6
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "\"Step onto the porch and taste some,\" she answered.",
-          "t0": 19.6,
-          "t1": 22.8
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "She filled two bowls with a spoon and handed each visitor a roll.",
-          "t0": 22.8,
-          "t1": 26.58
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Toby and Ella tasted the soup.",
-          "t0": 26.58,
-          "t1": 29.0
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "They also carried a jar home for Mom and Dad.",
-          "t0": 29.0,
-          "t1": 31.48
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Later that afternoon, the children wanted to thank Baker Rosa.",
-          "t0": 31.48,
-          "t1": 35.18
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "They painted a wood spoon rest and tied a bow on top.",
-          "t0": 35.18,
-          "t1": 38.5
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "\"Thank you for your treat,\" they cheered at her door.",
-          "t0": 38.5,
-          "t1": 41.57
-        }
-      ]
-    },
-    "p48": {
-      "audio": "p48.mp3",
-      "folio": 48,
-      "folios": [
-        48
-      ],
-      "strand": "literature",
-      "title": "The Lion and the Helpful Little Mouse",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 48.54,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "One afternoon, a lion slept under a shady tree.",
-          "t0": 2.54,
-          "t1": 5.78
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "A mouse ran across the grass and bumped right into the lion's nose.",
-          "t0": 5.78,
-          "t1": 9.98
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "The lion woke up with a growl.",
-          "t0": 9.98,
-          "t1": 12.0
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "He placed his paw over the mouse.",
-          "t0": 12.0,
-          "t1": 14.22
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "\"Please spare me, King,\" squeaked the mouse.",
-          "t0": 14.22,
-          "t1": 17.34
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "\"If you let me go today, I promise to help you someday.\"",
-          "t0": 17.34,
-          "t1": 21.02
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The lion laughed softly.",
-          "t0": 21.02,
-          "t1": 23.02
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "How could a tiny mouse ever help a lion?",
-          "t0": 23.02,
-          "t1": 25.64
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Still, he lifted his paw and let the mouse run home.",
-          "t0": 25.64,
-          "t1": 29.22
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "A week later, hunters tied a rope net between two trees.",
-          "t0": 29.22,
-          "t1": 33.0
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "The lion walked right into the trap.",
-          "t0": 33.0,
-          "t1": 35.32
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "His roars echoed across the grass.",
-          "t0": 35.32,
-          "t1": 37.7
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "The mouse heard that cry and ran back.",
-          "t0": 37.7,
-          "t1": 40.24
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "He climbed the net and gnawed through the ropes.",
-          "t0": 40.24,
-          "t1": 43.24
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "At last, the lion stepped free.",
-          "t0": 43.24,
-          "t1": 45.64
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Even one little friend can become a hero.",
-          "t0": 45.64,
-          "t1": 48.54
         }
       ]
     },
@@ -706,6 +578,134 @@
           "text": "Goldilocks woke up, gasped at the bears, and ran home.",
           "t0": 85.02,
           "t1": 89.46
+        }
+      ]
+    },
+    "p48": {
+      "audio": "p48.mp3",
+      "folio": 48,
+      "folios": [
+        48
+      ],
+      "strand": "literature",
+      "title": "The Lion and the Helpful Little Mouse",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 48.54,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "One afternoon, a lion slept under a shady tree.",
+          "t0": 2.54,
+          "t1": 5.78
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "A mouse ran across the grass and bumped right into the lion's nose.",
+          "t0": 5.78,
+          "t1": 9.98
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "The lion woke up with a growl.",
+          "t0": 9.98,
+          "t1": 12.0
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "He placed his paw over the mouse.",
+          "t0": 12.0,
+          "t1": 14.22
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"Please spare me, King,\" squeaked the mouse.",
+          "t0": 14.22,
+          "t1": 17.34
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"If you let me go today, I promise to help you someday.\"",
+          "t0": 17.34,
+          "t1": 21.02
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The lion laughed softly.",
+          "t0": 21.02,
+          "t1": 23.02
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "How could a tiny mouse ever help a lion?",
+          "t0": 23.02,
+          "t1": 25.64
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Still, he lifted his paw and let the mouse run home.",
+          "t0": 25.64,
+          "t1": 29.22
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "A week later, hunters tied a rope net between two trees.",
+          "t0": 29.22,
+          "t1": 33.0
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "The lion walked right into the trap.",
+          "t0": 33.0,
+          "t1": 35.32
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "His roars echoed across the grass.",
+          "t0": 35.32,
+          "t1": 37.7
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "The mouse heard that cry and ran back.",
+          "t0": 37.7,
+          "t1": 40.24
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "He climbed the net and gnawed through the ropes.",
+          "t0": 40.24,
+          "t1": 43.24
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "At last, the lion stepped free.",
+          "t0": 43.24,
+          "t1": 45.64
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Even one little friend can become a hero.",
+          "t0": 45.64,
+          "t1": 48.54
         }
       ]
     },
@@ -1574,16 +1574,6 @@
     }
   },
   "openers": {
-    "u1_opener": {
-      "audio": "u1_opener.mp3",
-      "unit_num": 1,
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 23.611,
-      "text": "Unit 1. Neighbors & Busy Pollinators · Kind Actions. Spot root words and endings (-s, -ed, -ing). Find story details, an 'I' poem speaker, and AABB rhyme. Write one kind thing you did for a family member or neighbor.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u2_opener": {
       "audio": "u2_opener.mp3",
       "unit_num": 2,
@@ -1592,6 +1582,16 @@
       "rate": "+0%",
       "duration": 18.731,
       "text": "Unit 2. Goldilocks & the Three Bears · Classic Folktales. Use context clues and real-life connections for story words. Map characters, setting, and S.W.B.S.T. folktale events. Write one polite rule you follow when visiting a friend's house.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u1_opener": {
+      "audio": "u1_opener.mp3",
+      "unit_num": 1,
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 23.611,
+      "text": "Unit 1. Neighbors & Busy Pollinators · Kind Actions. Spot root words and endings (-s, -ed, -ing). Find story details, an 'I' poem speaker, and AABB rhyme. Write one kind thing you did for a family member or neighbor.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u3_opener": {
@@ -1634,6 +1634,113 @@
       "text": "Unit 6. Amazing Elephants · Savanna Herds & Zoo Art. Use bold subheadings, glossaries, and prefixes (un-, re-). Find author's reasons and compare two true elephant texts. Write one question you want to find out about wild or zoo elephants.",
       "source_mode": "gemini_aoede_natural_v32"
     }
+  },
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
+    "folios": [
+      6
+    ],
+    "strand": "literature",
+    "title": "Baker Rosa's Big Red Soup Pot",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 41.57,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Every Saturday, Baker Rosa cooked soup inside her kitchen next door.",
+        "t0": 2.22,
+        "t1": 6.56
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Toby and Ella walked past her window.",
+        "t0": 6.56,
+        "t1": 9.0
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "They smelled carrots, corn, and peas.",
+        "t0": 9.0,
+        "t1": 11.54
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "\"What is inside your pot, Baker Rosa?\"",
+        "t0": 11.54,
+        "t1": 13.44
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Toby asked with a smile.",
+        "t0": 13.44,
+        "t1": 15.86
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Baker Rosa always liked sharing dinner with neighbors on her street.",
+        "t0": 15.86,
+        "t1": 19.6
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "\"Step onto the porch and taste some,\" she answered.",
+        "t0": 19.6,
+        "t1": 22.8
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "She filled two bowls with a spoon and handed each visitor a roll.",
+        "t0": 22.8,
+        "t1": 26.58
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Toby and Ella tasted the soup.",
+        "t0": 26.58,
+        "t1": 29.0
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "They also carried a jar home for Mom and Dad.",
+        "t0": 29.0,
+        "t1": 31.48
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Later that afternoon, the children wanted to thank Baker Rosa.",
+        "t0": 31.48,
+        "t1": 35.18
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "They painted a wood spoon rest and tied a bow on top.",
+        "t0": 35.18,
+        "t1": 38.5
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "\"Thank you for your treat,\" they cheered at her door.",
+        "t0": 38.5,
+        "t1": 41.57
+      }
+    ]
   },
   "p08": {
     "audio": "p08.mp3",
@@ -1746,241 +1853,6 @@
         "text": "Your fruit bowl starts with help from me!",
         "t0": 43.78,
         "t1": 46.811
-      }
-    ]
-  },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
-    "folios": [
-      6
-    ],
-    "strand": "literature",
-    "title": "Baker Rosa's Big Red Soup Pot",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 41.57,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Every Saturday, Baker Rosa cooked soup inside her kitchen next door.",
-        "t0": 2.22,
-        "t1": 6.56
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Toby and Ella walked past her window.",
-        "t0": 6.56,
-        "t1": 9.0
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "They smelled carrots, corn, and peas.",
-        "t0": 9.0,
-        "t1": 11.54
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "\"What is inside your pot, Baker Rosa?\"",
-        "t0": 11.54,
-        "t1": 13.44
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Toby asked with a smile.",
-        "t0": 13.44,
-        "t1": 15.86
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Baker Rosa always liked sharing dinner with neighbors on her street.",
-        "t0": 15.86,
-        "t1": 19.6
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "\"Step onto the porch and taste some,\" she answered.",
-        "t0": 19.6,
-        "t1": 22.8
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "She filled two bowls with a spoon and handed each visitor a roll.",
-        "t0": 22.8,
-        "t1": 26.58
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Toby and Ella tasted the soup.",
-        "t0": 26.58,
-        "t1": 29.0
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "They also carried a jar home for Mom and Dad.",
-        "t0": 29.0,
-        "t1": 31.48
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Later that afternoon, the children wanted to thank Baker Rosa.",
-        "t0": 31.48,
-        "t1": 35.18
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "They painted a wood spoon rest and tied a bow on top.",
-        "t0": 35.18,
-        "t1": 38.5
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "\"Thank you for your treat,\" they cheered at her door.",
-        "t0": 38.5,
-        "t1": 41.57
-      }
-    ]
-  },
-  "p48": {
-    "audio": "p48.mp3",
-    "folio": 48,
-    "folios": [
-      48
-    ],
-    "strand": "literature",
-    "title": "The Lion and the Helpful Little Mouse",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 48.54,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "One afternoon, a lion slept under a shady tree.",
-        "t0": 2.54,
-        "t1": 5.78
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "A mouse ran across the grass and bumped right into the lion's nose.",
-        "t0": 5.78,
-        "t1": 9.98
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "The lion woke up with a growl.",
-        "t0": 9.98,
-        "t1": 12.0
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "He placed his paw over the mouse.",
-        "t0": 12.0,
-        "t1": 14.22
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "\"Please spare me, King,\" squeaked the mouse.",
-        "t0": 14.22,
-        "t1": 17.34
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "\"If you let me go today, I promise to help you someday.\"",
-        "t0": 17.34,
-        "t1": 21.02
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The lion laughed softly.",
-        "t0": 21.02,
-        "t1": 23.02
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "How could a tiny mouse ever help a lion?",
-        "t0": 23.02,
-        "t1": 25.64
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Still, he lifted his paw and let the mouse run home.",
-        "t0": 25.64,
-        "t1": 29.22
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "A week later, hunters tied a rope net between two trees.",
-        "t0": 29.22,
-        "t1": 33.0
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "The lion walked right into the trap.",
-        "t0": 33.0,
-        "t1": 35.32
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "His roars echoed across the grass.",
-        "t0": 35.32,
-        "t1": 37.7
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "The mouse heard that cry and ran back.",
-        "t0": 37.7,
-        "t1": 40.24
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "He climbed the net and gnawed through the ropes.",
-        "t0": 40.24,
-        "t1": 43.24
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "At last, the lion stepped free.",
-        "t0": 43.24,
-        "t1": 45.64
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Even one little friend can become a hero.",
-        "t0": 45.64,
-        "t1": 48.54
       }
     ]
   },
@@ -2337,6 +2209,134 @@
         "text": "Goldilocks woke up, gasped at the bears, and ran home.",
         "t0": 85.02,
         "t1": 89.46
+      }
+    ]
+  },
+  "p48": {
+    "audio": "p48.mp3",
+    "folio": 48,
+    "folios": [
+      48
+    ],
+    "strand": "literature",
+    "title": "The Lion and the Helpful Little Mouse",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 48.54,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "One afternoon, a lion slept under a shady tree.",
+        "t0": 2.54,
+        "t1": 5.78
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "A mouse ran across the grass and bumped right into the lion's nose.",
+        "t0": 5.78,
+        "t1": 9.98
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "The lion woke up with a growl.",
+        "t0": 9.98,
+        "t1": 12.0
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "He placed his paw over the mouse.",
+        "t0": 12.0,
+        "t1": 14.22
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"Please spare me, King,\" squeaked the mouse.",
+        "t0": 14.22,
+        "t1": 17.34
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"If you let me go today, I promise to help you someday.\"",
+        "t0": 17.34,
+        "t1": 21.02
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The lion laughed softly.",
+        "t0": 21.02,
+        "t1": 23.02
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "How could a tiny mouse ever help a lion?",
+        "t0": 23.02,
+        "t1": 25.64
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Still, he lifted his paw and let the mouse run home.",
+        "t0": 25.64,
+        "t1": 29.22
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "A week later, hunters tied a rope net between two trees.",
+        "t0": 29.22,
+        "t1": 33.0
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "The lion walked right into the trap.",
+        "t0": 33.0,
+        "t1": 35.32
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "His roars echoed across the grass.",
+        "t0": 35.32,
+        "t1": 37.7
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "The mouse heard that cry and ran back.",
+        "t0": 37.7,
+        "t1": 40.24
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "He climbed the net and gnawed through the ropes.",
+        "t0": 40.24,
+        "t1": 43.24
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "At last, the lion stepped free.",
+        "t0": 43.24,
+        "t1": 45.64
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Even one little friend can become a hero.",
+        "t0": 45.64,
+        "t1": 48.54
       }
     ]
   },

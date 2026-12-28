@@ -2791,27 +2791,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Map vs. Globe Comparison Matrix — Use pages 36–37 to compare a map and a globe."
-        },
-        {
-          "type": "science_stages_matrix",
-          "title": "Comparing Two Geography Tools",
-          "stages": [
-            {
-              "stage": "Shape",
-              "example": "A Flat Map: A flat drawing on paper that shows roads, lakes, and buildings. | A Round Globe: A round ball model shaped just like Earth."
-            },
-            {
-              "stage": "1. What It Shows",
-              "clue": "Compare A Flat Map and A Round Globe",
-              "lines": 2
-            },
-            {
-              "stage": "2. Best Way to Use",
-              "clue": "Compare A Flat Map and A Round Globe",
-              "lines": 2
-            }
-          ]
+          "text": "Part A · Map vs. Globe Venn Diagram — Use pages 36–37 to compare a map and a globe."
         },
         {
           "type": "sentence_doctor",
@@ -3720,7 +3700,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part C · Connect Two Small Helpers (Unit 1 Bee vs. Checkpoint 1 Mouse): 11. How are the orchard bee (page 8) and the little mouse (page 48) BOTH small helpers doing big jobs?",
+              "stem": "Part C · Connect Two Small Helpers (Unit 1 Bee vs. Checkpoint 1 Mouse): 11. How are the orchard bee (page 8) and the little mouse (page 48) both small helpers doing big jobs?",
               "lines": 4
             }
           ]
@@ -4167,13 +4147,13 @@
             {
               "label": "1. Moving & Air",
               "example": "",
-              "starter": "Dolphins use fins, flukes, and a",
+              "starter": "",
               "lines": 5
             },
             {
               "label": "2. Sea Sounds",
               "example": "",
-              "starter": "Dolphins click and whistle to",
+              "starter": "",
               "lines": 5
             }
           ]
@@ -5262,7 +5242,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Trait Synthesis: 3. Why do BOTH the Prince and the Swallow deserve to be called heroes?",
+              "stem": "Part B · Trait Synthesis: 3. Why do both the Prince and the Swallow deserve to be called heroes?",
               "lines": 5
             }
           ]
@@ -6324,13 +6304,13 @@
             {
               "label": "1. Strong & Gentle",
               "example": "",
-              "starter": "Her trunk can lift",
+              "starter": "",
               "lines": 5
             },
             {
               "label": "2. Sharing News",
               "example": "",
-              "starter": "When lions come near,",
+              "starter": "",
               "lines": 5
             }
           ]
@@ -7800,13 +7780,13 @@
             {
               "label": "5. Weight & Size",
               "example": "",
-              "starter": "The bronze bell weighs",
+              "starter": "",
               "lines": 4
             },
             {
               "label": "6. Today's Visitors",
               "example": "",
-              "starter": "Today, guests read",
+              "starter": "",
               "lines": 4
             }
           ]

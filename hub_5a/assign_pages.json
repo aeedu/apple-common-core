@@ -1387,34 +1387,14 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Two-Scientist Comparison Matrix — Complete rows 1–2 with accurate facts from pages 22–23 and 26–27."
-        },
-        {
-          "type": "science_stages_matrix",
-          "title": "Comparing Marie Curie and Albert Einstein",
-          "stages": [
-            {
-              "stage": "Early Obstacle (Model)",
-              "example": "Marie Curie (pp. 22–23): Little money in Warsaw and colleges in Poland barred women from attending. | Albert Einstein (pp. 26–27): Strict teachers misjudged him, and he could not find a college teaching job at first."
-            },
-            {
-              "stage": "1. How They Worked",
-              "clue": "Compare Marie Curie (pp. 22–23) and Albert Einstein (pp. 26–27)",
-              "lines": 2
-            },
-            {
-              "stage": "2. Major Breakthroughs",
-              "clue": "Compare Marie Curie (pp. 22–23) and Albert Einstein (pp. 26–27)",
-              "lines": 2
-            }
-          ]
+          "text": "Part A · Two-Scientist Venn Diagram — Complete each part of the Venn diagram with accurate facts from pages 22–23 and 26–27."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Synthesis Takeaway: 3. What shared habit of mind helped BOTH Curie and Einstein succeed despite early obstacles?",
+              "stem": "Part B · Synthesis Takeaway: 3. What shared habit of mind helped both Curie and Einstein succeed despite early obstacles?",
               "lines": 6
             }
           ]

@@ -4,185 +4,6 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
-    "p22": {
-      "audio": "p22.mp3",
-      "folio": 22,
-      "folios": [
-        22
-      ],
-      "strand": "informational",
-      "title": "Green Trees Give Us Clean Air",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 31.08,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Look at the trees along our street.",
-          "t0": 2.3,
-          "t1": 4.74
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Trees work for people and animals every day.",
-          "t0": 4.74,
-          "t1": 7.82
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Their leaves make shade on summer afternoons.",
-          "t0": 7.82,
-          "t1": 10.98
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Families sit under the branches to rest.",
-          "t0": 10.98,
-          "t1": 13.74
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Trees also help us breathe air.",
-          "t0": 13.74,
-          "t1": 16.02
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Leaves take in dust and send out air for us.",
-          "t0": 16.02,
-          "t1": 19.16
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Roots hold the soil in place when rain falls.",
-          "t0": 19.16,
-          "t1": 22.36
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Birds build nests in the branches.",
-          "t0": 22.36,
-          "t1": 24.78
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Squirrels eat nuts and seeds from the tree.",
-          "t0": 24.78,
-          "t1": 27.68
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "When we plant a tree, we help the Earth.",
-          "t0": 27.68,
-          "t1": 31.08
-        }
-      ]
-    },
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
-      "folios": [
-        6
-      ],
-      "strand": "literature",
-      "title": "Jake Bakes a Birthday Cake",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 32.11,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Today is Grandma's birthday, and Jake has a plan.",
-          "t0": 1.98,
-          "t1": 5.5
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "He stands in the kitchen with Mom.",
-          "t0": 5.5,
-          "t1": 7.7
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "They mix eggs, milk, and sugar in a bowl.",
-          "t0": 7.7,
-          "t1": 11.06
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Next, Mom pours the batter into a pan.",
-          "t0": 11.06,
-          "t1": 13.98
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "The cake bakes inside the oven.",
-          "t0": 13.98,
-          "t1": 16.26
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Jake sits by the table and makes a card.",
-          "t0": 16.26,
-          "t1": 18.9
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Soon a sweet smell fills the house.",
-          "t0": 18.9,
-          "t1": 21.4
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Dad sets the cake on a plate.",
-          "t0": 21.4,
-          "t1": 23.42
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Jake puts six candles on top of the tray.",
-          "t0": 23.42,
-          "t1": 26.24
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Grandma walks in and claps her hands.",
-          "t0": 26.24,
-          "t1": 28.8
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Everyone sings, and Grandma makes a wish.",
-          "t0": 28.8,
-          "t1": 32.11
-        }
-      ]
-    },
     "p08": {
       "audio": "p08.mp3",
       "folio": 8,
@@ -266,6 +87,92 @@
           "text": "Watch it sail across the room.",
           "t0": 31.88,
           "t1": 34.32
+        }
+      ]
+    },
+    "p22": {
+      "audio": "p22.mp3",
+      "folio": 22,
+      "folios": [
+        22
+      ],
+      "strand": "informational",
+      "title": "Green Trees Give Us Clean Air",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 31.08,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Look at the trees along our street.",
+          "t0": 2.3,
+          "t1": 4.74
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Trees work for people and animals every day.",
+          "t0": 4.74,
+          "t1": 7.82
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Their leaves make shade on summer afternoons.",
+          "t0": 7.82,
+          "t1": 10.98
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Families sit under the branches to rest.",
+          "t0": 10.98,
+          "t1": 13.74
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Trees also help us breathe air.",
+          "t0": 13.74,
+          "t1": 16.02
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Leaves take in dust and send out air for us.",
+          "t0": 16.02,
+          "t1": 19.16
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Roots hold the soil in place when rain falls.",
+          "t0": 19.16,
+          "t1": 22.36
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Birds build nests in the branches.",
+          "t0": 22.36,
+          "t1": 24.78
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Squirrels eat nuts and seeds from the tree.",
+          "t0": 24.78,
+          "t1": 27.68
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "When we plant a tree, we help the Earth.",
+          "t0": 27.68,
+          "t1": 31.08
         }
       ]
     },
@@ -369,75 +276,96 @@
         }
       ]
     },
-    "p52": {
-      "audio": "p52.mp3",
-      "folio": 52,
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
       "folios": [
-        52
+        6
       ],
       "strand": "literature",
-      "title": "Five Red Kites High in the Sky",
+      "title": "Jake Bakes a Birthday Cake",
       "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
+      "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 31.811,
+      "duration": 32.11,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
-          "kind": "line",
-          "text": "Five red kites fly up so high,",
-          "t0": 3.66,
-          "t1": 5.98
+          "kind": "sentence",
+          "text": "Today is Grandma's birthday, and Jake has a plan.",
+          "t0": 1.98,
+          "t1": 5.5
         },
         {
           "idx": 2,
-          "kind": "line",
-          "text": "Dancing in the bright, blue sky.",
-          "t0": 5.98,
-          "t1": 10.74
+          "kind": "sentence",
+          "text": "He stands in the kitchen with Mom.",
+          "t0": 5.5,
+          "t1": 7.7
         },
         {
           "idx": 3,
-          "kind": "line",
-          "text": "A cool, fresh breeze begins to blow,",
-          "t0": 10.74,
-          "t1": 15.02
+          "kind": "sentence",
+          "text": "They mix eggs, milk, and sugar in a bowl.",
+          "t0": 7.7,
+          "t1": 11.06
         },
         {
           "idx": 4,
-          "kind": "line",
-          "text": "We run across the grass below!",
-          "t0": 15.02,
-          "t1": 17.8
+          "kind": "sentence",
+          "text": "Next, Mom pours the batter into a pan.",
+          "t0": 11.06,
+          "t1": 13.98
         },
         {
           "idx": 5,
-          "kind": "line",
-          "text": "My new kite climbs above the pine,",
-          "t0": 17.8,
-          "t1": 21.8
+          "kind": "sentence",
+          "text": "The cake bakes inside the oven.",
+          "t0": 13.98,
+          "t1": 16.26
         },
         {
           "idx": 6,
-          "kind": "line",
-          "text": "I hold the string and watch it shine.",
-          "t0": 21.8,
-          "t1": 24.74
+          "kind": "sentence",
+          "text": "Jake sits by the table and makes a card.",
+          "t0": 16.26,
+          "t1": 18.9
         },
         {
           "idx": 7,
-          "kind": "line",
-          "text": "They dip and glide in golden light,",
-          "t0": 24.74,
-          "t1": 28.5
+          "kind": "sentence",
+          "text": "Soon a sweet smell fills the house.",
+          "t0": 18.9,
+          "t1": 21.4
         },
         {
           "idx": 8,
-          "kind": "line",
-          "text": "Until the stars come out at night!",
-          "t0": 28.5,
-          "t1": 31.811
+          "kind": "sentence",
+          "text": "Dad sets the cake on a plate.",
+          "t0": 21.4,
+          "t1": 23.42
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Jake puts six candles on top of the tray.",
+          "t0": 23.42,
+          "t1": 26.24
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Grandma walks in and claps her hands.",
+          "t0": 26.24,
+          "t1": 28.8
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Everyone sings, and Grandma makes a wish.",
+          "t0": 28.8,
+          "t1": 32.11
         }
       ]
     },
@@ -706,6 +634,78 @@
         }
       ]
     },
+    "p52": {
+      "audio": "p52.mp3",
+      "folio": 52,
+      "folios": [
+        52
+      ],
+      "strand": "literature",
+      "title": "Five Red Kites High in the Sky",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 31.811,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "line",
+          "text": "Five red kites fly up so high,",
+          "t0": 3.66,
+          "t1": 5.98
+        },
+        {
+          "idx": 2,
+          "kind": "line",
+          "text": "Dancing in the bright, blue sky.",
+          "t0": 5.98,
+          "t1": 10.74
+        },
+        {
+          "idx": 3,
+          "kind": "line",
+          "text": "A cool, fresh breeze begins to blow,",
+          "t0": 10.74,
+          "t1": 15.02
+        },
+        {
+          "idx": 4,
+          "kind": "line",
+          "text": "We run across the grass below!",
+          "t0": 15.02,
+          "t1": 17.8
+        },
+        {
+          "idx": 5,
+          "kind": "line",
+          "text": "My new kite climbs above the pine,",
+          "t0": 17.8,
+          "t1": 21.8
+        },
+        {
+          "idx": 6,
+          "kind": "line",
+          "text": "I hold the string and watch it shine.",
+          "t0": 21.8,
+          "t1": 24.74
+        },
+        {
+          "idx": 7,
+          "kind": "line",
+          "text": "They dip and glide in golden light,",
+          "t0": 24.74,
+          "t1": 28.5
+        },
+        {
+          "idx": 8,
+          "kind": "line",
+          "text": "Until the stars come out at night!",
+          "t0": 28.5,
+          "t1": 31.811
+        }
+      ]
+    },
     "p54": {
       "audio": "p54.mp3",
       "folio": 54,
@@ -885,185 +885,6 @@
         }
       ]
     },
-    "p82": {
-      "audio": "p82.mp3",
-      "folio": 82,
-      "folios": [
-        82
-      ],
-      "strand": "informational",
-      "title": "Pond Turtles and Sea Turtles",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 28.35,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Pond turtles and sea turtles carry shells.",
-          "t0": 1.94,
-          "t1": 4.4
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Both turtles breathe air and lay eggs on land.",
-          "t0": 4.4,
-          "t1": 7.96
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Still, they live in two homes.",
-          "t0": 7.96,
-          "t1": 9.94
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "A pond turtle swims in lakes.",
-          "t0": 9.94,
-          "t1": 11.86
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "It uses legs to climb up on logs.",
-          "t0": 11.86,
-          "t1": 14.24
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "When danger comes near, it hides inside its shell.",
-          "t0": 14.24,
-          "t1": 17.64
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "A sea turtle lives in the sea.",
-          "t0": 17.64,
-          "t1": 19.78
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "It moves flippers like paddles.",
-          "t0": 19.78,
-          "t1": 21.92
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "It cannot hide in its shell, so it swims through the waves.",
-          "t0": 21.92,
-          "t1": 25.86
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Both turtles like sun and water.",
-          "t0": 25.86,
-          "t1": 28.35
-        }
-      ]
-    },
-    "p66": {
-      "audio": "p66.mp3",
-      "folio": 66,
-      "folios": [
-        66
-      ],
-      "strand": "informational",
-      "title": "George Washington Carver Helps Farm Gardens",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 33.74,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "George Carver loves plants as a boy.",
-          "t0": 3.06,
-          "t1": 5.7
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Neighbors call him the plant helper.",
-          "t0": 5.7,
-          "t1": 8.18
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "He cares for flowers in his yard.",
-          "t0": 8.18,
-          "t1": 10.34
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "He studies at school and becomes a teacher.",
-          "t0": 10.34,
-          "t1": 13.54
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Farmers in the South grow cotton in the dirt each year.",
-          "t0": 13.54,
-          "t1": 16.86
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Soon the soil wears out.",
-          "t0": 16.86,
-          "t1": 19.06
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Carver rides a wagon to visit farms.",
-          "t0": 19.06,
-          "t1": 21.62
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "He teaches farmers to plant peanuts and corn.",
-          "t0": 21.62,
-          "t1": 24.72
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Those crops put food into the dirt.",
-          "t0": 24.72,
-          "t1": 27.18
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Carver makes soap, ink, and oil from peanuts.",
-          "t0": 27.18,
-          "t1": 30.94
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "His ideas help farms across the land.",
-          "t0": 30.94,
-          "t1": 33.74
-        }
-      ]
-    },
     "p68": {
       "audio": "p68.mp3",
       "folio": 68,
@@ -1164,6 +985,271 @@
         }
       ]
     },
+    "p66": {
+      "audio": "p66.mp3",
+      "folio": 66,
+      "folios": [
+        66
+      ],
+      "strand": "informational",
+      "title": "George Washington Carver Helps Farm Gardens",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 33.74,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "George Carver loves plants as a boy.",
+          "t0": 3.06,
+          "t1": 5.7
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Neighbors call him the plant helper.",
+          "t0": 5.7,
+          "t1": 8.18
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "He cares for flowers in his yard.",
+          "t0": 8.18,
+          "t1": 10.34
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "He studies at school and becomes a teacher.",
+          "t0": 10.34,
+          "t1": 13.54
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Farmers in the South grow cotton in the dirt each year.",
+          "t0": 13.54,
+          "t1": 16.86
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Soon the soil wears out.",
+          "t0": 16.86,
+          "t1": 19.06
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Carver rides a wagon to visit farms.",
+          "t0": 19.06,
+          "t1": 21.62
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "He teaches farmers to plant peanuts and corn.",
+          "t0": 21.62,
+          "t1": 24.72
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Those crops put food into the dirt.",
+          "t0": 24.72,
+          "t1": 27.18
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Carver makes soap, ink, and oil from peanuts.",
+          "t0": 27.18,
+          "t1": 30.94
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "His ideas help farms across the land.",
+          "t0": 30.94,
+          "t1": 33.74
+        }
+      ]
+    },
+    "p82": {
+      "audio": "p82.mp3",
+      "folio": 82,
+      "folios": [
+        82
+      ],
+      "strand": "informational",
+      "title": "Pond Turtles and Sea Turtles",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 28.35,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Pond turtles and sea turtles carry shells.",
+          "t0": 1.94,
+          "t1": 4.4
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Both turtles breathe air and lay eggs on land.",
+          "t0": 4.4,
+          "t1": 7.96
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Still, they live in two homes.",
+          "t0": 7.96,
+          "t1": 9.94
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "A pond turtle swims in lakes.",
+          "t0": 9.94,
+          "t1": 11.86
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "It uses legs to climb up on logs.",
+          "t0": 11.86,
+          "t1": 14.24
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "When danger comes near, it hides inside its shell.",
+          "t0": 14.24,
+          "t1": 17.64
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "A sea turtle lives in the sea.",
+          "t0": 17.64,
+          "t1": 19.78
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "It moves flippers like paddles.",
+          "t0": 19.78,
+          "t1": 21.92
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "It cannot hide in its shell, so it swims through the waves.",
+          "t0": 21.92,
+          "t1": 25.86
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Both turtles like sun and water.",
+          "t0": 25.86,
+          "t1": 28.35
+        }
+      ]
+    },
+    "p92": {
+      "audio": "p92.mp3",
+      "folio": 92,
+      "folios": [
+        92
+      ],
+      "strand": "literature",
+      "title": "The Warm Sun and the North Wind",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 35.6,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "The North Wind and the Sun watch a man walk down a road.",
+          "t0": 2.46,
+          "t1": 6.7
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "The man wears a cloak.",
+          "t0": 6.7,
+          "t1": 8.24
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"I am stronger than you,\" brags the Wind.",
+          "t0": 8.24,
+          "t1": 10.78
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "\"Let us see who makes that man take off his cloak.\"",
+          "t0": 10.78,
+          "t1": 14.9
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "First, the Wind blows through the trees.",
+          "t0": 14.9,
+          "t1": 17.92
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Air shakes the branches, so the man wraps his cloak tight.",
+          "t0": 17.92,
+          "t1": 22.0
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The Wind puffs and puffs, yet the coat stays on.",
+          "t0": 22.0,
+          "t1": 25.6
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Next, the Sun shines down from the sky.",
+          "t0": 25.6,
+          "t1": 28.8
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Soon the man feels warm and takes off his cloak with a smile.",
+          "t0": 28.8,
+          "t1": 32.86
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Gentle words work better than force.",
+          "t0": 32.86,
+          "t1": 35.6
+        }
+      ]
+    },
     "p96": {
       "audio": "p96.mp3",
       "folio": 96,
@@ -1256,92 +1342,6 @@
           "t1": 34.28
         }
       ]
-    },
-    "p92": {
-      "audio": "p92.mp3",
-      "folio": 92,
-      "folios": [
-        92
-      ],
-      "strand": "literature",
-      "title": "The Warm Sun and the North Wind",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 35.6,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "The North Wind and the Sun watch a man walk down a road.",
-          "t0": 2.46,
-          "t1": 6.7
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "The man wears a cloak.",
-          "t0": 6.7,
-          "t1": 8.24
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "\"I am stronger than you,\" brags the Wind.",
-          "t0": 8.24,
-          "t1": 10.78
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "\"Let us see who makes that man take off his cloak.\"",
-          "t0": 10.78,
-          "t1": 14.9
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "First, the Wind blows through the trees.",
-          "t0": 14.9,
-          "t1": 17.92
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Air shakes the branches, so the man wraps his cloak tight.",
-          "t0": 17.92,
-          "t1": 22.0
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The Wind puffs and puffs, yet the coat stays on.",
-          "t0": 22.0,
-          "t1": 25.6
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Next, the Sun shines down from the sky.",
-          "t0": 25.6,
-          "t1": 28.8
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Soon the man feels warm and takes off his cloak with a smile.",
-          "t0": 28.8,
-          "t1": 32.86
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Gentle words work better than force.",
-          "t0": 32.86,
-          "t1": 35.6
-        }
-      ]
     }
   },
   "openers": {
@@ -1385,16 +1385,6 @@
       "text": "Unit 4. Day Sky & Night Sky Wonders · Long i & Long u. Read Long i (kite, light, sky) and Long u (flute, cube, new). Read a rhyming kite poem and discover why the moon shines at night.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u5_opener": {
-      "audio": "u5_opener.mp3",
-      "unit_num": 5,
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 24.371,
-      "text": "Unit 5. Farms, Harvest & Giving Thanks · ar and or. Read and spell Bossy R words with ar (barn, star, jar) and or (corn, horn). Read a George Washington Carver biography and a Thanksgiving letter.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u6_opener": {
       "audio": "u6_opener.mp3",
       "unit_num": 6,
@@ -1404,186 +1394,17 @@
       "duration": 22.011,
       "text": "Unit 6. Woodland Friends & Water Homes · er, ir & ur. Read Bossy R teams er (fern), ir (bird, shirt), and ur (nurse, surf). Read a squirrel fantasy story and compare pond turtles and sea turtles.",
       "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "unit_num": 5,
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 24.371,
+      "text": "Unit 5. Farms, Harvest & Giving Thanks · ar and or. Read and spell Bossy R words with ar (barn, star, jar) and or (corn, horn). Read a George Washington Carver biography and a Thanksgiving letter.",
+      "source_mode": "gemini_aoede_natural_v32"
     }
-  },
-  "p22": {
-    "audio": "p22.mp3",
-    "folio": 22,
-    "folios": [
-      22
-    ],
-    "strand": "informational",
-    "title": "Green Trees Give Us Clean Air",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 31.08,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Look at the trees along our street.",
-        "t0": 2.3,
-        "t1": 4.74
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Trees work for people and animals every day.",
-        "t0": 4.74,
-        "t1": 7.82
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Their leaves make shade on summer afternoons.",
-        "t0": 7.82,
-        "t1": 10.98
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Families sit under the branches to rest.",
-        "t0": 10.98,
-        "t1": 13.74
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Trees also help us breathe air.",
-        "t0": 13.74,
-        "t1": 16.02
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Leaves take in dust and send out air for us.",
-        "t0": 16.02,
-        "t1": 19.16
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Roots hold the soil in place when rain falls.",
-        "t0": 19.16,
-        "t1": 22.36
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Birds build nests in the branches.",
-        "t0": 22.36,
-        "t1": 24.78
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Squirrels eat nuts and seeds from the tree.",
-        "t0": 24.78,
-        "t1": 27.68
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "When we plant a tree, we help the Earth.",
-        "t0": 27.68,
-        "t1": 31.08
-      }
-    ]
-  },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
-    "folios": [
-      6
-    ],
-    "strand": "literature",
-    "title": "Jake Bakes a Birthday Cake",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 32.11,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Today is Grandma's birthday, and Jake has a plan.",
-        "t0": 1.98,
-        "t1": 5.5
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "He stands in the kitchen with Mom.",
-        "t0": 5.5,
-        "t1": 7.7
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "They mix eggs, milk, and sugar in a bowl.",
-        "t0": 7.7,
-        "t1": 11.06
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Next, Mom pours the batter into a pan.",
-        "t0": 11.06,
-        "t1": 13.98
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "The cake bakes inside the oven.",
-        "t0": 13.98,
-        "t1": 16.26
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Jake sits by the table and makes a card.",
-        "t0": 16.26,
-        "t1": 18.9
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Soon a sweet smell fills the house.",
-        "t0": 18.9,
-        "t1": 21.4
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Dad sets the cake on a plate.",
-        "t0": 21.4,
-        "t1": 23.42
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Jake puts six candles on top of the tray.",
-        "t0": 23.42,
-        "t1": 26.24
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Grandma walks in and claps her hands.",
-        "t0": 26.24,
-        "t1": 28.8
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Everyone sings, and Grandma makes a wish.",
-        "t0": 28.8,
-        "t1": 32.11
-      }
-    ]
   },
   "p08": {
     "audio": "p08.mp3",
@@ -1668,6 +1489,92 @@
         "text": "Watch it sail across the room.",
         "t0": 31.88,
         "t1": 34.32
+      }
+    ]
+  },
+  "p22": {
+    "audio": "p22.mp3",
+    "folio": 22,
+    "folios": [
+      22
+    ],
+    "strand": "informational",
+    "title": "Green Trees Give Us Clean Air",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 31.08,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Look at the trees along our street.",
+        "t0": 2.3,
+        "t1": 4.74
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Trees work for people and animals every day.",
+        "t0": 4.74,
+        "t1": 7.82
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Their leaves make shade on summer afternoons.",
+        "t0": 7.82,
+        "t1": 10.98
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Families sit under the branches to rest.",
+        "t0": 10.98,
+        "t1": 13.74
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Trees also help us breathe air.",
+        "t0": 13.74,
+        "t1": 16.02
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Leaves take in dust and send out air for us.",
+        "t0": 16.02,
+        "t1": 19.16
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Roots hold the soil in place when rain falls.",
+        "t0": 19.16,
+        "t1": 22.36
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Birds build nests in the branches.",
+        "t0": 22.36,
+        "t1": 24.78
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Squirrels eat nuts and seeds from the tree.",
+        "t0": 24.78,
+        "t1": 27.68
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "When we plant a tree, we help the Earth.",
+        "t0": 27.68,
+        "t1": 31.08
       }
     ]
   },
@@ -1771,75 +1678,96 @@
       }
     ]
   },
-  "p52": {
-    "audio": "p52.mp3",
-    "folio": 52,
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
     "folios": [
-      52
+      6
     ],
     "strand": "literature",
-    "title": "Five Red Kites High in the Sky",
+    "title": "Jake Bakes a Birthday Cake",
     "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
+    "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 31.811,
+    "duration": 32.11,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
-        "kind": "line",
-        "text": "Five red kites fly up so high,",
-        "t0": 3.66,
-        "t1": 5.98
+        "kind": "sentence",
+        "text": "Today is Grandma's birthday, and Jake has a plan.",
+        "t0": 1.98,
+        "t1": 5.5
       },
       {
         "idx": 2,
-        "kind": "line",
-        "text": "Dancing in the bright, blue sky.",
-        "t0": 5.98,
-        "t1": 10.74
+        "kind": "sentence",
+        "text": "He stands in the kitchen with Mom.",
+        "t0": 5.5,
+        "t1": 7.7
       },
       {
         "idx": 3,
-        "kind": "line",
-        "text": "A cool, fresh breeze begins to blow,",
-        "t0": 10.74,
-        "t1": 15.02
+        "kind": "sentence",
+        "text": "They mix eggs, milk, and sugar in a bowl.",
+        "t0": 7.7,
+        "t1": 11.06
       },
       {
         "idx": 4,
-        "kind": "line",
-        "text": "We run across the grass below!",
-        "t0": 15.02,
-        "t1": 17.8
+        "kind": "sentence",
+        "text": "Next, Mom pours the batter into a pan.",
+        "t0": 11.06,
+        "t1": 13.98
       },
       {
         "idx": 5,
-        "kind": "line",
-        "text": "My new kite climbs above the pine,",
-        "t0": 17.8,
-        "t1": 21.8
+        "kind": "sentence",
+        "text": "The cake bakes inside the oven.",
+        "t0": 13.98,
+        "t1": 16.26
       },
       {
         "idx": 6,
-        "kind": "line",
-        "text": "I hold the string and watch it shine.",
-        "t0": 21.8,
-        "t1": 24.74
+        "kind": "sentence",
+        "text": "Jake sits by the table and makes a card.",
+        "t0": 16.26,
+        "t1": 18.9
       },
       {
         "idx": 7,
-        "kind": "line",
-        "text": "They dip and glide in golden light,",
-        "t0": 24.74,
-        "t1": 28.5
+        "kind": "sentence",
+        "text": "Soon a sweet smell fills the house.",
+        "t0": 18.9,
+        "t1": 21.4
       },
       {
         "idx": 8,
-        "kind": "line",
-        "text": "Until the stars come out at night!",
-        "t0": 28.5,
-        "t1": 31.811
+        "kind": "sentence",
+        "text": "Dad sets the cake on a plate.",
+        "t0": 21.4,
+        "t1": 23.42
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Jake puts six candles on top of the tray.",
+        "t0": 23.42,
+        "t1": 26.24
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Grandma walks in and claps her hands.",
+        "t0": 26.24,
+        "t1": 28.8
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Everyone sings, and Grandma makes a wish.",
+        "t0": 28.8,
+        "t1": 32.11
       }
     ]
   },
@@ -2108,6 +2036,78 @@
       }
     ]
   },
+  "p52": {
+    "audio": "p52.mp3",
+    "folio": 52,
+    "folios": [
+      52
+    ],
+    "strand": "literature",
+    "title": "Five Red Kites High in the Sky",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 31.811,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "line",
+        "text": "Five red kites fly up so high,",
+        "t0": 3.66,
+        "t1": 5.98
+      },
+      {
+        "idx": 2,
+        "kind": "line",
+        "text": "Dancing in the bright, blue sky.",
+        "t0": 5.98,
+        "t1": 10.74
+      },
+      {
+        "idx": 3,
+        "kind": "line",
+        "text": "A cool, fresh breeze begins to blow,",
+        "t0": 10.74,
+        "t1": 15.02
+      },
+      {
+        "idx": 4,
+        "kind": "line",
+        "text": "We run across the grass below!",
+        "t0": 15.02,
+        "t1": 17.8
+      },
+      {
+        "idx": 5,
+        "kind": "line",
+        "text": "My new kite climbs above the pine,",
+        "t0": 17.8,
+        "t1": 21.8
+      },
+      {
+        "idx": 6,
+        "kind": "line",
+        "text": "I hold the string and watch it shine.",
+        "t0": 21.8,
+        "t1": 24.74
+      },
+      {
+        "idx": 7,
+        "kind": "line",
+        "text": "They dip and glide in golden light,",
+        "t0": 24.74,
+        "t1": 28.5
+      },
+      {
+        "idx": 8,
+        "kind": "line",
+        "text": "Until the stars come out at night!",
+        "t0": 28.5,
+        "t1": 31.811
+      }
+    ]
+  },
   "p54": {
     "audio": "p54.mp3",
     "folio": 54,
@@ -2287,185 +2287,6 @@
       }
     ]
   },
-  "p82": {
-    "audio": "p82.mp3",
-    "folio": 82,
-    "folios": [
-      82
-    ],
-    "strand": "informational",
-    "title": "Pond Turtles and Sea Turtles",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 28.35,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Pond turtles and sea turtles carry shells.",
-        "t0": 1.94,
-        "t1": 4.4
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Both turtles breathe air and lay eggs on land.",
-        "t0": 4.4,
-        "t1": 7.96
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Still, they live in two homes.",
-        "t0": 7.96,
-        "t1": 9.94
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "A pond turtle swims in lakes.",
-        "t0": 9.94,
-        "t1": 11.86
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "It uses legs to climb up on logs.",
-        "t0": 11.86,
-        "t1": 14.24
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "When danger comes near, it hides inside its shell.",
-        "t0": 14.24,
-        "t1": 17.64
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "A sea turtle lives in the sea.",
-        "t0": 17.64,
-        "t1": 19.78
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "It moves flippers like paddles.",
-        "t0": 19.78,
-        "t1": 21.92
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "It cannot hide in its shell, so it swims through the waves.",
-        "t0": 21.92,
-        "t1": 25.86
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Both turtles like sun and water.",
-        "t0": 25.86,
-        "t1": 28.35
-      }
-    ]
-  },
-  "p66": {
-    "audio": "p66.mp3",
-    "folio": 66,
-    "folios": [
-      66
-    ],
-    "strand": "informational",
-    "title": "George Washington Carver Helps Farm Gardens",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 33.74,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "George Carver loves plants as a boy.",
-        "t0": 3.06,
-        "t1": 5.7
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Neighbors call him the plant helper.",
-        "t0": 5.7,
-        "t1": 8.18
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "He cares for flowers in his yard.",
-        "t0": 8.18,
-        "t1": 10.34
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "He studies at school and becomes a teacher.",
-        "t0": 10.34,
-        "t1": 13.54
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Farmers in the South grow cotton in the dirt each year.",
-        "t0": 13.54,
-        "t1": 16.86
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Soon the soil wears out.",
-        "t0": 16.86,
-        "t1": 19.06
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Carver rides a wagon to visit farms.",
-        "t0": 19.06,
-        "t1": 21.62
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "He teaches farmers to plant peanuts and corn.",
-        "t0": 21.62,
-        "t1": 24.72
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Those crops put food into the dirt.",
-        "t0": 24.72,
-        "t1": 27.18
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Carver makes soap, ink, and oil from peanuts.",
-        "t0": 27.18,
-        "t1": 30.94
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "His ideas help farms across the land.",
-        "t0": 30.94,
-        "t1": 33.74
-      }
-    ]
-  },
   "p68": {
     "audio": "p68.mp3",
     "folio": 68,
@@ -2566,6 +2387,271 @@
       }
     ]
   },
+  "p66": {
+    "audio": "p66.mp3",
+    "folio": 66,
+    "folios": [
+      66
+    ],
+    "strand": "informational",
+    "title": "George Washington Carver Helps Farm Gardens",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 33.74,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "George Carver loves plants as a boy.",
+        "t0": 3.06,
+        "t1": 5.7
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Neighbors call him the plant helper.",
+        "t0": 5.7,
+        "t1": 8.18
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "He cares for flowers in his yard.",
+        "t0": 8.18,
+        "t1": 10.34
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "He studies at school and becomes a teacher.",
+        "t0": 10.34,
+        "t1": 13.54
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Farmers in the South grow cotton in the dirt each year.",
+        "t0": 13.54,
+        "t1": 16.86
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Soon the soil wears out.",
+        "t0": 16.86,
+        "t1": 19.06
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Carver rides a wagon to visit farms.",
+        "t0": 19.06,
+        "t1": 21.62
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "He teaches farmers to plant peanuts and corn.",
+        "t0": 21.62,
+        "t1": 24.72
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Those crops put food into the dirt.",
+        "t0": 24.72,
+        "t1": 27.18
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Carver makes soap, ink, and oil from peanuts.",
+        "t0": 27.18,
+        "t1": 30.94
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "His ideas help farms across the land.",
+        "t0": 30.94,
+        "t1": 33.74
+      }
+    ]
+  },
+  "p82": {
+    "audio": "p82.mp3",
+    "folio": 82,
+    "folios": [
+      82
+    ],
+    "strand": "informational",
+    "title": "Pond Turtles and Sea Turtles",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 28.35,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Pond turtles and sea turtles carry shells.",
+        "t0": 1.94,
+        "t1": 4.4
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Both turtles breathe air and lay eggs on land.",
+        "t0": 4.4,
+        "t1": 7.96
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Still, they live in two homes.",
+        "t0": 7.96,
+        "t1": 9.94
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "A pond turtle swims in lakes.",
+        "t0": 9.94,
+        "t1": 11.86
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "It uses legs to climb up on logs.",
+        "t0": 11.86,
+        "t1": 14.24
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "When danger comes near, it hides inside its shell.",
+        "t0": 14.24,
+        "t1": 17.64
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "A sea turtle lives in the sea.",
+        "t0": 17.64,
+        "t1": 19.78
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "It moves flippers like paddles.",
+        "t0": 19.78,
+        "t1": 21.92
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "It cannot hide in its shell, so it swims through the waves.",
+        "t0": 21.92,
+        "t1": 25.86
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Both turtles like sun and water.",
+        "t0": 25.86,
+        "t1": 28.35
+      }
+    ]
+  },
+  "p92": {
+    "audio": "p92.mp3",
+    "folio": 92,
+    "folios": [
+      92
+    ],
+    "strand": "literature",
+    "title": "The Warm Sun and the North Wind",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 35.6,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "The North Wind and the Sun watch a man walk down a road.",
+        "t0": 2.46,
+        "t1": 6.7
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "The man wears a cloak.",
+        "t0": 6.7,
+        "t1": 8.24
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"I am stronger than you,\" brags the Wind.",
+        "t0": 8.24,
+        "t1": 10.78
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "\"Let us see who makes that man take off his cloak.\"",
+        "t0": 10.78,
+        "t1": 14.9
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "First, the Wind blows through the trees.",
+        "t0": 14.9,
+        "t1": 17.92
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Air shakes the branches, so the man wraps his cloak tight.",
+        "t0": 17.92,
+        "t1": 22.0
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The Wind puffs and puffs, yet the coat stays on.",
+        "t0": 22.0,
+        "t1": 25.6
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Next, the Sun shines down from the sky.",
+        "t0": 25.6,
+        "t1": 28.8
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Soon the man feels warm and takes off his cloak with a smile.",
+        "t0": 28.8,
+        "t1": 32.86
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Gentle words work better than force.",
+        "t0": 32.86,
+        "t1": 35.6
+      }
+    ]
+  },
   "p96": {
     "audio": "p96.mp3",
     "folio": 96,
@@ -2656,92 +2742,6 @@
         "text": "We buy the fruit and eat a snack at home.",
         "t0": 31.18,
         "t1": 34.28
-      }
-    ]
-  },
-  "p92": {
-    "audio": "p92.mp3",
-    "folio": 92,
-    "folios": [
-      92
-    ],
-    "strand": "literature",
-    "title": "The Warm Sun and the North Wind",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 35.6,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "The North Wind and the Sun watch a man walk down a road.",
-        "t0": 2.46,
-        "t1": 6.7
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "The man wears a cloak.",
-        "t0": 6.7,
-        "t1": 8.24
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "\"I am stronger than you,\" brags the Wind.",
-        "t0": 8.24,
-        "t1": 10.78
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "\"Let us see who makes that man take off his cloak.\"",
-        "t0": 10.78,
-        "t1": 14.9
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "First, the Wind blows through the trees.",
-        "t0": 14.9,
-        "t1": 17.92
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Air shakes the branches, so the man wraps his cloak tight.",
-        "t0": 17.92,
-        "t1": 22.0
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The Wind puffs and puffs, yet the coat stays on.",
-        "t0": 22.0,
-        "t1": 25.6
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Next, the Sun shines down from the sky.",
-        "t0": 25.6,
-        "t1": 28.8
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Soon the man feels warm and takes off his cloak with a smile.",
-        "t0": 28.8,
-        "t1": 32.86
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Gentle words work better than force.",
-        "t0": 32.86,
-        "t1": 35.6
       }
     ]
   }

@@ -210,219 +210,6 @@
         }
       ]
     },
-    "p10": {
-      "audio": "p10.mp3",
-      "folio": 10,
-      "folios": [
-        10,
-        11
-      ],
-      "strand": "informational",
-      "title": "Chasing the Horizon: Amelia Earhart Takes the Controls",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 155.31,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "\"As soon as we left the ground, I knew I myself had to fly!\"",
-          "t0": 4.18,
-          "t1": 9.0
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Twenty-three-year-old Amelia Earhart spoke those words after a ten-minute plane ride above California in December 1920.",
-          "t0": 9.0,
-          "t1": 16.4
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Born in Atchison, Kansas, in 1897, young Amelia always broke the mold.",
-          "t0": 16.4,
-          "t1": 21.22
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "While strict neighbors told girls to sit quietly indoors, Amelia built wooden backyard roller-coaster tracks and kept a newspaper scrapbook of women succeeding as doctors, mechanics, and judges.",
-          "t0": 21.22,
-          "t1": 33.9
-        },
-        {
-          "idx": 5,
-          "kind": "subhead",
-          "text": "A Bright Yellow Plane Named Canary",
-          "t0": 33.9,
-          "t1": 36.8
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Flying lessons cost real money, so Earhart drove gravel trucks, worked at a phone office, and snapped photos to pay pioneer woman pilot Neta Snook for classes.",
-          "t0": 36.8,
-          "t1": 47.24
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Within a year she saved enough to buy a small bright-yellow biplane she named The Canary.",
-          "t0": 47.24,
-          "t1": 52.66
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Soon she climbed fourteen thousand feet into thin air, setting an altitude record for women pilots.",
-          "t0": 52.66,
-          "t1": 59.26
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Pilots logged hours in canvas biplanes above fields and orchards.",
-          "t0": 59.26,
-          "t1": 63.68
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Five years after Charles Lindbergh crossed the Atlantic, Earhart vowed to fly that wild ocean alone at the controls.",
-          "t0": 63.98,
-          "t1": 70.76
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Earlier in 1928, she had crossed the sea as a passenger keeping the flight logbook.",
-          "t0": 70.76,
-          "t1": 75.8
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Now she hungered to steer every mile herself.",
-          "t0": 75.8,
-          "t1": 78.84
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "She practiced flying by dials for months.",
-          "t0": 78.84,
-          "t1": 81.34
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "She also helped start The Ninety-Nines, a club for women pilots across the country.",
-          "t0": 81.34,
-          "t1": 86.12
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Women pilots exchanged flight tips and weather notes across hangars.",
-          "t0": 86.12,
-          "t1": 90.12
-        },
-        {
-          "idx": 16,
-          "kind": "subhead",
-          "text": "Solo Across Two Oceans and Around the World",
-          "t0": 90.12,
-          "t1": 92.84
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "On May 20, 1932, five years to the day after Lindbergh's flight, Earhart took off from Newfoundland in a red plane.",
-          "t0": 92.84,
-          "t1": 100.38
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Midway across the ocean, sleet and storm gusts shook her wings.",
-          "t0": 100.38,
-          "t1": 104.82
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Her height gauge broke, and flames leaked from a cracked pipe.",
-          "t0": 104.82,
-          "t1": 108.22
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Keeping calm for fifteen hours, she landed neatly inside a pasture in Northern Ireland.",
-          "t0": 108.22,
-          "t1": 113.3
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "She had become the first woman to fly solo nonstop across the Atlantic.",
-          "t0": 113.3,
-          "t1": 117.38
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Three years later, she flew solo from Hawaii to California too.",
-          "t0": 117.38,
-          "t1": 121.46
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "In June 1937, Earhart and navigator Fred Noonan set out to circle Earth near the equator.",
-          "t0": 121.76,
-          "t1": 127.74
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Flying east from Miami, they crossed South America, Africa, India, and Australia.",
-          "t0": 127.74,
-          "t1": 133.48
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Soon they had finished twenty-two thousand miles and reached New Guinea.",
-          "t0": 133.48,
-          "t1": 137.52
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Over overcast Pacific waters near Howland Island, their twin-engine aircraft vanished from radio reach.",
-          "t0": 137.52,
-          "t1": 143.86
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Even today, Amelia Earhart shines as a trailblazer whose life urges dreamers to try goals others call impossible.",
-          "t0": 143.86,
-          "t1": 150.8
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "Aviators worldwide still study her routes across oceans and continents.",
-          "t0": 150.8,
-          "t1": 155.31
-        }
-      ]
-    },
     "p06": {
       "audio": "p06.mp3",
       "folio": 6,
@@ -647,6 +434,219 @@
           "text": "Searchlights swept the airfield as mechanics wheeled the airplane into a hangar.",
           "t0": 153.71,
           "t1": 158.42
+        }
+      ]
+    },
+    "p10": {
+      "audio": "p10.mp3",
+      "folio": 10,
+      "folios": [
+        10,
+        11
+      ],
+      "strand": "informational",
+      "title": "Chasing the Horizon: Amelia Earhart Takes the Controls",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 155.31,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "\"As soon as we left the ground, I knew I myself had to fly!\"",
+          "t0": 4.18,
+          "t1": 9.0
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Twenty-three-year-old Amelia Earhart spoke those words after a ten-minute plane ride above California in December 1920.",
+          "t0": 9.0,
+          "t1": 16.4
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Born in Atchison, Kansas, in 1897, young Amelia always broke the mold.",
+          "t0": 16.4,
+          "t1": 21.22
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "While strict neighbors told girls to sit quietly indoors, Amelia built wooden backyard roller-coaster tracks and kept a newspaper scrapbook of women succeeding as doctors, mechanics, and judges.",
+          "t0": 21.22,
+          "t1": 33.9
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "A Bright Yellow Plane Named Canary",
+          "t0": 33.9,
+          "t1": 36.8
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Flying lessons cost real money, so Earhart drove gravel trucks, worked at a phone office, and snapped photos to pay pioneer woman pilot Neta Snook for classes.",
+          "t0": 36.8,
+          "t1": 47.24
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Within a year she saved enough to buy a small bright-yellow biplane she named The Canary.",
+          "t0": 47.24,
+          "t1": 52.66
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Soon she climbed fourteen thousand feet into thin air, setting an altitude record for women pilots.",
+          "t0": 52.66,
+          "t1": 59.26
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Pilots logged hours in canvas biplanes above fields and orchards.",
+          "t0": 59.26,
+          "t1": 63.68
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Five years after Charles Lindbergh crossed the Atlantic, Earhart vowed to fly that wild ocean alone at the controls.",
+          "t0": 63.98,
+          "t1": 70.76
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Earlier in 1928, she had crossed the sea as a passenger keeping the flight logbook.",
+          "t0": 70.76,
+          "t1": 75.8
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Now she hungered to steer every mile herself.",
+          "t0": 75.8,
+          "t1": 78.84
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "She practiced flying by dials for months.",
+          "t0": 78.84,
+          "t1": 81.34
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "She also helped start The Ninety-Nines, a club for women pilots across the country.",
+          "t0": 81.34,
+          "t1": 86.12
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Women pilots exchanged flight tips and weather notes across hangars.",
+          "t0": 86.12,
+          "t1": 90.12
+        },
+        {
+          "idx": 16,
+          "kind": "subhead",
+          "text": "Solo Across Two Oceans and Around the World",
+          "t0": 90.12,
+          "t1": 92.84
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "On May 20, 1932, five years to the day after Lindbergh's flight, Earhart took off from Newfoundland in a red plane.",
+          "t0": 92.84,
+          "t1": 100.38
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Midway across the ocean, sleet and storm gusts shook her wings.",
+          "t0": 100.38,
+          "t1": 104.82
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Her height gauge broke, and flames leaked from a cracked pipe.",
+          "t0": 104.82,
+          "t1": 108.22
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Keeping calm for fifteen hours, she landed neatly inside a pasture in Northern Ireland.",
+          "t0": 108.22,
+          "t1": 113.3
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "She had become the first woman to fly solo nonstop across the Atlantic.",
+          "t0": 113.3,
+          "t1": 117.38
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Three years later, she flew solo from Hawaii to California too.",
+          "t0": 117.38,
+          "t1": 121.46
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "In June 1937, Earhart and navigator Fred Noonan set out to circle Earth near the equator.",
+          "t0": 121.76,
+          "t1": 127.74
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Flying east from Miami, they crossed South America, Africa, India, and Australia.",
+          "t0": 127.74,
+          "t1": 133.48
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Soon they had finished twenty-two thousand miles and reached New Guinea.",
+          "t0": 133.48,
+          "t1": 137.52
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Over overcast Pacific waters near Howland Island, their twin-engine aircraft vanished from radio reach.",
+          "t0": 137.52,
+          "t1": 143.86
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Even today, Amelia Earhart shines as a trailblazer whose life urges dreamers to try goals others call impossible.",
+          "t0": 143.86,
+          "t1": 150.8
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "Aviators worldwide still study her routes across oceans and continents.",
+          "t0": 150.8,
+          "t1": 155.31
         }
       ]
     },
@@ -927,191 +927,6 @@
         }
       ]
     },
-    "p56": {
-      "audio": "p56.mp3",
-      "folio": 56,
-      "folios": [
-        56,
-        57
-      ],
-      "strand": "literature",
-      "title": "Pecos Bill Tames a Prairie Twister",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 128.08,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Ask any ranch storyteller from Texas up to Kansas about Pecos Bill.",
-          "t0": 2.24,
-          "t1": 6.4
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Folks still swear he was the boldest cowboy who ever wore spurs.",
-          "t0": 6.4,
-          "t1": 10.44
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Bouncing out of his family's wagon near the Pecos River as a baby, Bill grew up running beside coyotes.",
-          "t0": 10.44,
-          "t1": 16.28
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Before turning eighteen, he rode a mountain lion like a pony and started six-week cattle roundups.",
-          "t0": 16.28,
-          "t1": 22.24
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Cowhands gathered around chuckwagons at dusk swapping yarns under stars.",
-          "t0": 22.24,
-          "t1": 26.58
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Grown lanky and swift, Bill could rope an entire herd of longhorns in one toss.",
-          "t0": 26.58,
-          "t1": 32.02
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "He could even flick a dime off a fence post with his braided lasso.",
-          "t0": 32.02,
-          "t1": 35.54
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Across the West, only one mount ever tested Bill's grip in the saddle: a roaring Kansas cyclone.",
-          "t0": 35.54,
-          "t1": 39.98
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "One Fourth of July afternoon during a drought, a funnel cloud dropped from the western horizon.",
-          "t0": 39.98,
-          "t1": 46.94
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Spinning louder than forty freight trains, the giant twister sucked up barns, haystacks, and three miles of fence.",
-          "t0": 46.94,
-          "t1": 53.88
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "It tossed stagecoaches through the clouds like dry weeds!",
-          "t0": 53.88,
-          "t1": 57.39
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Ranch hands dove into storm cellars and bolted oak doors shut.",
-          "t0": 57.69,
-          "t1": 61.41
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Fearless Bill just tipped back his Stetson hat and grinned into the gale.",
-          "t0": 61.41,
-          "t1": 65.71
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Swinging his hundred-foot rawhide lasso overhead, he looped that raging tornado neatly around its whistling neck.",
-          "t0": 65.71,
-          "t1": 72.67
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Dust devils whirled across pastures while fence posts rattled in gusts.",
-          "t0": 72.67,
-          "t1": 77.11
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Next Bill leaped onto the funnel's whirling shoulders.",
-          "t0": 77.11,
-          "t1": 80.67
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Grabbing two streaks of forked lightning for reins, he cheered as the storm bucked wildly across Texas, New Mexico, and Arizona.",
-          "t0": 80.67,
-          "t1": 88.03
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Desperate to shake Bill off its back, the twister spun sideways and tied itself into double knots!",
-          "t0": 88.03,
-          "t1": 94.09
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "It rained every drop of water out of its dark clouds to water parched ranches below.",
-          "t0": 94.09,
-          "t1": 98.85
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Then its spinning tail carved out the mile-deep Grand Canyon across desert sandstone.",
-          "t0": 98.85,
-          "t1": 103.73
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Out over southern California, the exhausted cyclone saw at last that it had met its match.",
-          "t0": 103.73,
-          "t1": 109.23
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "With one final spin, it faded into a harmless summer breeze.",
-          "t0": 109.23,
-          "t1": 113.31
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Down dropped Pecos Bill, landing boots-first so hard his hip pocket stamped out Badwater Basin inside Death Valley.",
-          "t0": 113.61,
-          "t1": 120.71
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Brushing desert dust off his leather boots, Bill coiled up his rope and whistled happily all the way back to his Texas herd.",
-          "t0": 120.71,
-          "t1": 128.08
-        }
-      ]
-    },
     "p46": {
       "audio": "p46.mp3",
       "folio": 46,
@@ -1318,6 +1133,191 @@
         }
       ]
     },
+    "p56": {
+      "audio": "p56.mp3",
+      "folio": 56,
+      "folios": [
+        56,
+        57
+      ],
+      "strand": "literature",
+      "title": "Pecos Bill Tames a Prairie Twister",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 128.08,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Ask any ranch storyteller from Texas up to Kansas about Pecos Bill.",
+          "t0": 2.24,
+          "t1": 6.4
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Folks still swear he was the boldest cowboy who ever wore spurs.",
+          "t0": 6.4,
+          "t1": 10.44
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Bouncing out of his family's wagon near the Pecos River as a baby, Bill grew up running beside coyotes.",
+          "t0": 10.44,
+          "t1": 16.28
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Before turning eighteen, he rode a mountain lion like a pony and started six-week cattle roundups.",
+          "t0": 16.28,
+          "t1": 22.24
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Cowhands gathered around chuckwagons at dusk swapping yarns under stars.",
+          "t0": 22.24,
+          "t1": 26.58
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Grown lanky and swift, Bill could rope an entire herd of longhorns in one toss.",
+          "t0": 26.58,
+          "t1": 32.02
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "He could even flick a dime off a fence post with his braided lasso.",
+          "t0": 32.02,
+          "t1": 35.54
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Across the West, only one mount ever tested Bill's grip in the saddle: a roaring Kansas cyclone.",
+          "t0": 35.54,
+          "t1": 39.98
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "One Fourth of July afternoon during a drought, a funnel cloud dropped from the western horizon.",
+          "t0": 39.98,
+          "t1": 46.94
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Spinning louder than forty freight trains, the giant twister sucked up barns, haystacks, and three miles of fence.",
+          "t0": 46.94,
+          "t1": 53.88
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "It tossed stagecoaches through the clouds like dry weeds!",
+          "t0": 53.88,
+          "t1": 57.39
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Ranch hands dove into storm cellars and bolted oak doors shut.",
+          "t0": 57.69,
+          "t1": 61.41
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Fearless Bill just tipped back his Stetson hat and grinned into the gale.",
+          "t0": 61.41,
+          "t1": 65.71
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Swinging his hundred-foot rawhide lasso overhead, he looped that raging tornado neatly around its whistling neck.",
+          "t0": 65.71,
+          "t1": 72.67
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Dust devils whirled across pastures while fence posts rattled in gusts.",
+          "t0": 72.67,
+          "t1": 77.11
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Next Bill leaped onto the funnel's whirling shoulders.",
+          "t0": 77.11,
+          "t1": 80.67
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Grabbing two streaks of forked lightning for reins, he cheered as the storm bucked wildly across Texas, New Mexico, and Arizona.",
+          "t0": 80.67,
+          "t1": 88.03
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Desperate to shake Bill off its back, the twister spun sideways and tied itself into double knots!",
+          "t0": 88.03,
+          "t1": 94.09
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "It rained every drop of water out of its dark clouds to water parched ranches below.",
+          "t0": 94.09,
+          "t1": 98.85
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Then its spinning tail carved out the mile-deep Grand Canyon across desert sandstone.",
+          "t0": 98.85,
+          "t1": 103.73
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Out over southern California, the exhausted cyclone saw at last that it had met its match.",
+          "t0": 103.73,
+          "t1": 109.23
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "With one final spin, it faded into a harmless summer breeze.",
+          "t0": 109.23,
+          "t1": 113.31
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Down dropped Pecos Bill, landing boots-first so hard his hip pocket stamped out Badwater Basin inside Death Valley.",
+          "t0": 113.61,
+          "t1": 120.71
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Brushing desert dust off his leather boots, Bill coiled up his rope and whistled happily all the way back to his Texas herd.",
+          "t0": 120.71,
+          "t1": 128.08
+        }
+      ]
+    },
     "p62": {
       "audio": "p62.mp3",
       "folio": 62,
@@ -1510,150 +1510,6 @@
         }
       ]
     },
-    "p94": {
-      "audio": "p94.mp3",
-      "folio": 94,
-      "folios": [
-        94
-      ],
-      "strand": "literature",
-      "title": "Nothing Gold Can Stay",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 17.31,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Nature's first green is gold,",
-          "t0": 2.1,
-          "t1": 4.2
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Her hardest hue to hold.",
-          "t0": 4.2,
-          "t1": 6.24
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Her early leaf's a flower;",
-          "t0": 6.24,
-          "t1": 8.14
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "But only so an hour.",
-          "t0": 8.14,
-          "t1": 8.7
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Then leaf subsides to leaf.",
-          "t0": 8.7,
-          "t1": 11.1
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "So Eden sank to grief,",
-          "t0": 11.1,
-          "t1": 13.38
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "So dawn goes down today.",
-          "t0": 13.38,
-          "t1": 15.4
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Nothing gold can stay.",
-          "t0": 15.4,
-          "t1": 17.31
-        }
-      ]
-    },
-    "p95": {
-      "audio": "p95.mp3",
-      "folio": 95,
-      "folios": [
-        95
-      ],
-      "strand": "literature",
-      "title": "Dreams",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 14.0,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Hold fast to dreams",
-          "t0": 0.78,
-          "t1": 2.78
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "For if dreams die",
-          "t0": 2.78,
-          "t1": 4.32
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Life is a broken-winged bird",
-          "t0": 4.32,
-          "t1": 7.16
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "That cannot fly.",
-          "t0": 7.16,
-          "t1": 7.58
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Hold fast to dreams",
-          "t0": 7.58,
-          "t1": 9.04
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "For when dreams go",
-          "t0": 9.04,
-          "t1": 10.52
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Life is a barren field",
-          "t0": 10.52,
-          "t1": 12.36
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Frozen with snow.",
-          "t0": 12.36,
-          "t1": 14.0
-        }
-      ]
-    },
     "p66": {
       "audio": "p66.mp3",
       "folio": 66,
@@ -1839,6 +1695,150 @@
         }
       ]
     },
+    "p95": {
+      "audio": "p95.mp3",
+      "folio": 95,
+      "folios": [
+        95
+      ],
+      "strand": "literature",
+      "title": "Dreams",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 14.0,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Hold fast to dreams",
+          "t0": 0.78,
+          "t1": 2.78
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "For if dreams die",
+          "t0": 2.78,
+          "t1": 4.32
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Life is a broken-winged bird",
+          "t0": 4.32,
+          "t1": 7.16
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "That cannot fly.",
+          "t0": 7.16,
+          "t1": 7.58
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Hold fast to dreams",
+          "t0": 7.58,
+          "t1": 9.04
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "For when dreams go",
+          "t0": 9.04,
+          "t1": 10.52
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Life is a barren field",
+          "t0": 10.52,
+          "t1": 12.36
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Frozen with snow.",
+          "t0": 12.36,
+          "t1": 14.0
+        }
+      ]
+    },
+    "p94": {
+      "audio": "p94.mp3",
+      "folio": 94,
+      "folios": [
+        94
+      ],
+      "strand": "literature",
+      "title": "Nothing Gold Can Stay",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 17.31,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Nature's first green is gold,",
+          "t0": 2.1,
+          "t1": 4.2
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Her hardest hue to hold.",
+          "t0": 4.2,
+          "t1": 6.24
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Her early leaf's a flower;",
+          "t0": 6.24,
+          "t1": 8.14
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "But only so an hour.",
+          "t0": 8.14,
+          "t1": 8.7
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Then leaf subsides to leaf.",
+          "t0": 8.7,
+          "t1": 11.1
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "So Eden sank to grief,",
+          "t0": 11.1,
+          "t1": 13.38
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "So dawn goes down today.",
+          "t0": 13.38,
+          "t1": 15.4
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Nothing gold can stay.",
+          "t0": 15.4,
+          "t1": 17.31
+        }
+      ]
+    },
     "p78": {
       "audio": "p78.mp3",
       "folio": 78,
@@ -1993,170 +1993,6 @@
           "text": "Next time you step outdoors, check the cloud layers overhead to forecast tomorrow's weather.",
           "t0": 118.56,
           "t1": 123.93
-        }
-      ]
-    },
-    "p106": {
-      "audio": "p106.mp3",
-      "folio": 106,
-      "folios": [
-        106,
-        107
-      ],
-      "strand": "informational",
-      "title": "Streaks of Cosmic Dust: Watching Nighttime Meteor Showers",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 120.51,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Spread a quilt across a country hillside on an August night and look up away from streetlights.",
-          "t0": 3.84,
-          "t1": 9.52
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Silver streaks will zip silently across the stars.",
-          "t0": 9.52,
-          "t1": 12.98
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Families love making wishes on those shooting stars, yet they are not burning suns at all.",
-          "t0": 12.98,
-          "t1": 18.34
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Almost every flash comes from a speck of space dust no bigger than an apple seed or grain of sand.",
-          "t0": 18.34,
-          "t1": 24.56
-        },
-        {
-          "idx": 5,
-          "kind": "subhead",
-          "text": "Comet Trails and Three Exact Space Names",
-          "t0": 24.56,
-          "t1": 27.76
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Knowing where those streaks start begins with three clear space names.",
-          "t0": 27.76,
-          "t1": 32.22
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Drifting silently through space, rocky or iron bits are called meteoroids.",
-          "t0": 32.22,
-          "t1": 37.14
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "A few chip off crashing space rocks, yet billions crumble off icy comets as they orbit our sun.",
-          "t0": 37.14,
-          "t1": 43.34
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Astronomers track orbits of comets using observatories across mountain peaks.",
-          "t0": 43.34,
-          "t1": 48.08
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Whenever a comet swings near solar heat, sunlight turns surface ice into misty vapor tails and leaves a breadcrumb trail of dust floating in space.",
-          "t0": 48.08,
-          "t1": 57.2
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Earth circles the sun along the exact same orbital track every year.",
-          "t0": 57.2,
-          "t1": 61.74
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Consequently, our planet plows straight through known comet trails on predictable calendar dates.",
-          "t0": 62.04,
-          "t1": 67.86
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Every mid-August, Earth crosses debris left by Comet Swift-Tuttle to spark sixty Perseid streaks an hour.",
-          "t0": 67.86,
-          "t1": 74.28
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Crisp December nights bring the bright Geminid meteor shower too.",
-          "t0": 74.28,
-          "t1": 78.14
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Entering Earth's atmosphere at more than one hundred thousand miles per hour, each grain meets intense air friction fifty miles overhead.",
-          "t0": 78.14,
-          "t1": 86.3
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Compressing air molecules ahead of it, the speck vaporizes in less than one second.",
-          "t0": 86.3,
-          "t1": 91.3
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "That harmless streak of glowing gas is called a meteor.",
-          "t0": 91.3,
-          "t1": 94.76
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Stargazers need no telescopes or binoculars because bare eyes take in a wider sweep of night sky.",
-          "t0": 94.76,
-          "t1": 100.46
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Simply give your eyes twenty minutes in darkness to adjust and count how many trails flash past!",
-          "t0": 100.46,
-          "t1": 106.08
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Only rarely does a fist-sized stone survive down to strike ground, earning a third scientific name, a meteorite, placing solar-system history in scientists' hands.",
-          "t0": 106.08,
-          "t1": 116.06
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Museums display iron meteorites sliced open to reveal crystal patterns.",
-          "t0": 116.06,
-          "t1": 120.51
         }
       ]
     },
@@ -2349,6 +2185,170 @@
           "text": "Astronomers record solar flares with telescopes orbiting above Earth's atmosphere.",
           "t0": 133.62,
           "t1": 138.62
+        }
+      ]
+    },
+    "p106": {
+      "audio": "p106.mp3",
+      "folio": 106,
+      "folios": [
+        106,
+        107
+      ],
+      "strand": "informational",
+      "title": "Streaks of Cosmic Dust: Watching Nighttime Meteor Showers",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 120.51,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Spread a quilt across a country hillside on an August night and look up away from streetlights.",
+          "t0": 3.84,
+          "t1": 9.52
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Silver streaks will zip silently across the stars.",
+          "t0": 9.52,
+          "t1": 12.98
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Families love making wishes on those shooting stars, yet they are not burning suns at all.",
+          "t0": 12.98,
+          "t1": 18.34
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Almost every flash comes from a speck of space dust no bigger than an apple seed or grain of sand.",
+          "t0": 18.34,
+          "t1": 24.56
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "Comet Trails and Three Exact Space Names",
+          "t0": 24.56,
+          "t1": 27.76
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Knowing where those streaks start begins with three clear space names.",
+          "t0": 27.76,
+          "t1": 32.22
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Drifting silently through space, rocky or iron bits are called meteoroids.",
+          "t0": 32.22,
+          "t1": 37.14
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "A few chip off crashing space rocks, yet billions crumble off icy comets as they orbit our sun.",
+          "t0": 37.14,
+          "t1": 43.34
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Astronomers track orbits of comets using observatories across mountain peaks.",
+          "t0": 43.34,
+          "t1": 48.08
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Whenever a comet swings near solar heat, sunlight turns surface ice into misty vapor tails and leaves a breadcrumb trail of dust floating in space.",
+          "t0": 48.08,
+          "t1": 57.2
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Earth circles the sun along the exact same orbital track every year.",
+          "t0": 57.2,
+          "t1": 61.74
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Consequently, our planet plows straight through known comet trails on predictable calendar dates.",
+          "t0": 62.04,
+          "t1": 67.86
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Every mid-August, Earth crosses debris left by Comet Swift-Tuttle to spark sixty Perseid streaks an hour.",
+          "t0": 67.86,
+          "t1": 74.28
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Crisp December nights bring the bright Geminid meteor shower too.",
+          "t0": 74.28,
+          "t1": 78.14
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Entering Earth's atmosphere at more than one hundred thousand miles per hour, each grain meets intense air friction fifty miles overhead.",
+          "t0": 78.14,
+          "t1": 86.3
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Compressing air molecules ahead of it, the speck vaporizes in less than one second.",
+          "t0": 86.3,
+          "t1": 91.3
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "That harmless streak of glowing gas is called a meteor.",
+          "t0": 91.3,
+          "t1": 94.76
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Stargazers need no telescopes or binoculars because bare eyes take in a wider sweep of night sky.",
+          "t0": 94.76,
+          "t1": 100.46
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Simply give your eyes twenty minutes in darkness to adjust and count how many trails flash past!",
+          "t0": 100.46,
+          "t1": 106.08
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Only rarely does a fist-sized stone survive down to strike ground, earning a third scientific name, a meteorite, placing solar-system history in scientists' hands.",
+          "t0": 106.08,
+          "t1": 116.06
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Museums display iron meteorites sliced open to reveal crystal patterns.",
+          "t0": 116.06,
+          "t1": 120.51
         }
       ]
     },
@@ -2785,219 +2785,6 @@
       }
     ]
   },
-  "p10": {
-    "audio": "p10.mp3",
-    "folio": 10,
-    "folios": [
-      10,
-      11
-    ],
-    "strand": "informational",
-    "title": "Chasing the Horizon: Amelia Earhart Takes the Controls",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 155.31,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "\"As soon as we left the ground, I knew I myself had to fly!\"",
-        "t0": 4.18,
-        "t1": 9.0
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Twenty-three-year-old Amelia Earhart spoke those words after a ten-minute plane ride above California in December 1920.",
-        "t0": 9.0,
-        "t1": 16.4
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Born in Atchison, Kansas, in 1897, young Amelia always broke the mold.",
-        "t0": 16.4,
-        "t1": 21.22
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "While strict neighbors told girls to sit quietly indoors, Amelia built wooden backyard roller-coaster tracks and kept a newspaper scrapbook of women succeeding as doctors, mechanics, and judges.",
-        "t0": 21.22,
-        "t1": 33.9
-      },
-      {
-        "idx": 5,
-        "kind": "subhead",
-        "text": "A Bright Yellow Plane Named Canary",
-        "t0": 33.9,
-        "t1": 36.8
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Flying lessons cost real money, so Earhart drove gravel trucks, worked at a phone office, and snapped photos to pay pioneer woman pilot Neta Snook for classes.",
-        "t0": 36.8,
-        "t1": 47.24
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Within a year she saved enough to buy a small bright-yellow biplane she named The Canary.",
-        "t0": 47.24,
-        "t1": 52.66
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Soon she climbed fourteen thousand feet into thin air, setting an altitude record for women pilots.",
-        "t0": 52.66,
-        "t1": 59.26
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Pilots logged hours in canvas biplanes above fields and orchards.",
-        "t0": 59.26,
-        "t1": 63.68
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Five years after Charles Lindbergh crossed the Atlantic, Earhart vowed to fly that wild ocean alone at the controls.",
-        "t0": 63.98,
-        "t1": 70.76
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Earlier in 1928, she had crossed the sea as a passenger keeping the flight logbook.",
-        "t0": 70.76,
-        "t1": 75.8
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Now she hungered to steer every mile herself.",
-        "t0": 75.8,
-        "t1": 78.84
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "She practiced flying by dials for months.",
-        "t0": 78.84,
-        "t1": 81.34
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "She also helped start The Ninety-Nines, a club for women pilots across the country.",
-        "t0": 81.34,
-        "t1": 86.12
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Women pilots exchanged flight tips and weather notes across hangars.",
-        "t0": 86.12,
-        "t1": 90.12
-      },
-      {
-        "idx": 16,
-        "kind": "subhead",
-        "text": "Solo Across Two Oceans and Around the World",
-        "t0": 90.12,
-        "t1": 92.84
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "On May 20, 1932, five years to the day after Lindbergh's flight, Earhart took off from Newfoundland in a red plane.",
-        "t0": 92.84,
-        "t1": 100.38
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Midway across the ocean, sleet and storm gusts shook her wings.",
-        "t0": 100.38,
-        "t1": 104.82
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Her height gauge broke, and flames leaked from a cracked pipe.",
-        "t0": 104.82,
-        "t1": 108.22
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Keeping calm for fifteen hours, she landed neatly inside a pasture in Northern Ireland.",
-        "t0": 108.22,
-        "t1": 113.3
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "She had become the first woman to fly solo nonstop across the Atlantic.",
-        "t0": 113.3,
-        "t1": 117.38
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Three years later, she flew solo from Hawaii to California too.",
-        "t0": 117.38,
-        "t1": 121.46
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "In June 1937, Earhart and navigator Fred Noonan set out to circle Earth near the equator.",
-        "t0": 121.76,
-        "t1": 127.74
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Flying east from Miami, they crossed South America, Africa, India, and Australia.",
-        "t0": 127.74,
-        "t1": 133.48
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Soon they had finished twenty-two thousand miles and reached New Guinea.",
-        "t0": 133.48,
-        "t1": 137.52
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Over overcast Pacific waters near Howland Island, their twin-engine aircraft vanished from radio reach.",
-        "t0": 137.52,
-        "t1": 143.86
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Even today, Amelia Earhart shines as a trailblazer whose life urges dreamers to try goals others call impossible.",
-        "t0": 143.86,
-        "t1": 150.8
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "Aviators worldwide still study her routes across oceans and continents.",
-        "t0": 150.8,
-        "t1": 155.31
-      }
-    ]
-  },
   "p06": {
     "audio": "p06.mp3",
     "folio": 6,
@@ -3222,6 +3009,219 @@
         "text": "Searchlights swept the airfield as mechanics wheeled the airplane into a hangar.",
         "t0": 153.71,
         "t1": 158.42
+      }
+    ]
+  },
+  "p10": {
+    "audio": "p10.mp3",
+    "folio": 10,
+    "folios": [
+      10,
+      11
+    ],
+    "strand": "informational",
+    "title": "Chasing the Horizon: Amelia Earhart Takes the Controls",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 155.31,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "\"As soon as we left the ground, I knew I myself had to fly!\"",
+        "t0": 4.18,
+        "t1": 9.0
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Twenty-three-year-old Amelia Earhart spoke those words after a ten-minute plane ride above California in December 1920.",
+        "t0": 9.0,
+        "t1": 16.4
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Born in Atchison, Kansas, in 1897, young Amelia always broke the mold.",
+        "t0": 16.4,
+        "t1": 21.22
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "While strict neighbors told girls to sit quietly indoors, Amelia built wooden backyard roller-coaster tracks and kept a newspaper scrapbook of women succeeding as doctors, mechanics, and judges.",
+        "t0": 21.22,
+        "t1": 33.9
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "A Bright Yellow Plane Named Canary",
+        "t0": 33.9,
+        "t1": 36.8
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Flying lessons cost real money, so Earhart drove gravel trucks, worked at a phone office, and snapped photos to pay pioneer woman pilot Neta Snook for classes.",
+        "t0": 36.8,
+        "t1": 47.24
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Within a year she saved enough to buy a small bright-yellow biplane she named The Canary.",
+        "t0": 47.24,
+        "t1": 52.66
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Soon she climbed fourteen thousand feet into thin air, setting an altitude record for women pilots.",
+        "t0": 52.66,
+        "t1": 59.26
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Pilots logged hours in canvas biplanes above fields and orchards.",
+        "t0": 59.26,
+        "t1": 63.68
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Five years after Charles Lindbergh crossed the Atlantic, Earhart vowed to fly that wild ocean alone at the controls.",
+        "t0": 63.98,
+        "t1": 70.76
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Earlier in 1928, she had crossed the sea as a passenger keeping the flight logbook.",
+        "t0": 70.76,
+        "t1": 75.8
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Now she hungered to steer every mile herself.",
+        "t0": 75.8,
+        "t1": 78.84
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "She practiced flying by dials for months.",
+        "t0": 78.84,
+        "t1": 81.34
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "She also helped start The Ninety-Nines, a club for women pilots across the country.",
+        "t0": 81.34,
+        "t1": 86.12
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Women pilots exchanged flight tips and weather notes across hangars.",
+        "t0": 86.12,
+        "t1": 90.12
+      },
+      {
+        "idx": 16,
+        "kind": "subhead",
+        "text": "Solo Across Two Oceans and Around the World",
+        "t0": 90.12,
+        "t1": 92.84
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "On May 20, 1932, five years to the day after Lindbergh's flight, Earhart took off from Newfoundland in a red plane.",
+        "t0": 92.84,
+        "t1": 100.38
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Midway across the ocean, sleet and storm gusts shook her wings.",
+        "t0": 100.38,
+        "t1": 104.82
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Her height gauge broke, and flames leaked from a cracked pipe.",
+        "t0": 104.82,
+        "t1": 108.22
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Keeping calm for fifteen hours, she landed neatly inside a pasture in Northern Ireland.",
+        "t0": 108.22,
+        "t1": 113.3
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "She had become the first woman to fly solo nonstop across the Atlantic.",
+        "t0": 113.3,
+        "t1": 117.38
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Three years later, she flew solo from Hawaii to California too.",
+        "t0": 117.38,
+        "t1": 121.46
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "In June 1937, Earhart and navigator Fred Noonan set out to circle Earth near the equator.",
+        "t0": 121.76,
+        "t1": 127.74
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Flying east from Miami, they crossed South America, Africa, India, and Australia.",
+        "t0": 127.74,
+        "t1": 133.48
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Soon they had finished twenty-two thousand miles and reached New Guinea.",
+        "t0": 133.48,
+        "t1": 137.52
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Over overcast Pacific waters near Howland Island, their twin-engine aircraft vanished from radio reach.",
+        "t0": 137.52,
+        "t1": 143.86
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Even today, Amelia Earhart shines as a trailblazer whose life urges dreamers to try goals others call impossible.",
+        "t0": 143.86,
+        "t1": 150.8
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "Aviators worldwide still study her routes across oceans and continents.",
+        "t0": 150.8,
+        "t1": 155.31
       }
     ]
   },
@@ -3502,191 +3502,6 @@
       }
     ]
   },
-  "p56": {
-    "audio": "p56.mp3",
-    "folio": 56,
-    "folios": [
-      56,
-      57
-    ],
-    "strand": "literature",
-    "title": "Pecos Bill Tames a Prairie Twister",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 128.08,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Ask any ranch storyteller from Texas up to Kansas about Pecos Bill.",
-        "t0": 2.24,
-        "t1": 6.4
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Folks still swear he was the boldest cowboy who ever wore spurs.",
-        "t0": 6.4,
-        "t1": 10.44
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Bouncing out of his family's wagon near the Pecos River as a baby, Bill grew up running beside coyotes.",
-        "t0": 10.44,
-        "t1": 16.28
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Before turning eighteen, he rode a mountain lion like a pony and started six-week cattle roundups.",
-        "t0": 16.28,
-        "t1": 22.24
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Cowhands gathered around chuckwagons at dusk swapping yarns under stars.",
-        "t0": 22.24,
-        "t1": 26.58
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Grown lanky and swift, Bill could rope an entire herd of longhorns in one toss.",
-        "t0": 26.58,
-        "t1": 32.02
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "He could even flick a dime off a fence post with his braided lasso.",
-        "t0": 32.02,
-        "t1": 35.54
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Across the West, only one mount ever tested Bill's grip in the saddle: a roaring Kansas cyclone.",
-        "t0": 35.54,
-        "t1": 39.98
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "One Fourth of July afternoon during a drought, a funnel cloud dropped from the western horizon.",
-        "t0": 39.98,
-        "t1": 46.94
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Spinning louder than forty freight trains, the giant twister sucked up barns, haystacks, and three miles of fence.",
-        "t0": 46.94,
-        "t1": 53.88
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "It tossed stagecoaches through the clouds like dry weeds!",
-        "t0": 53.88,
-        "t1": 57.39
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Ranch hands dove into storm cellars and bolted oak doors shut.",
-        "t0": 57.69,
-        "t1": 61.41
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Fearless Bill just tipped back his Stetson hat and grinned into the gale.",
-        "t0": 61.41,
-        "t1": 65.71
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Swinging his hundred-foot rawhide lasso overhead, he looped that raging tornado neatly around its whistling neck.",
-        "t0": 65.71,
-        "t1": 72.67
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Dust devils whirled across pastures while fence posts rattled in gusts.",
-        "t0": 72.67,
-        "t1": 77.11
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Next Bill leaped onto the funnel's whirling shoulders.",
-        "t0": 77.11,
-        "t1": 80.67
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Grabbing two streaks of forked lightning for reins, he cheered as the storm bucked wildly across Texas, New Mexico, and Arizona.",
-        "t0": 80.67,
-        "t1": 88.03
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Desperate to shake Bill off its back, the twister spun sideways and tied itself into double knots!",
-        "t0": 88.03,
-        "t1": 94.09
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "It rained every drop of water out of its dark clouds to water parched ranches below.",
-        "t0": 94.09,
-        "t1": 98.85
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Then its spinning tail carved out the mile-deep Grand Canyon across desert sandstone.",
-        "t0": 98.85,
-        "t1": 103.73
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Out over southern California, the exhausted cyclone saw at last that it had met its match.",
-        "t0": 103.73,
-        "t1": 109.23
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "With one final spin, it faded into a harmless summer breeze.",
-        "t0": 109.23,
-        "t1": 113.31
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Down dropped Pecos Bill, landing boots-first so hard his hip pocket stamped out Badwater Basin inside Death Valley.",
-        "t0": 113.61,
-        "t1": 120.71
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Brushing desert dust off his leather boots, Bill coiled up his rope and whistled happily all the way back to his Texas herd.",
-        "t0": 120.71,
-        "t1": 128.08
-      }
-    ]
-  },
   "p46": {
     "audio": "p46.mp3",
     "folio": 46,
@@ -3893,6 +3708,191 @@
       }
     ]
   },
+  "p56": {
+    "audio": "p56.mp3",
+    "folio": 56,
+    "folios": [
+      56,
+      57
+    ],
+    "strand": "literature",
+    "title": "Pecos Bill Tames a Prairie Twister",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 128.08,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Ask any ranch storyteller from Texas up to Kansas about Pecos Bill.",
+        "t0": 2.24,
+        "t1": 6.4
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Folks still swear he was the boldest cowboy who ever wore spurs.",
+        "t0": 6.4,
+        "t1": 10.44
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Bouncing out of his family's wagon near the Pecos River as a baby, Bill grew up running beside coyotes.",
+        "t0": 10.44,
+        "t1": 16.28
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Before turning eighteen, he rode a mountain lion like a pony and started six-week cattle roundups.",
+        "t0": 16.28,
+        "t1": 22.24
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Cowhands gathered around chuckwagons at dusk swapping yarns under stars.",
+        "t0": 22.24,
+        "t1": 26.58
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Grown lanky and swift, Bill could rope an entire herd of longhorns in one toss.",
+        "t0": 26.58,
+        "t1": 32.02
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "He could even flick a dime off a fence post with his braided lasso.",
+        "t0": 32.02,
+        "t1": 35.54
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Across the West, only one mount ever tested Bill's grip in the saddle: a roaring Kansas cyclone.",
+        "t0": 35.54,
+        "t1": 39.98
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "One Fourth of July afternoon during a drought, a funnel cloud dropped from the western horizon.",
+        "t0": 39.98,
+        "t1": 46.94
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Spinning louder than forty freight trains, the giant twister sucked up barns, haystacks, and three miles of fence.",
+        "t0": 46.94,
+        "t1": 53.88
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "It tossed stagecoaches through the clouds like dry weeds!",
+        "t0": 53.88,
+        "t1": 57.39
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Ranch hands dove into storm cellars and bolted oak doors shut.",
+        "t0": 57.69,
+        "t1": 61.41
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Fearless Bill just tipped back his Stetson hat and grinned into the gale.",
+        "t0": 61.41,
+        "t1": 65.71
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Swinging his hundred-foot rawhide lasso overhead, he looped that raging tornado neatly around its whistling neck.",
+        "t0": 65.71,
+        "t1": 72.67
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Dust devils whirled across pastures while fence posts rattled in gusts.",
+        "t0": 72.67,
+        "t1": 77.11
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Next Bill leaped onto the funnel's whirling shoulders.",
+        "t0": 77.11,
+        "t1": 80.67
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Grabbing two streaks of forked lightning for reins, he cheered as the storm bucked wildly across Texas, New Mexico, and Arizona.",
+        "t0": 80.67,
+        "t1": 88.03
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Desperate to shake Bill off its back, the twister spun sideways and tied itself into double knots!",
+        "t0": 88.03,
+        "t1": 94.09
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "It rained every drop of water out of its dark clouds to water parched ranches below.",
+        "t0": 94.09,
+        "t1": 98.85
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Then its spinning tail carved out the mile-deep Grand Canyon across desert sandstone.",
+        "t0": 98.85,
+        "t1": 103.73
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Out over southern California, the exhausted cyclone saw at last that it had met its match.",
+        "t0": 103.73,
+        "t1": 109.23
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "With one final spin, it faded into a harmless summer breeze.",
+        "t0": 109.23,
+        "t1": 113.31
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Down dropped Pecos Bill, landing boots-first so hard his hip pocket stamped out Badwater Basin inside Death Valley.",
+        "t0": 113.61,
+        "t1": 120.71
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Brushing desert dust off his leather boots, Bill coiled up his rope and whistled happily all the way back to his Texas herd.",
+        "t0": 120.71,
+        "t1": 128.08
+      }
+    ]
+  },
   "p62": {
     "audio": "p62.mp3",
     "folio": 62,
@@ -4085,150 +4085,6 @@
       }
     ]
   },
-  "p94": {
-    "audio": "p94.mp3",
-    "folio": 94,
-    "folios": [
-      94
-    ],
-    "strand": "literature",
-    "title": "Nothing Gold Can Stay",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 17.31,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Nature's first green is gold,",
-        "t0": 2.1,
-        "t1": 4.2
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Her hardest hue to hold.",
-        "t0": 4.2,
-        "t1": 6.24
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Her early leaf's a flower;",
-        "t0": 6.24,
-        "t1": 8.14
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "But only so an hour.",
-        "t0": 8.14,
-        "t1": 8.7
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Then leaf subsides to leaf.",
-        "t0": 8.7,
-        "t1": 11.1
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "So Eden sank to grief,",
-        "t0": 11.1,
-        "t1": 13.38
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "So dawn goes down today.",
-        "t0": 13.38,
-        "t1": 15.4
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Nothing gold can stay.",
-        "t0": 15.4,
-        "t1": 17.31
-      }
-    ]
-  },
-  "p95": {
-    "audio": "p95.mp3",
-    "folio": 95,
-    "folios": [
-      95
-    ],
-    "strand": "literature",
-    "title": "Dreams",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 14.0,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Hold fast to dreams",
-        "t0": 0.78,
-        "t1": 2.78
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "For if dreams die",
-        "t0": 2.78,
-        "t1": 4.32
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Life is a broken-winged bird",
-        "t0": 4.32,
-        "t1": 7.16
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "That cannot fly.",
-        "t0": 7.16,
-        "t1": 7.58
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Hold fast to dreams",
-        "t0": 7.58,
-        "t1": 9.04
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "For when dreams go",
-        "t0": 9.04,
-        "t1": 10.52
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Life is a barren field",
-        "t0": 10.52,
-        "t1": 12.36
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Frozen with snow.",
-        "t0": 12.36,
-        "t1": 14.0
-      }
-    ]
-  },
   "p66": {
     "audio": "p66.mp3",
     "folio": 66,
@@ -4414,6 +4270,150 @@
       }
     ]
   },
+  "p95": {
+    "audio": "p95.mp3",
+    "folio": 95,
+    "folios": [
+      95
+    ],
+    "strand": "literature",
+    "title": "Dreams",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 14.0,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Hold fast to dreams",
+        "t0": 0.78,
+        "t1": 2.78
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "For if dreams die",
+        "t0": 2.78,
+        "t1": 4.32
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Life is a broken-winged bird",
+        "t0": 4.32,
+        "t1": 7.16
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "That cannot fly.",
+        "t0": 7.16,
+        "t1": 7.58
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Hold fast to dreams",
+        "t0": 7.58,
+        "t1": 9.04
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "For when dreams go",
+        "t0": 9.04,
+        "t1": 10.52
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Life is a barren field",
+        "t0": 10.52,
+        "t1": 12.36
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Frozen with snow.",
+        "t0": 12.36,
+        "t1": 14.0
+      }
+    ]
+  },
+  "p94": {
+    "audio": "p94.mp3",
+    "folio": 94,
+    "folios": [
+      94
+    ],
+    "strand": "literature",
+    "title": "Nothing Gold Can Stay",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 17.31,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Nature's first green is gold,",
+        "t0": 2.1,
+        "t1": 4.2
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Her hardest hue to hold.",
+        "t0": 4.2,
+        "t1": 6.24
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Her early leaf's a flower;",
+        "t0": 6.24,
+        "t1": 8.14
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "But only so an hour.",
+        "t0": 8.14,
+        "t1": 8.7
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Then leaf subsides to leaf.",
+        "t0": 8.7,
+        "t1": 11.1
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "So Eden sank to grief,",
+        "t0": 11.1,
+        "t1": 13.38
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "So dawn goes down today.",
+        "t0": 13.38,
+        "t1": 15.4
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Nothing gold can stay.",
+        "t0": 15.4,
+        "t1": 17.31
+      }
+    ]
+  },
   "p78": {
     "audio": "p78.mp3",
     "folio": 78,
@@ -4568,170 +4568,6 @@
         "text": "Next time you step outdoors, check the cloud layers overhead to forecast tomorrow's weather.",
         "t0": 118.56,
         "t1": 123.93
-      }
-    ]
-  },
-  "p106": {
-    "audio": "p106.mp3",
-    "folio": 106,
-    "folios": [
-      106,
-      107
-    ],
-    "strand": "informational",
-    "title": "Streaks of Cosmic Dust: Watching Nighttime Meteor Showers",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 120.51,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Spread a quilt across a country hillside on an August night and look up away from streetlights.",
-        "t0": 3.84,
-        "t1": 9.52
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Silver streaks will zip silently across the stars.",
-        "t0": 9.52,
-        "t1": 12.98
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Families love making wishes on those shooting stars, yet they are not burning suns at all.",
-        "t0": 12.98,
-        "t1": 18.34
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Almost every flash comes from a speck of space dust no bigger than an apple seed or grain of sand.",
-        "t0": 18.34,
-        "t1": 24.56
-      },
-      {
-        "idx": 5,
-        "kind": "subhead",
-        "text": "Comet Trails and Three Exact Space Names",
-        "t0": 24.56,
-        "t1": 27.76
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Knowing where those streaks start begins with three clear space names.",
-        "t0": 27.76,
-        "t1": 32.22
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Drifting silently through space, rocky or iron bits are called meteoroids.",
-        "t0": 32.22,
-        "t1": 37.14
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "A few chip off crashing space rocks, yet billions crumble off icy comets as they orbit our sun.",
-        "t0": 37.14,
-        "t1": 43.34
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Astronomers track orbits of comets using observatories across mountain peaks.",
-        "t0": 43.34,
-        "t1": 48.08
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Whenever a comet swings near solar heat, sunlight turns surface ice into misty vapor tails and leaves a breadcrumb trail of dust floating in space.",
-        "t0": 48.08,
-        "t1": 57.2
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Earth circles the sun along the exact same orbital track every year.",
-        "t0": 57.2,
-        "t1": 61.74
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Consequently, our planet plows straight through known comet trails on predictable calendar dates.",
-        "t0": 62.04,
-        "t1": 67.86
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Every mid-August, Earth crosses debris left by Comet Swift-Tuttle to spark sixty Perseid streaks an hour.",
-        "t0": 67.86,
-        "t1": 74.28
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Crisp December nights bring the bright Geminid meteor shower too.",
-        "t0": 74.28,
-        "t1": 78.14
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Entering Earth's atmosphere at more than one hundred thousand miles per hour, each grain meets intense air friction fifty miles overhead.",
-        "t0": 78.14,
-        "t1": 86.3
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Compressing air molecules ahead of it, the speck vaporizes in less than one second.",
-        "t0": 86.3,
-        "t1": 91.3
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "That harmless streak of glowing gas is called a meteor.",
-        "t0": 91.3,
-        "t1": 94.76
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Stargazers need no telescopes or binoculars because bare eyes take in a wider sweep of night sky.",
-        "t0": 94.76,
-        "t1": 100.46
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Simply give your eyes twenty minutes in darkness to adjust and count how many trails flash past!",
-        "t0": 100.46,
-        "t1": 106.08
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Only rarely does a fist-sized stone survive down to strike ground, earning a third scientific name, a meteorite, placing solar-system history in scientists' hands.",
-        "t0": 106.08,
-        "t1": 116.06
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Museums display iron meteorites sliced open to reveal crystal patterns.",
-        "t0": 116.06,
-        "t1": 120.51
       }
     ]
   },
@@ -4924,6 +4760,170 @@
         "text": "Astronomers record solar flares with telescopes orbiting above Earth's atmosphere.",
         "t0": 133.62,
         "t1": 138.62
+      }
+    ]
+  },
+  "p106": {
+    "audio": "p106.mp3",
+    "folio": 106,
+    "folios": [
+      106,
+      107
+    ],
+    "strand": "informational",
+    "title": "Streaks of Cosmic Dust: Watching Nighttime Meteor Showers",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 120.51,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Spread a quilt across a country hillside on an August night and look up away from streetlights.",
+        "t0": 3.84,
+        "t1": 9.52
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Silver streaks will zip silently across the stars.",
+        "t0": 9.52,
+        "t1": 12.98
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Families love making wishes on those shooting stars, yet they are not burning suns at all.",
+        "t0": 12.98,
+        "t1": 18.34
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Almost every flash comes from a speck of space dust no bigger than an apple seed or grain of sand.",
+        "t0": 18.34,
+        "t1": 24.56
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "Comet Trails and Three Exact Space Names",
+        "t0": 24.56,
+        "t1": 27.76
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Knowing where those streaks start begins with three clear space names.",
+        "t0": 27.76,
+        "t1": 32.22
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Drifting silently through space, rocky or iron bits are called meteoroids.",
+        "t0": 32.22,
+        "t1": 37.14
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "A few chip off crashing space rocks, yet billions crumble off icy comets as they orbit our sun.",
+        "t0": 37.14,
+        "t1": 43.34
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Astronomers track orbits of comets using observatories across mountain peaks.",
+        "t0": 43.34,
+        "t1": 48.08
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Whenever a comet swings near solar heat, sunlight turns surface ice into misty vapor tails and leaves a breadcrumb trail of dust floating in space.",
+        "t0": 48.08,
+        "t1": 57.2
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Earth circles the sun along the exact same orbital track every year.",
+        "t0": 57.2,
+        "t1": 61.74
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Consequently, our planet plows straight through known comet trails on predictable calendar dates.",
+        "t0": 62.04,
+        "t1": 67.86
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Every mid-August, Earth crosses debris left by Comet Swift-Tuttle to spark sixty Perseid streaks an hour.",
+        "t0": 67.86,
+        "t1": 74.28
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Crisp December nights bring the bright Geminid meteor shower too.",
+        "t0": 74.28,
+        "t1": 78.14
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Entering Earth's atmosphere at more than one hundred thousand miles per hour, each grain meets intense air friction fifty miles overhead.",
+        "t0": 78.14,
+        "t1": 86.3
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Compressing air molecules ahead of it, the speck vaporizes in less than one second.",
+        "t0": 86.3,
+        "t1": 91.3
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "That harmless streak of glowing gas is called a meteor.",
+        "t0": 91.3,
+        "t1": 94.76
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Stargazers need no telescopes or binoculars because bare eyes take in a wider sweep of night sky.",
+        "t0": 94.76,
+        "t1": 100.46
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Simply give your eyes twenty minutes in darkness to adjust and count how many trails flash past!",
+        "t0": 100.46,
+        "t1": 106.08
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Only rarely does a fist-sized stone survive down to strike ground, earning a third scientific name, a meteorite, placing solar-system history in scientists' hands.",
+        "t0": 106.08,
+        "t1": 116.06
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Museums display iron meteorites sliced open to reveal crystal patterns.",
+        "t0": 116.06,
+        "t1": 120.51
       }
     ]
   },

@@ -624,7 +624,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "7. Quick Apply · Concrete & Abstract Pair: 7. Write one sports sentence that includes BOTH a concrete noun (circle it) and an abstract noun (underline it).",
+              "stem": "7. Quick Apply · Concrete & Abstract Pair: 7. Write one sports sentence that includes both a concrete noun (circle it) and an abstract noun (underline it).",
               "lines": 6
             }
           ]
@@ -2832,26 +2832,6 @@
           "intro": "<strong>Step 1:</strong> Notice how both wild geese and monarch butterflies travel south in autumn to escape winter cold, yet each species relies on unique navigation tools, energy tricks, and habitats.",
           "headers": [],
           "rows": []
-        },
-        {
-          "type": "science_stages_matrix",
-          "title": "Paired Migration Comparison Matrix · Wild Geese vs. Monarchs",
-          "stages": [
-            {
-              "stage": "Why They Migrate (Model)",
-              "example": "V-Flocks in the Sky: Geese (pp. 42–43): Escape winter cold to find food in fall; fly north in spring for nesting sites. | Two Thousand Miles: Monarchs (pp. 46–47): Escape freezing winds in Mexico; fly north in spring to lay eggs on milkweed."
-            },
-            {
-              "stage": "1. Navigation & Energy Trick",
-              "clue": "Compare V-Flocks in the Sky: Geese (pp. 42–43) and Two Thousand Miles: Monarchs (pp. 46–47)",
-              "lines": 2
-            },
-            {
-              "stage": "2. Major Human-Made Danger",
-              "clue": "Compare V-Flocks in the Sky: Geese (pp. 42–43) and Two Thousand Miles: Monarchs (pp. 46–47)",
-              "lines": 2
-            }
-          ]
         }
       ]
     },

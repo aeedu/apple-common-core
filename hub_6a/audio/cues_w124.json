@@ -4,205 +4,6 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
-    "p10": {
-      "audio": "p10.mp3",
-      "folio": 10,
-      "folios": [
-        10,
-        11
-      ],
-      "strand": "informational",
-      "title": "Carved From Pine and Fire: Chesapeake Bay Log Canoes",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 132.86,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Stretching nearly two hundred miles along Maryland and Virginia lies the Chesapeake Bay.",
-          "t0": 1.54,
-          "t1": 4.24
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "It is the largest estuary in the United States.",
-          "t0": 4.24,
-          "t1": 5.02
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Freshwater runoff from more than one hundred rivers mixes there with Atlantic tides.",
-          "t0": 5.02,
-          "t1": 8.66
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Beds of oysters and crabs thrive throughout the bay.",
-          "t0": 8.66,
-          "t1": 9.94
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "For over three centuries, one vessel shaped life along its creeks and oyster bars: the Chesapeake log canoe.",
-          "t0": 9.94,
-          "t1": 12.62
-        },
-        {
-          "idx": 6,
-          "kind": "subhead",
-          "text": "Learning From Powhatan Master Builders",
-          "t0": 12.62,
-          "t1": 13.72
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Before European vessels reached Virginia, Powhatan (pow-HAT-uhn) builders carved canoes from pine or cypress trunks.",
-          "t0": 13.72,
-          "t1": 16.94
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Working without saws, builders laid glowing coals down a fallen tree trunk.",
-          "t0": 16.94,
-          "t1": 17.44
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Clay packed along the rim kept the fire steady and even.",
-          "t0": 17.44,
-          "t1": 20.24
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "As heat softened the wood grain, workers scraped away char with oyster shells and stone adzes to hollow troughs.",
-          "t0": 20.24,
-          "t1": 20.68
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Settlers soon noticed that English rowboats stuck on sandbars.",
-          "t0": 20.68,
-          "t1": 23.0
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Sleek Powhatan canoes glided smoothly across just twelve inches of water.",
-          "t0": 23.0,
-          "t1": 25.2
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Smoke drifted across marshes while craftsmen shaped logs beside the water.",
-          "t0": 25.2,
-          "t1": 66.6
-        },
-        {
-          "idx": 14,
-          "kind": "subhead",
-          "text": "Joining Five Logs and Racing Under Tall Sails",
-          "t0": 66.9,
-          "t1": 69.8
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "When massive pines grew scarce in the 1800s, bay boatbuilders devised a practical plan.",
-          "t0": 69.8,
-          "t1": 75.66
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "They bolted three to five shaped pine logs side by side around a thick center keel log.",
-          "t0": 75.66,
-          "t1": 79.8
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Then they carved graceful points at both ends.",
-          "t0": 79.8,
-          "t1": 83.82
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "A drop-down centerboard kept the hull steady in channel water and lifted over shallow flats.",
-          "t0": 83.82,
-          "t1": 89.18
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Fitted with triangle sails, log canoes carried fishermen out at dawn to gather oysters and haul crab traps.",
-          "t0": 89.18,
-          "t1": 95.4
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Every afternoon, crews raced home to dock markets so their catch sold first.",
-          "t0": 95.4,
-          "t1": 100.0
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Sailors coiled hemp ropes neatly along the deck after docking.",
-          "t0": 100.0,
-          "t1": 103.76
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Motor workboats slowly took over winter fishing after the 1920s.",
-          "t0": 103.76,
-          "t1": 107.9
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Still, proud Maryland towns refused to let these historic boats disappear.",
-          "t0": 107.9,
-          "t1": 112.5
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Families passed carved hulls down through generations and patched pine planks each spring.",
-          "t0": 112.5,
-          "t1": 117.6
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Every summer weekend today, twenty vintage log canoes, some over a hundred years old, still race across bay rivers.",
-          "t0": 117.6,
-          "t1": 124.84
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Spectators cheer from chase boats as sailors climb onto twelve-foot wooden outriggers, balancing above spray to keep sails upright.",
-          "t0": 125.14,
-          "t1": 132.86
-        }
-      ]
-    },
     "p26": {
       "audio": "p26.mp3",
       "folio": 26,
@@ -399,205 +200,6 @@
           "text": "Loggers told those yarns around bunkhouses from Maine to Oregon.",
           "t0": 133.5,
           "t1": 137.74
-        }
-      ]
-    },
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
-      "folios": [
-        6,
-        7
-      ],
-      "strand": "informational",
-      "title": "Torch Above the Harbor: Lady Liberty's Welcome",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 152.75,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Rising three hundred five feet above the blue waves of New York Harbor stands a robed woman holding a bright torch.",
-          "t0": 3.34,
-          "t1": 10.0
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Her official name is Liberty Enlightening the World.",
-          "t0": 10.0,
-          "t1": 13.12
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "People everywhere call her the Statue of Liberty, or Lady Liberty!",
-          "t0": 13.12,
-          "t1": 17.42
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Opened in October 1886, the monument arrived as a gift from the citizens of France.",
-          "t0": 17.42,
-          "t1": 23.06
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "It celebrated one hundred years of American freedom, and a broken chain carved beside her sandals stood for the end of tyranny.",
-          "t0": 23.06,
-          "t1": 30.64
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Her left hand holds a stone tablet dated July 4, 1776.",
-          "t0": 30.64,
-          "t1": 35.1
-        },
-        {
-          "idx": 7,
-          "kind": "subhead",
-          "text": "Copper Sheets, Iron Ribs, and School Pennies",
-          "t0": 35.1,
-          "t1": 37.66
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "French sculptor Frederic Bartholdi planned the giant figure.",
-          "t0": 37.66,
-          "t1": 42.54
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Engineer Gustave Eiffel, who later built Paris's famous tower, designed her strong iron frame inside!",
-          "t0": 42.54,
-          "t1": 48.74
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Flexible iron bars let her copper skin sway safely in harbor gales.",
-          "t0": 48.74,
-          "t1": 53.16
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Workers hammered three hundred thin copper sheets no thicker than two pennies.",
-          "t0": 53.16,
-          "t1": 57.76
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "After standing tall in Paris, the statue was taken apart piece by piece.",
-          "t0": 57.76,
-          "t1": 61.82
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Crews packed the metal into two hundred crates and sailed them across the Atlantic Ocean!",
-          "t0": 62.12,
-          "t1": 67.72
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Meanwhile, American families and school kids sent spare nickels and pennies to build the granite pedestal waiting on Liberty Island.",
-          "t0": 67.72,
-          "t1": 76.86
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Across thirty years of rain and sea spray, the brown metal turned pale sea-green.",
-          "t0": 76.86,
-          "t1": 80.36
-        },
-        {
-          "idx": 16,
-          "kind": "subhead",
-          "text": "Emma Lazarus and a Worldwide Welcome",
-          "t0": 80.36,
-          "t1": 83.14
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Between 1892 and 1954, over twelve million hopeful immigrants sailed past her raised arm toward nearby Ellis Island.",
-          "t0": 83.14,
-          "t1": 90.96
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Crowded onto ship decks, parents lifted children to spot their welcome to America.",
-          "t0": 90.96,
-          "t1": 96.24
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "To raise funds for the base in 1883, New York poet Emma Lazarus wrote a sonnet titled \"The New Colossus.\"",
-          "t0": 96.24,
-          "t1": 103.02
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Unlike monuments built to boast of conquest, her poem pictured a guardian welcoming newcomers.",
-          "t0": 103.02,
-          "t1": 109.14
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "In it, she named the statue \"Mother of Exiles\" and gave her a gentle voice: Ships sounded harbor whistles while passengers crowded railings to glimpse the statue.",
-          "t0": 109.14,
-          "t1": 119.22
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "\"From her beacon-hand glows world-wide welcome.",
-          "t0": 119.22,
-          "t1": 122.57
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "She added, \"Give me your tired, your poor, your huddled masses yearning to breathe free.",
-          "t0": 122.87,
-          "t1": 129.03
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Send these, the homeless, tempest-tost to me, I lift my lamp beside the golden door!'\"",
-          "t0": 129.03,
-          "t1": 135.07
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Cast in bronze inside the granite pedestal in 1903, those unforgettable lines transformed an international monument into an enduring emblem of humanitarian welcome.",
-          "t0": 135.07,
-          "t1": 145.17
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Even today, museum visitors read Lazarus's inscription and remember that courage and human hope shine brighter than fear.",
-          "t0": 145.17,
-          "t1": 152.75
         }
       ]
     },
@@ -814,6 +416,404 @@
         }
       ]
     },
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
+      "folios": [
+        6,
+        7
+      ],
+      "strand": "informational",
+      "title": "Torch Above the Harbor: Lady Liberty's Welcome",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 152.75,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Rising three hundred five feet above the blue waves of New York Harbor stands a robed woman holding a bright torch.",
+          "t0": 3.34,
+          "t1": 10.0
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Her official name is Liberty Enlightening the World.",
+          "t0": 10.0,
+          "t1": 13.12
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "People everywhere call her the Statue of Liberty, or Lady Liberty!",
+          "t0": 13.12,
+          "t1": 17.42
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Opened in October 1886, the monument arrived as a gift from the citizens of France.",
+          "t0": 17.42,
+          "t1": 23.06
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "It celebrated one hundred years of American freedom, and a broken chain carved beside her sandals stood for the end of tyranny.",
+          "t0": 23.06,
+          "t1": 30.64
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Her left hand holds a stone tablet dated July 4, 1776.",
+          "t0": 30.64,
+          "t1": 35.1
+        },
+        {
+          "idx": 7,
+          "kind": "subhead",
+          "text": "Copper Sheets, Iron Ribs, and School Pennies",
+          "t0": 35.1,
+          "t1": 37.66
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "French sculptor Frederic Bartholdi planned the giant figure.",
+          "t0": 37.66,
+          "t1": 42.54
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Engineer Gustave Eiffel, who later built Paris's famous tower, designed her strong iron frame inside!",
+          "t0": 42.54,
+          "t1": 48.74
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Flexible iron bars let her copper skin sway safely in harbor gales.",
+          "t0": 48.74,
+          "t1": 53.16
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Workers hammered three hundred thin copper sheets no thicker than two pennies.",
+          "t0": 53.16,
+          "t1": 57.76
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "After standing tall in Paris, the statue was taken apart piece by piece.",
+          "t0": 57.76,
+          "t1": 61.82
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Crews packed the metal into two hundred crates and sailed them across the Atlantic Ocean!",
+          "t0": 62.12,
+          "t1": 67.72
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Meanwhile, American families and school kids sent spare nickels and pennies to build the granite pedestal waiting on Liberty Island.",
+          "t0": 67.72,
+          "t1": 76.86
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Across thirty years of rain and sea spray, the brown metal turned pale sea-green.",
+          "t0": 76.86,
+          "t1": 80.36
+        },
+        {
+          "idx": 16,
+          "kind": "subhead",
+          "text": "Emma Lazarus and a Worldwide Welcome",
+          "t0": 80.36,
+          "t1": 83.14
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Between 1892 and 1954, over twelve million hopeful immigrants sailed past her raised arm toward nearby Ellis Island.",
+          "t0": 83.14,
+          "t1": 90.96
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Crowded onto ship decks, parents lifted children to spot their welcome to America.",
+          "t0": 90.96,
+          "t1": 96.24
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "To raise funds for the base in 1883, New York poet Emma Lazarus wrote a sonnet titled \"The New Colossus.\"",
+          "t0": 96.24,
+          "t1": 103.02
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Unlike monuments built to boast of conquest, her poem pictured a guardian welcoming newcomers.",
+          "t0": 103.02,
+          "t1": 109.14
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "In it, she named the statue \"Mother of Exiles\" and gave her a gentle voice: Ships sounded harbor whistles while passengers crowded railings to glimpse the statue.",
+          "t0": 109.14,
+          "t1": 119.22
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "\"From her beacon-hand glows world-wide welcome.",
+          "t0": 119.22,
+          "t1": 122.57
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "She added, \"Give me your tired, your poor, your huddled masses yearning to breathe free.",
+          "t0": 122.87,
+          "t1": 129.03
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Send these, the homeless, tempest-tost to me, I lift my lamp beside the golden door!'\"",
+          "t0": 129.03,
+          "t1": 135.07
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Cast in bronze inside the granite pedestal in 1903, those unforgettable lines transformed an international monument into an enduring emblem of humanitarian welcome.",
+          "t0": 135.07,
+          "t1": 145.17
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Even today, museum visitors read Lazarus's inscription and remember that courage and human hope shine brighter than fear.",
+          "t0": 145.17,
+          "t1": 152.75
+        }
+      ]
+    },
+    "p10": {
+      "audio": "p10.mp3",
+      "folio": 10,
+      "folios": [
+        10,
+        11
+      ],
+      "strand": "informational",
+      "title": "Carved From Pine and Fire: Chesapeake Bay Log Canoes",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 132.86,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Stretching nearly two hundred miles along Maryland and Virginia lies the Chesapeake Bay.",
+          "t0": 1.54,
+          "t1": 4.24
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "It is the largest estuary in the United States.",
+          "t0": 4.24,
+          "t1": 5.02
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Freshwater runoff from more than one hundred rivers mixes there with Atlantic tides.",
+          "t0": 5.02,
+          "t1": 8.66
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Beds of oysters and crabs thrive throughout the bay.",
+          "t0": 8.66,
+          "t1": 9.94
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "For over three centuries, one vessel shaped life along its creeks and oyster bars: the Chesapeake log canoe.",
+          "t0": 9.94,
+          "t1": 12.62
+        },
+        {
+          "idx": 6,
+          "kind": "subhead",
+          "text": "Learning From Powhatan Master Builders",
+          "t0": 12.62,
+          "t1": 13.72
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Before European vessels reached Virginia, Powhatan (pow-HAT-uhn) builders carved canoes from pine or cypress trunks.",
+          "t0": 13.72,
+          "t1": 16.94
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Working without saws, builders laid glowing coals down a fallen tree trunk.",
+          "t0": 16.94,
+          "t1": 17.44
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Clay packed along the rim kept the fire steady and even.",
+          "t0": 17.44,
+          "t1": 20.24
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "As heat softened the wood grain, workers scraped away char with oyster shells and stone adzes to hollow troughs.",
+          "t0": 20.24,
+          "t1": 20.68
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Settlers soon noticed that English rowboats stuck on sandbars.",
+          "t0": 20.68,
+          "t1": 23.0
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Sleek Powhatan canoes glided smoothly across just twelve inches of water.",
+          "t0": 23.0,
+          "t1": 25.2
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Smoke drifted across marshes while craftsmen shaped logs beside the water.",
+          "t0": 25.2,
+          "t1": 66.6
+        },
+        {
+          "idx": 14,
+          "kind": "subhead",
+          "text": "Joining Five Logs and Racing Under Tall Sails",
+          "t0": 66.9,
+          "t1": 69.8
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "When massive pines grew scarce in the 1800s, bay boatbuilders devised a practical plan.",
+          "t0": 69.8,
+          "t1": 75.66
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "They bolted three to five shaped pine logs side by side around a thick center keel log.",
+          "t0": 75.66,
+          "t1": 79.8
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Then they carved graceful points at both ends.",
+          "t0": 79.8,
+          "t1": 83.82
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "A drop-down centerboard kept the hull steady in channel water and lifted over shallow flats.",
+          "t0": 83.82,
+          "t1": 89.18
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Fitted with triangle sails, log canoes carried fishermen out at dawn to gather oysters and haul crab traps.",
+          "t0": 89.18,
+          "t1": 95.4
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Every afternoon, crews raced home to dock markets so their catch sold first.",
+          "t0": 95.4,
+          "t1": 100.0
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Sailors coiled hemp ropes neatly along the deck after docking.",
+          "t0": 100.0,
+          "t1": 103.76
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Motor workboats slowly took over winter fishing after the 1920s.",
+          "t0": 103.76,
+          "t1": 107.9
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Still, proud Maryland towns refused to let these historic boats disappear.",
+          "t0": 107.9,
+          "t1": 112.5
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Families passed carved hulls down through generations and patched pine planks each spring.",
+          "t0": 112.5,
+          "t1": 117.6
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Every summer weekend today, twenty vintage log canoes, some over a hundred years old, still race across bay rivers.",
+          "t0": 117.6,
+          "t1": 124.84
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Spectators cheer from chase boats as sailors climb onto twelve-foot wooden outriggers, balancing above spray to keep sails upright.",
+          "t0": 125.14,
+          "t1": 132.86
+        }
+      ]
+    },
     "p40": {
       "audio": "p40.mp3",
       "folio": 40,
@@ -1010,6 +1010,212 @@
           "text": "That wise precedent proved presidents serve the people, never rule as kings.",
           "t0": 96.12,
           "t1": 101.18
+        }
+      ]
+    },
+    "p44": {
+      "audio": "p44.mp3",
+      "folio": 44,
+      "folios": [
+        44,
+        45
+      ],
+      "strand": "informational",
+      "title": "Thirteen Stars on Silk: Testing the Betsy Ross Flag Legend",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 143.67,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Picture a sunny sewing shop in Philadelphia in May 1776.",
+          "t0": 4.2,
+          "t1": 8.8
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "General George Washington and two leaders step inside holding a pencil sketch of a flag with six-pointed stars.",
+          "t0": 8.8,
+          "t1": 15.64
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Smiling, shop owner Betsy Ross folds a sheet of paper and snips a neater five-pointed star with one cut of her shears.",
+          "t0": 15.64,
+          "t1": 23.38
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Millions of Americans love that famous scene.",
+          "t0": 23.38,
+          "t1": 26.42
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Still, history detectives ask an honest question: how much of that flag legend is set in stone?",
+          "t0": 26.42,
+          "t1": 32.76
+        },
+        {
+          "idx": 6,
+          "kind": "subhead",
+          "text": "A Brave Philadelphia Shop Owner",
+          "t0": 32.76,
+          "t1": 35.14
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The real Betsy Ross was born Elizabeth Griscom on January 1, 1752.",
+          "t0": 35.14,
+          "t1": 38.42
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "City books prove she lived a bold life.",
+          "t0": 38.42,
+          "t1": 41.3
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Growing up with sixteen brothers and sisters, she trained as a skilled upholsterer.",
+          "t0": 41.3,
+          "t1": 48.32
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "She sewed fine drapes, bed covers, and camp tents.",
+          "t0": 48.32,
+          "t1": 51.78
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "With her husband John Ross, she opened a busy shop on Arch Street.",
+          "t0": 51.78,
+          "t1": 55.84
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Sadly, John died on guard duty early in the war.",
+          "t0": 55.84,
+          "t1": 59.56
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Betsy kept the shop running by herself and even packed musket cartridges for patriot troops.",
+          "t0": 59.86,
+          "t1": 65.18
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Pennsylvania Navy pay books from May 1777 prove without doubt that Betsy Ross sewed big ship flags in the war.",
+          "t0": 65.18,
+          "t1": 71.84
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Customers ordered ship pennants, flags, and canvas awnings from her counter.",
+          "t0": 71.84,
+          "t1": 76.3
+        },
+        {
+          "idx": 16,
+          "kind": "subhead",
+          "text": "How Historians Weigh Family Memory Against Written Proof",
+          "t0": 76.3,
+          "t1": 80.34
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Why, then, do teachers ask if she made the very first Stars and Stripes for George Washington?",
+          "t0": 80.34,
+          "t1": 85.5
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "No book or newspaper printed that tale until 1870, almost one hundred years after 1776.",
+          "t0": 85.5,
+          "t1": 92.08
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "That spring, Betsy's grandson William Canby gave a public talk in Philadelphia.",
+          "t0": 92.08,
+          "t1": 96.74
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "To back up his tale, Canby shared signed affidavits from aunts and cousins.",
+          "t0": 96.74,
+          "t1": 101.26
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "They all recalled old Betsy telling about Washington's visit around her tea table.",
+          "t0": 101.26,
+          "t1": 105.86
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Relatives preserved family stories across generations before historians recorded them.",
+          "t0": 105.86,
+          "t1": 111.32
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Next, historians examined eighteenth-century archival letters and legislative notebooks.",
+          "t0": 111.32,
+          "t1": 116.16
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Continental Congress did not enact its official Flag Act until June 14, 1777.",
+          "t0": 116.16,
+          "t1": 121.61
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "No 1776 receipt, bill, or flag committee record names Arch Street.",
+          "t0": 121.91,
+          "t1": 126.35
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Another delegate, Francis Hopkinson, actually submitted Congress an invoice in 1780 for designing the national flag.",
+          "t0": 126.35,
+          "t1": 133.09
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Even without documentary evidence of that first sketch, Betsy Ross endures as an inspiring symbol of the enterprising craftswomen whose dedication helped establish an independent republic.",
+          "t0": 133.09,
+          "t1": 143.67
         }
       ]
     },
@@ -1348,354 +1554,6 @@
         }
       ]
     },
-    "p44": {
-      "audio": "p44.mp3",
-      "folio": 44,
-      "folios": [
-        44,
-        45
-      ],
-      "strand": "informational",
-      "title": "Thirteen Stars on Silk: Testing the Betsy Ross Flag Legend",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 143.67,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Picture a sunny sewing shop in Philadelphia in May 1776.",
-          "t0": 4.2,
-          "t1": 8.8
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "General George Washington and two leaders step inside holding a pencil sketch of a flag with six-pointed stars.",
-          "t0": 8.8,
-          "t1": 15.64
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Smiling, shop owner Betsy Ross folds a sheet of paper and snips a neater five-pointed star with one cut of her shears.",
-          "t0": 15.64,
-          "t1": 23.38
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Millions of Americans love that famous scene.",
-          "t0": 23.38,
-          "t1": 26.42
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Still, history detectives ask an honest question: how much of that flag legend is set in stone?",
-          "t0": 26.42,
-          "t1": 32.76
-        },
-        {
-          "idx": 6,
-          "kind": "subhead",
-          "text": "A Brave Philadelphia Shop Owner",
-          "t0": 32.76,
-          "t1": 35.14
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The real Betsy Ross was born Elizabeth Griscom on January 1, 1752.",
-          "t0": 35.14,
-          "t1": 38.42
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "City books prove she lived a bold life.",
-          "t0": 38.42,
-          "t1": 41.3
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Growing up with sixteen brothers and sisters, she trained as a skilled upholsterer.",
-          "t0": 41.3,
-          "t1": 48.32
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "She sewed fine drapes, bed covers, and camp tents.",
-          "t0": 48.32,
-          "t1": 51.78
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "With her husband John Ross, she opened a busy shop on Arch Street.",
-          "t0": 51.78,
-          "t1": 55.84
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Sadly, John died on guard duty early in the war.",
-          "t0": 55.84,
-          "t1": 59.56
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Betsy kept the shop running by herself and even packed musket cartridges for patriot troops.",
-          "t0": 59.86,
-          "t1": 65.18
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Pennsylvania Navy pay books from May 1777 prove without doubt that Betsy Ross sewed big ship flags in the war.",
-          "t0": 65.18,
-          "t1": 71.84
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Customers ordered ship pennants, flags, and canvas awnings from her counter.",
-          "t0": 71.84,
-          "t1": 76.3
-        },
-        {
-          "idx": 16,
-          "kind": "subhead",
-          "text": "How Historians Weigh Family Memory Against Written Proof",
-          "t0": 76.3,
-          "t1": 80.34
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Why, then, do teachers ask if she made the very first Stars and Stripes for George Washington?",
-          "t0": 80.34,
-          "t1": 85.5
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "No book or newspaper printed that tale until 1870, almost one hundred years after 1776.",
-          "t0": 85.5,
-          "t1": 92.08
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "That spring, Betsy's grandson William Canby gave a public talk in Philadelphia.",
-          "t0": 92.08,
-          "t1": 96.74
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "To back up his tale, Canby shared signed affidavits from aunts and cousins.",
-          "t0": 96.74,
-          "t1": 101.26
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "They all recalled old Betsy telling about Washington's visit around her tea table.",
-          "t0": 101.26,
-          "t1": 105.86
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Relatives preserved family stories across generations before historians recorded them.",
-          "t0": 105.86,
-          "t1": 111.32
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Next, historians examined eighteenth-century archival letters and legislative notebooks.",
-          "t0": 111.32,
-          "t1": 116.16
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Continental Congress did not enact its official Flag Act until June 14, 1777.",
-          "t0": 116.16,
-          "t1": 121.61
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "No 1776 receipt, bill, or flag committee record names Arch Street.",
-          "t0": 121.91,
-          "t1": 126.35
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Another delegate, Francis Hopkinson, actually submitted Congress an invoice in 1780 for designing the national flag.",
-          "t0": 126.35,
-          "t1": 133.09
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Even without documentary evidence of that first sketch, Betsy Ross endures as an inspiring symbol of the enterprising craftswomen whose dedication helped establish an independent republic.",
-          "t0": 133.09,
-          "t1": 143.67
-        }
-      ]
-    },
-    "p94": {
-      "audio": "p94.mp3",
-      "folio": 94,
-      "folios": [
-        94
-      ],
-      "strand": "literature",
-      "title": "Snow-flakes",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 41.96,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Out of the bosom of the Air,",
-          "t0": 1.18,
-          "t1": 3.08
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Out of the cloud-folds of her garments shaken,",
-          "t0": 3.08,
-          "t1": 5.8
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Over the woodlands brown and bare,",
-          "t0": 5.8,
-          "t1": 10.1
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Over the harvest-fields forsaken,",
-          "t0": 10.1,
-          "t1": 11.24
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Silent, and soft, and slow",
-          "t0": 11.24,
-          "t1": 14.1
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Descends the snow.",
-          "t0": 14.1,
-          "t1": 14.66
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Even as our cloudy fancies take",
-          "t0": 14.66,
-          "t1": 16.96
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Suddenly shape in some divine expression,",
-          "t0": 16.96,
-          "t1": 19.74
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Even as the troubled heart doth make",
-          "t0": 19.74,
-          "t1": 22.72
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "In the white countenance confession,",
-          "t0": 22.72,
-          "t1": 26.04
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "The troubled sky reveals",
-          "t0": 26.04,
-          "t1": 27.66
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "The grief it feels.",
-          "t0": 27.66,
-          "t1": 28.26
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "This is the poem of the air,",
-          "t0": 28.26,
-          "t1": 30.42
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Slowly in silent syllables recorded;",
-          "t0": 30.42,
-          "t1": 33.2
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "This is the secret of despair,",
-          "t0": 33.2,
-          "t1": 35.66
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Long in its cloudy bosom hoarded,",
-          "t0": 35.66,
-          "t1": 38.42
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Now whispered and revealed",
-          "t0": 38.42,
-          "t1": 40.34
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "To wood and field.",
-          "t0": 40.34,
-          "t1": 41.96
-        }
-      ]
-    },
     "p66": {
       "audio": "p66.mp3",
       "folio": 66,
@@ -1892,6 +1750,148 @@
           "text": "Sunlight warmed meadow grass as songbirds welcomed daybreak together.",
           "t0": 135.11,
           "t1": 139.59
+        }
+      ]
+    },
+    "p94": {
+      "audio": "p94.mp3",
+      "folio": 94,
+      "folios": [
+        94
+      ],
+      "strand": "literature",
+      "title": "Snow-flakes",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 41.96,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Out of the bosom of the Air,",
+          "t0": 1.18,
+          "t1": 3.08
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Out of the cloud-folds of her garments shaken,",
+          "t0": 3.08,
+          "t1": 5.8
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Over the woodlands brown and bare,",
+          "t0": 5.8,
+          "t1": 10.1
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Over the harvest-fields forsaken,",
+          "t0": 10.1,
+          "t1": 11.24
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Silent, and soft, and slow",
+          "t0": 11.24,
+          "t1": 14.1
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Descends the snow.",
+          "t0": 14.1,
+          "t1": 14.66
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Even as our cloudy fancies take",
+          "t0": 14.66,
+          "t1": 16.96
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Suddenly shape in some divine expression,",
+          "t0": 16.96,
+          "t1": 19.74
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Even as the troubled heart doth make",
+          "t0": 19.74,
+          "t1": 22.72
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "In the white countenance confession,",
+          "t0": 22.72,
+          "t1": 26.04
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "The troubled sky reveals",
+          "t0": 26.04,
+          "t1": 27.66
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "The grief it feels.",
+          "t0": 27.66,
+          "t1": 28.26
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "This is the poem of the air,",
+          "t0": 28.26,
+          "t1": 30.42
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Slowly in silent syllables recorded;",
+          "t0": 30.42,
+          "t1": 33.2
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "This is the secret of despair,",
+          "t0": 33.2,
+          "t1": 35.66
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Long in its cloudy bosom hoarded,",
+          "t0": 35.66,
+          "t1": 38.42
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Now whispered and revealed",
+          "t0": 38.42,
+          "t1": 40.34
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "To wood and field.",
+          "t0": 40.34,
+          "t1": 41.96
         }
       ]
     },
@@ -2673,16 +2673,6 @@
       "text": "Unit 2. Hammers, Axes & Tall-Tale Grit · American Frontier Folklore. Interpret bold tall-tale hyperbole and vivid frontier idioms in context. Separate tall-tale exaggeration from historical reality and compare two folk heroes. Write one playful exaggeration (hyperbole) describing a super-cold winter morning or a super-heavy backpack.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u4_opener": {
-      "audio": "u4_opener.mp3",
-      "unit_num": 4,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 22.43,
-      "text": "Unit 4. Council Fires & Woodland Stripes · Native Origin Myths. Distinguish nuanced character-trait pairs (proud vs. boastful, firm vs. domineering). Trace how character flaws and quiet courage drive two Indigenous woodland origin myths. Describe one time when calm persistence worked better than loud bragging to solve a disagreement.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u3_opener": {
       "audio": "u3_opener.mp3",
       "unit_num": 3,
@@ -2691,6 +2681,16 @@
       "rate": "+0%",
       "duration": 24.75,
       "text": "Unit 3. Founders, Flags & Proof · Testing Early American History. Decode civic and historical words built from classical roots (dem, gov, leg, cent). Separate Founding myths from documented precedents, affidavits, and dated records. Name two kinds of written primary-source proof (such as letters or receipts) that help historians verify past events.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "unit_num": 4,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 22.43,
+      "text": "Unit 4. Council Fires & Woodland Stripes · Native Origin Myths. Distinguish nuanced character-trait pairs (proud vs. boastful, firm vs. domineering). Trace how character flaws and quiet courage drive two Indigenous woodland origin myths. Describe one time when calm persistence worked better than loud bragging to solve a disagreement.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u5_opener": {
@@ -2713,205 +2713,6 @@
       "text": "Unit 6. Winter Hush & Southern Sun · Classic Lyric Poetry. Analyze alliteration, consonance, personification, and ABABCC / XAXA stanza forms. Compare seasonal tone and imagery in Henry Wadsworth Longfellow and Paul Laurence Dunbar. Write one vivid sentence personifying either winter snow or a summer rainstorm as if it had human feelings.",
       "source_mode": "gemini_aoede_natural_v32"
     }
-  },
-  "p10": {
-    "audio": "p10.mp3",
-    "folio": 10,
-    "folios": [
-      10,
-      11
-    ],
-    "strand": "informational",
-    "title": "Carved From Pine and Fire: Chesapeake Bay Log Canoes",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 132.86,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Stretching nearly two hundred miles along Maryland and Virginia lies the Chesapeake Bay.",
-        "t0": 1.54,
-        "t1": 4.24
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "It is the largest estuary in the United States.",
-        "t0": 4.24,
-        "t1": 5.02
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Freshwater runoff from more than one hundred rivers mixes there with Atlantic tides.",
-        "t0": 5.02,
-        "t1": 8.66
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Beds of oysters and crabs thrive throughout the bay.",
-        "t0": 8.66,
-        "t1": 9.94
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "For over three centuries, one vessel shaped life along its creeks and oyster bars: the Chesapeake log canoe.",
-        "t0": 9.94,
-        "t1": 12.62
-      },
-      {
-        "idx": 6,
-        "kind": "subhead",
-        "text": "Learning From Powhatan Master Builders",
-        "t0": 12.62,
-        "t1": 13.72
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Before European vessels reached Virginia, Powhatan (pow-HAT-uhn) builders carved canoes from pine or cypress trunks.",
-        "t0": 13.72,
-        "t1": 16.94
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Working without saws, builders laid glowing coals down a fallen tree trunk.",
-        "t0": 16.94,
-        "t1": 17.44
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Clay packed along the rim kept the fire steady and even.",
-        "t0": 17.44,
-        "t1": 20.24
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "As heat softened the wood grain, workers scraped away char with oyster shells and stone adzes to hollow troughs.",
-        "t0": 20.24,
-        "t1": 20.68
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Settlers soon noticed that English rowboats stuck on sandbars.",
-        "t0": 20.68,
-        "t1": 23.0
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Sleek Powhatan canoes glided smoothly across just twelve inches of water.",
-        "t0": 23.0,
-        "t1": 25.2
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Smoke drifted across marshes while craftsmen shaped logs beside the water.",
-        "t0": 25.2,
-        "t1": 66.6
-      },
-      {
-        "idx": 14,
-        "kind": "subhead",
-        "text": "Joining Five Logs and Racing Under Tall Sails",
-        "t0": 66.9,
-        "t1": 69.8
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "When massive pines grew scarce in the 1800s, bay boatbuilders devised a practical plan.",
-        "t0": 69.8,
-        "t1": 75.66
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "They bolted three to five shaped pine logs side by side around a thick center keel log.",
-        "t0": 75.66,
-        "t1": 79.8
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Then they carved graceful points at both ends.",
-        "t0": 79.8,
-        "t1": 83.82
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "A drop-down centerboard kept the hull steady in channel water and lifted over shallow flats.",
-        "t0": 83.82,
-        "t1": 89.18
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Fitted with triangle sails, log canoes carried fishermen out at dawn to gather oysters and haul crab traps.",
-        "t0": 89.18,
-        "t1": 95.4
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Every afternoon, crews raced home to dock markets so their catch sold first.",
-        "t0": 95.4,
-        "t1": 100.0
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Sailors coiled hemp ropes neatly along the deck after docking.",
-        "t0": 100.0,
-        "t1": 103.76
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Motor workboats slowly took over winter fishing after the 1920s.",
-        "t0": 103.76,
-        "t1": 107.9
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Still, proud Maryland towns refused to let these historic boats disappear.",
-        "t0": 107.9,
-        "t1": 112.5
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Families passed carved hulls down through generations and patched pine planks each spring.",
-        "t0": 112.5,
-        "t1": 117.6
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Every summer weekend today, twenty vintage log canoes, some over a hundred years old, still race across bay rivers.",
-        "t0": 117.6,
-        "t1": 124.84
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Spectators cheer from chase boats as sailors climb onto twelve-foot wooden outriggers, balancing above spray to keep sails upright.",
-        "t0": 125.14,
-        "t1": 132.86
-      }
-    ]
   },
   "p26": {
     "audio": "p26.mp3",
@@ -3109,205 +2910,6 @@
         "text": "Loggers told those yarns around bunkhouses from Maine to Oregon.",
         "t0": 133.5,
         "t1": 137.74
-      }
-    ]
-  },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
-    "folios": [
-      6,
-      7
-    ],
-    "strand": "informational",
-    "title": "Torch Above the Harbor: Lady Liberty's Welcome",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 152.75,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Rising three hundred five feet above the blue waves of New York Harbor stands a robed woman holding a bright torch.",
-        "t0": 3.34,
-        "t1": 10.0
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Her official name is Liberty Enlightening the World.",
-        "t0": 10.0,
-        "t1": 13.12
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "People everywhere call her the Statue of Liberty, or Lady Liberty!",
-        "t0": 13.12,
-        "t1": 17.42
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Opened in October 1886, the monument arrived as a gift from the citizens of France.",
-        "t0": 17.42,
-        "t1": 23.06
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "It celebrated one hundred years of American freedom, and a broken chain carved beside her sandals stood for the end of tyranny.",
-        "t0": 23.06,
-        "t1": 30.64
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Her left hand holds a stone tablet dated July 4, 1776.",
-        "t0": 30.64,
-        "t1": 35.1
-      },
-      {
-        "idx": 7,
-        "kind": "subhead",
-        "text": "Copper Sheets, Iron Ribs, and School Pennies",
-        "t0": 35.1,
-        "t1": 37.66
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "French sculptor Frederic Bartholdi planned the giant figure.",
-        "t0": 37.66,
-        "t1": 42.54
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Engineer Gustave Eiffel, who later built Paris's famous tower, designed her strong iron frame inside!",
-        "t0": 42.54,
-        "t1": 48.74
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Flexible iron bars let her copper skin sway safely in harbor gales.",
-        "t0": 48.74,
-        "t1": 53.16
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Workers hammered three hundred thin copper sheets no thicker than two pennies.",
-        "t0": 53.16,
-        "t1": 57.76
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "After standing tall in Paris, the statue was taken apart piece by piece.",
-        "t0": 57.76,
-        "t1": 61.82
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Crews packed the metal into two hundred crates and sailed them across the Atlantic Ocean!",
-        "t0": 62.12,
-        "t1": 67.72
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Meanwhile, American families and school kids sent spare nickels and pennies to build the granite pedestal waiting on Liberty Island.",
-        "t0": 67.72,
-        "t1": 76.86
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Across thirty years of rain and sea spray, the brown metal turned pale sea-green.",
-        "t0": 76.86,
-        "t1": 80.36
-      },
-      {
-        "idx": 16,
-        "kind": "subhead",
-        "text": "Emma Lazarus and a Worldwide Welcome",
-        "t0": 80.36,
-        "t1": 83.14
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Between 1892 and 1954, over twelve million hopeful immigrants sailed past her raised arm toward nearby Ellis Island.",
-        "t0": 83.14,
-        "t1": 90.96
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Crowded onto ship decks, parents lifted children to spot their welcome to America.",
-        "t0": 90.96,
-        "t1": 96.24
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "To raise funds for the base in 1883, New York poet Emma Lazarus wrote a sonnet titled \"The New Colossus.\"",
-        "t0": 96.24,
-        "t1": 103.02
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Unlike monuments built to boast of conquest, her poem pictured a guardian welcoming newcomers.",
-        "t0": 103.02,
-        "t1": 109.14
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "In it, she named the statue \"Mother of Exiles\" and gave her a gentle voice: Ships sounded harbor whistles while passengers crowded railings to glimpse the statue.",
-        "t0": 109.14,
-        "t1": 119.22
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "\"From her beacon-hand glows world-wide welcome.",
-        "t0": 119.22,
-        "t1": 122.57
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "She added, \"Give me your tired, your poor, your huddled masses yearning to breathe free.",
-        "t0": 122.87,
-        "t1": 129.03
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Send these, the homeless, tempest-tost to me, I lift my lamp beside the golden door!'\"",
-        "t0": 129.03,
-        "t1": 135.07
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Cast in bronze inside the granite pedestal in 1903, those unforgettable lines transformed an international monument into an enduring emblem of humanitarian welcome.",
-        "t0": 135.07,
-        "t1": 145.17
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Even today, museum visitors read Lazarus's inscription and remember that courage and human hope shine brighter than fear.",
-        "t0": 145.17,
-        "t1": 152.75
       }
     ]
   },
@@ -3524,6 +3126,404 @@
       }
     ]
   },
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
+    "folios": [
+      6,
+      7
+    ],
+    "strand": "informational",
+    "title": "Torch Above the Harbor: Lady Liberty's Welcome",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 152.75,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Rising three hundred five feet above the blue waves of New York Harbor stands a robed woman holding a bright torch.",
+        "t0": 3.34,
+        "t1": 10.0
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Her official name is Liberty Enlightening the World.",
+        "t0": 10.0,
+        "t1": 13.12
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "People everywhere call her the Statue of Liberty, or Lady Liberty!",
+        "t0": 13.12,
+        "t1": 17.42
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Opened in October 1886, the monument arrived as a gift from the citizens of France.",
+        "t0": 17.42,
+        "t1": 23.06
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "It celebrated one hundred years of American freedom, and a broken chain carved beside her sandals stood for the end of tyranny.",
+        "t0": 23.06,
+        "t1": 30.64
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Her left hand holds a stone tablet dated July 4, 1776.",
+        "t0": 30.64,
+        "t1": 35.1
+      },
+      {
+        "idx": 7,
+        "kind": "subhead",
+        "text": "Copper Sheets, Iron Ribs, and School Pennies",
+        "t0": 35.1,
+        "t1": 37.66
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "French sculptor Frederic Bartholdi planned the giant figure.",
+        "t0": 37.66,
+        "t1": 42.54
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Engineer Gustave Eiffel, who later built Paris's famous tower, designed her strong iron frame inside!",
+        "t0": 42.54,
+        "t1": 48.74
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Flexible iron bars let her copper skin sway safely in harbor gales.",
+        "t0": 48.74,
+        "t1": 53.16
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Workers hammered three hundred thin copper sheets no thicker than two pennies.",
+        "t0": 53.16,
+        "t1": 57.76
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "After standing tall in Paris, the statue was taken apart piece by piece.",
+        "t0": 57.76,
+        "t1": 61.82
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Crews packed the metal into two hundred crates and sailed them across the Atlantic Ocean!",
+        "t0": 62.12,
+        "t1": 67.72
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Meanwhile, American families and school kids sent spare nickels and pennies to build the granite pedestal waiting on Liberty Island.",
+        "t0": 67.72,
+        "t1": 76.86
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Across thirty years of rain and sea spray, the brown metal turned pale sea-green.",
+        "t0": 76.86,
+        "t1": 80.36
+      },
+      {
+        "idx": 16,
+        "kind": "subhead",
+        "text": "Emma Lazarus and a Worldwide Welcome",
+        "t0": 80.36,
+        "t1": 83.14
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Between 1892 and 1954, over twelve million hopeful immigrants sailed past her raised arm toward nearby Ellis Island.",
+        "t0": 83.14,
+        "t1": 90.96
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Crowded onto ship decks, parents lifted children to spot their welcome to America.",
+        "t0": 90.96,
+        "t1": 96.24
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "To raise funds for the base in 1883, New York poet Emma Lazarus wrote a sonnet titled \"The New Colossus.\"",
+        "t0": 96.24,
+        "t1": 103.02
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Unlike monuments built to boast of conquest, her poem pictured a guardian welcoming newcomers.",
+        "t0": 103.02,
+        "t1": 109.14
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "In it, she named the statue \"Mother of Exiles\" and gave her a gentle voice: Ships sounded harbor whistles while passengers crowded railings to glimpse the statue.",
+        "t0": 109.14,
+        "t1": 119.22
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "\"From her beacon-hand glows world-wide welcome.",
+        "t0": 119.22,
+        "t1": 122.57
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "She added, \"Give me your tired, your poor, your huddled masses yearning to breathe free.",
+        "t0": 122.87,
+        "t1": 129.03
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Send these, the homeless, tempest-tost to me, I lift my lamp beside the golden door!'\"",
+        "t0": 129.03,
+        "t1": 135.07
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Cast in bronze inside the granite pedestal in 1903, those unforgettable lines transformed an international monument into an enduring emblem of humanitarian welcome.",
+        "t0": 135.07,
+        "t1": 145.17
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Even today, museum visitors read Lazarus's inscription and remember that courage and human hope shine brighter than fear.",
+        "t0": 145.17,
+        "t1": 152.75
+      }
+    ]
+  },
+  "p10": {
+    "audio": "p10.mp3",
+    "folio": 10,
+    "folios": [
+      10,
+      11
+    ],
+    "strand": "informational",
+    "title": "Carved From Pine and Fire: Chesapeake Bay Log Canoes",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 132.86,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Stretching nearly two hundred miles along Maryland and Virginia lies the Chesapeake Bay.",
+        "t0": 1.54,
+        "t1": 4.24
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "It is the largest estuary in the United States.",
+        "t0": 4.24,
+        "t1": 5.02
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Freshwater runoff from more than one hundred rivers mixes there with Atlantic tides.",
+        "t0": 5.02,
+        "t1": 8.66
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Beds of oysters and crabs thrive throughout the bay.",
+        "t0": 8.66,
+        "t1": 9.94
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "For over three centuries, one vessel shaped life along its creeks and oyster bars: the Chesapeake log canoe.",
+        "t0": 9.94,
+        "t1": 12.62
+      },
+      {
+        "idx": 6,
+        "kind": "subhead",
+        "text": "Learning From Powhatan Master Builders",
+        "t0": 12.62,
+        "t1": 13.72
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Before European vessels reached Virginia, Powhatan (pow-HAT-uhn) builders carved canoes from pine or cypress trunks.",
+        "t0": 13.72,
+        "t1": 16.94
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Working without saws, builders laid glowing coals down a fallen tree trunk.",
+        "t0": 16.94,
+        "t1": 17.44
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Clay packed along the rim kept the fire steady and even.",
+        "t0": 17.44,
+        "t1": 20.24
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "As heat softened the wood grain, workers scraped away char with oyster shells and stone adzes to hollow troughs.",
+        "t0": 20.24,
+        "t1": 20.68
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Settlers soon noticed that English rowboats stuck on sandbars.",
+        "t0": 20.68,
+        "t1": 23.0
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Sleek Powhatan canoes glided smoothly across just twelve inches of water.",
+        "t0": 23.0,
+        "t1": 25.2
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Smoke drifted across marshes while craftsmen shaped logs beside the water.",
+        "t0": 25.2,
+        "t1": 66.6
+      },
+      {
+        "idx": 14,
+        "kind": "subhead",
+        "text": "Joining Five Logs and Racing Under Tall Sails",
+        "t0": 66.9,
+        "t1": 69.8
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "When massive pines grew scarce in the 1800s, bay boatbuilders devised a practical plan.",
+        "t0": 69.8,
+        "t1": 75.66
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "They bolted three to five shaped pine logs side by side around a thick center keel log.",
+        "t0": 75.66,
+        "t1": 79.8
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Then they carved graceful points at both ends.",
+        "t0": 79.8,
+        "t1": 83.82
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "A drop-down centerboard kept the hull steady in channel water and lifted over shallow flats.",
+        "t0": 83.82,
+        "t1": 89.18
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Fitted with triangle sails, log canoes carried fishermen out at dawn to gather oysters and haul crab traps.",
+        "t0": 89.18,
+        "t1": 95.4
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Every afternoon, crews raced home to dock markets so their catch sold first.",
+        "t0": 95.4,
+        "t1": 100.0
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Sailors coiled hemp ropes neatly along the deck after docking.",
+        "t0": 100.0,
+        "t1": 103.76
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Motor workboats slowly took over winter fishing after the 1920s.",
+        "t0": 103.76,
+        "t1": 107.9
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Still, proud Maryland towns refused to let these historic boats disappear.",
+        "t0": 107.9,
+        "t1": 112.5
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Families passed carved hulls down through generations and patched pine planks each spring.",
+        "t0": 112.5,
+        "t1": 117.6
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Every summer weekend today, twenty vintage log canoes, some over a hundred years old, still race across bay rivers.",
+        "t0": 117.6,
+        "t1": 124.84
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Spectators cheer from chase boats as sailors climb onto twelve-foot wooden outriggers, balancing above spray to keep sails upright.",
+        "t0": 125.14,
+        "t1": 132.86
+      }
+    ]
+  },
   "p40": {
     "audio": "p40.mp3",
     "folio": 40,
@@ -3720,6 +3720,212 @@
         "text": "That wise precedent proved presidents serve the people, never rule as kings.",
         "t0": 96.12,
         "t1": 101.18
+      }
+    ]
+  },
+  "p44": {
+    "audio": "p44.mp3",
+    "folio": 44,
+    "folios": [
+      44,
+      45
+    ],
+    "strand": "informational",
+    "title": "Thirteen Stars on Silk: Testing the Betsy Ross Flag Legend",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 143.67,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Picture a sunny sewing shop in Philadelphia in May 1776.",
+        "t0": 4.2,
+        "t1": 8.8
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "General George Washington and two leaders step inside holding a pencil sketch of a flag with six-pointed stars.",
+        "t0": 8.8,
+        "t1": 15.64
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Smiling, shop owner Betsy Ross folds a sheet of paper and snips a neater five-pointed star with one cut of her shears.",
+        "t0": 15.64,
+        "t1": 23.38
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Millions of Americans love that famous scene.",
+        "t0": 23.38,
+        "t1": 26.42
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Still, history detectives ask an honest question: how much of that flag legend is set in stone?",
+        "t0": 26.42,
+        "t1": 32.76
+      },
+      {
+        "idx": 6,
+        "kind": "subhead",
+        "text": "A Brave Philadelphia Shop Owner",
+        "t0": 32.76,
+        "t1": 35.14
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The real Betsy Ross was born Elizabeth Griscom on January 1, 1752.",
+        "t0": 35.14,
+        "t1": 38.42
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "City books prove she lived a bold life.",
+        "t0": 38.42,
+        "t1": 41.3
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Growing up with sixteen brothers and sisters, she trained as a skilled upholsterer.",
+        "t0": 41.3,
+        "t1": 48.32
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "She sewed fine drapes, bed covers, and camp tents.",
+        "t0": 48.32,
+        "t1": 51.78
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "With her husband John Ross, she opened a busy shop on Arch Street.",
+        "t0": 51.78,
+        "t1": 55.84
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Sadly, John died on guard duty early in the war.",
+        "t0": 55.84,
+        "t1": 59.56
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Betsy kept the shop running by herself and even packed musket cartridges for patriot troops.",
+        "t0": 59.86,
+        "t1": 65.18
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Pennsylvania Navy pay books from May 1777 prove without doubt that Betsy Ross sewed big ship flags in the war.",
+        "t0": 65.18,
+        "t1": 71.84
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Customers ordered ship pennants, flags, and canvas awnings from her counter.",
+        "t0": 71.84,
+        "t1": 76.3
+      },
+      {
+        "idx": 16,
+        "kind": "subhead",
+        "text": "How Historians Weigh Family Memory Against Written Proof",
+        "t0": 76.3,
+        "t1": 80.34
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Why, then, do teachers ask if she made the very first Stars and Stripes for George Washington?",
+        "t0": 80.34,
+        "t1": 85.5
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "No book or newspaper printed that tale until 1870, almost one hundred years after 1776.",
+        "t0": 85.5,
+        "t1": 92.08
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "That spring, Betsy's grandson William Canby gave a public talk in Philadelphia.",
+        "t0": 92.08,
+        "t1": 96.74
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "To back up his tale, Canby shared signed affidavits from aunts and cousins.",
+        "t0": 96.74,
+        "t1": 101.26
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "They all recalled old Betsy telling about Washington's visit around her tea table.",
+        "t0": 101.26,
+        "t1": 105.86
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Relatives preserved family stories across generations before historians recorded them.",
+        "t0": 105.86,
+        "t1": 111.32
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Next, historians examined eighteenth-century archival letters and legislative notebooks.",
+        "t0": 111.32,
+        "t1": 116.16
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Continental Congress did not enact its official Flag Act until June 14, 1777.",
+        "t0": 116.16,
+        "t1": 121.61
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "No 1776 receipt, bill, or flag committee record names Arch Street.",
+        "t0": 121.91,
+        "t1": 126.35
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Another delegate, Francis Hopkinson, actually submitted Congress an invoice in 1780 for designing the national flag.",
+        "t0": 126.35,
+        "t1": 133.09
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Even without documentary evidence of that first sketch, Betsy Ross endures as an inspiring symbol of the enterprising craftswomen whose dedication helped establish an independent republic.",
+        "t0": 133.09,
+        "t1": 143.67
       }
     ]
   },
@@ -4058,354 +4264,6 @@
       }
     ]
   },
-  "p44": {
-    "audio": "p44.mp3",
-    "folio": 44,
-    "folios": [
-      44,
-      45
-    ],
-    "strand": "informational",
-    "title": "Thirteen Stars on Silk: Testing the Betsy Ross Flag Legend",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 143.67,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Picture a sunny sewing shop in Philadelphia in May 1776.",
-        "t0": 4.2,
-        "t1": 8.8
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "General George Washington and two leaders step inside holding a pencil sketch of a flag with six-pointed stars.",
-        "t0": 8.8,
-        "t1": 15.64
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Smiling, shop owner Betsy Ross folds a sheet of paper and snips a neater five-pointed star with one cut of her shears.",
-        "t0": 15.64,
-        "t1": 23.38
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Millions of Americans love that famous scene.",
-        "t0": 23.38,
-        "t1": 26.42
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Still, history detectives ask an honest question: how much of that flag legend is set in stone?",
-        "t0": 26.42,
-        "t1": 32.76
-      },
-      {
-        "idx": 6,
-        "kind": "subhead",
-        "text": "A Brave Philadelphia Shop Owner",
-        "t0": 32.76,
-        "t1": 35.14
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The real Betsy Ross was born Elizabeth Griscom on January 1, 1752.",
-        "t0": 35.14,
-        "t1": 38.42
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "City books prove she lived a bold life.",
-        "t0": 38.42,
-        "t1": 41.3
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Growing up with sixteen brothers and sisters, she trained as a skilled upholsterer.",
-        "t0": 41.3,
-        "t1": 48.32
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "She sewed fine drapes, bed covers, and camp tents.",
-        "t0": 48.32,
-        "t1": 51.78
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "With her husband John Ross, she opened a busy shop on Arch Street.",
-        "t0": 51.78,
-        "t1": 55.84
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Sadly, John died on guard duty early in the war.",
-        "t0": 55.84,
-        "t1": 59.56
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Betsy kept the shop running by herself and even packed musket cartridges for patriot troops.",
-        "t0": 59.86,
-        "t1": 65.18
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Pennsylvania Navy pay books from May 1777 prove without doubt that Betsy Ross sewed big ship flags in the war.",
-        "t0": 65.18,
-        "t1": 71.84
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Customers ordered ship pennants, flags, and canvas awnings from her counter.",
-        "t0": 71.84,
-        "t1": 76.3
-      },
-      {
-        "idx": 16,
-        "kind": "subhead",
-        "text": "How Historians Weigh Family Memory Against Written Proof",
-        "t0": 76.3,
-        "t1": 80.34
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Why, then, do teachers ask if she made the very first Stars and Stripes for George Washington?",
-        "t0": 80.34,
-        "t1": 85.5
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "No book or newspaper printed that tale until 1870, almost one hundred years after 1776.",
-        "t0": 85.5,
-        "t1": 92.08
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "That spring, Betsy's grandson William Canby gave a public talk in Philadelphia.",
-        "t0": 92.08,
-        "t1": 96.74
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "To back up his tale, Canby shared signed affidavits from aunts and cousins.",
-        "t0": 96.74,
-        "t1": 101.26
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "They all recalled old Betsy telling about Washington's visit around her tea table.",
-        "t0": 101.26,
-        "t1": 105.86
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Relatives preserved family stories across generations before historians recorded them.",
-        "t0": 105.86,
-        "t1": 111.32
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Next, historians examined eighteenth-century archival letters and legislative notebooks.",
-        "t0": 111.32,
-        "t1": 116.16
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Continental Congress did not enact its official Flag Act until June 14, 1777.",
-        "t0": 116.16,
-        "t1": 121.61
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "No 1776 receipt, bill, or flag committee record names Arch Street.",
-        "t0": 121.91,
-        "t1": 126.35
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Another delegate, Francis Hopkinson, actually submitted Congress an invoice in 1780 for designing the national flag.",
-        "t0": 126.35,
-        "t1": 133.09
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Even without documentary evidence of that first sketch, Betsy Ross endures as an inspiring symbol of the enterprising craftswomen whose dedication helped establish an independent republic.",
-        "t0": 133.09,
-        "t1": 143.67
-      }
-    ]
-  },
-  "p94": {
-    "audio": "p94.mp3",
-    "folio": 94,
-    "folios": [
-      94
-    ],
-    "strand": "literature",
-    "title": "Snow-flakes",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 41.96,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Out of the bosom of the Air,",
-        "t0": 1.18,
-        "t1": 3.08
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Out of the cloud-folds of her garments shaken,",
-        "t0": 3.08,
-        "t1": 5.8
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Over the woodlands brown and bare,",
-        "t0": 5.8,
-        "t1": 10.1
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Over the harvest-fields forsaken,",
-        "t0": 10.1,
-        "t1": 11.24
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Silent, and soft, and slow",
-        "t0": 11.24,
-        "t1": 14.1
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Descends the snow.",
-        "t0": 14.1,
-        "t1": 14.66
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Even as our cloudy fancies take",
-        "t0": 14.66,
-        "t1": 16.96
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Suddenly shape in some divine expression,",
-        "t0": 16.96,
-        "t1": 19.74
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Even as the troubled heart doth make",
-        "t0": 19.74,
-        "t1": 22.72
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "In the white countenance confession,",
-        "t0": 22.72,
-        "t1": 26.04
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "The troubled sky reveals",
-        "t0": 26.04,
-        "t1": 27.66
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "The grief it feels.",
-        "t0": 27.66,
-        "t1": 28.26
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "This is the poem of the air,",
-        "t0": 28.26,
-        "t1": 30.42
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Slowly in silent syllables recorded;",
-        "t0": 30.42,
-        "t1": 33.2
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "This is the secret of despair,",
-        "t0": 33.2,
-        "t1": 35.66
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Long in its cloudy bosom hoarded,",
-        "t0": 35.66,
-        "t1": 38.42
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Now whispered and revealed",
-        "t0": 38.42,
-        "t1": 40.34
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "To wood and field.",
-        "t0": 40.34,
-        "t1": 41.96
-      }
-    ]
-  },
   "p66": {
     "audio": "p66.mp3",
     "folio": 66,
@@ -4602,6 +4460,148 @@
         "text": "Sunlight warmed meadow grass as songbirds welcomed daybreak together.",
         "t0": 135.11,
         "t1": 139.59
+      }
+    ]
+  },
+  "p94": {
+    "audio": "p94.mp3",
+    "folio": 94,
+    "folios": [
+      94
+    ],
+    "strand": "literature",
+    "title": "Snow-flakes",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 41.96,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Out of the bosom of the Air,",
+        "t0": 1.18,
+        "t1": 3.08
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Out of the cloud-folds of her garments shaken,",
+        "t0": 3.08,
+        "t1": 5.8
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Over the woodlands brown and bare,",
+        "t0": 5.8,
+        "t1": 10.1
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Over the harvest-fields forsaken,",
+        "t0": 10.1,
+        "t1": 11.24
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Silent, and soft, and slow",
+        "t0": 11.24,
+        "t1": 14.1
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Descends the snow.",
+        "t0": 14.1,
+        "t1": 14.66
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Even as our cloudy fancies take",
+        "t0": 14.66,
+        "t1": 16.96
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Suddenly shape in some divine expression,",
+        "t0": 16.96,
+        "t1": 19.74
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Even as the troubled heart doth make",
+        "t0": 19.74,
+        "t1": 22.72
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "In the white countenance confession,",
+        "t0": 22.72,
+        "t1": 26.04
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "The troubled sky reveals",
+        "t0": 26.04,
+        "t1": 27.66
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "The grief it feels.",
+        "t0": 27.66,
+        "t1": 28.26
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "This is the poem of the air,",
+        "t0": 28.26,
+        "t1": 30.42
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Slowly in silent syllables recorded;",
+        "t0": 30.42,
+        "t1": 33.2
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "This is the secret of despair,",
+        "t0": 33.2,
+        "t1": 35.66
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Long in its cloudy bosom hoarded,",
+        "t0": 35.66,
+        "t1": 38.42
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Now whispered and revealed",
+        "t0": 38.42,
+        "t1": 40.34
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "To wood and field.",
+        "t0": 40.34,
+        "t1": 41.96
       }
     ]
   },
