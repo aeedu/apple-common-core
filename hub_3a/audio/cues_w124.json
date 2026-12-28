@@ -2273,16 +2273,6 @@
       "text": "Unit 2. Meet Esther, an African Elephant · Savanna Science. Decode compound words and use sentence clues to figure out science terms. Use bold subheadings to find the main idea and supporting details in an animal essay. Write one fact you already know or wonder about African elephants.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u4_opener": {
-      "audio": "u4_opener.mp3",
-      "unit_num": 4,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 20.14,
-      "text": "Unit 4. Scrapefoot Visits the Three Bears · Comparative Folktale. Decode prefixes (un-, re-) and pair common folktale words with antonyms. Read Scrapefoot Visits the Three Bears and compare it side-by-side with Goldilocks. If a curious fox visited the three bears instead of Goldilocks, what might happen differently?",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u3_opener": {
       "audio": "u3_opener.mp3",
       "unit_num": 3,
@@ -2291,6 +2281,16 @@
       "rate": "+0%",
       "duration": 23.14,
       "text": "Unit 3. Goldilocks and the Bear Family · Classic Folktale. Find root words and spell action verbs with -s, -ed, and -ing endings. Track the Rule of Three, spoken dialogue, and S.W.B.S.T. plot in a classic folktale. Write one house rule that helps guests show respect when visiting another family.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "unit_num": 4,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 20.14,
+      "text": "Unit 4. Scrapefoot Visits the Three Bears · Comparative Folktale. Decode prefixes (un-, re-) and pair common folktale words with antonyms. Read Scrapefoot Visits the Three Bears and compare it side-by-side with Goldilocks. If a curious fox visited the three bears instead of Goldilocks, what might happen differently?",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u5_opener": {

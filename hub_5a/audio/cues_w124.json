@@ -210,6 +210,198 @@
         }
       ]
     },
+    "p26": {
+      "audio": "p26.mp3",
+      "folio": 26,
+      "folios": [
+        26,
+        27
+      ],
+      "strand": "informational",
+      "title": "Albert Einstein: Thinking in Pictures",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 134.87,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Do you ever solve puzzles by thinking in pictures rather than words?",
+          "t0": 2.78,
+          "t1": 6.94
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Have you ever wondered what you would see if you could ride beside a fast beam of sunlight through space?",
+          "t0": 6.94,
+          "t1": 13.08
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "A quiet boy in Germany asked those exact questions and grew up to become world-famous scientist Albert Einstein.",
+          "t0": 13.08,
+          "t1": 19.82
+        },
+        {
+          "idx": 4,
+          "kind": "subhead",
+          "text": "A Brass Compass and a Violin",
+          "t0": 19.82,
+          "t1": 22.7
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Albert was born in Germany in 1879.",
+          "t0": 22.7,
+          "t1": 23.66
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "As a child he spoke slowly, rehearsing sentences to himself before saying them aloud.",
+          "t0": 23.66,
+          "t1": 28.4
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Strict teachers thought he was daydreaming because Albert disliked memorizing dry lists without asking why rules worked.",
+          "t0": 28.4,
+          "t1": 37.82
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "One day when five-year-old Albert stayed in bed with a cold, his father handed him a brass pocket compass.",
+          "t0": 37.82,
+          "t1": 44.08
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "No matter which way Albert turned the brass case, the needle swung straight north.",
+          "t0": 44.08,
+          "t1": 48.64
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "An unseen force was moving that needle through empty air.",
+          "t0": 48.64,
+          "t1": 52.04
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "From that afternoon on, Albert wanted to understand nature's hidden laws.",
+          "t0": 52.04,
+          "t1": 56.87
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Whenever a math problem felt tricky, playing music on his violin helped new ideas pop into his head.",
+          "t0": 57.17,
+          "t1": 63.31
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Whenever teachers rushed through formulas, Albert sketched diagrams along his notebook margins.",
+          "t0": 63.31,
+          "t1": 69.15
+        },
+        {
+          "idx": 14,
+          "kind": "subhead",
+          "text": "Big Ideas at a Quiet Office Desk",
+          "t0": 69.15,
+          "t1": 71.87
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "After finishing college in Switzerland, Einstein could not find a teaching job at first.",
+          "t0": 71.87,
+          "t1": 77.79
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Instead, he took a desk job working as a patent clerk reviewing machines and inventions.",
+          "t0": 77.79,
+          "t1": 82.61
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "As soon as his office work was done each afternoon, Einstein filled notebooks with bold science ideas.",
+          "t0": 82.61,
+          "t1": 90.43
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "In one amazing year, 1905, the twenty-six-year-old clerk published four papers about light, atoms, and how matter stores energy.",
+          "t0": 90.43,
+          "t1": 98.19
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Ten years later, Einstein explained a new rule about space and gravity.",
+          "t0": 98.19,
+          "t1": 102.65
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "He predicted that a giant star's pull could actually bend passing starlight.",
+          "t0": 102.65,
+          "t1": 107.15
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "During a solar eclipse in 1919, sky cameras proved Einstein's math right.",
+          "t0": 107.15,
+          "t1": 112.57
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Overnight, Einstein became a household name.",
+          "t0": 112.57,
+          "t1": 115.49
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "He won the 1921 Nobel Prize in Physics and later moved to Princeton, New Jersey.",
+          "t0": 115.49,
+          "t1": 121.2
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "There, neighborhood children often spotted the professor strolling along streets, reminding students everywhere never to stop asking questions.",
+          "t0": 121.5,
+          "t1": 129.96
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Astronomers measured starlight positions on glass plates exposed during totality.",
+          "t0": 129.96,
+          "t1": 134.87
+        }
+      ]
+    },
     "p22": {
       "audio": "p22.mp3",
       "folio": 22,
@@ -420,198 +612,6 @@
           "text": "Thanks to those rolling vans, surgeons located metal splinters and saved thousands of soldiers.",
           "t0": 125.91,
           "t1": 131.95
-        }
-      ]
-    },
-    "p26": {
-      "audio": "p26.mp3",
-      "folio": 26,
-      "folios": [
-        26,
-        27
-      ],
-      "strand": "informational",
-      "title": "Albert Einstein: Thinking in Pictures",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 134.87,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Do you ever solve puzzles by thinking in pictures rather than words?",
-          "t0": 2.78,
-          "t1": 6.94
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Have you ever wondered what you would see if you could ride beside a fast beam of sunlight through space?",
-          "t0": 6.94,
-          "t1": 13.08
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "A quiet boy in Germany asked those exact questions and grew up to become world-famous scientist Albert Einstein.",
-          "t0": 13.08,
-          "t1": 19.82
-        },
-        {
-          "idx": 4,
-          "kind": "subhead",
-          "text": "A Brass Compass and a Violin",
-          "t0": 19.82,
-          "t1": 22.7
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Albert was born in Germany in 1879.",
-          "t0": 22.7,
-          "t1": 23.66
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "As a child he spoke slowly, rehearsing sentences to himself before saying them aloud.",
-          "t0": 23.66,
-          "t1": 28.4
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Strict teachers thought he was daydreaming because Albert disliked memorizing dry lists without asking why rules worked.",
-          "t0": 28.4,
-          "t1": 37.82
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "One day when five-year-old Albert stayed in bed with a cold, his father handed him a brass pocket compass.",
-          "t0": 37.82,
-          "t1": 44.08
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "No matter which way Albert turned the brass case, the needle swung straight north.",
-          "t0": 44.08,
-          "t1": 48.64
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "An unseen force was moving that needle through empty air.",
-          "t0": 48.64,
-          "t1": 52.04
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "From that afternoon on, Albert wanted to understand nature's hidden laws.",
-          "t0": 52.04,
-          "t1": 56.87
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Whenever a math problem felt tricky, playing music on his violin helped new ideas pop into his head.",
-          "t0": 57.17,
-          "t1": 63.31
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Whenever teachers rushed through formulas, Albert sketched diagrams along his notebook margins.",
-          "t0": 63.31,
-          "t1": 69.15
-        },
-        {
-          "idx": 14,
-          "kind": "subhead",
-          "text": "Big Ideas at a Quiet Office Desk",
-          "t0": 69.15,
-          "t1": 71.87
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "After finishing college in Switzerland, Einstein could not find a teaching job at first.",
-          "t0": 71.87,
-          "t1": 77.79
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Instead, he took a desk job working as a patent clerk reviewing machines and inventions.",
-          "t0": 77.79,
-          "t1": 82.61
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "As soon as his office work was done each afternoon, Einstein filled notebooks with bold science ideas.",
-          "t0": 82.61,
-          "t1": 90.43
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "In one amazing year, 1905, the twenty-six-year-old clerk published four papers about light, atoms, and how matter stores energy.",
-          "t0": 90.43,
-          "t1": 98.19
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Ten years later, Einstein explained a new rule about space and gravity.",
-          "t0": 98.19,
-          "t1": 102.65
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "He predicted that a giant star's pull could actually bend passing starlight.",
-          "t0": 102.65,
-          "t1": 107.15
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "During a solar eclipse in 1919, sky cameras proved Einstein's math right.",
-          "t0": 107.15,
-          "t1": 112.57
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Overnight, Einstein became a household name.",
-          "t0": 112.57,
-          "t1": 115.49
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "He won the 1921 Nobel Prize in Physics and later moved to Princeton, New Jersey.",
-          "t0": 115.49,
-          "t1": 121.2
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "There, neighborhood children often spotted the professor strolling along streets, reminding students everywhere never to stop asking questions.",
-          "t0": 121.5,
-          "t1": 129.96
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Astronomers measured starlight positions on glass plates exposed during totality.",
-          "t0": 129.96,
-          "t1": 134.87
         }
       ]
     },
@@ -1844,6 +1844,177 @@
         }
       ]
     },
+    "p78": {
+      "audio": "p78.mp3",
+      "folio": 78,
+      "folios": [
+        78,
+        79
+      ],
+      "strand": "informational",
+      "title": "Two Thousand Miles on Foot: Hiking the Appalachian Trail",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 120.79,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "\"Look at that sky!",
+          "t0": 3.88,
+          "t1": 5.56
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Let us lace up our boots and go for a mountain hike!\"",
+          "t0": 5.56,
+          "t1": 8.78
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Across the eastern United States, one footpath leads walkers through forests and over mountain peaks.",
+          "t0": 8.78,
+          "t1": 15.18
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "It is called the Appalachian (ap-uh-LATCH-uhn) Trail, or the AT for short.",
+          "t0": 15.18,
+          "t1": 20.2
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "Fourteen States Connected by One Path",
+          "t0": 20.2,
+          "t1": 22.98
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Opened in 1937 after years of hard trail building, the Appalachian Trail winds roughly 2,190 miles along the ridge of the Appalachian Mountains.",
+          "t0": 22.98,
+          "t1": 33.28
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "No hiking-only footpath on Earth is longer.",
+          "t0": 33.28,
+          "t1": 33.76
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Its southern start sits on Springer Mountain in Georgia, and its northern finish rises atop Mount Katahdin in Maine.",
+          "t0": 33.76,
+          "t1": 43.06
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Along the way, the footpath crosses fourteen states, mountain brooks, alpine meadows, and hills where bears, deer, and songbirds live.",
+          "t0": 43.06,
+          "t1": 51.82
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Signposts marked mountain gaps where creeks crossed beneath wooden footbridges.",
+          "t0": 51.82,
+          "t1": 56.64
+        },
+        {
+          "idx": 11,
+          "kind": "subhead",
+          "text": "Afternoon Walkers and Five-Month Thru-Hikers",
+          "t0": 56.64,
+          "t1": 59.62
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Nearly three million people step onto the trail each year.",
+          "t0": 59.62,
+          "t1": 63.58
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Most families come for a fun two-hour afternoon walk or a weekend camping trip.",
+          "t0": 63.88,
+          "t1": 68.6
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Every spring, however, a few thousand hikers set out to walk the entire path from end to end in one season.",
+          "t0": 68.6,
+          "t1": 75.16
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Called thru-hikers, they hike five to seven months through mud, July storms, and steep climbs.",
+          "t0": 75.16,
+          "t1": 81.46
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Most thru-hikers wear out four or five pairs of tough hiking boots before reaching Maine.",
+          "t0": 81.46,
+          "t1": 86.66
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Boots collected mud along valley trails before drying beside campfires at dusk.",
+          "t0": 86.66,
+          "t1": 91.16
+        },
+        {
+          "idx": 18,
+          "kind": "subhead",
+          "text": "White Paint Marks and Trail Care",
+          "t0": 91.16,
+          "t1": 93.66
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "How do walkers keep from getting lost inside two thousand miles of forest?",
+          "t0": 93.66,
+          "t1": 97.96
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "More than six thousand club volunteers saw fallen logs and paint six-inch white blazes on tree bark and rocks every few yards.",
+          "t0": 97.96,
+          "t1": 104.76
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Those same helpers care for over two hundred fifty wood shelters spaced one day's walk apart so tired hikers can rest out of the rain.",
+          "t0": 104.76,
+          "t1": 112.4
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Every visitor follows one simple promise: if you carry a wrapper in, pack it out, keeping America's mountain trail clean for everyone.",
+          "t0": 112.4,
+          "t1": 120.79
+        }
+      ]
+    },
     "p95": {
       "audio": "p95.mp3",
       "folio": 95,
@@ -2025,177 +2196,6 @@
           "text": "Shall bring my boats ashore.",
           "t0": 42.76,
           "t1": 45.84
-        }
-      ]
-    },
-    "p78": {
-      "audio": "p78.mp3",
-      "folio": 78,
-      "folios": [
-        78,
-        79
-      ],
-      "strand": "informational",
-      "title": "Two Thousand Miles on Foot: Hiking the Appalachian Trail",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 120.79,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "\"Look at that sky!",
-          "t0": 3.88,
-          "t1": 5.56
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Let us lace up our boots and go for a mountain hike!\"",
-          "t0": 5.56,
-          "t1": 8.78
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Across the eastern United States, one footpath leads walkers through forests and over mountain peaks.",
-          "t0": 8.78,
-          "t1": 15.18
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "It is called the Appalachian (ap-uh-LATCH-uhn) Trail, or the AT for short.",
-          "t0": 15.18,
-          "t1": 20.2
-        },
-        {
-          "idx": 5,
-          "kind": "subhead",
-          "text": "Fourteen States Connected by One Path",
-          "t0": 20.2,
-          "t1": 22.98
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Opened in 1937 after years of hard trail building, the Appalachian Trail winds roughly 2,190 miles along the ridge of the Appalachian Mountains.",
-          "t0": 22.98,
-          "t1": 33.28
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "No hiking-only footpath on Earth is longer.",
-          "t0": 33.28,
-          "t1": 33.76
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Its southern start sits on Springer Mountain in Georgia, and its northern finish rises atop Mount Katahdin in Maine.",
-          "t0": 33.76,
-          "t1": 43.06
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Along the way, the footpath crosses fourteen states, mountain brooks, alpine meadows, and hills where bears, deer, and songbirds live.",
-          "t0": 43.06,
-          "t1": 51.82
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Signposts marked mountain gaps where creeks crossed beneath wooden footbridges.",
-          "t0": 51.82,
-          "t1": 56.64
-        },
-        {
-          "idx": 11,
-          "kind": "subhead",
-          "text": "Afternoon Walkers and Five-Month Thru-Hikers",
-          "t0": 56.64,
-          "t1": 59.62
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Nearly three million people step onto the trail each year.",
-          "t0": 59.62,
-          "t1": 63.58
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Most families come for a fun two-hour afternoon walk or a weekend camping trip.",
-          "t0": 63.88,
-          "t1": 68.6
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Every spring, however, a few thousand hikers set out to walk the entire path from end to end in one season.",
-          "t0": 68.6,
-          "t1": 75.16
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Called thru-hikers, they hike five to seven months through mud, July storms, and steep climbs.",
-          "t0": 75.16,
-          "t1": 81.46
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Most thru-hikers wear out four or five pairs of tough hiking boots before reaching Maine.",
-          "t0": 81.46,
-          "t1": 86.66
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Boots collected mud along valley trails before drying beside campfires at dusk.",
-          "t0": 86.66,
-          "t1": 91.16
-        },
-        {
-          "idx": 18,
-          "kind": "subhead",
-          "text": "White Paint Marks and Trail Care",
-          "t0": 91.16,
-          "t1": 93.66
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "How do walkers keep from getting lost inside two thousand miles of forest?",
-          "t0": 93.66,
-          "t1": 97.96
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "More than six thousand club volunteers saw fallen logs and paint six-inch white blazes on tree bark and rocks every few yards.",
-          "t0": 97.96,
-          "t1": 104.76
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Those same helpers care for over two hundred fifty wood shelters spaced one day's walk apart so tired hikers can rest out of the rain.",
-          "t0": 104.76,
-          "t1": 112.4
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Every visitor follows one simple promise: if you carry a wrapper in, pack it out, keeping America's mountain trail clean for everyone.",
-          "t0": 112.4,
-          "t1": 120.79
         }
       ]
     },
@@ -2876,6 +2876,198 @@
       }
     ]
   },
+  "p26": {
+    "audio": "p26.mp3",
+    "folio": 26,
+    "folios": [
+      26,
+      27
+    ],
+    "strand": "informational",
+    "title": "Albert Einstein: Thinking in Pictures",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 134.87,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Do you ever solve puzzles by thinking in pictures rather than words?",
+        "t0": 2.78,
+        "t1": 6.94
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Have you ever wondered what you would see if you could ride beside a fast beam of sunlight through space?",
+        "t0": 6.94,
+        "t1": 13.08
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "A quiet boy in Germany asked those exact questions and grew up to become world-famous scientist Albert Einstein.",
+        "t0": 13.08,
+        "t1": 19.82
+      },
+      {
+        "idx": 4,
+        "kind": "subhead",
+        "text": "A Brass Compass and a Violin",
+        "t0": 19.82,
+        "t1": 22.7
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Albert was born in Germany in 1879.",
+        "t0": 22.7,
+        "t1": 23.66
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "As a child he spoke slowly, rehearsing sentences to himself before saying them aloud.",
+        "t0": 23.66,
+        "t1": 28.4
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Strict teachers thought he was daydreaming because Albert disliked memorizing dry lists without asking why rules worked.",
+        "t0": 28.4,
+        "t1": 37.82
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "One day when five-year-old Albert stayed in bed with a cold, his father handed him a brass pocket compass.",
+        "t0": 37.82,
+        "t1": 44.08
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "No matter which way Albert turned the brass case, the needle swung straight north.",
+        "t0": 44.08,
+        "t1": 48.64
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "An unseen force was moving that needle through empty air.",
+        "t0": 48.64,
+        "t1": 52.04
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "From that afternoon on, Albert wanted to understand nature's hidden laws.",
+        "t0": 52.04,
+        "t1": 56.87
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Whenever a math problem felt tricky, playing music on his violin helped new ideas pop into his head.",
+        "t0": 57.17,
+        "t1": 63.31
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Whenever teachers rushed through formulas, Albert sketched diagrams along his notebook margins.",
+        "t0": 63.31,
+        "t1": 69.15
+      },
+      {
+        "idx": 14,
+        "kind": "subhead",
+        "text": "Big Ideas at a Quiet Office Desk",
+        "t0": 69.15,
+        "t1": 71.87
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "After finishing college in Switzerland, Einstein could not find a teaching job at first.",
+        "t0": 71.87,
+        "t1": 77.79
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Instead, he took a desk job working as a patent clerk reviewing machines and inventions.",
+        "t0": 77.79,
+        "t1": 82.61
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "As soon as his office work was done each afternoon, Einstein filled notebooks with bold science ideas.",
+        "t0": 82.61,
+        "t1": 90.43
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "In one amazing year, 1905, the twenty-six-year-old clerk published four papers about light, atoms, and how matter stores energy.",
+        "t0": 90.43,
+        "t1": 98.19
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Ten years later, Einstein explained a new rule about space and gravity.",
+        "t0": 98.19,
+        "t1": 102.65
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "He predicted that a giant star's pull could actually bend passing starlight.",
+        "t0": 102.65,
+        "t1": 107.15
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "During a solar eclipse in 1919, sky cameras proved Einstein's math right.",
+        "t0": 107.15,
+        "t1": 112.57
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Overnight, Einstein became a household name.",
+        "t0": 112.57,
+        "t1": 115.49
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "He won the 1921 Nobel Prize in Physics and later moved to Princeton, New Jersey.",
+        "t0": 115.49,
+        "t1": 121.2
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "There, neighborhood children often spotted the professor strolling along streets, reminding students everywhere never to stop asking questions.",
+        "t0": 121.5,
+        "t1": 129.96
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Astronomers measured starlight positions on glass plates exposed during totality.",
+        "t0": 129.96,
+        "t1": 134.87
+      }
+    ]
+  },
   "p22": {
     "audio": "p22.mp3",
     "folio": 22,
@@ -3086,198 +3278,6 @@
         "text": "Thanks to those rolling vans, surgeons located metal splinters and saved thousands of soldiers.",
         "t0": 125.91,
         "t1": 131.95
-      }
-    ]
-  },
-  "p26": {
-    "audio": "p26.mp3",
-    "folio": 26,
-    "folios": [
-      26,
-      27
-    ],
-    "strand": "informational",
-    "title": "Albert Einstein: Thinking in Pictures",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 134.87,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Do you ever solve puzzles by thinking in pictures rather than words?",
-        "t0": 2.78,
-        "t1": 6.94
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Have you ever wondered what you would see if you could ride beside a fast beam of sunlight through space?",
-        "t0": 6.94,
-        "t1": 13.08
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "A quiet boy in Germany asked those exact questions and grew up to become world-famous scientist Albert Einstein.",
-        "t0": 13.08,
-        "t1": 19.82
-      },
-      {
-        "idx": 4,
-        "kind": "subhead",
-        "text": "A Brass Compass and a Violin",
-        "t0": 19.82,
-        "t1": 22.7
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Albert was born in Germany in 1879.",
-        "t0": 22.7,
-        "t1": 23.66
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "As a child he spoke slowly, rehearsing sentences to himself before saying them aloud.",
-        "t0": 23.66,
-        "t1": 28.4
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Strict teachers thought he was daydreaming because Albert disliked memorizing dry lists without asking why rules worked.",
-        "t0": 28.4,
-        "t1": 37.82
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "One day when five-year-old Albert stayed in bed with a cold, his father handed him a brass pocket compass.",
-        "t0": 37.82,
-        "t1": 44.08
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "No matter which way Albert turned the brass case, the needle swung straight north.",
-        "t0": 44.08,
-        "t1": 48.64
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "An unseen force was moving that needle through empty air.",
-        "t0": 48.64,
-        "t1": 52.04
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "From that afternoon on, Albert wanted to understand nature's hidden laws.",
-        "t0": 52.04,
-        "t1": 56.87
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Whenever a math problem felt tricky, playing music on his violin helped new ideas pop into his head.",
-        "t0": 57.17,
-        "t1": 63.31
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Whenever teachers rushed through formulas, Albert sketched diagrams along his notebook margins.",
-        "t0": 63.31,
-        "t1": 69.15
-      },
-      {
-        "idx": 14,
-        "kind": "subhead",
-        "text": "Big Ideas at a Quiet Office Desk",
-        "t0": 69.15,
-        "t1": 71.87
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "After finishing college in Switzerland, Einstein could not find a teaching job at first.",
-        "t0": 71.87,
-        "t1": 77.79
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Instead, he took a desk job working as a patent clerk reviewing machines and inventions.",
-        "t0": 77.79,
-        "t1": 82.61
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "As soon as his office work was done each afternoon, Einstein filled notebooks with bold science ideas.",
-        "t0": 82.61,
-        "t1": 90.43
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "In one amazing year, 1905, the twenty-six-year-old clerk published four papers about light, atoms, and how matter stores energy.",
-        "t0": 90.43,
-        "t1": 98.19
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Ten years later, Einstein explained a new rule about space and gravity.",
-        "t0": 98.19,
-        "t1": 102.65
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "He predicted that a giant star's pull could actually bend passing starlight.",
-        "t0": 102.65,
-        "t1": 107.15
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "During a solar eclipse in 1919, sky cameras proved Einstein's math right.",
-        "t0": 107.15,
-        "t1": 112.57
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Overnight, Einstein became a household name.",
-        "t0": 112.57,
-        "t1": 115.49
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "He won the 1921 Nobel Prize in Physics and later moved to Princeton, New Jersey.",
-        "t0": 115.49,
-        "t1": 121.2
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "There, neighborhood children often spotted the professor strolling along streets, reminding students everywhere never to stop asking questions.",
-        "t0": 121.5,
-        "t1": 129.96
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Astronomers measured starlight positions on glass plates exposed during totality.",
-        "t0": 129.96,
-        "t1": 134.87
       }
     ]
   },
@@ -4510,6 +4510,177 @@
       }
     ]
   },
+  "p78": {
+    "audio": "p78.mp3",
+    "folio": 78,
+    "folios": [
+      78,
+      79
+    ],
+    "strand": "informational",
+    "title": "Two Thousand Miles on Foot: Hiking the Appalachian Trail",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 120.79,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "\"Look at that sky!",
+        "t0": 3.88,
+        "t1": 5.56
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Let us lace up our boots and go for a mountain hike!\"",
+        "t0": 5.56,
+        "t1": 8.78
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Across the eastern United States, one footpath leads walkers through forests and over mountain peaks.",
+        "t0": 8.78,
+        "t1": 15.18
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "It is called the Appalachian (ap-uh-LATCH-uhn) Trail, or the AT for short.",
+        "t0": 15.18,
+        "t1": 20.2
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "Fourteen States Connected by One Path",
+        "t0": 20.2,
+        "t1": 22.98
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Opened in 1937 after years of hard trail building, the Appalachian Trail winds roughly 2,190 miles along the ridge of the Appalachian Mountains.",
+        "t0": 22.98,
+        "t1": 33.28
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "No hiking-only footpath on Earth is longer.",
+        "t0": 33.28,
+        "t1": 33.76
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Its southern start sits on Springer Mountain in Georgia, and its northern finish rises atop Mount Katahdin in Maine.",
+        "t0": 33.76,
+        "t1": 43.06
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Along the way, the footpath crosses fourteen states, mountain brooks, alpine meadows, and hills where bears, deer, and songbirds live.",
+        "t0": 43.06,
+        "t1": 51.82
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Signposts marked mountain gaps where creeks crossed beneath wooden footbridges.",
+        "t0": 51.82,
+        "t1": 56.64
+      },
+      {
+        "idx": 11,
+        "kind": "subhead",
+        "text": "Afternoon Walkers and Five-Month Thru-Hikers",
+        "t0": 56.64,
+        "t1": 59.62
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Nearly three million people step onto the trail each year.",
+        "t0": 59.62,
+        "t1": 63.58
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Most families come for a fun two-hour afternoon walk or a weekend camping trip.",
+        "t0": 63.88,
+        "t1": 68.6
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Every spring, however, a few thousand hikers set out to walk the entire path from end to end in one season.",
+        "t0": 68.6,
+        "t1": 75.16
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Called thru-hikers, they hike five to seven months through mud, July storms, and steep climbs.",
+        "t0": 75.16,
+        "t1": 81.46
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Most thru-hikers wear out four or five pairs of tough hiking boots before reaching Maine.",
+        "t0": 81.46,
+        "t1": 86.66
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Boots collected mud along valley trails before drying beside campfires at dusk.",
+        "t0": 86.66,
+        "t1": 91.16
+      },
+      {
+        "idx": 18,
+        "kind": "subhead",
+        "text": "White Paint Marks and Trail Care",
+        "t0": 91.16,
+        "t1": 93.66
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "How do walkers keep from getting lost inside two thousand miles of forest?",
+        "t0": 93.66,
+        "t1": 97.96
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "More than six thousand club volunteers saw fallen logs and paint six-inch white blazes on tree bark and rocks every few yards.",
+        "t0": 97.96,
+        "t1": 104.76
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Those same helpers care for over two hundred fifty wood shelters spaced one day's walk apart so tired hikers can rest out of the rain.",
+        "t0": 104.76,
+        "t1": 112.4
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Every visitor follows one simple promise: if you carry a wrapper in, pack it out, keeping America's mountain trail clean for everyone.",
+        "t0": 112.4,
+        "t1": 120.79
+      }
+    ]
+  },
   "p95": {
     "audio": "p95.mp3",
     "folio": 95,
@@ -4691,177 +4862,6 @@
         "text": "Shall bring my boats ashore.",
         "t0": 42.76,
         "t1": 45.84
-      }
-    ]
-  },
-  "p78": {
-    "audio": "p78.mp3",
-    "folio": 78,
-    "folios": [
-      78,
-      79
-    ],
-    "strand": "informational",
-    "title": "Two Thousand Miles on Foot: Hiking the Appalachian Trail",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 120.79,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "\"Look at that sky!",
-        "t0": 3.88,
-        "t1": 5.56
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Let us lace up our boots and go for a mountain hike!\"",
-        "t0": 5.56,
-        "t1": 8.78
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Across the eastern United States, one footpath leads walkers through forests and over mountain peaks.",
-        "t0": 8.78,
-        "t1": 15.18
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "It is called the Appalachian (ap-uh-LATCH-uhn) Trail, or the AT for short.",
-        "t0": 15.18,
-        "t1": 20.2
-      },
-      {
-        "idx": 5,
-        "kind": "subhead",
-        "text": "Fourteen States Connected by One Path",
-        "t0": 20.2,
-        "t1": 22.98
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Opened in 1937 after years of hard trail building, the Appalachian Trail winds roughly 2,190 miles along the ridge of the Appalachian Mountains.",
-        "t0": 22.98,
-        "t1": 33.28
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "No hiking-only footpath on Earth is longer.",
-        "t0": 33.28,
-        "t1": 33.76
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Its southern start sits on Springer Mountain in Georgia, and its northern finish rises atop Mount Katahdin in Maine.",
-        "t0": 33.76,
-        "t1": 43.06
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Along the way, the footpath crosses fourteen states, mountain brooks, alpine meadows, and hills where bears, deer, and songbirds live.",
-        "t0": 43.06,
-        "t1": 51.82
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Signposts marked mountain gaps where creeks crossed beneath wooden footbridges.",
-        "t0": 51.82,
-        "t1": 56.64
-      },
-      {
-        "idx": 11,
-        "kind": "subhead",
-        "text": "Afternoon Walkers and Five-Month Thru-Hikers",
-        "t0": 56.64,
-        "t1": 59.62
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Nearly three million people step onto the trail each year.",
-        "t0": 59.62,
-        "t1": 63.58
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Most families come for a fun two-hour afternoon walk or a weekend camping trip.",
-        "t0": 63.88,
-        "t1": 68.6
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Every spring, however, a few thousand hikers set out to walk the entire path from end to end in one season.",
-        "t0": 68.6,
-        "t1": 75.16
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Called thru-hikers, they hike five to seven months through mud, July storms, and steep climbs.",
-        "t0": 75.16,
-        "t1": 81.46
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Most thru-hikers wear out four or five pairs of tough hiking boots before reaching Maine.",
-        "t0": 81.46,
-        "t1": 86.66
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Boots collected mud along valley trails before drying beside campfires at dusk.",
-        "t0": 86.66,
-        "t1": 91.16
-      },
-      {
-        "idx": 18,
-        "kind": "subhead",
-        "text": "White Paint Marks and Trail Care",
-        "t0": 91.16,
-        "t1": 93.66
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "How do walkers keep from getting lost inside two thousand miles of forest?",
-        "t0": 93.66,
-        "t1": 97.96
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "More than six thousand club volunteers saw fallen logs and paint six-inch white blazes on tree bark and rocks every few yards.",
-        "t0": 97.96,
-        "t1": 104.76
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Those same helpers care for over two hundred fifty wood shelters spaced one day's walk apart so tired hikers can rest out of the rain.",
-        "t0": 104.76,
-        "t1": 112.4
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Every visitor follows one simple promise: if you carry a wrapper in, pack it out, keeping America's mountain trail clean for everyone.",
-        "t0": 112.4,
-        "t1": 120.79
       }
     ]
   },
