@@ -2,16 +2,16 @@
   "slug": "junie-b-jones-1-2",
   "novel_title": "Junie B. Jones: Books 1 & 2",
   "voice": "Aoede",
-  "engine": "kokoro-neural-tts-24khz-pcm",
+  "engine": "gemini-native-tts-24khz-pcm",
   "units": {
     "1": {
       "unit": 1,
       "chapters": "Book 1 · Ch. 1–3",
       "title": "First Day of School & The Big Yellow Bus!",
       "voice": "Aoede",
-      "model": "kokoro-82m-af_heart",
+      "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Junie_B_Jones_Books_1_and_2_Story_So_Far_U01.mp3",
-      "story_so_far_dur": 26.56,
+      "story_so_far_dur": 41.051,
       "story_so_far_cues": [
         {
           "idx": 0,
@@ -19,51 +19,51 @@
           "text": "Junie B. Jones: Books 1 & 2, by Barbara Park. Unit 1, Book 1 · Ch. 1–3: First Day of School & The Big Yellow Bus!.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 8.5
+          "t1": 12.7
         },
         {
           "idx": 1,
           "kind": "body",
           "text": "Meet Junie B.",
           "is_body": true,
-          "t0": 8.5,
-          "t1": 9.68
+          "t0": 12.7,
+          "t1": 14.88
         },
         {
           "idx": 2,
           "kind": "body",
           "text": "Jones!",
           "is_body": true,
-          "t0": 9.68,
-          "t1": 12.1
+          "t0": 14.88,
+          "t1": 15.54
         },
         {
           "idx": 3,
           "kind": "body",
           "text": "She is almost six and ready for her very first day of school (p. 1).",
           "is_body": true,
-          "t0": 12.1,
-          "t1": 13.86
+          "t0": 15.54,
+          "t1": 22.28
         },
         {
           "idx": 4,
           "kind": "body",
           "text": "She loves her shiny black shoes and nice teacher Mrs. in Room Nine (pp. 8–12).",
           "is_body": true,
-          "t0": 13.86,
-          "t1": 19.36
+          "t0": 22.28,
+          "t1": 29.7
         },
         {
           "idx": 5,
           "kind": "body",
           "text": "There is just one huge problem: the loud, bumpy yellow school bus smells weird and scares her (pp. 14–20)!",
           "is_body": true,
-          "t0": 19.36,
-          "t1": 26.56
+          "t0": 29.7,
+          "t1": 41.051
         }
       ],
       "story_words_mp3": "Junie_B_Jones_Books_1_and_2_Story_Words_U01.mp3",
-      "story_words_dur": 41.487,
+      "story_words_dur": 58.811,
       "story_words_cues": [
         {
           "idx": 0,
@@ -71,55 +71,55 @@
           "text": "Junie B. Jones: Books 1 & 2, Unit 1 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 5.9
+          "t1": 8.04
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "stands for",
           "text": "stands for — Shows what a short letter means: B is for Beatrice (Ch. 1, p. 1).",
-          "t0": 5.9,
-          "t1": 11.68
+          "t0": 8.04,
+          "t1": 16.92
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "meanie",
           "text": "meanie — A kid word for someone who acts rude or unkind (Ch. 3, p. 15).",
-          "t0": 11.68,
-          "t1": 17.02
+          "t0": 16.92,
+          "t1": 23.88
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "smelly",
           "text": "smelly — Having a strong, stinky smell like an old bus (Ch. 3, p. 14).",
-          "t0": 17.02,
-          "t1": 22.9
+          "t0": 23.88,
+          "t1": 32.18
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "seat belt",
           "text": "seat belt — A safety strap in a car; big school buses often lack them (Ch. 3, p. 16).",
-          "t0": 22.9,
-          "t1": 29.6
+          "t0": 32.18,
+          "t1": 41.28
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "cubby",
-          "text": "cubby — A small open shelf for coats and bags in an American school room (Ch. 2, p. 10).",
-          "t0": 29.6,
-          "t1": 36.16
+          "text": "cubby — A small open shelf for coats and bags in an American classroom (Ch. 2, p. 10).",
+          "t0": 41.28,
+          "t1": 51.2
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "peeked",
           "text": "peeked — Looked quickly and shyly around a corner or door (Ch. 2, p. 9).",
-          "t0": 36.16,
-          "t1": 41.487
+          "t0": 51.2,
+          "t1": 58.811
         }
       ]
     },
@@ -128,9 +128,9 @@
       "chapters": "Book 1 · Ch. 4–5",
       "title": "Hiding in the Closet & Painting Alone!",
       "voice": "Aoede",
-      "model": "kokoro-82m-af_heart",
+      "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Junie_B_Jones_Books_1_and_2_Story_So_Far_U02.mp3",
-      "story_so_far_dur": 30.223,
+      "story_so_far_dur": 36.411,
       "story_so_far_cues": [
         {
           "idx": 0,
@@ -138,35 +138,35 @@
           "text": "Junie B. Jones: Books 1 & 2, by Barbara Park. Unit 2, Book 1 · Ch. 4–5: Hiding in the Closet & Painting Alone!.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 9.34
+          "t1": 11.02
         },
         {
           "idx": 1,
           "kind": "body",
-          "text": "When the dismissal bell rings, Junie B. slips into the school room supply closet so she will not ride the bus (pp. 21–24)!",
+          "text": "When the dismissal bell rings, Junie B. slips into the classroom supply closet so she will not ride the bus (pp. 21–24)!",
           "is_body": true,
-          "t0": 9.34,
-          "t1": 18.16
+          "t0": 11.02,
+          "t1": 21.28
         },
         {
           "idx": 2,
           "kind": "body",
-          "text": "After all kids leaves, she steps out into silent Room Nine.",
+          "text": "After everyone leaves, she steps out into silent Room Nine.",
           "is_body": true,
-          "t0": 18.16,
-          "t1": 22.38
+          "t0": 21.28,
+          "t1": 26.78
         },
         {
           "idx": 3,
           "kind": "body",
           "text": "At first it feels like a giant playground, so she pours bright red paint and plays at the sink (pp. 28–34)!",
           "is_body": true,
-          "t0": 22.38,
-          "t1": 30.223
+          "t0": 26.78,
+          "t1": 36.411
         }
       ],
       "story_words_mp3": "Junie_B_Jones_Books_1_and_2_Story_Words_U02.mp3",
-      "story_words_dur": 41.957,
+      "story_words_dur": 74.771,
       "story_words_cues": [
         {
           "idx": 0,
@@ -174,55 +174,55 @@
           "text": "Junie B. Jones: Books 1 & 2, Unit 2 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 6.14
+          "t1": 10.32
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "supply closet",
           "text": "supply closet — A small room holding paper, glue, and paint inside class (Ch. 4, p. 22).",
-          "t0": 6.14,
-          "t1": 12.9
+          "t0": 10.32,
+          "t1": 24.3
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "sneaked",
           "text": "sneaked — Moved softly so nobody would see or hear you (Ch. 4, p. 23).",
-          "t0": 12.9,
-          "t1": 18.84
+          "t0": 24.3,
+          "t1": 33.06
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "quiet as a mouse",
           "text": "quiet as a mouse — Making zero sound at all while hiding (Ch. 4, p. 25).",
-          "t0": 18.84,
-          "t1": 24.46
+          "t0": 33.06,
+          "t1": 43.2
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "easel",
           "text": "easel — A wooden stand that holds big art paper for painting (Ch. 5, p. 29).",
-          "t0": 24.46,
-          "t1": 30.32
+          "t0": 43.2,
+          "t1": 53.74
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "splattered",
           "text": "splattered — Dropped messy wet spots all over the table or floor (Ch. 5, p. 31).",
-          "t0": 30.32,
-          "t1": 36.24
+          "t0": 53.74,
+          "t1": 64.72
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "uh-oh",
           "text": "uh-oh — A word kids say when a mistake fast happens (Ch. 5, p. 32).",
-          "t0": 36.24,
-          "t1": 41.957
+          "t0": 64.72,
+          "t1": 74.771
         }
       ]
     },
@@ -231,9 +231,9 @@
       "chapters": "Book 1 · Ch. 6–7",
       "title": "Sneaking Through the Halls, Nurse & Library!",
       "voice": "Aoede",
-      "model": "kokoro-82m-af_heart",
+      "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Junie_B_Jones_Books_1_and_2_Story_So_Far_U03.mp3",
-      "story_so_far_dur": 32.677,
+      "story_so_far_dur": 36.971,
       "story_so_far_cues": [
         {
           "idx": 0,
@@ -241,35 +241,35 @@
           "text": "Junie B. Jones: Books 1 & 2, by Barbara Park. Unit 3, Book 1 · Ch. 6–7: Sneaking Through the Halls, Nurse & Library!.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 9.9
+          "t1": 11.16
         },
         {
           "idx": 1,
           "kind": "body",
           "text": "Now Junie B. steps out into the long quiet school hallway (p. 35).",
           "is_body": true,
-          "t0": 9.9,
-          "t1": 14.84
+          "t0": 11.16,
+          "t1": 16.24
         },
         {
           "idx": 2,
           "kind": "body",
           "text": "She explores the nurse's office with its cool paper towels and beds, then tiptoes into the media center full of shiny books (pp. 38–45).",
           "is_body": true,
-          "t0": 14.84,
-          "t1": 24.64
+          "t0": 16.24,
+          "t1": 27.32
         },
         {
           "idx": 3,
           "kind": "body",
           "text": "Suddenly loud footsteps echo down the hall, and Junie B. bolts straight for the girls' bathroom (pp. 46–48)!",
           "is_body": true,
-          "t0": 24.64,
-          "t1": 32.677
+          "t0": 27.32,
+          "t1": 36.971
         }
       ],
       "story_words_mp3": "Junie_B_Jones_Books_1_and_2_Story_Words_U03.mp3",
-      "story_words_dur": 41.082,
+      "story_words_dur": 58.291,
       "story_words_cues": [
         {
           "idx": 0,
@@ -277,55 +277,55 @@
           "text": "Junie B. Jones: Books 1 & 2, Unit 3 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 5.72
+          "t1": 8.26
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "hallway",
-          "text": "hallway — A long indoor path connecting school rooms in a school (Ch. 6, p. 35).",
-          "t0": 5.72,
-          "t1": 11.62
+          "text": "hallway — A long indoor path connecting rooms in a school (Ch. 6, p. 35).",
+          "t0": 8.26,
+          "t1": 16.62
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "nurse's office",
-          "text": "nurse's office — The school room with cots, ice packs, and bandages (Ch. 6, p. 38).",
-          "t0": 11.62,
-          "t1": 19.46
+          "text": "nurse's office — The school room with beds, ice packs, and bandages (Ch. 6, p. 38).",
+          "t0": 16.62,
+          "t1": 27.34
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "media center",
           "text": "media center — A school name for the room full of books (Ch. 7, p. 42).",
-          "t0": 19.46,
-          "t1": 24.78
+          "t0": 27.34,
+          "t1": 35.08
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "tiptoed",
           "text": "tiptoed — Walked gently on her toes to make zero noise (Ch. 6, p. 36).",
-          "t0": 24.78,
-          "t1": 30.5
+          "t0": 35.08,
+          "t1": 42.82
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "echoed",
           "text": "echoed — Bounced back loudly off empty walls (Ch. 7, p. 46).",
-          "t0": 30.5,
-          "t1": 35.3
+          "t0": 42.82,
+          "t1": 49.9
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "locked",
           "text": "locked — Shut tight so a door cannot open without a key (Ch. 7, p. 48).",
-          "t0": 35.3,
-          "t1": 41.082
+          "t0": 49.9,
+          "t1": 58.291
         }
       ]
     },
@@ -334,9 +334,9 @@
       "chapters": "Book 1 · Ch. 8–10",
       "title": "Found at Last & Making a Bus Friend!",
       "voice": "Aoede",
-      "model": "kokoro-82m-af_heart",
+      "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Junie_B_Jones_Books_1_and_2_Story_So_Far_U04.mp3",
-      "story_so_far_dur": 31.333,
+      "story_so_far_dur": 35.651,
       "story_so_far_cues": [
         {
           "idx": 0,
@@ -344,35 +344,35 @@
           "text": "Junie B. Jones: Books 1 & 2, by Barbara Park. Unit 4, Book 1 · Ch. 8–10: Found at Last & Making a Bus Friend!.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 9.22
+          "t1": 10.94
         },
         {
           "idx": 1,
           "kind": "body",
-          "text": "The loud steps are Mom and the school head looking all over for Junie B. (pp. 49–55)!",
+          "text": "The loud steps are Mom and the principal looking all over for Junie B. (pp. 49–55)!",
           "is_body": true,
-          "t0": 9.22,
-          "t1": 15.98
+          "t0": 10.94,
+          "t1": 16.4
         },
         {
           "idx": 2,
           "kind": "body",
           "text": "Mother hugs her tight and tells how worried all kids felt when she hid.",
           "is_body": true,
-          "t0": 15.98,
-          "t1": 20.5
+          "t0": 16.4,
+          "t1": 24.26
         },
         {
           "idx": 3,
           "kind": "body",
           "text": "Next morning, Mom introduces Junie B. to sweet classmate Grace, and holding Grace's hand makes the yellow bus feel happy at last (pp. 56–69)!",
           "is_body": true,
-          "t0": 20.5,
-          "t1": 31.333
+          "t0": 24.26,
+          "t1": 35.651
         }
       ],
       "story_words_mp3": "Junie_B_Jones_Books_1_and_2_Story_Words_U04.mp3",
-      "story_words_dur": 40.421,
+      "story_words_dur": 56.091,
       "story_words_cues": [
         {
           "idx": 0,
@@ -380,55 +380,55 @@
           "text": "Junie B. Jones: Books 1 & 2, Unit 4 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 5.98
+          "t1": 8.22
         },
         {
           "idx": 1,
           "kind": "gloss",
-          "term": "school head",
-          "text": "school head — The friendly leader in charge of the whole school (Ch. 8, p. 51).",
-          "t0": 5.98,
-          "t1": 11.68
+          "term": "principal",
+          "text": "principal — The friendly leader in charge of the whole school (Ch. 8, p. 51).",
+          "t0": 8.22,
+          "t1": 17.04
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "relieved",
           "text": "relieved — Feeling calm and glad once a scary worry ends (Ch. 8, p. 52).",
-          "t0": 11.68,
-          "t1": 17.88
+          "t0": 17.04,
+          "t1": 24.58
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "apologize",
           "text": "apologize — To say 'I am sorry' for a mistake you made (Ch. 8, p. 54).",
-          "t0": 17.88,
-          "t1": 23.52
+          "t0": 24.58,
+          "t1": 32.32
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "bus buddy",
           "text": "bus buddy — A kind classmate who sits right beside you on the bus (Ch. 9, p. 60).",
-          "t0": 23.52,
-          "t1": 29.62
+          "t0": 32.32,
+          "t1": 40.94
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "brave",
           "text": "brave — Being bold even when you feel scared (Ch. 10, p. 65).",
-          "t0": 29.62,
-          "t1": 34.2
+          "t0": 40.94,
+          "t1": 48.06
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "bestest",
           "text": "bestest — Junie B.'s cute kid word for 'the very best' (Ch. 10, p. 68).",
-          "t0": 34.2,
-          "t1": 40.421
+          "t0": 48.06,
+          "t1": 56.091
         }
       ]
     },
@@ -437,9 +437,9 @@
       "chapters": "Book 2 · Ch. 1–2",
       "title": "New Baby Brother & The 'Little Monkey' Mix-Up!",
       "voice": "Aoede",
-      "model": "kokoro-82m-af_heart",
+      "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Junie_B_Jones_Books_1_and_2_Story_So_Far_U05.mp3",
-      "story_so_far_dur": 34.213,
+      "story_so_far_dur": 43.931,
       "story_so_far_cues": [
         {
           "idx": 0,
@@ -447,43 +447,43 @@
           "text": "Junie B. Jones: Books 1 & 2, by Barbara Park. Unit 5, Book 2 · Ch. 1–2: New Baby Brother & The 'Little Monkey' Mix-Up!.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 9.38
+          "t1": 12.72
         },
         {
           "idx": 1,
           "kind": "body",
           "text": "Big news!",
           "is_body": true,
-          "t0": 9.38,
-          "t1": 10.62
+          "t0": 12.72,
+          "t1": 13.62
         },
         {
           "idx": 2,
           "kind": "body",
           "text": "Mother and Daddy rush to the hospital to welcome Junie B.'s new baby brother, while Grandma Miller stays home to babysit (pp. 1–8).",
           "is_body": true,
-          "t0": 10.62,
-          "t1": 19.56
+          "t0": 13.62,
+          "t1": 24.02
         },
         {
           "idx": 3,
           "kind": "body",
           "text": "When Grandma returns from seeing the baby, she grins and calls him 'the cutest little monkey' (p. 14)!",
           "is_body": true,
-          "t0": 19.56,
-          "t1": 26.88
+          "t0": 24.02,
+          "t1": 35.06
         },
         {
           "idx": 4,
           "kind": "body",
           "text": "Junie B. takes Grandma's funny phrase literally and thinks she got a REAL furry jungle monkey (pp. 15–17)!",
           "is_body": true,
-          "t0": 26.88,
-          "t1": 34.213
+          "t0": 35.06,
+          "t1": 43.931
         }
       ],
       "story_words_mp3": "Junie_B_Jones_Books_1_and_2_Story_Words_U05.mp3",
-      "story_words_dur": 41.679,
+      "story_words_dur": 63.491,
       "story_words_cues": [
         {
           "idx": 0,
@@ -491,55 +491,55 @@
           "text": "Junie B. Jones: Books 1 & 2, Unit 5 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 5.38
+          "t1": 8.34
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "hospital",
           "text": "hospital — The place where doctors help new babies arrive safely (Ch. 1, p. 3).",
-          "t0": 5.38,
-          "t1": 11.62
+          "t0": 8.34,
+          "t1": 17.06
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "babysit",
           "text": "babysit — To stay home and take care of a child while parents go out (Ch. 1, p. 5).",
-          "t0": 11.62,
-          "t1": 16.92
+          "t0": 17.06,
+          "t1": 26.18
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "cutest little monkey",
           "text": "cutest little monkey — An affectionate English nickname for a lively baby; NOT a real ape (Ch. 2, p. 14)!",
-          "t0": 16.92,
-          "t1": 25.26
+          "t0": 26.18,
+          "t1": 37.74
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "monkey business",
           "text": "monkey business — Silly tricks or goofy trouble, like Junie B.'s funny mix-up (Title).",
-          "t0": 25.26,
-          "t1": 30.66
+          "t0": 37.74,
+          "t1": 46.94
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "literally",
           "text": "literally — Thinking every word means the exact real object, not a joke (Ch. 2, p. 15).",
-          "t0": 30.66,
-          "t1": 37.6
+          "t0": 46.94,
+          "t1": 57.0
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "amazing",
           "text": "amazing — Very fun and great to hear (Ch. 2, p. 16).",
-          "t0": 37.6,
-          "t1": 41.679
+          "t0": 57.0,
+          "t1": 63.491
         }
       ]
     },
@@ -548,9 +548,9 @@
       "chapters": "Book 2 · Ch. 3–4",
       "title": "Big Rumors on the Bus & Shiny Trades!",
       "voice": "Aoede",
-      "model": "kokoro-82m-af_heart",
+      "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Junie_B_Jones_Books_1_and_2_Story_So_Far_U06.mp3",
-      "story_so_far_dur": 33.381,
+      "story_so_far_dur": 43.451,
       "story_so_far_cues": [
         {
           "idx": 0,
@@ -558,35 +558,35 @@
           "text": "Junie B. Jones: Books 1 & 2, by Barbara Park. Unit 6, Book 2 · Ch. 3–4: Big Rumors on the Bus & Shiny Trades!.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 9.52
+          "t1": 11.82
         },
         {
           "idx": 1,
           "kind": "body",
           "text": "On the bus to school, Junie B. tells Grace and fancy classmate Lucille that she has a real baby monkey at home (pp. 18–23)!",
           "is_body": true,
-          "t0": 9.52,
-          "t1": 18.82
+          "t0": 11.82,
+          "t1": 23.36
         },
         {
           "idx": 2,
           "kind": "body",
-          "text": "Soon all kids in Room Nine wants to visit her house.",
+          "text": "Soon every kid in Room Nine wants to visit her house.",
           "is_body": true,
-          "t0": 18.82,
-          "t1": 22.28
+          "t0": 23.36,
+          "t1": 30.06
         },
         {
           "idx": 3,
           "kind": "body",
-          "text": "Lucille gives her a shiny pretend diamond ring, and even teasing boy Jim offers treats, turning one mix-up into huge school room drama (pp. 24–32)!",
+          "text": "Lucille gives her a shiny pretend diamond ring, and even teasing boy Jim offers treats, turning one mix-up into huge classroom drama (pp. 24–32)!",
           "is_body": true,
-          "t0": 22.28,
-          "t1": 33.381
+          "t0": 30.06,
+          "t1": 43.451
         }
       ],
       "story_words_mp3": "Junie_B_Jones_Books_1_and_2_Story_Words_U06.mp3",
-      "story_words_dur": 39.589,
+      "story_words_dur": 57.371,
       "story_words_cues": [
         {
           "idx": 0,
@@ -594,55 +594,55 @@
           "text": "Junie B. Jones: Books 1 & 2, Unit 6 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 5.3
+          "t1": 8.26
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "bragged",
           "text": "bragged — Talked proudly and loudly to impress friends (Ch. 3, p. 19).",
-          "t0": 5.3,
-          "t1": 11.06
+          "t0": 8.26,
+          "t1": 16.56
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "rumor",
           "text": "rumor — Exciting news that spreads fast even when it is mixed up (Ch. 4, p. 25).",
-          "t0": 11.06,
-          "t1": 17.34
+          "t0": 16.56,
+          "t1": 24.32
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "trade",
           "text": "trade — Swapping a toy or gift for a turn to visit (Ch. 4, p. 27).",
-          "t0": 17.34,
-          "t1": 22.48
+          "t0": 24.32,
+          "t1": 32.2
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "barrettes",
           "text": "barrettes — Clips worn in hair that girls trade at school (Ch. 4, p. 28).",
-          "t0": 22.48,
-          "t1": 27.92
+          "t0": 32.2,
+          "t1": 40.36
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "jealous",
           "text": "jealous — Wishing you had the cool thing someone else has (Ch. 4, p. 26).",
-          "t0": 27.92,
-          "t1": 33.5
+          "t0": 40.36,
+          "t1": 47.94
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "show off",
-          "text": "show off — To wave shiny things around so all kids looks at you (Ch. 4, p. 30).",
-          "t0": 33.5,
-          "t1": 39.589
+          "text": "show off — To wave shiny things around so everyone looks at you (Ch. 4, p. 30).",
+          "t0": 47.94,
+          "t1": 57.371
         }
       ]
     },
@@ -651,9 +651,9 @@
       "chapters": "Book 2 · Ch. 5–7",
       "title": "Classroom Chaos & Meeting Baby Ollie!",
       "voice": "Aoede",
-      "model": "kokoro-82m-af_heart",
+      "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Junie_B_Jones_Books_1_and_2_Story_So_Far_U07.mp3",
-      "story_so_far_dur": 34.255,
+      "story_so_far_dur": 45.611,
       "story_so_far_cues": [
         {
           "idx": 0,
@@ -661,43 +661,43 @@
           "text": "Junie B. Jones: Books 1 & 2, by Barbara Park. Unit 7, Book 2 · Ch. 5–7: Classroom Chaos & Meeting Baby Ollie!.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 9.6
+          "t1": 11.94
         },
         {
           "idx": 1,
           "kind": "body",
-          "text": "In Room Nine, kids argue over who gets to see the monkey first, and Junie B. jumps on a desk acting silly until Mrs. sends her to the school head's office (pp. 33–44)!",
+          "text": "In Room Nine, kids argue over who gets to see the monkey first, and Junie B. jumps on a desk acting silly until Mrs. sends her to the principal's office (pp. 33–44)!",
           "is_body": true,
-          "t0": 9.6,
-          "t1": 21.38
+          "t0": 11.94,
+          "t1": 28.02
         },
         {
           "idx": 2,
           "kind": "body",
           "text": "After school, Junie B. hurries home and at last peeks into the nursery crib.",
           "is_body": true,
-          "t0": 21.38,
-          "t1": 26.58
+          "t0": 28.02,
+          "t1": 35.8
         },
         {
           "idx": 3,
           "kind": "body",
           "text": "Wait a second!",
           "is_body": true,
-          "t0": 26.58,
-          "t1": 27.72
+          "t0": 35.8,
+          "t1": 38.88
         },
         {
           "idx": 4,
           "kind": "body",
           "text": "Baby brother Ollie has NO tail and NO fur, he is a tiny human boy (pp. 46–52)!",
           "is_body": true,
-          "t0": 27.72,
-          "t1": 34.255
+          "t0": 38.88,
+          "t1": 45.611
         }
       ],
       "story_words_mp3": "Junie_B_Jones_Books_1_and_2_Story_Words_U07.mp3",
-      "story_words_dur": 39.823,
+      "story_words_dur": 60.051,
       "story_words_cues": [
         {
           "idx": 0,
@@ -705,55 +705,55 @@
           "text": "Junie B. Jones: Books 1 & 2, Unit 7 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 5.56
+          "t1": 8.68
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "show-and-tell",
           "text": "show-and-tell — Classroom sharing time when kids tell news to the group (Ch. 5, p. 34).",
-          "t0": 5.56,
-          "t1": 12.38
+          "t0": 8.68,
+          "t1": 18.8
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "trouble",
           "text": "trouble — Being told to stop when you break a rule (Ch. 5, p. 38).",
-          "t0": 12.38,
-          "t1": 17.64
+          "t0": 18.8,
+          "t1": 26.32
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "crib",
           "text": "crib — A small bed with tall wooden rails for a newborn baby (Ch. 7, p. 48).",
-          "t0": 17.64,
-          "t1": 23.28
+          "t0": 26.32,
+          "t1": 35.6
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "shocked",
           "text": "shocked — Very surprised when facts are not what you thought (Ch. 7, p. 49).",
-          "t0": 23.28,
-          "t1": 29.64
+          "t0": 35.6,
+          "t1": 44.56
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "explain",
           "text": "explain — To tell how or why so a friend gets it (Ch. 7, p. 51).",
-          "t0": 29.64,
-          "t1": 34.58
+          "t0": 44.56,
+          "t1": 52.24
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "worried",
           "text": "worried — Feeling scared of what kids will say (Ch. 7, p. 52).",
-          "t0": 34.58,
-          "t1": 39.823
+          "t0": 52.24,
+          "t1": 60.051
         }
       ]
     },
@@ -762,9 +762,9 @@
       "chapters": "Book 2 · Ch. 8–9",
       "title": "Honest Truth & Being a Proud Big Sister!",
       "voice": "Aoede",
-      "model": "kokoro-82m-af_heart",
+      "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Junie_B_Jones_Books_1_and_2_Story_So_Far_U08.mp3",
-      "story_so_far_dur": 34.17,
+      "story_so_far_dur": 43.091,
       "story_so_far_cues": [
         {
           "idx": 0,
@@ -772,35 +772,35 @@
           "text": "Junie B. Jones: Books 1 & 2, by Barbara Park. Unit 8, Book 2 · Ch. 8–9: Honest Truth & Being a Proud Big Sister!.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 9.24
+          "t1": 11.66
         },
         {
           "idx": 1,
           "kind": "body",
           "text": "Next morning, brave Junie B. walks into Room Nine, returns Lucille's ring, and tells the honest truth about her baby brother Ollie (pp. 53–60)!",
           "is_body": true,
-          "t0": 9.24,
-          "t1": 19.92
+          "t0": 11.66,
+          "t1": 25.62
         },
         {
           "idx": 2,
           "kind": "body",
           "text": "Later at home, Grandma Miller helps Junie B. hold gentle baby Ollie.",
           "is_body": true,
-          "t0": 19.92,
-          "t1": 24.76
+          "t0": 25.62,
+          "t1": 31.86
         },
         {
           "idx": 3,
           "kind": "body",
           "text": "When Ollie grips Junie B.'s finger and smiles, she realizes a real baby brother is even better than a monkey (pp. 61–69)!",
           "is_body": true,
-          "t0": 24.76,
-          "t1": 34.17
+          "t0": 31.86,
+          "t1": 43.091
         }
       ],
       "story_words_mp3": "Junie_B_Jones_Books_1_and_2_Story_Words_U08.mp3",
-      "story_words_dur": 39.93,
+      "story_words_dur": 37.531,
       "story_words_cues": [
         {
           "idx": 0,
@@ -808,55 +808,55 @@
           "text": "Junie B. Jones: Books 1 & 2, Unit 8 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 5.9
+          "t1": 6.66
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "truth",
           "text": "truth — What is real and not made up (Ch. 8, p. 55).",
-          "t0": 5.9,
-          "t1": 9.92
+          "t0": 6.66,
+          "t1": 10.6
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "return",
           "text": "return — To give a borrowed or traded item right back (Ch. 8, p. 56).",
-          "t0": 9.92,
-          "t1": 15.82
+          "t0": 10.6,
+          "t1": 15.36
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "gentle",
           "text": "gentle — Soft, careful, and kind when holding a newborn baby (Ch. 9, p. 63).",
-          "t0": 15.82,
-          "t1": 22.54
+          "t0": 15.36,
+          "t1": 21.2
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "big sister",
           "text": "big sister — A big sister who loves and helps her new baby (Ch. 9, p. 66).",
-          "t0": 22.54,
-          "t1": 28.42
+          "t0": 21.2,
+          "t1": 26.92
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "giggled",
           "text": "giggled — Laughed lightly in a happy, bubbly way (Ch. 9, p. 67).",
-          "t0": 28.42,
-          "t1": 33.92
+          "t0": 26.92,
+          "t1": 31.82
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "proud",
           "text": "proud — Feeling warm joy inside when you do the right thing (Ch. 9, p. 69).",
-          "t0": 33.92,
-          "t1": 39.93
+          "t0": 31.82,
+          "t1": 37.531
         }
       ]
     }
