@@ -1,0 +1,586 @@
+{
+  "slug": "frog-and-toad-collection",
+  "novel_title": "Frog and Toad Storybook Collection",
+  "voice": "Aoede",
+  "engine": "gemini-native-tts-24khz-pcm",
+  "units": {
+    "1": {
+      "unit": 1,
+      "chapters": "Book 1 · Stories 1–2",
+      "title": "Waking Up for Spring & Telling a Funny Story",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Frog_and_Toad_Collection_Story_So_Far_U01.mp3",
+      "story_so_far_dur": 31.691,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, by Arnold Lobel. Unit 1, Book 1 · Stories 1–2: Waking Up for Spring & Telling a Funny Story.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 13.72
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Warm spring sun is out (Book 1, p. 4).",
+          "is_body": true,
+          "t0": 13.72,
+          "t1": 18.52
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Frog runs to wake sleepy Toad up!",
+          "is_body": true,
+          "t0": 18.52,
+          "t1": 22.06
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "In Story 2 (p. 16), Frog feels sick in bed, so Toad tries four silly ways to think of a story.",
+          "is_body": true,
+          "t0": 22.06,
+          "t1": 31.691
+        }
+      ],
+      "story_words_mp3": "Frog_and_Toad_Collection_Story_Words_U01.mp3",
+      "story_words_dur": 33.851,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, Unit 1 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 7.28
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "shutters",
+          "text": "shutters — Wood covers on a window (p. 5).",
+          "t0": 7.28,
+          "t1": 11.4
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "front porch",
+          "text": "front porch — A wood deck by the front door (p. 7).",
+          "t0": 11.4,
+          "t1": 16.22
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "meadow",
+          "text": "meadow — A wide green grassy field (p. 8).",
+          "t0": 16.22,
+          "t1": 20.52
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "lonely",
+          "text": "lonely — Sad without your friend (p. 12).",
+          "t0": 20.52,
+          "t1": 24.44
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "pour",
+          "text": "pour — To tip water from a glass (p. 22).",
+          "t0": 24.44,
+          "t1": 28.46
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "looking green",
+          "text": "looking green — Funny joke: sick AND green (p. 16).",
+          "t0": 28.46,
+          "t1": 33.851
+        }
+      ]
+    },
+    "2": {
+      "unit": 2,
+      "chapters": "Book 1 · Stories 3–5",
+      "title": "A Lost Button, a River Swim & a Snail Letter",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Frog_and_Toad_Collection_Story_So_Far_U02.mp3",
+      "story_so_far_dur": 27.851,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, by Arnold Lobel. Unit 2, Book 1 · Stories 3–5: A Lost Button, a River Swim & a Snail Letter.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 12.62
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Toad loses one white button (p. 28), swims in a funny suit (p. 40), and feels sad by his empty mailbox (p. 54).",
+          "is_body": true,
+          "t0": 12.62,
+          "t1": 23.4
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Kind Frog sends him a sweet letter by snail!",
+          "is_body": true,
+          "t0": 23.4,
+          "t1": 27.851
+        }
+      ],
+      "story_words_mp3": "Frog_and_Toad_Collection_Story_Words_U02.mp3",
+      "story_words_dur": 34.091,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, Unit 2 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 7.78
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "button",
+          "text": "button — A round coat fastener (p. 30).",
+          "t0": 7.78,
+          "t1": 12.4
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "bathing suit",
+          "text": "bathing suit — Clothes for swimming (p. 40).",
+          "t0": 12.4,
+          "t1": 16.68
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "riverbank",
+          "text": "riverbank — Grassy land by a river (p. 43).",
+          "t0": 16.68,
+          "t1": 21.42
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "shiver",
+          "text": "shiver — To shake from cold water (p. 49).",
+          "t0": 21.42,
+          "t1": 25.62
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "envelope",
+          "text": "envelope — A paper pocket for mail (p. 56).",
+          "t0": 25.62,
+          "t1": 29.8
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "pleased",
+          "text": "pleased — Very happy and glad (p. 64).",
+          "t0": 29.8,
+          "t1": 34.091
+        }
+      ]
+    },
+    "3": {
+      "unit": 3,
+      "chapters": "Book 2 · Stories 1–2",
+      "title": "Toad's Flying List & Waiting for Garden Seeds",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Frog_and_Toad_Collection_Story_So_Far_U03.mp3",
+      "story_so_far_dur": 34.051,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, by Arnold Lobel. Unit 3, Book 2 · Stories 1–2: Toad's Flying List & Waiting for Garden Seeds.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 14.44
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In Book 2, Story 1 (p. 4), Toad writes a list of things to do today, until the wind blows it away!",
+          "is_body": true,
+          "t0": 14.44,
+          "t1": 24.92
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "In Story 2 (p. 18), Toad plants flower seeds and reads stories to them by candlelight.",
+          "is_body": true,
+          "t0": 24.92,
+          "t1": 34.051
+        }
+      ],
+      "story_words_mp3": "Frog_and_Toad_Collection_Story_Words_U03.mp3",
+      "story_words_dur": 41.091,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, Unit 3 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 9.14
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "list",
+          "text": "list — Paper notes of things to do (p. 4).",
+          "t0": 9.14,
+          "t1": 14.46
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "cross out",
+          "text": "cross out — Draw a line when done (p. 7).",
+          "t0": 14.46,
+          "t1": 18.98
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "blow away",
+          "text": "blow away — Fly up in strong wind (p. 12).",
+          "t0": 18.98,
+          "t1": 24.46
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "seeds",
+          "text": "seeds — Tiny plant starters in dirt (p. 19).",
+          "t0": 24.46,
+          "t1": 30.14
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "candles",
+          "text": "candles — Wax lights for the dark (p. 24).",
+          "t0": 30.14,
+          "t1": 35.6
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "frightened",
+          "text": "frightened — Afraid of the dark night (p. 23).",
+          "t0": 35.6,
+          "t1": 41.091
+        }
+      ]
+    },
+    "4": {
+      "unit": 4,
+      "chapters": "Book 2 · Stories 3–5",
+      "title": "Sweet Cookies, Brave Mountains & a Big Dream",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Frog_and_Toad_Collection_Story_So_Far_U04.mp3",
+      "story_so_far_dur": 35.531,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, by Arnold Lobel. Unit 4, Book 2 · Stories 3–5: Sweet Cookies, Brave Mountains & a Big Dream.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 16.32
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Frog and Toad cannot stop eating sweet cookies (p. 30)!",
+          "is_body": true,
+          "t0": 16.32,
+          "t1": 22.9
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Next, they climb a mountain to test if they are brave (p. 42), and Toad has a scary stage dream (p. 52).",
+          "is_body": true,
+          "t0": 22.9,
+          "t1": 35.531
+        }
+      ],
+      "story_words_mp3": "Frog_and_Toad_Collection_Story_Words_U04.mp3",
+      "story_words_dur": 36.051,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, Unit 4 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 7.66
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "cookies",
+          "text": "cookies — Sweet baked treats in a bowl (p. 30).",
+          "t0": 7.66,
+          "t1": 12.4
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "will power",
+          "text": "will power — Trying hard not to eat more (p. 35).",
+          "t0": 12.4,
+          "t1": 17.3
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "ladder",
+          "text": "ladder — Steps to reach a high shelf (p. 38).",
+          "t0": 17.3,
+          "t1": 21.9
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "brave",
+          "text": "brave — Facing danger without running (p. 42).",
+          "t0": 21.9,
+          "t1": 26.56
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "stage",
+          "text": "stage — A theater floor for shows (p. 52).",
+          "t0": 26.56,
+          "t1": 30.92
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "smaller",
+          "text": "smaller — Shrinking tiny in Toad's dream (p. 57).",
+          "t0": 30.92,
+          "t1": 36.051
+        }
+      ]
+    },
+    "5": {
+      "unit": 5,
+      "chapters": "Book 3 · Stories 1–2",
+      "title": "Snowy Winter Sleds & Searching Around the Corner",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Frog_and_Toad_Collection_Story_So_Far_U05.mp3",
+      "story_so_far_dur": 28.491,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, by Arnold Lobel. Unit 5, Book 3 · Stories 1–2: Snowy Winter Sleds & Searching Around the Corner.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 12.8
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In Book 3, Story 1 (p. 4), Frog puts winter clothes on Toad for a fast snowy sled ride!",
+          "is_body": true,
+          "t0": 12.8,
+          "t1": 20.78
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "In Story 2 (p. 18), wet from rain, Frog tells how he hunted around four corners for spring.",
+          "is_body": true,
+          "t0": 20.78,
+          "t1": 28.491
+        }
+      ],
+      "story_words_mp3": "Frog_and_Toad_Collection_Story_Words_U05.mp3",
+      "story_words_dur": 38.251,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, Unit 5 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 8.08
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "sled",
+          "text": "sled — A wood runner for snow hills (p. 8).",
+          "t0": 8.08,
+          "t1": 13.0
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "snowbank",
+          "text": "snowbank — A deep soft pile of snow (p. 16).",
+          "t0": 13.0,
+          "t1": 18.2
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "teapot",
+          "text": "teapot — A pot for pouring hot tea (p. 19).",
+          "t0": 18.2,
+          "t1": 22.98
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "pollywog",
+          "text": "pollywog — A tiny baby frog in water (p. 20).",
+          "t0": 22.98,
+          "t1": 28.0
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "corner",
+          "text": "corner — Where two walls or paths turn (p. 21).",
+          "t0": 28.0,
+          "t1": 33.34
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "mud",
+          "text": "mud — Soft wet dirt by the river (p. 25).",
+          "t0": 33.34,
+          "t1": 38.251
+        }
+      ]
+    },
+    "6": {
+      "unit": 6,
+      "chapters": "Book 3 · Stories 3–5",
+      "title": "Melting Ice Cream, Windy Leaves & a Christmas Clock",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Frog_and_Toad_Collection_Story_So_Far_U06.mp3",
+      "story_so_far_dur": 34.451,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, by Arnold Lobel. Unit 6, Book 3 · Stories 3–5: Melting Ice Cream, Windy Leaves & a Christmas Clock.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 15.5
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Hot summer sun melts Toad's chocolate cones (p. 30)!",
+          "is_body": true,
+          "t0": 15.5,
+          "t1": 21.34
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "In October, both friends rake leaves as a secret surprise (p. 42), and on Christmas Eve Frog brings a special gift (p. 54).",
+          "is_body": true,
+          "t0": 21.34,
+          "t1": 34.451
+        }
+      ],
+      "story_words_mp3": "Frog_and_Toad_Collection_Story_Words_U06.mp3",
+      "story_words_dur": 43.731,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frog and Toad Storybook Collection, Unit 6 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 9.56
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "cones",
+          "text": "cones — Crispy cups for ice cream (p. 31).",
+          "t0": 9.56,
+          "t1": 14.58
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "melt",
+          "text": "melt — Turn soft and drip in hot sun (p. 33).",
+          "t0": 14.58,
+          "t1": 20.36
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "shade",
+          "text": "shade — A cool spot under a big tree (p. 41).",
+          "t0": 20.36,
+          "t1": 26.26
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "rake",
+          "text": "rake — Gather autumn leaves in piles (p. 43).",
+          "t0": 26.26,
+          "t1": 32.08
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "surprise",
+          "text": "surprise — A secret kind act for a friend (p. 43).",
+          "t0": 32.08,
+          "t1": 38.12
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "clock",
+          "text": "clock — Shows the hours and minutes (p. 55).",
+          "t0": 38.12,
+          "t1": 43.731
+        }
+      ]
+    }
+  }
+}

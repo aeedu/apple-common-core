@@ -1,0 +1,866 @@
+{
+  "slug": "frindle",
+  "novel_title": "Frindle",
+  "voice": "Aoede",
+  "engine": "gemini-native-tts-24khz-pcm",
+  "units": {
+    "1": {
+      "unit": 1,
+      "chapters": "Chapters 1–3",
+      "title": "The Idea Maker Meets the Dictionary Teacher",
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "story_so_far_mp3": "Frindle_Story_So_Far_U01.mp3",
+      "story_so_far_dur": 41.611,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, by Andrew Clements. Unit 1, Chapters 1–3: The Idea Maker Meets the Dictionary Teacher.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 8.68
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Nick Allen is famous at Lincoln Elementary for his clever classroom surprises (p. 1).",
+          "is_body": true,
+          "t0": 8.68,
+          "t1": 15.3
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Once he turned a cold winter room into a warm sandy beach (pp. 2–3), and later he made high blackbird 'peep' sounds in class (pp. 4–5).",
+          "is_body": true,
+          "t0": 15.3,
+          "t1": 25.34
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Now a new year begins in Mrs.",
+          "is_body": true,
+          "t0": 25.34,
+          "t1": 27.64
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Granger's room, where a giant red dictionary sits on its own stand (p. 7).",
+          "is_body": true,
+          "t0": 27.64,
+          "t1": 34.34
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Right before the bell on page 15, Nick tries his favorite trick to stop homework!",
+          "is_body": true,
+          "t0": 34.34,
+          "t1": 41.611
+        }
+      ],
+      "story_words_mp3": "Frindle_Story_Words_U01.mp3",
+      "story_words_dur": 81.551,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, Unit 1 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.92
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "custodian",
+          "text": "custodian — A worker who cleans and fixes the school. He swept up Nick's beach sand (p. 3).",
+          "t0": 4.92,
+          "t1": 12.14
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "thermostat",
+          "text": "thermostat — A wall dial that controls room heat. Nick turned it up to ninety degrees (p. 2).",
+          "t0": 12.14,
+          "t1": 20.22
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "pounce",
+          "text": "pounce — To jump fast and catch someone, like a hawk catching a noisy student (p. 4).",
+          "t0": 20.22,
+          "t1": 27.58
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "crimson",
+          "text": "crimson — Deep bright red, like Janet's face turning red when blamed in class (p. 5).",
+          "t0": 27.58,
+          "t1": 35.1
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "monopoly",
+          "text": "monopoly — When one person controls everything. Mrs. Granger taught every English class (p. 6).",
+          "t0": 35.1,
+          "t1": 43.08
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "unabridged dictionary",
+          "text": "unabridged dictionary — A huge, heavy dictionary on a stand holding almost every word in English (p. 7).",
+          "t0": 43.08,
+          "t1": 51.62
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "speck",
+          "text": "speck — A tiny dot or bit, like spotting the tiniest spot of ink on a desk (p. 8).",
+          "t0": 51.62,
+          "t1": 58.86
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "essential",
+          "text": "essential — Something you truly need in order to do good schoolwork at home (p. 10).",
+          "t0": 58.86,
+          "t1": 65.56
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "frantically",
+          "text": "frantically — Moving wildly and in a big rush to pack books before the bell rings (p. 15).",
+          "t0": 65.56,
+          "t1": 74.051
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "thought-grenade",
+          "text": "thought-grenade — A playful metaphor (은유법) comparing Nick's surprise question to a little bomb (p. 15).",
+          "t0": 74.371,
+          "t1": 81.551
+        }
+      ]
+    },
+    "2": {
+      "unit": 2,
+      "chapters": "Chapters 4–5",
+      "title": "Who Decides What Words Mean?",
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts",
+      "story_so_far_mp3": "Frindle_Story_So_Far_U02.mp3",
+      "story_so_far_dur": 37.971,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, by Andrew Clements. Unit 2, Chapters 4–5: Who Decides What Words Mean?.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 8.0
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Nick's plan to skip homework failed!",
+          "is_body": true,
+          "t0": 8.0,
+          "t1": 10.96
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "At home, his family follows a strict 'Homework First' rule (p. 17).",
+          "is_body": true,
+          "t0": 10.96,
+          "t1": 16.82
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Nick opens the red home encyclopedia (p. 18) and the tiny front pages of the dictionary (p. 20).",
+          "is_body": true,
+          "t0": 16.82,
+          "t1": 24.5
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "At first he feels stuck, then a sneaky grin spreads across his face (p. 21): what if he stretches his speech across almost the whole class period (pp. 23–28)?",
+          "is_body": true,
+          "t0": 24.5,
+          "t1": 37.971
+        }
+      ],
+      "story_words_mp3": "Frindle_Story_Words_U02.mp3",
+      "story_words_dur": 91.782,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, Unit 2 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.4
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "Homework First",
+          "text": "Homework First — Nick's family rule at home: no TV or playing outside until all homework is done (p. 17).",
+          "t0": 5.4,
+          "t1": 15.3
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "encyclopedia",
+          "text": "encyclopedia — A big A-to-Z set of fact books families used for reports before home internet (p. 18).",
+          "t0": 15.3,
+          "t1": 24.04
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "lexicographer",
+          "text": "lexicographer — A word scholar, like Samuel Johnson or Noah Webster, who writes dictionaries (p. 19).",
+          "t0": 24.04,
+          "t1": 34.3
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "hesitated",
+          "text": "hesitated — Paused for a moment before speaking or acting because you felt unsure (p. 20).",
+          "t0": 34.3,
+          "t1": 42.14
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "procedures",
+          "text": "procedures — The step-by-step daily routines for how Mrs. Granger runs seventh period (p. 22).",
+          "t0": 42.14,
+          "t1": 50.64
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "marooned",
+          "text": "marooned — Stuck all alone in a tough spot, like standing before thirty staring kids (p. 23).",
+          "t0": 50.64,
+          "t1": 59.42
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "primly",
+          "text": "primly — Sitting very straight, neat, and proper at the back table of the room (p. 24).",
+          "t0": 59.42,
+          "t1": 67.86
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "glowering",
+          "text": "glowering — Staring darkly and seriously from the back row while Nick keeps talking (p. 26).",
+          "t0": 67.86,
+          "t1": 76.2
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "letup",
+          "text": "letup — A pause or break. Nick talked on and on with no pause at all (p. 27).",
+          "t0": 76.2,
+          "t1": 83.731
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "undeniable",
+          "text": "undeniable — So clearly true that nobody in the room can argue against it (p. 30).",
+          "t0": 84.051,
+          "t1": 91.782
+        }
+      ]
+    },
+    "3": {
+      "unit": 3,
+      "chapters": "Chapters 6–8",
+      "title": "A Gold Pen Becomes a 'Frindle'",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "Frindle_Story_So_Far_U03.mp3",
+      "story_so_far_dur": 32.56,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, by Andrew Clements. Unit 3, Chapters 6–8: A Gold Pen Becomes a 'Frindle'.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 6.66
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Walking home on page 33, Janet Fisk spots a shiny gold pen near the curb.",
+          "is_body": true,
+          "t0": 6.66,
+          "t1": 12.22
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "All at once, Nick remembers his toddler word 'gwagala' (p. 34) plus Mrs.",
+          "is_body": true,
+          "t0": 12.22,
+          "t1": 16.68
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Granger's rule from page 29!",
+          "is_body": true,
+          "t0": 16.68,
+          "t1": 19.6
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Pointing at the gold pen on page 35, Nick gives it a brand-new name: 'frindle'.",
+          "is_body": true,
+          "t0": 19.6,
+          "t1": 25.2
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Soon six friends sign a secret oath (p. 38) and test their bold new word inside Room 12 (pp. 39–48)!",
+          "is_body": true,
+          "t0": 25.2,
+          "t1": 32.56
+        }
+      ],
+      "story_words_mp3": "Frindle_Story_Words_U03.mp3",
+      "story_words_dur": 71.651,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, Unit 3 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.06
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "cassette player",
+          "text": "cassette player — A small 1990s tape music player. Two-year-old Nick called it a 'gwagala' (p. 34).",
+          "t0": 4.06,
+          "t1": 10.84
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "concentration",
+          "text": "concentration — Thinking very hard about one single idea without getting distracted (p. 34).",
+          "t0": 10.84,
+          "t1": 17.36
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "oath",
+          "text": "oath — A serious signed promise never to say 'pen' and only say 'frindle' (p. 38).",
+          "t0": 17.36,
+          "t1": 23.66
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "emphasize",
+          "text": "emphasize — To say one special word extra loudly and clearly so everyone hears it (p. 39).",
+          "t0": 23.66,
+          "t1": 30.44
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "abruptly",
+          "text": "abruptly — Stopping fast and suddenly without warning right when the bell rings (p. 40).",
+          "t0": 30.44,
+          "t1": 36.52
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "disrupted",
+          "text": "disrupted — Broke the calm order of class with a noisy joke or interruption (p. 41).",
+          "t0": 36.52,
+          "t1": 42.46
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "Mightier than the sword",
+          "text": "Mightier than the sword — A famous saying meaning words and ideas have more power than fighting (p. 42).",
+          "t0": 42.46,
+          "t1": 50.12
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "auditorium",
+          "text": "auditorium — A large school hall with rows of seats for assemblies and meetings (p. 42).",
+          "t0": 50.12,
+          "t1": 56.22
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "detention",
+          "text": "detention — Staying after school to write 100 punishment sentences quietly (p. 44).",
+          "t0": 56.22,
+          "t1": 62.24
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "badge of honor",
+          "text": "badge of honor — A punishment that classmates feel proud of instead of feeling ashamed (p. 45).",
+          "t0": 62.56,
+          "t1": 71.651
+        }
+      ]
+    },
+    "4": {
+      "unit": 4,
+      "chapters": "Chapters 9–11",
+      "title": "A Game of Chess & Front-Page News",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "Frindle_Story_So_Far_U04.mp3",
+      "story_so_far_dur": 34.02,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, by Andrew Clements. Unit 4, Chapters 9–11: A Game of Chess & Front-Page News.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 6.92
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "With two hundred kids staying for detention, Principal Mrs.",
+          "is_body": true,
+          "t0": 6.92,
+          "t1": 10.0
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Chatham visits Nick's living room on page 49.",
+          "is_body": true,
+          "t0": 10.0,
+          "t1": 13.72
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Listening closely, Nick feels like the adults are playing a careful game of chess (p. 52).",
+          "is_body": true,
+          "t0": 13.72,
+          "t1": 19.8
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Next, sharp reporter Judy Morgan at the Westfield Gazette hears a tip (p. 57), interviews teachers and students (pp. 59–65), and prints a front-page Thursday story (pp. 67–69) that shocks the whole town!",
+          "is_body": true,
+          "t0": 19.8,
+          "t1": 34.02
+        }
+      ],
+      "story_words_mp3": "Frindle_Story_Words_U04.mp3",
+      "story_words_dur": 76.881,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, Unit 4 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.14
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "chessmen / queens",
+          "text": "chessmen / queens — Nick pictures Mrs. Chatham and his mom as powerful chess queens (p. 52).",
+          "t0": 5.14,
+          "t1": 12.66
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "rebellion",
+          "text": "rebellion — When a large group refuses to obey the leaders in charge (p. 51).",
+          "t0": 12.66,
+          "t1": 19.22
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "squirmed",
+          "text": "squirmed — Twisted in his chair because he felt uncomfortable or nervous (p. 53).",
+          "t0": 19.22,
+          "t1": 25.82
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "backed down",
+          "text": "backed down — Gave up in an argument. Nick's mom defended Nick and never gave up (p. 54).",
+          "t0": 25.82,
+          "t1": 33.4
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "Freedom of the Press",
+          "text": "Freedom of the Press — An American right letting newspapers report true stories about public schools (p. 57).",
+          "t0": 33.4,
+          "t1": 41.56
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "stiff",
+          "text": "stiff — Speaking nervously and carefully so a reporter will not print a mistake (p. 60).",
+          "t0": 41.56,
+          "t1": 49.48
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "fad",
+          "text": "fad — A craze that becomes popular very fast and then fades away (p. 62).",
+          "t0": 49.48,
+          "t1": 54.76
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "anonymous",
+          "text": "anonymous — Mailed with no sender's name, like the brown envelope holding the photo (p. 64).",
+          "t0": 54.76,
+          "t1": 63.2
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "mastermind",
+          "text": "mastermind — The clever planner behind a big, creative group project (p. 65).",
+          "t0": 63.2,
+          "t1": 69.851
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "free speech",
+          "text": "free speech — The right to share peaceful ideas and words without unfair punishment (p. 68).",
+          "t0": 70.171,
+          "t1": 76.881
+        }
+      ]
+    },
+    "5": {
+      "unit": 5,
+      "chapters": "Chapters 12–13",
+      "title": "National TV News & Growing Ripples",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "Frindle_Story_So_Far_U05.mp3",
+      "story_so_far_dur": 27.94,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, by Andrew Clements. Unit 5, Chapters 12–13: National TV News & Growing Ripples.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 6.56
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Judy Morgan's article makes 'frindle' famous overnight!",
+          "is_body": true,
+          "t0": 6.56,
+          "t1": 10.2
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Local businessman Bud Lawrence files a trademark and stamps 'Frindle' onto pens and T-shirts (pp. 70–72).",
+          "is_body": true,
+          "t0": 10.2,
+          "t1": 16.58
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Soon reporter Alice Lunderson from CBS Evening News films Nick and Mrs.",
+          "is_body": true,
+          "t0": 16.58,
+          "t1": 20.32
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Granger for twenty million TV viewers (pp. 74–80), sending giant ripples to schools across America (pp. 84–88)!",
+          "is_body": true,
+          "t0": 20.32,
+          "t1": 27.94
+        }
+      ],
+      "story_words_mp3": "Frindle_Story_Words_U05.mp3",
+      "story_words_dur": 68.58,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, Unit 5 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 4.08
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "trademark",
+          "text": "trademark — A legal paper protecting a brand name on store goods like pens and caps (p. 70).",
+          "t0": 4.08,
+          "t1": 10.7
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "preliminary",
+          "text": "preliminary — Done first as an early legal step before signing a final contract (p. 71).",
+          "t0": 10.7,
+          "t1": 17.06
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "coached",
+          "text": "coached — Practiced and gave helpful speaking tips before the TV camera rolled (p. 77).",
+          "t0": 17.06,
+          "t1": 23.36
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "commotion",
+          "text": "commotion — Loud excitement with TV vans, bright lights, and ringing phones outside (p. 79).",
+          "t0": 23.36,
+          "t1": 30.5
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "royalties",
+          "text": "royalties — A share of money paid to the creator for every single item sold (p. 82).",
+          "t0": 30.5,
+          "t1": 36.46
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "trust fund",
+          "text": "trust fund — A protected bank account parents save for a child until adulthood (p. 83).",
+          "t0": 36.46,
+          "t1": 42.62
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "ripples",
+          "text": "ripples — Growing circles on water showing how one small idea spreads across states (p. 84).",
+          "t0": 42.62,
+          "t1": 49.42
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "forbidden fruit",
+          "text": "forbidden fruit — Something kids want twice as much just because principals ban it (p. 85).",
+          "t0": 49.42,
+          "t1": 56.02
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "celebrity",
+          "text": "celebrity — A famous person whom strangers recognize on TV and in stores (p. 86).",
+          "t0": 56.02,
+          "t1": 62.03
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "spilled over",
+          "text": "spilled over — Spread beyond town borders into state after state across the country (p. 84).",
+          "t0": 62.35,
+          "t1": 68.58
+        }
+      ]
+    },
+    "6": {
+      "unit": 6,
+      "chapters": "Chapters 14–15",
+      "title": "Inside Nick & The Final Move",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts",
+      "story_so_far_mp3": "Frindle_Story_So_Far_U06.mp3",
+      "story_so_far_dur": 32.59,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, by Andrew Clements. Unit 6, Chapters 14–15: Inside Nick & The Final Move.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 6.82
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "In Chapter 14 (pp. 89–94), everyone thinks Nick is the boldest kid in town, yet inside he feels afraid to try his next idea, until one sharp-eyed adult cheers him on at the end of the school year (pp. 91–92)!",
+          "is_body": true,
+          "t0": 6.82,
+          "t1": 22.32
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Then Chapter 15 (pp. 95–105) jumps ahead to college-age Nick, when an oblong package and a long-awaited white envelope arrive at his door!",
+          "is_body": true,
+          "t0": 22.32,
+          "t1": 32.59
+        }
+      ],
+      "story_words_mp3": "Frindle_Story_Words_U06.mp3",
+      "story_words_dur": 67.06,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Frindle, Unit 6 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 3.94
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "rascal",
+          "text": "rascal — A warm, friendly word for a playful kid full of harmless mischief (p. 91).",
+          "t0": 3.94,
+          "t1": 10.5
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "consumers",
+          "text": "consumers — People who buy food or goods and expect fair quality in return (p. 93).",
+          "t0": 10.5,
+          "t1": 16.12
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "out of hand",
+          "text": "out of hand — Growing wilder and bigger than anyone ever planned at the start (p. 91).",
+          "t0": 16.12,
+          "t1": 23.26
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "endure",
+          "text": "endure — To last for many years without fading away like a quick fad (p. 98).",
+          "t0": 23.26,
+          "t1": 28.32
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "oblong",
+          "text": "oblong — Shaped like a long narrow pen case rather than a square box (p. 97).",
+          "t0": 28.32,
+          "t1": 34.2
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "villain",
+          "text": "villain — In a play, the strict opponent who pushes the hero to try even harder (p. 100).",
+          "t0": 34.2,
+          "t1": 40.82
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "rooting for",
+          "text": "rooting for — Secretly cheering for someone to succeed from the very start (p. 100).",
+          "t0": 40.82,
+          "t1": 46.94
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "scholarship fund",
+          "text": "scholarship fund — Protected bank money that helps students pay for college every year (p. 103).",
+          "t0": 46.94,
+          "t1": 54.16
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "engraved",
+          "text": "engraved — Words carved neatly into shiny gold metal on a special gift (p. 105).",
+          "t0": 54.16,
+          "t1": 60.1
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "sunrise",
+          "text": "sunrise — Mrs. Granger's bright image for living language growing every day (p. 101).",
+          "t0": 60.42,
+          "t1": 67.06
+        }
+      ]
+    }
+  }
+}

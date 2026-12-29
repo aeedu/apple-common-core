@@ -1,0 +1,1025 @@
+{
+  "slug": "charlottes-web",
+  "novel_title": "Charlotte's Web",
+  "voice": "Charon",
+  "engine": "gemini-native-tts-24khz-pcm",
+  "units": {
+    "1": {
+      "unit": 1,
+      "chapters": "Chapters 1–3",
+      "title": "Saving the Spring Runt & Freedom vs. Comfort",
+      "voice": "Charon",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Charlottes_Web_Story_So_Far_U01.mp3",
+      "story_so_far_dur": 34.891,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, by E. B. White. Unit 1, Chapters 1–3: Saving the Spring Runt & Freedom vs. Comfort.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.64
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Mr.",
+          "is_body": true,
+          "t0": 9.64,
+          "t1": 10.7
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Arable walks out with an ax to kill a tiny runt pig.",
+          "is_body": true,
+          "t0": 10.7,
+          "t1": 13.66
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Eight-year-old Fern runs out and cries that killing a small pig is unfair (pp. 1–3)!",
+          "is_body": true,
+          "t0": 13.66,
+          "t1": 21.52
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "She names him Wilbur and feeds him warm milk.",
+          "is_body": true,
+          "t0": 21.52,
+          "t1": 24.94
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "At five weeks old, he moves to Uncle Homer's warm barn, where a loose board tempts him outside (pp. 12–24).",
+          "is_body": true,
+          "t0": 24.94,
+          "t1": 34.891
+        }
+      ],
+      "story_words_mp3": "Charlottes_Web_Story_Words_U01.mp3",
+      "story_words_dur": 92.531,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, Unit 1 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.44
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "runt",
+          "text": "runt — Smallest, weakest piglet born in a litter, often put down on farms (p. 1).",
+          "t0": 6.44,
+          "t1": 14.96
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "do away with",
+          "text": "do away with — Farm euphemism Mr. Arable uses for killing the weak runt piglet (p. 1).",
+          "t0": 14.96,
+          "t1": 23.68
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "injustice",
+          "text": "injustice — Unfair treatment violating moral right - Fern's core argument to her dad (p. 3).",
+          "t0": 23.68,
+          "t1": 32.68
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "blissful",
+          "text": "blissful — Filled with complete joy as Fern holds her saved newborn piglet (p. 7).",
+          "t0": 32.68,
+          "t1": 40.88
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "enchanted",
+          "text": "enchanted — Delighted and fascinated watching Wilbur nap in his straw box (p. 9).",
+          "t0": 40.88,
+          "t1": 48.98
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "spring pig",
+          "text": "spring pig — A pig born in spring that farmers sell or fatten before cold winter (p. 11).",
+          "t0": 48.98,
+          "t1": 57.9
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "perspiration",
+          "text": "perspiration — Warm sweat scent mixed with sweet hay inside Zuckerman's barn (p. 13).",
+          "t0": 57.9,
+          "t1": 65.4
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "captivity",
+          "text": "captivity — Being penned inside fences rather than roaming loose outdoors (p. 18).",
+          "t0": 65.4,
+          "t1": 74.2
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "commotion",
+          "text": "commotion — Noisy excitement when humans, dog, and animals chase loose Wilbur (p. 21).",
+          "t0": 74.2,
+          "t1": 83.4
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "slops",
+          "text": "slops — Warm bucket of milk, middlings, and scraps that lures Wilbur back in (p. 22).",
+          "t0": 83.4,
+          "t1": 92.531
+        }
+      ]
+    },
+    "2": {
+      "unit": 2,
+      "chapters": "Chapters 4–7",
+      "title": "Rainy-Day Loneliness, \"Salutations!\" & The Old Sheep's Bad News",
+      "voice": "Charon",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Charlottes_Web_Story_So_Far_U02.mp3",
+      "story_so_far_dur": 54.371,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, by E. B. White. Unit 2, Chapters 4–7: Rainy-Day Loneliness, \"Salutations!\" & The Old Sheep's Bad News.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 10.76
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "On a dreary rainy day when nobody plays with him, heartbroken Wilbur leaves his food untouched until a clear voice high in the doorway promises to be his friend at dawn (pp. 25–31).",
+          "is_body": true,
+          "t0": 10.76,
+          "t1": 26.32
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Saying 'Salutations!', large grey spider Charlotte A.",
+          "is_body": true,
+          "t0": 26.32,
+          "t1": 32.06
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Cavatica shocks Wilbur by wrapping up flies - yet her calm wisdom soon wins his trust (pp. 35–41).",
+          "is_body": true,
+          "t0": 32.06,
+          "t1": 40.12
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Then the blunt old sheep drops terrible news: Zuckerman is fattening Wilbur to butcher him at Christmas, and calm Charlotte promises: 'I am going to save you' (pp. 48–51)!",
+          "is_body": true,
+          "t0": 40.12,
+          "t1": 54.371
+        }
+      ],
+      "story_words_mp3": "Charlottes_Web_Story_Words_U02.mp3",
+      "story_words_dur": 87.851,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, Unit 2 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.14
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "dejected",
+          "text": "dejected — Deeply sad and lonely when rain ruins every plan in the pigpen (p. 27).",
+          "t0": 6.14,
+          "t1": 13.88
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "stealthily",
+          "text": "stealthily — Creeping quietly out from under the trough like barn rat Templeton (p. 29).",
+          "t0": 13.88,
+          "t1": 22.1
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "salutations",
+          "text": "salutations — Charlotte's fancy word for 'hello' when introducing herself (p. 35).",
+          "t0": 22.1,
+          "t1": 29.82
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "nearsighted",
+          "text": "nearsighted — Able to see up close clearly while distant things look blurry (p. 36).",
+          "t0": 29.82,
+          "t1": 37.72
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "bloodthirsty & fierce",
+          "text": "bloodthirsty & fierce — Wilbur's horrified first impression of how Charlotte catches flies (pp. 39–41).",
+          "t0": 37.72,
+          "t1": 47.42
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "goslings",
+          "text": "goslings — Seven fuzzy grey-green baby geese hatched by the barn goose (p. 44).",
+          "t0": 47.42,
+          "t1": 54.38
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "untenable",
+          "text": "untenable — Impossible to live in once Templeton's rotten egg threatens to break (p. 47).",
+          "t0": 54.38,
+          "t1": 62.7
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "conspiracy",
+          "text": "conspiracy — The old sheep's word for the farmers' plan to butcher Wilbur in winter (p. 49).",
+          "t0": 62.7,
+          "t1": 71.54
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "hysterics",
+          "text": "hysterics — Wild screaming and crying when Wilbur hears he will become bacon (p. 51).",
+          "t0": 71.54,
+          "t1": 79.52
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "unremitting",
+          "text": "unremitting — Never pausing - Charlotte's steady war on pest flies all summer (p. 48).",
+          "t0": 79.52,
+          "t1": 87.851
+        }
+      ]
+    },
+    "3": {
+      "unit": 3,
+      "chapters": "Chapters 8–10",
+      "title": "Spinning Strings, Gullible Humans & The Rotten-Egg Explosion",
+      "voice": "Charon",
+      "model": "gemini-2.5-flash-preview-tts",
+      "story_so_far_mp3": "Charlottes_Web_Story_So_Far_U03.mp3",
+      "story_so_far_dur": 49.051,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, by E. B. White. Unit 3, Chapters 8–10: Spinning Strings, Gullible Humans & The Rotten-Egg Explosion.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 11.46
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "At the Sunday breakfast table, Mrs.",
+          "is_body": true,
+          "t0": 11.46,
+          "t1": 14.26
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Arable worries aloud because Fern insists the barn animals talk (pp. 52–54).",
+          "is_body": true,
+          "t0": 14.26,
+          "t1": 19.0
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Back in the barn, boastful Wilbur ties string to his tail and leaps off the manure pile trying to spin a web, landing with a thud before Charlotte comforts him with a lullaby and begins planning a trick on gullible humans (pp. 55–67).",
+          "is_body": true,
+          "t0": 19.0,
+          "t1": 37.82
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "When reckless Avery climbs into the pen to capture Charlotte in a box, one forgotten rotten goose egg saves her life (pp. 71–76)!",
+          "is_body": true,
+          "t0": 37.82,
+          "t1": 49.051
+        }
+      ],
+      "story_words_mp3": "Charlottes_Web_Story_Words_U03.mp3",
+      "story_words_dur": 98.891,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, Unit 3 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.64
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "vaguely",
+          "text": "vaguely — Slightly and unclearly worried, like Mr. Arable listening to his wife (p. 54).",
+          "t0": 6.64,
+          "t1": 15.48
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "gratified",
+          "text": "gratified — Pleased and relieved when Fern seems healthy despite her barn stories (p. 54).",
+          "t0": 15.48,
+          "t1": 27.6
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "boast",
+          "text": "boast — Wilbur's proud claim that he can spin a web too if he tries (p. 56).",
+          "t0": 27.6,
+          "t1": 32.98
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "spinnerets",
+          "text": "spinnerets — Tiny tubes on a spider's body that spin silk thread - which pigs lack (p. 59)!",
+          "t0": 32.98,
+          "t1": 43.48
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "sedentary",
+          "text": "sedentary — Sitting quietly in one spot thinking, unlike restless pigs (p. 61).",
+          "t0": 43.48,
+          "t1": 52.34
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "gullible",
+          "text": "gullible — Easy to fool or convince - Charlotte's key insight about human beings (p. 67)!",
+          "t0": 52.34,
+          "t1": 61.66
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "bestride",
+          "text": "bestride — To sit straddling the knotted hay-rope swing like farm children (p. 69).",
+          "t0": 61.66,
+          "t1": 70.42
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "astride",
+          "text": "astride — Sitting with one leg on each side of Wilbur's wooden fence rail (p. 72).",
+          "t0": 70.42,
+          "t1": 79.08
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "straddled",
+          "text": "straddled — Stood across the pig trough reaching up toward Charlotte's web (p. 72).",
+          "t0": 79.08,
+          "t1": 87.9
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "rotten-egg 'stink bomb'",
+          "text": "rotten-egg 'stink bomb' — Templeton's dud egg crushed under Avery, driving the boy away fast (p. 73)!",
+          "t0": 87.9,
+          "t1": 98.891
+        }
+      ]
+    },
+    "4": {
+      "unit": 4,
+      "chapters": "Chapters 11–13",
+      "title": "\"SOME PIG!\", The Barn Meeting & Weaving \"TERRIFIC\"",
+      "voice": "Charon",
+      "model": "gemini-2.5-flash-preview-tts",
+      "story_so_far_mp3": "Charlottes_Web_Story_So_Far_U04.mp3",
+      "story_so_far_dur": 53.451,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, by E. B. White. Unit 4, Chapters 11–13: \"SOME PIG!\", The Barn Meeting & Weaving \"TERRIFIC\".",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 10.8
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "On a foggy July morning, Lurvy drops his slops pail in shock: sparkling dewdrops spell SOME PIG! right inside the center of Charlotte's web (pp. 77–79)!",
+          "is_body": true,
+          "t0": 10.8,
+          "t1": 24.9
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Instead of praising the brilliant spider, Mr.",
+          "is_body": true,
+          "t0": 24.9,
+          "t1": 28.52
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Zuckerman, the minister, and crowds from miles around decide Wilbur himself is a miraculous pig (pp. 80–85)!",
+          "is_body": true,
+          "t0": 28.52,
+          "t1": 38.68
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Calling a barn meeting, Charlotte recruits reluctant Templeton to fetch magazine clippings and weaves her second double-thread masterpiece: TERRIFIC (pp. 86–98).",
+          "is_body": true,
+          "t0": 38.68,
+          "t1": 53.451
+        }
+      ],
+      "story_words_mp3": "Charlottes_Web_Story_Words_U04.mp3",
+      "story_words_dur": 109.942,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, Unit 4 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.82
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "exertions",
+          "text": "exertions — Hard physical and mental work spinning letters all night long (p. 78).",
+          "t0": 6.82,
+          "t1": 16.72
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "miracle",
+          "text": "miracle — Wondrous event humans credit to Wilbur rather than to Charlotte (p. 80)!",
+          "t0": 16.72,
+          "t1": 25.86
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "wondrous",
+          "text": "wondrous — Inspiring awe, like the minister's sermon topic about the web (p. 82).",
+          "t0": 25.86,
+          "t1": 35.8
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "as solid as they come",
+          "text": "as solid as they come — Mr. Zuckerman's proud boast that Wilbur is an amazing pig (p. 81).",
+          "t0": 35.8,
+          "t1": 45.14
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "idiosyncrasy",
+          "text": "idiosyncrasy — An unusual personal quirk, like Mrs. Zuckerman thinking the spider is special (p. 82).",
+          "t0": 45.14,
+          "t1": 56.88
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "destiny",
+          "text": "destiny — Future fate - old sheep warns Templeton his food supply depends on Wilbur living (p. 90)!",
+          "t0": 56.88,
+          "t1": 67.7
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "terrific",
+          "text": "terrific — Second double-line word the barn animals vote for Charlotte to weave (p. 89).",
+          "t0": 67.7,
+          "t1": 77.5
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "orb lines & radial lines",
+          "text": "orb lines & radial lines — Scientific structure of a spider's circular web built from center outward (p. 92).",
+          "t0": 77.5,
+          "t1": 89.36
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "aeronaut",
+          "text": "aeronaut — Charlotte's proud hero cousin who ballooned across the air on silk (p. 102).",
+          "t0": 89.36,
+          "t1": 100.531
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "radiant",
+          "text": "radiant — Shining brightly - picked from Templeton's soap flake clipping after 'Crunchy' fails (p. 99)!",
+          "t0": 100.851,
+          "t1": 109.942
+        }
+      ]
+    },
+    "5": {
+      "unit": 5,
+      "chapters": "Chapters 14–16",
+      "title": "Dr. Dorian's Wonder, Autumn Crickets & Packing for the Fair",
+      "voice": "Charon",
+      "model": "gemini-2.5-flash-preview-tts",
+      "story_so_far_mp3": "Charlottes_Web_Story_So_Far_U05.mp3",
+      "story_so_far_dur": 50.091,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, by E. B. White. Unit 5, Chapters 14–16: Dr. Dorian's Wonder, Autumn Crickets & Packing for the Fair.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 11.08
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "Worried about Fern, Mrs.",
+          "is_body": true,
+          "t0": 11.08,
+          "t1": 13.52
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Arable visits wise country physician Dr.",
+          "is_body": true,
+          "t0": 13.52,
+          "t1": 15.72
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Dorian, who smiles that every spiderweb itself is a miracle nobody understands - and predicts Fern will soon grow interested in boys like Henry Fussy (pp. 107–112)!",
+          "is_body": true,
+          "t0": 15.72,
+          "t1": 30.18
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Soon black field crickets sing their bittersweet end-of-summer song, and though Charlotte feels her strength fading, she climbs bravely inside Wilbur's green wooden crate - where Wilbur promptly faints at the mention of ham and bacon (pp. 113–129)!",
+          "is_body": true,
+          "t0": 30.18,
+          "t1": 50.091
+        }
+      ],
+      "story_words_mp3": "Charlottes_Web_Story_Words_U05.mp3",
+      "story_words_dur": 92.731,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, Unit 5 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 6.08
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "incessantly",
+          "text": "incessantly — Talking non-stop without pausing, unlike quiet listener Fern (p. 109).",
+          "t0": 6.08,
+          "t1": 14.48
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "sociable",
+          "text": "sociable — Enjoying time with human classmates - what Mrs. Arable hopes for Fern (p. 111).",
+          "t0": 14.48,
+          "t1": 22.88
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "monotonous",
+          "text": "monotonous — Repeating the same steady rhythm, like late-summer cricket song (p. 113).",
+          "t0": 22.88,
+          "t1": 31.26
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "reputation",
+          "text": "reputation — How everyone views Wilbur now that he is labeled 'Terrific' and 'Radiant' (p. 114).",
+          "t0": 31.26,
+          "t1": 40.22
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "versatile",
+          "text": "versatile — Able to adapt skillfully from catching flies to weaving English words (p. 116).",
+          "t0": 40.22,
+          "t1": 48.7
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "forsake",
+          "text": "forsake — To abandon a friend in need - which loyal Charlotte refuses to do (p. 117).",
+          "t0": 48.7,
+          "t1": 56.84
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "buttermilk bath",
+          "text": "buttermilk bath — Mrs. Zuckerman's creamy bath leaving Wilbur snowy white and glossy (p. 120)!",
+          "t0": 56.84,
+          "t1": 65.6
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "veritable",
+          "text": "veritable — Real and true - the old sheep calls the Fair a 'veritable paradise' for rats (p. 123).",
+          "t0": 65.6,
+          "t1": 74.92
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "pummel",
+          "text": "pummel — To thump again and again, as Avery mimics a boxer before getting doused (p. 127).",
+          "t0": 74.92,
+          "t1": 83.3
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "knothole",
+          "text": "knothole — Small round hole inside the wooden pig crate where Charlotte hides safely (p. 124).",
+          "t0": 83.3,
+          "t1": 92.731
+        }
+      ]
+    },
+    "6": {
+      "unit": 6,
+      "chapters": "Chapters 17–19",
+      "title": "Giant \"Uncle,\" Weaving \"HUMBLE\" & Charlotte's Magnum Opus",
+      "voice": "Charon",
+      "model": "gemini-2.5-flash-preview-tts",
+      "story_so_far_mp3": "Charlottes_Web_Story_So_Far_U06.mp3",
+      "story_so_far_dur": 44.291,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, by E. B. White. Unit 6, Chapters 17–19: Giant \"Uncle,\" Weaving \"HUMBLE\" & Charlotte's Magnum Opus.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 11.08
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "At the busy Fair, Fern and Avery run off to the rides.",
+          "is_body": true,
+          "t0": 11.08,
+          "t1": 16.1
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Next door sits a huge pig named Uncle, who soon wins the blue ribbon (pp. 131–150)!",
+          "is_body": true,
+          "t0": 16.1,
+          "t1": 24.5
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Tired and languishing, Charlotte still weaves one last perfect word: HUMBLE.",
+          "is_body": true,
+          "t0": 24.5,
+          "t1": 31.92
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Then she spins a peach silk egg sac - her magnum opus - holding 514 babies she knows she will not live to see (pp. 138–154).",
+          "is_body": true,
+          "t0": 31.92,
+          "t1": 44.291
+        }
+      ],
+      "story_words_mp3": "Charlottes_Web_Story_Words_U06.mp3",
+      "story_words_dur": 105.891,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, Unit 6 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 7.28
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "listless",
+          "text": "listless — Tired and lacking her usual brisk energy in the hot midday sun (p. 135).",
+          "t0": 7.28,
+          "t1": 16.58
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "ascended",
+          "text": "ascended — Climbed slowly up into the wooden rafters above Wilbur's fair pen (p. 134).",
+          "t0": 16.58,
+          "t1": 26.18
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "humble",
+          "text": "humble — 'Not proud' and 'near the ground' - Charlotte's perfect final web word (p. 140)!",
+          "t0": 26.18,
+          "t1": 36.08
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "masterpiece",
+          "text": "masterpiece — An artist's finest work - foreshadowing the egg sac she builds all night (p. 143).",
+          "t0": 36.08,
+          "t1": 46.68
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "magnum opus",
+          "text": "magnum opus — Latin phrase Charlotte uses for her waterproof peach silk egg sac (p. 144).",
+          "t0": 46.68,
+          "t1": 56.62
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "languishing",
+          "text": "languishing — Growing weak and fading quietly as her natural lifespan nears its end (p. 146).",
+          "t0": 56.62,
+          "t1": 67.04
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "gorged",
+          "text": "gorged — Stuffed full after Templeton's night feast on fairground leftovers (p. 145).",
+          "t0": 67.04,
+          "t1": 76.36
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "carousing",
+          "text": "carousing — Templeton's wild night party among lunch boxes and garbage cans (p. 146).",
+          "t0": 76.36,
+          "t1": 85.86
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "dejectedly",
+          "text": "dejectedly — Sadly and without hope when the families see Uncle's blue ribbon first (p. 150).",
+          "t0": 85.86,
+          "t1": 96.16
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "hankering",
+          "text": "hankering — Fern's strong wish to ride the high Ferris wheel with Henry Fussy (p. 153).",
+          "t0": 96.16,
+          "t1": 105.891
+        }
+      ]
+    },
+    "7": {
+      "unit": 7,
+      "chapters": "Chapters 20–22",
+      "title": "Fair Honors, New Promises & Changing Seasons",
+      "voice": "Charon",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Charlottes_Web_Story_So_Far_U07.mp3",
+      "story_so_far_dur": 38.891,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, by E. B. White. Unit 7, Chapters 20–22: Fair Honors, New Promises & Changing Seasons.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 9.12
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "At the Judges'",
+          "is_body": true,
+          "t0": 9.12,
+          "t1": 10.72
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Stand, Wilbur wins a bronze medal and twenty-five dollars!",
+          "is_body": true,
+          "t0": 10.72,
+          "t1": 17.24
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "He faints until Templeton bites his tail and Lurvy splashes the crowd (pp. 157–161).",
+          "is_body": true,
+          "t0": 17.24,
+          "t1": 22.72
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Back in the pen, weak Charlotte says she saved him simply because he was her friend (p. 164).",
+          "is_body": true,
+          "t0": 22.72,
+          "t1": 29.34
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Wilbur trades Templeton first pick of his food to bring her egg sac home, and in spring three daughters stay (pp. 166–184)!",
+          "is_body": true,
+          "t0": 29.34,
+          "t1": 38.891
+        }
+      ],
+      "story_words_mp3": "Charlottes_Web_Story_Words_U07.mp3",
+      "story_words_dur": 82.691,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Charlotte's Web, Unit 7 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 5.6
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "pompous",
+          "text": "pompous — Self-important and showy, like the long-winded loudspeaker announcer (p. 156).",
+          "t0": 5.6,
+          "t1": 13.4
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "phenomenon",
+          "text": "phenomenon — Amazing marvel that baffled scientists across the county (p. 157).",
+          "t0": 13.4,
+          "t1": 20.28
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "complimentary",
+          "text": "complimentary — Full of high praise during the Fair President's award speech (p. 158).",
+          "t0": 20.28,
+          "t1": 27.52
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "trifle",
+          "text": "trifle — Something small - modest Charlotte calls saving Wilbur's life 'just a trifle' (p. 164).",
+          "t0": 27.52,
+          "t1": 36.08
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "sentiment",
+          "text": "sentiment — Tender affection that cynical Templeton sneers he avoids (p. 167).",
+          "t0": 36.08,
+          "t1": 42.18
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "desolate",
+          "text": "desolate — Empty, lonely, and heartbroken - the deserted fairgrounds where Charlotte dies alone (p. 171).",
+          "t0": 42.18,
+          "t1": 52.3
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "retort",
+          "text": "retort — Templeton's sharp reply while growing fat on first choice of Wilbur's slops (p. 174).",
+          "t0": 52.3,
+          "t1": 60.28
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "garrulous",
+          "text": "garrulous — Fond of chattering endlessly, like the cheerful barn goose (p. 175).",
+          "t0": 60.28,
+          "t1": 67.22
+        },
+        {
+          "idx": 9,
+          "kind": "gloss",
+          "term": "updraft",
+          "text": "updraft — Warm rising spring breeze lifting baby balloonist spiders into the sky (p. 179).",
+          "t0": 67.22,
+          "t1": 74.96
+        },
+        {
+          "idx": 10,
+          "kind": "gloss",
+          "term": "hallowed",
+          "text": "hallowed — Sacred and treasured forever - the barn doorway corner where Charlotte lived (p. 184).",
+          "t0": 74.96,
+          "t1": 82.691
+        }
+      ]
+    }
+  }
+}
