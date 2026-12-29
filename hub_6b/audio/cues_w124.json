@@ -210,219 +210,6 @@
         }
       ]
     },
-    "p10": {
-      "audio": "p10.mp3",
-      "folio": 10,
-      "folios": [
-        10,
-        11
-      ],
-      "strand": "informational",
-      "title": "Chasing the Horizon: Amelia Earhart Takes the Controls",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 155.31,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "\"As soon as we left the ground, I knew I myself had to fly!\"",
-          "t0": 4.18,
-          "t1": 9.0
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Twenty-three-year-old Amelia Earhart spoke those words after a ten-minute plane ride above California in December 1920.",
-          "t0": 9.0,
-          "t1": 16.4
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Born in Atchison, Kansas, in 1897, young Amelia always broke the mold.",
-          "t0": 16.4,
-          "t1": 21.22
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "While strict neighbors told girls to sit quietly indoors, Amelia built wooden backyard roller-coaster tracks and kept a newspaper scrapbook of women succeeding as doctors, mechanics, and judges.",
-          "t0": 21.22,
-          "t1": 33.9
-        },
-        {
-          "idx": 5,
-          "kind": "subhead",
-          "text": "A Bright Yellow Plane Named Canary",
-          "t0": 33.9,
-          "t1": 36.8
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Flying lessons cost real money, so Earhart drove gravel trucks, worked at a phone office, and snapped photos to pay pioneer woman pilot Neta Snook for classes.",
-          "t0": 36.8,
-          "t1": 47.24
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Within a year she saved enough to buy a small bright-yellow biplane she named The Canary.",
-          "t0": 47.24,
-          "t1": 52.66
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Soon she climbed fourteen thousand feet into thin air, setting an altitude record for women pilots.",
-          "t0": 52.66,
-          "t1": 59.26
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Pilots logged hours in canvas biplanes above fields and orchards.",
-          "t0": 59.26,
-          "t1": 63.68
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Five years after Charles Lindbergh crossed the Atlantic, Earhart vowed to fly that wild ocean alone at the controls.",
-          "t0": 63.98,
-          "t1": 70.76
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Earlier in 1928, she had crossed the sea as a passenger keeping the flight logbook.",
-          "t0": 70.76,
-          "t1": 75.8
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Now she hungered to steer every mile herself.",
-          "t0": 75.8,
-          "t1": 78.84
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "She practiced flying by dials for months.",
-          "t0": 78.84,
-          "t1": 81.34
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "She also helped start The Ninety-Nines, a club for women pilots across the country.",
-          "t0": 81.34,
-          "t1": 86.12
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Women pilots exchanged flight tips and weather notes across hangars.",
-          "t0": 86.12,
-          "t1": 90.12
-        },
-        {
-          "idx": 16,
-          "kind": "subhead",
-          "text": "Solo Across Two Oceans and Around the World",
-          "t0": 90.12,
-          "t1": 92.84
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "On May 20, 1932, five years to the day after Lindbergh's flight, Earhart took off from Newfoundland in a red plane.",
-          "t0": 92.84,
-          "t1": 100.38
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Midway across the ocean, sleet and storm gusts shook her wings.",
-          "t0": 100.38,
-          "t1": 104.82
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Her height gauge broke, and flames leaked from a cracked pipe.",
-          "t0": 104.82,
-          "t1": 108.22
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Keeping calm for fifteen hours, she landed neatly inside a pasture in Northern Ireland.",
-          "t0": 108.22,
-          "t1": 113.3
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "She had become the first woman to fly solo nonstop across the Atlantic.",
-          "t0": 113.3,
-          "t1": 117.38
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Three years later, she flew solo from Hawaii to California too.",
-          "t0": 117.38,
-          "t1": 121.46
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "In June 1937, Earhart and navigator Fred Noonan set out to circle Earth near the equator.",
-          "t0": 121.76,
-          "t1": 127.74
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Flying east from Miami, they crossed South America, Africa, India, and Australia.",
-          "t0": 127.74,
-          "t1": 133.48
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Soon they had finished twenty-two thousand miles and reached New Guinea.",
-          "t0": 133.48,
-          "t1": 137.52
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Over overcast Pacific waters near Howland Island, their twin-engine aircraft vanished from radio reach.",
-          "t0": 137.52,
-          "t1": 143.86
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Even today, Amelia Earhart shines as a trailblazer whose life urges dreamers to try goals others call impossible.",
-          "t0": 143.86,
-          "t1": 150.8
-        },
-        {
-          "idx": 28,
-          "kind": "sentence",
-          "text": "Aviators worldwide still study her routes across oceans and continents.",
-          "t0": 150.8,
-          "t1": 155.31
-        }
-      ]
-    },
     "p06": {
       "audio": "p06.mp3",
       "folio": 6,
@@ -647,6 +434,219 @@
           "text": "Searchlights swept the airfield as mechanics wheeled the airplane into a hangar.",
           "t0": 153.71,
           "t1": 158.42
+        }
+      ]
+    },
+    "p10": {
+      "audio": "p10.mp3",
+      "folio": 10,
+      "folios": [
+        10,
+        11
+      ],
+      "strand": "informational",
+      "title": "Chasing the Horizon: Amelia Earhart Takes the Controls",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 155.31,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "\"As soon as we left the ground, I knew I myself had to fly!\"",
+          "t0": 4.18,
+          "t1": 9.0
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Twenty-three-year-old Amelia Earhart spoke those words after a ten-minute plane ride above California in December 1920.",
+          "t0": 9.0,
+          "t1": 16.4
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Born in Atchison, Kansas, in 1897, young Amelia always broke the mold.",
+          "t0": 16.4,
+          "t1": 21.22
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "While strict neighbors told girls to sit quietly indoors, Amelia built wooden backyard roller-coaster tracks and kept a newspaper scrapbook of women succeeding as doctors, mechanics, and judges.",
+          "t0": 21.22,
+          "t1": 33.9
+        },
+        {
+          "idx": 5,
+          "kind": "subhead",
+          "text": "A Bright Yellow Plane Named Canary",
+          "t0": 33.9,
+          "t1": 36.8
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Flying lessons cost real money, so Earhart drove gravel trucks, worked at a phone office, and snapped photos to pay pioneer woman pilot Neta Snook for classes.",
+          "t0": 36.8,
+          "t1": 47.24
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Within a year she saved enough to buy a small bright-yellow biplane she named The Canary.",
+          "t0": 47.24,
+          "t1": 52.66
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Soon she climbed fourteen thousand feet into thin air, setting an altitude record for women pilots.",
+          "t0": 52.66,
+          "t1": 59.26
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Pilots logged hours in canvas biplanes above fields and orchards.",
+          "t0": 59.26,
+          "t1": 63.68
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Five years after Charles Lindbergh crossed the Atlantic, Earhart vowed to fly that wild ocean alone at the controls.",
+          "t0": 63.98,
+          "t1": 70.76
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Earlier in 1928, she had crossed the sea as a passenger keeping the flight logbook.",
+          "t0": 70.76,
+          "t1": 75.8
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Now she hungered to steer every mile herself.",
+          "t0": 75.8,
+          "t1": 78.84
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "She practiced flying by dials for months.",
+          "t0": 78.84,
+          "t1": 81.34
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "She also helped start The Ninety-Nines, a club for women pilots across the country.",
+          "t0": 81.34,
+          "t1": 86.12
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Women pilots exchanged flight tips and weather notes across hangars.",
+          "t0": 86.12,
+          "t1": 90.12
+        },
+        {
+          "idx": 16,
+          "kind": "subhead",
+          "text": "Solo Across Two Oceans and Around the World",
+          "t0": 90.12,
+          "t1": 92.84
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "On May 20, 1932, five years to the day after Lindbergh's flight, Earhart took off from Newfoundland in a red plane.",
+          "t0": 92.84,
+          "t1": 100.38
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Midway across the ocean, sleet and storm gusts shook her wings.",
+          "t0": 100.38,
+          "t1": 104.82
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Her height gauge broke, and flames leaked from a cracked pipe.",
+          "t0": 104.82,
+          "t1": 108.22
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Keeping calm for fifteen hours, she landed neatly inside a pasture in Northern Ireland.",
+          "t0": 108.22,
+          "t1": 113.3
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "She had become the first woman to fly solo nonstop across the Atlantic.",
+          "t0": 113.3,
+          "t1": 117.38
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Three years later, she flew solo from Hawaii to California too.",
+          "t0": 117.38,
+          "t1": 121.46
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "In June 1937, Earhart and navigator Fred Noonan set out to circle Earth near the equator.",
+          "t0": 121.76,
+          "t1": 127.74
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Flying east from Miami, they crossed South America, Africa, India, and Australia.",
+          "t0": 127.74,
+          "t1": 133.48
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Soon they had finished twenty-two thousand miles and reached New Guinea.",
+          "t0": 133.48,
+          "t1": 137.52
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Over overcast Pacific waters near Howland Island, their twin-engine aircraft vanished from radio reach.",
+          "t0": 137.52,
+          "t1": 143.86
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Even today, Amelia Earhart shines as a trailblazer whose life urges dreamers to try goals others call impossible.",
+          "t0": 143.86,
+          "t1": 150.8
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "Aviators worldwide still study her routes across oceans and continents.",
+          "t0": 150.8,
+          "t1": 155.31
         }
       ]
     },
@@ -1318,191 +1318,6 @@
         }
       ]
     },
-    "p66": {
-      "audio": "p66.mp3",
-      "folio": 66,
-      "folios": [
-        66,
-        67
-      ],
-      "strand": "informational",
-      "title": "Ancient Voyagers at Risk: Sea Turtle Shells, Beaches, and Survival",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 147.83,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Gliding through ocean waters on wing-shaped flippers, marine turtles have swum Earth's seas for over one hundred million years.",
-          "t0": 5.28,
-          "t1": 14.06
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "These ancient air-breathing reptiles actually outlived the dinosaurs.",
-          "t0": 14.06,
-          "t1": 16.98
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Like a forest box turtle, a sea turtle wears a bony upper shell called a carapace.",
-          "t0": 16.98,
-          "t1": 24.56
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Unlike land turtles, however, a sea turtle can never tuck its head or flippers inside that shell.",
-          "t0": 24.56,
-          "t1": 31.16
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Built to slice effortlessly along currents like the Gulf Stream, seven sea-turtle species roam non-polar oceans, yet six of the seven face survival threats today.",
-          "t0": 31.16,
-          "t1": 40.44
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Biologists tag flippers carefully to track migration paths across oceans.",
-          "t0": 40.44,
-          "t1": 47.42
-        },
-        {
-          "idx": 7,
-          "kind": "subhead",
-          "text": "Moonlit Sand Nests and a Ten-Thousand-Mile Return",
-          "t0": 47.42,
-          "t1": 49.22
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Sea turtles spend nearly their entire lives underwater, surfacing briefly for air before resting on coral reefs for hours.",
-          "t0": 49.22,
-          "t1": 58.28
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Still, every marine turtle begins life on beach sand.",
-          "t0": 58.28,
-          "t1": 61.92
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Floating mats of sargassum seaweed shelter juveniles in open water for their first decade.",
-          "t0": 61.92,
-          "t1": 67.37
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "After riding ocean currents for twenty-five years, a mother loggerhead or green turtle senses Earth's magnetic field and swims thousands of miles back to the coastline where she hatched.",
-          "t0": 67.67,
-          "t1": 77.77
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Pulling her three-hundred-pound body ashore at midnight, she scoops a sand pit with rear flippers and buries one hundred leathery eggs.",
-          "t0": 77.77,
-          "t1": 85.11
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Sand temperature even decides whether more males or females develop.",
-          "t0": 85.11,
-          "t1": 90.01
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Two months later, coin-sized hatchlings dig upward together after dusk!",
-          "t0": 90.01,
-          "t1": 93.51
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Guided by pure instinct, hatchlings dash toward starlight shining off ocean waves.",
-          "t0": 93.51,
-          "t1": 98.55
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Waves washed sand across footprints within minutes after hatchlings reached water.",
-          "t0": 98.55,
-          "t1": 102.89
-        },
-        {
-          "idx": 17,
-          "kind": "subhead",
-          "text": "Modern Dangers and Clever Human Fixes",
-          "t0": 102.89,
-          "t1": 105.65
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Adult sea turtles have tough bony shells that block most sharks, so human habits create their steepest survival risks.",
-          "t0": 105.65,
-          "t1": 112.63
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Coastal streetlamps trick newborn babies into crawling inland toward roads.",
-          "t0": 112.63,
-          "t1": 117.01
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Out at sea, plastic bags drift just like jellyfish, causing turtles to mistake debris for food.",
-          "t0": 117.01,
-          "t1": 122.79
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Deep commercial shrimp nets also trap air-breathing turtles underwater as accidental bycatch.",
-          "t0": 122.79,
-          "t1": 128.05
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Smart conservation teamwork is saving nests today.",
-          "t0": 128.05,
-          "t1": 131.25
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Coastal towns switch shore lamps to turtle-safe amber bulbs from May through October, while trained beach volunteers guard marked nests.",
-          "t0": 131.55,
-          "t1": 139.77
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Fishing boats also sew metal escape trapdoors called Turtle Excluder Devices into nets so bumped turtles push free and keep swimming.",
-          "t0": 139.77,
-          "t1": 147.83
-        }
-      ]
-    },
     "p62": {
       "audio": "p62.mp3",
       "folio": 62,
@@ -1692,6 +1507,191 @@
           "text": "Captains copied Franklin's chart into logbooks before crossing the Atlantic.",
           "t0": 145.48,
           "t1": 149.88
+        }
+      ]
+    },
+    "p66": {
+      "audio": "p66.mp3",
+      "folio": 66,
+      "folios": [
+        66,
+        67
+      ],
+      "strand": "informational",
+      "title": "Ancient Voyagers at Risk: Sea Turtle Shells, Beaches, and Survival",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 147.83,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Gliding through ocean waters on wing-shaped flippers, marine turtles have swum Earth's seas for over one hundred million years.",
+          "t0": 5.28,
+          "t1": 14.06
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "These ancient air-breathing reptiles actually outlived the dinosaurs.",
+          "t0": 14.06,
+          "t1": 16.98
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Like a forest box turtle, a sea turtle wears a bony upper shell called a carapace.",
+          "t0": 16.98,
+          "t1": 24.56
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Unlike land turtles, however, a sea turtle can never tuck its head or flippers inside that shell.",
+          "t0": 24.56,
+          "t1": 31.16
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Built to slice effortlessly along currents like the Gulf Stream, seven sea-turtle species roam non-polar oceans, yet six of the seven face survival threats today.",
+          "t0": 31.16,
+          "t1": 40.44
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Biologists tag flippers carefully to track migration paths across oceans.",
+          "t0": 40.44,
+          "t1": 47.42
+        },
+        {
+          "idx": 7,
+          "kind": "subhead",
+          "text": "Moonlit Sand Nests and a Ten-Thousand-Mile Return",
+          "t0": 47.42,
+          "t1": 49.22
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Sea turtles spend nearly their entire lives underwater, surfacing briefly for air before resting on coral reefs for hours.",
+          "t0": 49.22,
+          "t1": 58.28
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Still, every marine turtle begins life on beach sand.",
+          "t0": 58.28,
+          "t1": 61.92
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Floating mats of sargassum seaweed shelter juveniles in open water for their first decade.",
+          "t0": 61.92,
+          "t1": 67.37
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "After riding ocean currents for twenty-five years, a mother loggerhead or green turtle senses Earth's magnetic field and swims thousands of miles back to the coastline where she hatched.",
+          "t0": 67.67,
+          "t1": 77.77
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Pulling her three-hundred-pound body ashore at midnight, she scoops a sand pit with rear flippers and buries one hundred leathery eggs.",
+          "t0": 77.77,
+          "t1": 85.11
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Sand temperature even decides whether more males or females develop.",
+          "t0": 85.11,
+          "t1": 90.01
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Two months later, coin-sized hatchlings dig upward together after dusk!",
+          "t0": 90.01,
+          "t1": 93.51
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Guided by pure instinct, hatchlings dash toward starlight shining off ocean waves.",
+          "t0": 93.51,
+          "t1": 98.55
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Waves washed sand across footprints within minutes after hatchlings reached water.",
+          "t0": 98.55,
+          "t1": 102.89
+        },
+        {
+          "idx": 17,
+          "kind": "subhead",
+          "text": "Modern Dangers and Clever Human Fixes",
+          "t0": 102.89,
+          "t1": 105.65
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Adult sea turtles have tough bony shells that block most sharks, so human habits create their steepest survival risks.",
+          "t0": 105.65,
+          "t1": 112.63
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Coastal streetlamps trick newborn babies into crawling inland toward roads.",
+          "t0": 112.63,
+          "t1": 117.01
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Out at sea, plastic bags drift just like jellyfish, causing turtles to mistake debris for food.",
+          "t0": 117.01,
+          "t1": 122.79
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Deep commercial shrimp nets also trap air-breathing turtles underwater as accidental bycatch.",
+          "t0": 122.79,
+          "t1": 128.05
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Smart conservation teamwork is saving nests today.",
+          "t0": 128.05,
+          "t1": 131.25
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Coastal towns switch shore lamps to turtle-safe amber bulbs from May through October, while trained beach volunteers guard marked nests.",
+          "t0": 131.55,
+          "t1": 139.77
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Fishing boats also sew metal escape trapdoors called Turtle Excluder Devices into nets so bumped turtles push free and keep swimming.",
+          "t0": 139.77,
+          "t1": 147.83
         }
       ]
     },
@@ -2558,16 +2558,6 @@
       "text": "Unit 4. Ocean Highways · The Gulf Stream & Ancient Sea Voyagers. Decode marine and directional prefixes and roots (circum-, mar-, sub-). Map cause-and-effect currents and problem-solution turtle conservation. 1. Write one human habit near beaches or oceans that affects marine animals, and one way towns can help.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u6_opener": {
-      "audio": "u6_opener.mp3",
-      "unit_num": 6,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 28.69,
-      "text": "Unit 6. Fleeting Gold & Soaring Wings · Classic Lyric Poetry. Interpret extended metaphors, poetic allusions, and traditional proverbs/adages. Analyze Robert Frost's AABBCCDD couplets and Langston Hughes's XAXA parallel metaphors. 1. Write one brief, beautiful moment in nature (such as sunrise or spring blossoms) and one dream or goal you hold closely.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u5_opener": {
       "audio": "u5_opener.mp3",
       "unit_num": 5,
@@ -2576,6 +2566,16 @@
       "rate": "+0%",
       "duration": 28.53,
       "text": "Unit 5. Reading the Sky · Cloud Towers, Weather Fronts & Polar Lights. Decode Latin and Greek atmospheric roots (cirr, strat, cumul, auror). Interpret a 3-level cloud altitude table, contrast warm/cold fronts, and trace aurora physics. 1. Write one question you have about how storm clouds build or why the northern lights glow in different colors.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u6_opener": {
+      "audio": "u6_opener.mp3",
+      "unit_num": 6,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 28.69,
+      "text": "Unit 6. Fleeting Gold & Soaring Wings · Classic Lyric Poetry. Interpret extended metaphors, poetic allusions, and traditional proverbs/adages. Analyze Robert Frost's AABBCCDD couplets and Langston Hughes's XAXA parallel metaphors. 1. Write one brief, beautiful moment in nature (such as sunrise or spring blossoms) and one dream or goal you hold closely.",
       "source_mode": "gemini_aoede_natural_v32"
     }
   },
@@ -2782,219 +2782,6 @@
         "text": "Fourteen years after her death in 1906, the Nineteenth Amendment gave women the vote in 1920, proving her final promise: \"Failure is impossible!\"",
         "t0": 133.62,
         "t1": 143.29
-      }
-    ]
-  },
-  "p10": {
-    "audio": "p10.mp3",
-    "folio": 10,
-    "folios": [
-      10,
-      11
-    ],
-    "strand": "informational",
-    "title": "Chasing the Horizon: Amelia Earhart Takes the Controls",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 155.31,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "\"As soon as we left the ground, I knew I myself had to fly!\"",
-        "t0": 4.18,
-        "t1": 9.0
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Twenty-three-year-old Amelia Earhart spoke those words after a ten-minute plane ride above California in December 1920.",
-        "t0": 9.0,
-        "t1": 16.4
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Born in Atchison, Kansas, in 1897, young Amelia always broke the mold.",
-        "t0": 16.4,
-        "t1": 21.22
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "While strict neighbors told girls to sit quietly indoors, Amelia built wooden backyard roller-coaster tracks and kept a newspaper scrapbook of women succeeding as doctors, mechanics, and judges.",
-        "t0": 21.22,
-        "t1": 33.9
-      },
-      {
-        "idx": 5,
-        "kind": "subhead",
-        "text": "A Bright Yellow Plane Named Canary",
-        "t0": 33.9,
-        "t1": 36.8
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Flying lessons cost real money, so Earhart drove gravel trucks, worked at a phone office, and snapped photos to pay pioneer woman pilot Neta Snook for classes.",
-        "t0": 36.8,
-        "t1": 47.24
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Within a year she saved enough to buy a small bright-yellow biplane she named The Canary.",
-        "t0": 47.24,
-        "t1": 52.66
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Soon she climbed fourteen thousand feet into thin air, setting an altitude record for women pilots.",
-        "t0": 52.66,
-        "t1": 59.26
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Pilots logged hours in canvas biplanes above fields and orchards.",
-        "t0": 59.26,
-        "t1": 63.68
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Five years after Charles Lindbergh crossed the Atlantic, Earhart vowed to fly that wild ocean alone at the controls.",
-        "t0": 63.98,
-        "t1": 70.76
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Earlier in 1928, she had crossed the sea as a passenger keeping the flight logbook.",
-        "t0": 70.76,
-        "t1": 75.8
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Now she hungered to steer every mile herself.",
-        "t0": 75.8,
-        "t1": 78.84
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "She practiced flying by dials for months.",
-        "t0": 78.84,
-        "t1": 81.34
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "She also helped start The Ninety-Nines, a club for women pilots across the country.",
-        "t0": 81.34,
-        "t1": 86.12
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Women pilots exchanged flight tips and weather notes across hangars.",
-        "t0": 86.12,
-        "t1": 90.12
-      },
-      {
-        "idx": 16,
-        "kind": "subhead",
-        "text": "Solo Across Two Oceans and Around the World",
-        "t0": 90.12,
-        "t1": 92.84
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "On May 20, 1932, five years to the day after Lindbergh's flight, Earhart took off from Newfoundland in a red plane.",
-        "t0": 92.84,
-        "t1": 100.38
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Midway across the ocean, sleet and storm gusts shook her wings.",
-        "t0": 100.38,
-        "t1": 104.82
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Her height gauge broke, and flames leaked from a cracked pipe.",
-        "t0": 104.82,
-        "t1": 108.22
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Keeping calm for fifteen hours, she landed neatly inside a pasture in Northern Ireland.",
-        "t0": 108.22,
-        "t1": 113.3
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "She had become the first woman to fly solo nonstop across the Atlantic.",
-        "t0": 113.3,
-        "t1": 117.38
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Three years later, she flew solo from Hawaii to California too.",
-        "t0": 117.38,
-        "t1": 121.46
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "In June 1937, Earhart and navigator Fred Noonan set out to circle Earth near the equator.",
-        "t0": 121.76,
-        "t1": 127.74
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Flying east from Miami, they crossed South America, Africa, India, and Australia.",
-        "t0": 127.74,
-        "t1": 133.48
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Soon they had finished twenty-two thousand miles and reached New Guinea.",
-        "t0": 133.48,
-        "t1": 137.52
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Over overcast Pacific waters near Howland Island, their twin-engine aircraft vanished from radio reach.",
-        "t0": 137.52,
-        "t1": 143.86
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Even today, Amelia Earhart shines as a trailblazer whose life urges dreamers to try goals others call impossible.",
-        "t0": 143.86,
-        "t1": 150.8
-      },
-      {
-        "idx": 28,
-        "kind": "sentence",
-        "text": "Aviators worldwide still study her routes across oceans and continents.",
-        "t0": 150.8,
-        "t1": 155.31
       }
     ]
   },
@@ -3222,6 +3009,219 @@
         "text": "Searchlights swept the airfield as mechanics wheeled the airplane into a hangar.",
         "t0": 153.71,
         "t1": 158.42
+      }
+    ]
+  },
+  "p10": {
+    "audio": "p10.mp3",
+    "folio": 10,
+    "folios": [
+      10,
+      11
+    ],
+    "strand": "informational",
+    "title": "Chasing the Horizon: Amelia Earhart Takes the Controls",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 155.31,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "\"As soon as we left the ground, I knew I myself had to fly!\"",
+        "t0": 4.18,
+        "t1": 9.0
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Twenty-three-year-old Amelia Earhart spoke those words after a ten-minute plane ride above California in December 1920.",
+        "t0": 9.0,
+        "t1": 16.4
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Born in Atchison, Kansas, in 1897, young Amelia always broke the mold.",
+        "t0": 16.4,
+        "t1": 21.22
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "While strict neighbors told girls to sit quietly indoors, Amelia built wooden backyard roller-coaster tracks and kept a newspaper scrapbook of women succeeding as doctors, mechanics, and judges.",
+        "t0": 21.22,
+        "t1": 33.9
+      },
+      {
+        "idx": 5,
+        "kind": "subhead",
+        "text": "A Bright Yellow Plane Named Canary",
+        "t0": 33.9,
+        "t1": 36.8
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Flying lessons cost real money, so Earhart drove gravel trucks, worked at a phone office, and snapped photos to pay pioneer woman pilot Neta Snook for classes.",
+        "t0": 36.8,
+        "t1": 47.24
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Within a year she saved enough to buy a small bright-yellow biplane she named The Canary.",
+        "t0": 47.24,
+        "t1": 52.66
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Soon she climbed fourteen thousand feet into thin air, setting an altitude record for women pilots.",
+        "t0": 52.66,
+        "t1": 59.26
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Pilots logged hours in canvas biplanes above fields and orchards.",
+        "t0": 59.26,
+        "t1": 63.68
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Five years after Charles Lindbergh crossed the Atlantic, Earhart vowed to fly that wild ocean alone at the controls.",
+        "t0": 63.98,
+        "t1": 70.76
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Earlier in 1928, she had crossed the sea as a passenger keeping the flight logbook.",
+        "t0": 70.76,
+        "t1": 75.8
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Now she hungered to steer every mile herself.",
+        "t0": 75.8,
+        "t1": 78.84
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "She practiced flying by dials for months.",
+        "t0": 78.84,
+        "t1": 81.34
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "She also helped start The Ninety-Nines, a club for women pilots across the country.",
+        "t0": 81.34,
+        "t1": 86.12
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Women pilots exchanged flight tips and weather notes across hangars.",
+        "t0": 86.12,
+        "t1": 90.12
+      },
+      {
+        "idx": 16,
+        "kind": "subhead",
+        "text": "Solo Across Two Oceans and Around the World",
+        "t0": 90.12,
+        "t1": 92.84
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "On May 20, 1932, five years to the day after Lindbergh's flight, Earhart took off from Newfoundland in a red plane.",
+        "t0": 92.84,
+        "t1": 100.38
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Midway across the ocean, sleet and storm gusts shook her wings.",
+        "t0": 100.38,
+        "t1": 104.82
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Her height gauge broke, and flames leaked from a cracked pipe.",
+        "t0": 104.82,
+        "t1": 108.22
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Keeping calm for fifteen hours, she landed neatly inside a pasture in Northern Ireland.",
+        "t0": 108.22,
+        "t1": 113.3
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "She had become the first woman to fly solo nonstop across the Atlantic.",
+        "t0": 113.3,
+        "t1": 117.38
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Three years later, she flew solo from Hawaii to California too.",
+        "t0": 117.38,
+        "t1": 121.46
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "In June 1937, Earhart and navigator Fred Noonan set out to circle Earth near the equator.",
+        "t0": 121.76,
+        "t1": 127.74
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Flying east from Miami, they crossed South America, Africa, India, and Australia.",
+        "t0": 127.74,
+        "t1": 133.48
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Soon they had finished twenty-two thousand miles and reached New Guinea.",
+        "t0": 133.48,
+        "t1": 137.52
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Over overcast Pacific waters near Howland Island, their twin-engine aircraft vanished from radio reach.",
+        "t0": 137.52,
+        "t1": 143.86
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Even today, Amelia Earhart shines as a trailblazer whose life urges dreamers to try goals others call impossible.",
+        "t0": 143.86,
+        "t1": 150.8
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "Aviators worldwide still study her routes across oceans and continents.",
+        "t0": 150.8,
+        "t1": 155.31
       }
     ]
   },
@@ -3893,191 +3893,6 @@
       }
     ]
   },
-  "p66": {
-    "audio": "p66.mp3",
-    "folio": 66,
-    "folios": [
-      66,
-      67
-    ],
-    "strand": "informational",
-    "title": "Ancient Voyagers at Risk: Sea Turtle Shells, Beaches, and Survival",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 147.83,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Gliding through ocean waters on wing-shaped flippers, marine turtles have swum Earth's seas for over one hundred million years.",
-        "t0": 5.28,
-        "t1": 14.06
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "These ancient air-breathing reptiles actually outlived the dinosaurs.",
-        "t0": 14.06,
-        "t1": 16.98
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Like a forest box turtle, a sea turtle wears a bony upper shell called a carapace.",
-        "t0": 16.98,
-        "t1": 24.56
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Unlike land turtles, however, a sea turtle can never tuck its head or flippers inside that shell.",
-        "t0": 24.56,
-        "t1": 31.16
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Built to slice effortlessly along currents like the Gulf Stream, seven sea-turtle species roam non-polar oceans, yet six of the seven face survival threats today.",
-        "t0": 31.16,
-        "t1": 40.44
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Biologists tag flippers carefully to track migration paths across oceans.",
-        "t0": 40.44,
-        "t1": 47.42
-      },
-      {
-        "idx": 7,
-        "kind": "subhead",
-        "text": "Moonlit Sand Nests and a Ten-Thousand-Mile Return",
-        "t0": 47.42,
-        "t1": 49.22
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Sea turtles spend nearly their entire lives underwater, surfacing briefly for air before resting on coral reefs for hours.",
-        "t0": 49.22,
-        "t1": 58.28
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Still, every marine turtle begins life on beach sand.",
-        "t0": 58.28,
-        "t1": 61.92
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Floating mats of sargassum seaweed shelter juveniles in open water for their first decade.",
-        "t0": 61.92,
-        "t1": 67.37
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "After riding ocean currents for twenty-five years, a mother loggerhead or green turtle senses Earth's magnetic field and swims thousands of miles back to the coastline where she hatched.",
-        "t0": 67.67,
-        "t1": 77.77
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Pulling her three-hundred-pound body ashore at midnight, she scoops a sand pit with rear flippers and buries one hundred leathery eggs.",
-        "t0": 77.77,
-        "t1": 85.11
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Sand temperature even decides whether more males or females develop.",
-        "t0": 85.11,
-        "t1": 90.01
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Two months later, coin-sized hatchlings dig upward together after dusk!",
-        "t0": 90.01,
-        "t1": 93.51
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Guided by pure instinct, hatchlings dash toward starlight shining off ocean waves.",
-        "t0": 93.51,
-        "t1": 98.55
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Waves washed sand across footprints within minutes after hatchlings reached water.",
-        "t0": 98.55,
-        "t1": 102.89
-      },
-      {
-        "idx": 17,
-        "kind": "subhead",
-        "text": "Modern Dangers and Clever Human Fixes",
-        "t0": 102.89,
-        "t1": 105.65
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Adult sea turtles have tough bony shells that block most sharks, so human habits create their steepest survival risks.",
-        "t0": 105.65,
-        "t1": 112.63
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Coastal streetlamps trick newborn babies into crawling inland toward roads.",
-        "t0": 112.63,
-        "t1": 117.01
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Out at sea, plastic bags drift just like jellyfish, causing turtles to mistake debris for food.",
-        "t0": 117.01,
-        "t1": 122.79
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Deep commercial shrimp nets also trap air-breathing turtles underwater as accidental bycatch.",
-        "t0": 122.79,
-        "t1": 128.05
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Smart conservation teamwork is saving nests today.",
-        "t0": 128.05,
-        "t1": 131.25
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Coastal towns switch shore lamps to turtle-safe amber bulbs from May through October, while trained beach volunteers guard marked nests.",
-        "t0": 131.55,
-        "t1": 139.77
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Fishing boats also sew metal escape trapdoors called Turtle Excluder Devices into nets so bumped turtles push free and keep swimming.",
-        "t0": 139.77,
-        "t1": 147.83
-      }
-    ]
-  },
   "p62": {
     "audio": "p62.mp3",
     "folio": 62,
@@ -4267,6 +4082,191 @@
         "text": "Captains copied Franklin's chart into logbooks before crossing the Atlantic.",
         "t0": 145.48,
         "t1": 149.88
+      }
+    ]
+  },
+  "p66": {
+    "audio": "p66.mp3",
+    "folio": 66,
+    "folios": [
+      66,
+      67
+    ],
+    "strand": "informational",
+    "title": "Ancient Voyagers at Risk: Sea Turtle Shells, Beaches, and Survival",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 147.83,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Gliding through ocean waters on wing-shaped flippers, marine turtles have swum Earth's seas for over one hundred million years.",
+        "t0": 5.28,
+        "t1": 14.06
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "These ancient air-breathing reptiles actually outlived the dinosaurs.",
+        "t0": 14.06,
+        "t1": 16.98
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Like a forest box turtle, a sea turtle wears a bony upper shell called a carapace.",
+        "t0": 16.98,
+        "t1": 24.56
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Unlike land turtles, however, a sea turtle can never tuck its head or flippers inside that shell.",
+        "t0": 24.56,
+        "t1": 31.16
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Built to slice effortlessly along currents like the Gulf Stream, seven sea-turtle species roam non-polar oceans, yet six of the seven face survival threats today.",
+        "t0": 31.16,
+        "t1": 40.44
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Biologists tag flippers carefully to track migration paths across oceans.",
+        "t0": 40.44,
+        "t1": 47.42
+      },
+      {
+        "idx": 7,
+        "kind": "subhead",
+        "text": "Moonlit Sand Nests and a Ten-Thousand-Mile Return",
+        "t0": 47.42,
+        "t1": 49.22
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Sea turtles spend nearly their entire lives underwater, surfacing briefly for air before resting on coral reefs for hours.",
+        "t0": 49.22,
+        "t1": 58.28
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Still, every marine turtle begins life on beach sand.",
+        "t0": 58.28,
+        "t1": 61.92
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Floating mats of sargassum seaweed shelter juveniles in open water for their first decade.",
+        "t0": 61.92,
+        "t1": 67.37
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "After riding ocean currents for twenty-five years, a mother loggerhead or green turtle senses Earth's magnetic field and swims thousands of miles back to the coastline where she hatched.",
+        "t0": 67.67,
+        "t1": 77.77
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Pulling her three-hundred-pound body ashore at midnight, she scoops a sand pit with rear flippers and buries one hundred leathery eggs.",
+        "t0": 77.77,
+        "t1": 85.11
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Sand temperature even decides whether more males or females develop.",
+        "t0": 85.11,
+        "t1": 90.01
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Two months later, coin-sized hatchlings dig upward together after dusk!",
+        "t0": 90.01,
+        "t1": 93.51
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Guided by pure instinct, hatchlings dash toward starlight shining off ocean waves.",
+        "t0": 93.51,
+        "t1": 98.55
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Waves washed sand across footprints within minutes after hatchlings reached water.",
+        "t0": 98.55,
+        "t1": 102.89
+      },
+      {
+        "idx": 17,
+        "kind": "subhead",
+        "text": "Modern Dangers and Clever Human Fixes",
+        "t0": 102.89,
+        "t1": 105.65
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Adult sea turtles have tough bony shells that block most sharks, so human habits create their steepest survival risks.",
+        "t0": 105.65,
+        "t1": 112.63
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Coastal streetlamps trick newborn babies into crawling inland toward roads.",
+        "t0": 112.63,
+        "t1": 117.01
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Out at sea, plastic bags drift just like jellyfish, causing turtles to mistake debris for food.",
+        "t0": 117.01,
+        "t1": 122.79
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Deep commercial shrimp nets also trap air-breathing turtles underwater as accidental bycatch.",
+        "t0": 122.79,
+        "t1": 128.05
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Smart conservation teamwork is saving nests today.",
+        "t0": 128.05,
+        "t1": 131.25
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Coastal towns switch shore lamps to turtle-safe amber bulbs from May through October, while trained beach volunteers guard marked nests.",
+        "t0": 131.55,
+        "t1": 139.77
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Fishing boats also sew metal escape trapdoors called Turtle Excluder Devices into nets so bumped turtles push free and keep swimming.",
+        "t0": 139.77,
+        "t1": 147.83
       }
     ]
   },

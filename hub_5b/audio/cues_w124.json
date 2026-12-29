@@ -339,212 +339,6 @@
         }
       ]
     },
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
-      "folios": [
-        6,
-        7
-      ],
-      "strand": "literature",
-      "title": "Pandora's Jar of Wonders and Hope",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 147.04,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "My name is Pandora, which means \"all-gifted\" in Greek.",
-          "t0": 2.28,
-          "t1": 6.26
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "When Zeus (ZOOS), king of Mount Olympus, shaped me from earth and water, each god and goddess gave me a special gift.",
-          "t0": 6.26,
-          "t1": 14.04
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "One granted music, another offered grace, and Hermes planted curiosity inside my heart.",
-          "t0": 14.04,
-          "t1": 19.9
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Soon Zeus sent me down to Earth to marry Epimetheus (ep-ih-MEE-thee-uhs).",
-          "t0": 19.9,
-          "t1": 23.56
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "During that era, humanity never knew illness, conflict, or grief.",
-          "t0": 23.56,
-          "t1": 28.42
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Every morning we gathered figs and honey from trees beside the courtyard.",
-          "t0": 28.42,
-          "t1": 33.14
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "As a wedding gift, Zeus entrusted a carved chest bound with gold cord to our home.",
-          "t0": 33.14,
-          "t1": 38.32
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "With it came one strict command: \"Keep this box safe in your hall, Pandora, yet never untie the cord or lift the lid for any reason!\"",
-          "t0": 38.32,
-          "t1": 46.92
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Carved hinges glinted whenever candlelight flickered across the entrance hall.",
-          "t0": 46.92,
-          "t1": 51.08
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "For weeks I watered our garden happily, yet every afternoon that locked chest pulled at my thoughts.",
-          "t0": 51.08,
-          "t1": 57.3
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Why would Zeus carve golden flowers across a box if nobody could ever admire what rested inside?",
-          "t0": 57.6,
-          "t1": 63.22
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Perhaps it held shining crowns or silk robes.",
-          "t0": 63.22,
-          "t1": 66.4
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Surely one tiny peek could hurt nobody.",
-          "t0": 66.4,
-          "t1": 69.36
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "One quiet afternoon while Epimetheus picked olives in the orchard, my fingers slipped the gold knot loose.",
-          "t0": 69.36,
-          "t1": 75.78
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Slowly I raised the heavy lid just an inch.",
-          "t0": 75.78,
-          "t1": 79.02
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Sunlight slanted across the floorboards while dust motes drifted above the lid.",
-          "t0": 79.02,
-          "t1": 83.44
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Immediately daylight inside our hall vanished beneath swirling shadow!",
-          "t0": 83.44,
-          "t1": 88.08
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "With a roar, dozens of winged shapes erupted past my hands.",
-          "t0": 88.08,
-          "t1": 92.26
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Greed, Envy, Sickness, Anger, and Sorrow swept out our window to scatter across the towns of Earth.",
-          "t0": 92.26,
-          "t1": 99.1
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Horrified by what my mistake had unleashed, I pushed the lid shut with all my strength and wept beside the chest.",
-          "t0": 99.1,
-          "t1": 105.96
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Wind slammed the shutters against the wall as shadows raced toward the valley.",
-          "t0": 105.96,
-          "t1": 110.7
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "Just then, a tap sounded from within the wood: \"Please lift the cover once more, Pandora!\"",
-          "t0": 110.7,
-          "t1": 117.27
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "Wiping my tears, I wondered whether one spirit waited beneath the lock.",
-          "t0": 117.57,
-          "t1": 122.57
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Trembling, I cracked the lid, and out floated a radiant glow named Hope.",
-          "t0": 122.57,
-          "t1": 127.93
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Circling our hall like morning sunshine, that light calmed my racing heart immediately.",
-          "t0": 127.93,
-          "t1": 133.93
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Even when troubles visit the world today, Hope stays with people as a bright spark helping every heart endure and heal.",
-          "t0": 133.93,
-          "t1": 141.87
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Warmth lingered around the hearth even after thunder rolled past the hills.",
-          "t0": 141.87,
-          "t1": 147.04
-        }
-      ]
-    },
     "p24": {
       "audio": "p24.mp3",
       "folio": 24,
@@ -748,6 +542,212 @@
           "text": "Their recovery proved that clean water and smart laws can rescue wild habitat.",
           "t0": 141.44,
           "t1": 146.41
+        }
+      ]
+    },
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
+      "folios": [
+        6,
+        7
+      ],
+      "strand": "literature",
+      "title": "Pandora's Jar of Wonders and Hope",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 147.04,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "My name is Pandora, which means \"all-gifted\" in Greek.",
+          "t0": 2.28,
+          "t1": 6.26
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "When Zeus (ZOOS), king of Mount Olympus, shaped me from earth and water, each god and goddess gave me a special gift.",
+          "t0": 6.26,
+          "t1": 14.04
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "One granted music, another offered grace, and Hermes planted curiosity inside my heart.",
+          "t0": 14.04,
+          "t1": 19.9
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Soon Zeus sent me down to Earth to marry Epimetheus (ep-ih-MEE-thee-uhs).",
+          "t0": 19.9,
+          "t1": 23.56
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "During that era, humanity never knew illness, conflict, or grief.",
+          "t0": 23.56,
+          "t1": 28.42
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Every morning we gathered figs and honey from trees beside the courtyard.",
+          "t0": 28.42,
+          "t1": 33.14
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "As a wedding gift, Zeus entrusted a carved chest bound with gold cord to our home.",
+          "t0": 33.14,
+          "t1": 38.32
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "With it came one strict command: \"Keep this box safe in your hall, Pandora, yet never untie the cord or lift the lid for any reason!\"",
+          "t0": 38.32,
+          "t1": 46.92
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Carved hinges glinted whenever candlelight flickered across the entrance hall.",
+          "t0": 46.92,
+          "t1": 51.08
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "For weeks I watered our garden happily, yet every afternoon that locked chest pulled at my thoughts.",
+          "t0": 51.08,
+          "t1": 57.3
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Why would Zeus carve golden flowers across a box if nobody could ever admire what rested inside?",
+          "t0": 57.6,
+          "t1": 63.22
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Perhaps it held shining crowns or silk robes.",
+          "t0": 63.22,
+          "t1": 66.4
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Surely one tiny peek could hurt nobody.",
+          "t0": 66.4,
+          "t1": 69.36
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "One quiet afternoon while Epimetheus picked olives in the orchard, my fingers slipped the gold knot loose.",
+          "t0": 69.36,
+          "t1": 75.78
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Slowly I raised the heavy lid just an inch.",
+          "t0": 75.78,
+          "t1": 79.02
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Sunlight slanted across the floorboards while dust motes drifted above the lid.",
+          "t0": 79.02,
+          "t1": 83.44
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Immediately daylight inside our hall vanished beneath swirling shadow!",
+          "t0": 83.44,
+          "t1": 88.08
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "With a roar, dozens of winged shapes erupted past my hands.",
+          "t0": 88.08,
+          "t1": 92.26
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Greed, Envy, Sickness, Anger, and Sorrow swept out our window to scatter across the towns of Earth.",
+          "t0": 92.26,
+          "t1": 99.1
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Horrified by what my mistake had unleashed, I pushed the lid shut with all my strength and wept beside the chest.",
+          "t0": 99.1,
+          "t1": 105.96
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Wind slammed the shutters against the wall as shadows raced toward the valley.",
+          "t0": 105.96,
+          "t1": 110.7
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Just then, a tap sounded from within the wood: \"Please lift the cover once more, Pandora!\"",
+          "t0": 110.7,
+          "t1": 117.27
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Wiping my tears, I wondered whether one spirit waited beneath the lock.",
+          "t0": 117.57,
+          "t1": 122.57
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Trembling, I cracked the lid, and out floated a radiant glow named Hope.",
+          "t0": 122.57,
+          "t1": 127.93
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Circling our hall like morning sunshine, that light calmed my racing heart immediately.",
+          "t0": 127.93,
+          "t1": 133.93
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Even when troubles visit the world today, Hope stays with people as a bright spark helping every heart endure and heal.",
+          "t0": 133.93,
+          "t1": 141.87
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Warmth lingered around the hearth even after thunder rolled past the hills.",
+          "t0": 141.87,
+          "t1": 147.04
         }
       ]
     },
@@ -2532,16 +2532,6 @@
     }
   },
   "openers": {
-    "u1_opener": {
-      "audio": "u1_opener.mp3",
-      "unit_num": 1,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 20.29,
-      "text": "Unit 1. Gifts, Tricks & Hope · Ancient Greek Myths & Legends. Explain everyday English expressions rooted in ancient Greek myths. Compare first-person (\"I\") and third-person narration across two classic tales. Write one wise question a careful person should ask before opening an unexpected gift.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u2_opener": {
       "audio": "u2_opener.mp3",
       "unit_num": 2,
@@ -2552,14 +2542,14 @@
       "text": "Unit 2. Wings Over Clean Rivers · Conservation & Expert Interviews. Decode ecology words built with Greek/Latin prefixes bio-, eco- and suffixes -tion, -able. Map cause-and-effect data and integrate a conservation article with a biologist interview. Write one action communities can take to keep local rivers safe for fish and birds.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u3_opener": {
-      "audio": "u3_opener.mp3",
-      "unit_num": 3,
+    "u1_opener": {
+      "audio": "u1_opener.mp3",
+      "unit_num": 1,
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 23.11,
-      "text": "Unit 3. Behind the Twin Doors · Classic Dilemma & Literary Craft. Distinguish nuanced character trait words such as impartial, fierce, devoted, and torn. Weigh competing text evidence, metaphors, and cliffhanger structure in Frank Stockton's classic tale. Write one reason why letting luck decide a courtroom trial would be unfair.",
+      "duration": 20.29,
+      "text": "Unit 1. Gifts, Tricks & Hope · Ancient Greek Myths & Legends. Explain everyday English expressions rooted in ancient Greek myths. Compare first-person (\"I\") and third-person narration across two classic tales. Write one wise question a careful person should ask before opening an unexpected gift.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u4_opener": {
@@ -2572,14 +2562,14 @@
       "text": "Unit 4. Pond Balance & Steel Helpers · Ecology & Rescue Robotics. Read print and digital dictionary entries, respelling pronunciation guides, and syllable stress. Analyze problem-and-solution structure across an invasive-species article and a robotics feature. Write one dangerous job where a remote-controlled robot could help human firefighters stay safe.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u6_opener": {
-      "audio": "u6_opener.mp3",
-      "unit_num": 6,
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "unit_num": 3,
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 23.84,
-      "text": "Unit 6. Flights of Song & Wing · Classic Lyric Poetry & Editing. Compare parallel AABB stanzas in Longfellow with XAXA close-observation similes in Dickinson. Explain the figurative wisdom behind common idioms, adages, and proverbs. Write one kind compliment or encouraging sentence someone once shared with you that you still remember.",
+      "duration": 23.11,
+      "text": "Unit 3. Behind the Twin Doors · Classic Dilemma & Literary Craft. Distinguish nuanced character trait words such as impartial, fierce, devoted, and torn. Weigh competing text evidence, metaphors, and cliffhanger structure in Frank Stockton's classic tale. Write one reason why letting luck decide a courtroom trial would be unfair.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u5_opener": {
@@ -2590,6 +2580,16 @@
       "rate": "+0%",
       "duration": 25.3,
       "text": "Unit 5. Harbors of Music & Honor · World Culture & Classic Legend. Rank shades of meaning across loyalty and hospitality synonyms (acquaintance -> faithful ally; promise -> solemn vow). Map nonfiction description structure in Rio de Janeiro and moral turning points in Damon and Pythias. Write one promise between friends that takes real effort or honesty to keep.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u6_opener": {
+      "audio": "u6_opener.mp3",
+      "unit_num": 6,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 23.84,
+      "text": "Unit 6. Flights of Song & Wing · Classic Lyric Poetry & Editing. Compare parallel AABB stanzas in Longfellow with XAXA close-observation similes in Dickinson. Explain the figurative wisdom behind common idioms, adages, and proverbs. Write one kind compliment or encouraging sentence someone once shared with you that you still remember.",
       "source_mode": "gemini_aoede_natural_v32"
     }
   },
@@ -2928,212 +2928,6 @@
       }
     ]
   },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
-    "folios": [
-      6,
-      7
-    ],
-    "strand": "literature",
-    "title": "Pandora's Jar of Wonders and Hope",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 147.04,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "My name is Pandora, which means \"all-gifted\" in Greek.",
-        "t0": 2.28,
-        "t1": 6.26
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "When Zeus (ZOOS), king of Mount Olympus, shaped me from earth and water, each god and goddess gave me a special gift.",
-        "t0": 6.26,
-        "t1": 14.04
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "One granted music, another offered grace, and Hermes planted curiosity inside my heart.",
-        "t0": 14.04,
-        "t1": 19.9
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Soon Zeus sent me down to Earth to marry Epimetheus (ep-ih-MEE-thee-uhs).",
-        "t0": 19.9,
-        "t1": 23.56
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "During that era, humanity never knew illness, conflict, or grief.",
-        "t0": 23.56,
-        "t1": 28.42
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Every morning we gathered figs and honey from trees beside the courtyard.",
-        "t0": 28.42,
-        "t1": 33.14
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "As a wedding gift, Zeus entrusted a carved chest bound with gold cord to our home.",
-        "t0": 33.14,
-        "t1": 38.32
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "With it came one strict command: \"Keep this box safe in your hall, Pandora, yet never untie the cord or lift the lid for any reason!\"",
-        "t0": 38.32,
-        "t1": 46.92
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Carved hinges glinted whenever candlelight flickered across the entrance hall.",
-        "t0": 46.92,
-        "t1": 51.08
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "For weeks I watered our garden happily, yet every afternoon that locked chest pulled at my thoughts.",
-        "t0": 51.08,
-        "t1": 57.3
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Why would Zeus carve golden flowers across a box if nobody could ever admire what rested inside?",
-        "t0": 57.6,
-        "t1": 63.22
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Perhaps it held shining crowns or silk robes.",
-        "t0": 63.22,
-        "t1": 66.4
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Surely one tiny peek could hurt nobody.",
-        "t0": 66.4,
-        "t1": 69.36
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "One quiet afternoon while Epimetheus picked olives in the orchard, my fingers slipped the gold knot loose.",
-        "t0": 69.36,
-        "t1": 75.78
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Slowly I raised the heavy lid just an inch.",
-        "t0": 75.78,
-        "t1": 79.02
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Sunlight slanted across the floorboards while dust motes drifted above the lid.",
-        "t0": 79.02,
-        "t1": 83.44
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Immediately daylight inside our hall vanished beneath swirling shadow!",
-        "t0": 83.44,
-        "t1": 88.08
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "With a roar, dozens of winged shapes erupted past my hands.",
-        "t0": 88.08,
-        "t1": 92.26
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Greed, Envy, Sickness, Anger, and Sorrow swept out our window to scatter across the towns of Earth.",
-        "t0": 92.26,
-        "t1": 99.1
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Horrified by what my mistake had unleashed, I pushed the lid shut with all my strength and wept beside the chest.",
-        "t0": 99.1,
-        "t1": 105.96
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Wind slammed the shutters against the wall as shadows raced toward the valley.",
-        "t0": 105.96,
-        "t1": 110.7
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "Just then, a tap sounded from within the wood: \"Please lift the cover once more, Pandora!\"",
-        "t0": 110.7,
-        "t1": 117.27
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "Wiping my tears, I wondered whether one spirit waited beneath the lock.",
-        "t0": 117.57,
-        "t1": 122.57
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Trembling, I cracked the lid, and out floated a radiant glow named Hope.",
-        "t0": 122.57,
-        "t1": 127.93
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Circling our hall like morning sunshine, that light calmed my racing heart immediately.",
-        "t0": 127.93,
-        "t1": 133.93
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Even when troubles visit the world today, Hope stays with people as a bright spark helping every heart endure and heal.",
-        "t0": 133.93,
-        "t1": 141.87
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Warmth lingered around the hearth even after thunder rolled past the hills.",
-        "t0": 141.87,
-        "t1": 147.04
-      }
-    ]
-  },
   "p24": {
     "audio": "p24.mp3",
     "folio": 24,
@@ -3337,6 +3131,212 @@
         "text": "Their recovery proved that clean water and smart laws can rescue wild habitat.",
         "t0": 141.44,
         "t1": 146.41
+      }
+    ]
+  },
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
+    "folios": [
+      6,
+      7
+    ],
+    "strand": "literature",
+    "title": "Pandora's Jar of Wonders and Hope",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 147.04,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "My name is Pandora, which means \"all-gifted\" in Greek.",
+        "t0": 2.28,
+        "t1": 6.26
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "When Zeus (ZOOS), king of Mount Olympus, shaped me from earth and water, each god and goddess gave me a special gift.",
+        "t0": 6.26,
+        "t1": 14.04
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "One granted music, another offered grace, and Hermes planted curiosity inside my heart.",
+        "t0": 14.04,
+        "t1": 19.9
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Soon Zeus sent me down to Earth to marry Epimetheus (ep-ih-MEE-thee-uhs).",
+        "t0": 19.9,
+        "t1": 23.56
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "During that era, humanity never knew illness, conflict, or grief.",
+        "t0": 23.56,
+        "t1": 28.42
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Every morning we gathered figs and honey from trees beside the courtyard.",
+        "t0": 28.42,
+        "t1": 33.14
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "As a wedding gift, Zeus entrusted a carved chest bound with gold cord to our home.",
+        "t0": 33.14,
+        "t1": 38.32
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "With it came one strict command: \"Keep this box safe in your hall, Pandora, yet never untie the cord or lift the lid for any reason!\"",
+        "t0": 38.32,
+        "t1": 46.92
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Carved hinges glinted whenever candlelight flickered across the entrance hall.",
+        "t0": 46.92,
+        "t1": 51.08
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "For weeks I watered our garden happily, yet every afternoon that locked chest pulled at my thoughts.",
+        "t0": 51.08,
+        "t1": 57.3
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Why would Zeus carve golden flowers across a box if nobody could ever admire what rested inside?",
+        "t0": 57.6,
+        "t1": 63.22
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Perhaps it held shining crowns or silk robes.",
+        "t0": 63.22,
+        "t1": 66.4
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Surely one tiny peek could hurt nobody.",
+        "t0": 66.4,
+        "t1": 69.36
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "One quiet afternoon while Epimetheus picked olives in the orchard, my fingers slipped the gold knot loose.",
+        "t0": 69.36,
+        "t1": 75.78
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Slowly I raised the heavy lid just an inch.",
+        "t0": 75.78,
+        "t1": 79.02
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Sunlight slanted across the floorboards while dust motes drifted above the lid.",
+        "t0": 79.02,
+        "t1": 83.44
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Immediately daylight inside our hall vanished beneath swirling shadow!",
+        "t0": 83.44,
+        "t1": 88.08
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "With a roar, dozens of winged shapes erupted past my hands.",
+        "t0": 88.08,
+        "t1": 92.26
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Greed, Envy, Sickness, Anger, and Sorrow swept out our window to scatter across the towns of Earth.",
+        "t0": 92.26,
+        "t1": 99.1
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Horrified by what my mistake had unleashed, I pushed the lid shut with all my strength and wept beside the chest.",
+        "t0": 99.1,
+        "t1": 105.96
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Wind slammed the shutters against the wall as shadows raced toward the valley.",
+        "t0": 105.96,
+        "t1": 110.7
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Just then, a tap sounded from within the wood: \"Please lift the cover once more, Pandora!\"",
+        "t0": 110.7,
+        "t1": 117.27
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Wiping my tears, I wondered whether one spirit waited beneath the lock.",
+        "t0": 117.57,
+        "t1": 122.57
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Trembling, I cracked the lid, and out floated a radiant glow named Hope.",
+        "t0": 122.57,
+        "t1": 127.93
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Circling our hall like morning sunshine, that light calmed my racing heart immediately.",
+        "t0": 127.93,
+        "t1": 133.93
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Even when troubles visit the world today, Hope stays with people as a bright spark helping every heart endure and heal.",
+        "t0": 133.93,
+        "t1": 141.87
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Warmth lingered around the hearth even after thunder rolled past the hills.",
+        "t0": 141.87,
+        "t1": 147.04
       }
     ]
   },

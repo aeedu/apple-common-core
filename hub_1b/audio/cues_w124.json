@@ -4,6 +4,106 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
+      "folios": [
+        6
+      ],
+      "strand": "literature",
+      "title": "The Bear and the Little Rabbit",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 43.051,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "\"Please let me share your warm cave!\" calls a rabbit.",
+          "t0": 2.68,
+          "t1": 6.7
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Outside, cold wind blows and white snow falls.",
+          "t0": 6.7,
+          "t1": 11.18
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "A big, brown bear sits inside his cave with a bowl of berries.",
+          "t0": 11.18,
+          "t1": 14.6
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "At first, the bear shakes his head.",
+          "t0": 14.6,
+          "t1": 18.48
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"This cave is only for me!\" he says.",
+          "t0": 18.48,
+          "t1": 20.94
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Then he sees the little rabbit shaking in the snow.",
+          "t0": 20.94,
+          "t1": 25.36
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The bear opens his door right away.",
+          "t0": 25.36,
+          "t1": 28.08
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "\"Come in, friend, and eat with me.\"",
+          "t0": 28.08,
+          "t1": 30.42
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Now both animals sit by the soft, dry leaves.",
+          "t0": 30.42,
+          "t1": 34.76
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "They share the berries together.",
+          "t0": 34.76,
+          "t1": 36.84
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "The rabbit gives a sweet carrot to the bear.",
+          "t0": 36.84,
+          "t1": 39.82
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "A kind friend brings joy on a snow day.",
+          "t0": 39.82,
+          "t1": 43.051
+        }
+      ]
+    },
     "p20": {
       "audio": "p20.mp3",
       "folio": 20,
@@ -104,103 +204,96 @@
         }
       ]
     },
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
+    "p08": {
+      "audio": "p08.mp3",
+      "folio": 8,
       "folios": [
-        6
+        8
       ],
-      "strand": "literature",
-      "title": "The Bear and the Little Rabbit",
+      "strand": "informational",
+      "title": "How Bears Sleep Through Winter",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "rate": "+0%",
-      "duration": 43.051,
+      "duration": 51.931,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "\"Please let me share your warm cave!\" calls a rabbit.",
-          "t0": 2.68,
-          "t1": 6.7
+          "text": "How does a big, brown bear live when snow covers the woods?",
+          "t0": 3.0,
+          "t1": 8.12
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Outside, cold wind blows and white snow falls.",
-          "t0": 6.7,
-          "t1": 11.18
+          "text": "In winter, berries and fish stay under the ice.",
+          "t0": 8.12,
+          "t1": 12.8
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "A big, brown bear sits inside his cave with a bowl of berries.",
-          "t0": 11.18,
-          "t1": 14.6
+          "text": "So the bear uses a smart plan to save energy.",
+          "t0": 12.8,
+          "t1": 16.6
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "At first, the bear shakes his head.",
-          "t0": 14.6,
-          "t1": 18.48
+          "text": "All summer and fall, the bear eats fish, nuts, and sweet fruit.",
+          "t0": 16.6,
+          "t1": 22.94
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "\"This cave is only for me!\" he says.",
-          "t0": 18.48,
-          "t1": 20.94
+          "text": "Its body stores fat under a thick, soft coat of fur.",
+          "t0": 22.94,
+          "t1": 27.6
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Then he sees the little rabbit shaking in the snow.",
-          "t0": 20.94,
-          "t1": 25.36
+          "text": "That fur and fat block the chill like a blanket!",
+          "t0": 27.6,
+          "t1": 31.38
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "The bear opens his door right away.",
-          "t0": 25.36,
-          "t1": 28.08
+          "text": "When snow falls, the bear finds a quiet cave under the rocks.",
+          "t0": 31.38,
+          "t1": 36.94
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "\"Come in, friend, and eat with me.\"",
-          "t0": 28.08,
-          "t1": 30.42
+          "text": "It curls up and sleeps for weeks.",
+          "t0": 36.94,
+          "t1": 39.86
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Now both animals sit by the soft, dry leaves.",
-          "t0": 30.42,
-          "t1": 34.76
+          "text": "It does not eat or drink during that rest.",
+          "t0": 39.86,
+          "t1": 43.24
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "They share the berries together.",
-          "t0": 34.76,
-          "t1": 36.84
+          "text": "In spring, warm, bright sunlight melts the snow.",
+          "t0": 43.24,
+          "t1": 47.52
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "The rabbit gives a sweet carrot to the bear.",
-          "t0": 36.84,
-          "t1": 39.82
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "A kind friend brings joy on a snow day.",
-          "t0": 39.82,
-          "t1": 43.051
+          "text": "The hungry bear wakes up and walks out to find food.",
+          "t0": 47.52,
+          "t1": 51.931
         }
       ]
     },
@@ -304,99 +397,6 @@
         }
       ]
     },
-    "p08": {
-      "audio": "p08.mp3",
-      "folio": 8,
-      "folios": [
-        8
-      ],
-      "strand": "informational",
-      "title": "How Bears Sleep Through Winter",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 51.931,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "How does a big, brown bear live when snow covers the woods?",
-          "t0": 3.0,
-          "t1": 8.12
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "In winter, berries and fish stay under the ice.",
-          "t0": 8.12,
-          "t1": 12.8
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "So the bear uses a smart plan to save energy.",
-          "t0": 12.8,
-          "t1": 16.6
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "All summer and fall, the bear eats fish, nuts, and sweet fruit.",
-          "t0": 16.6,
-          "t1": 22.94
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Its body stores fat under a thick, soft coat of fur.",
-          "t0": 22.94,
-          "t1": 27.6
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "That fur and fat block the chill like a blanket!",
-          "t0": 27.6,
-          "t1": 31.38
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "When snow falls, the bear finds a quiet cave under the rocks.",
-          "t0": 31.38,
-          "t1": 36.94
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "It curls up and sleeps for weeks.",
-          "t0": 36.94,
-          "t1": 39.86
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "It does not eat or drink during that rest.",
-          "t0": 39.86,
-          "t1": 43.24
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "In spring, warm, bright sunlight melts the snow.",
-          "t0": 43.24,
-          "t1": 47.52
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "The hungry bear wakes up and walks out to find food.",
-          "t0": 47.52,
-          "t1": 51.931
-        }
-      ]
-    },
     "p36": {
       "audio": "p36.mp3",
       "folio": 36,
@@ -494,78 +494,6 @@
           "text": "Now you have a healthy plant on your sill.",
           "t0": 39.08,
           "t1": 43.411
-        }
-      ]
-    },
-    "p52": {
-      "audio": "p52.mp3",
-      "folio": 52,
-      "folios": [
-        52
-      ],
-      "strand": "literature",
-      "title": "Walking in Our City Park",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 29.691,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "line",
-          "text": "In the center of our nice, green park,",
-          "t0": 2.5,
-          "t1": 5.76
-        },
-        {
-          "idx": 2,
-          "kind": "line",
-          "text": "Squirrels climb up the oak tree bark.",
-          "t0": 5.76,
-          "t1": 8.9
-        },
-        {
-          "idx": 3,
-          "kind": "line",
-          "text": "A gentle swan glides past the bridge,",
-          "t0": 8.9,
-          "t1": 12.66
-        },
-        {
-          "idx": 4,
-          "kind": "line",
-          "text": "And blue birds sing up on the ridge.",
-          "t0": 12.66,
-          "t1": 15.86
-        },
-        {
-          "idx": 5,
-          "kind": "line",
-          "text": "We sit on a bench with pencil and page,",
-          "t0": 15.86,
-          "t1": 19.04
-        },
-        {
-          "idx": 6,
-          "kind": "line",
-          "text": "And draw a bear upon a small stage.",
-          "t0": 19.04,
-          "t1": 22.6
-        },
-        {
-          "idx": 7,
-          "kind": "line",
-          "text": "A bright, red kite flies in the sky,",
-          "t0": 22.6,
-          "t1": 26.24
-        },
-        {
-          "idx": 8,
-          "kind": "line",
-          "text": "We smile and wave as friends walk by!",
-          "t0": 26.24,
-          "t1": 29.691
         }
       ]
     },
@@ -669,6 +597,78 @@
         }
       ]
     },
+    "p52": {
+      "audio": "p52.mp3",
+      "folio": 52,
+      "folios": [
+        52
+      ],
+      "strand": "literature",
+      "title": "Walking in Our City Park",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 29.691,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "line",
+          "text": "In the center of our nice, green park,",
+          "t0": 2.5,
+          "t1": 5.76
+        },
+        {
+          "idx": 2,
+          "kind": "line",
+          "text": "Squirrels climb up the oak tree bark.",
+          "t0": 5.76,
+          "t1": 8.9
+        },
+        {
+          "idx": 3,
+          "kind": "line",
+          "text": "A gentle swan glides past the bridge,",
+          "t0": 8.9,
+          "t1": 12.66
+        },
+        {
+          "idx": 4,
+          "kind": "line",
+          "text": "And blue birds sing up on the ridge.",
+          "t0": 12.66,
+          "t1": 15.86
+        },
+        {
+          "idx": 5,
+          "kind": "line",
+          "text": "We sit on a bench with pencil and page,",
+          "t0": 15.86,
+          "t1": 19.04
+        },
+        {
+          "idx": 6,
+          "kind": "line",
+          "text": "And draw a bear upon a small stage.",
+          "t0": 19.04,
+          "t1": 22.6
+        },
+        {
+          "idx": 7,
+          "kind": "line",
+          "text": "A bright, red kite flies in the sky,",
+          "t0": 22.6,
+          "t1": 26.24
+        },
+        {
+          "idx": 8,
+          "kind": "line",
+          "text": "We smile and wave as friends walk by!",
+          "t0": 26.24,
+          "t1": 29.691
+        }
+      ]
+    },
     "p46": {
       "audio": "p46.mp3",
       "folio": 46,
@@ -766,6 +766,106 @@
           "text": "The happy family enjoys breakfast together.",
           "t0": 40.56,
           "t1": 44.091
+        }
+      ]
+    },
+    "p54": {
+      "audio": "p54.mp3",
+      "folio": 54,
+      "folios": [
+        54
+      ],
+      "strand": "informational",
+      "title": "Reading Our Town Map",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 51.251,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "A map helps every family find places in town.",
+          "t0": 2.28,
+          "t1": 6.32
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Look at the four letters on the star in the corner.",
+          "t0": 6.32,
+          "t1": 10.32
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "N means north, S means south, E means east, and W means west.",
+          "t0": 10.32,
+          "t1": 15.46
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Every street and shop has a clear spot on the page.",
+          "t0": 15.46,
+          "t1": 21.58
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Start at our school on Main Street.",
+          "t0": 21.58,
+          "t1": 24.42
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Walk north one block to reach the big, quiet library.",
+          "t0": 24.42,
+          "t1": 27.68
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Kids read free books at the long tables inside.",
+          "t0": 27.68,
+          "t1": 32.9
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Walk east from the library to visit the green park.",
+          "t0": 32.9,
+          "t1": 36.68
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Children ride bikes along the path.",
+          "t0": 36.68,
+          "t1": 39.66
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "On the south side, a shop sells warm bread and sweet pies.",
+          "t0": 39.66,
+          "t1": 45.14
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Dad buys a fresh loaf for dinner.",
+          "t0": 45.14,
+          "t1": 47.78
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "A good map guides you home every time!",
+          "t0": 47.78,
+          "t1": 51.251
         }
       ]
     },
@@ -869,103 +969,103 @@
         }
       ]
     },
-    "p54": {
-      "audio": "p54.mp3",
-      "folio": 54,
+    "p68": {
+      "audio": "p68.mp3",
+      "folio": 68,
       "folios": [
-        54
+        68
       ],
       "strand": "informational",
-      "title": "Reading Our Town Map",
+      "title": "Sea Otters Float on Their Backs",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "rate": "+0%",
-      "duration": 51.251,
+      "duration": 53.131,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "A map helps every family find places in town.",
-          "t0": 2.28,
-          "t1": 6.32
+          "text": "Have you ever seen an otter sleep on the blue ocean?",
+          "t0": 3.14,
+          "t1": 7.54
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Look at the four letters on the star in the corner.",
-          "t0": 6.32,
-          "t1": 10.32
+          "text": "Otters live in cold water near the shore.",
+          "t0": 7.54,
+          "t1": 11.2
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "N means north, S means south, E means east, and W means west.",
-          "t0": 10.32,
-          "t1": 15.46
+          "text": "Thick, soft fur covers their bodies from head to tail.",
+          "t0": 11.2,
+          "t1": 16.14
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Every street and shop has a clear spot on the page.",
-          "t0": 15.46,
-          "t1": 21.58
+          "text": "Water never touches their dry skin underneath.",
+          "t0": 16.14,
+          "t1": 19.72
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Start at our school on Main Street.",
-          "t0": 21.58,
-          "t1": 24.42
+          "text": "At mealtime, an otter dives down to find a crab or a clam.",
+          "t0": 19.72,
+          "t1": 25.66
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Walk north one block to reach the big, quiet library.",
-          "t0": 24.42,
-          "t1": 27.68
+          "text": "It brings the food up with a flat, gray rock.",
+          "t0": 25.66,
+          "t1": 29.56
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Kids read free books at the long tables inside.",
-          "t0": 27.68,
-          "t1": 32.9
+          "text": "The otter floats on its back in the waves.",
+          "t0": 29.56,
+          "t1": 32.72
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Walk east from the library to visit the green park.",
-          "t0": 32.9,
-          "t1": 36.68
+          "text": "It sets the rock on its belly and taps the hard shell.",
+          "t0": 32.72,
+          "t1": 37.34
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Children ride bikes along the path.",
-          "t0": 36.68,
-          "t1": 39.66
+          "text": "At nap time, otters wrap long, green seaweed around their legs.",
+          "t0": 37.34,
+          "t1": 43.06
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "On the south side, a shop sells warm bread and sweet pies.",
-          "t0": 39.66,
-          "t1": 45.14
+          "text": "The seaweed holds them in one place.",
+          "t0": 43.06,
+          "t1": 46.14
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Dad buys a fresh loaf for dinner.",
-          "t0": 45.14,
-          "t1": 47.78
+          "text": "Two otters even hold hands while they sleep!",
+          "t0": 46.14,
+          "t1": 50.0
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "A good map guides you home every time!",
-          "t0": 47.78,
-          "t1": 51.251
+          "text": "Waves cannot push the pair apart.",
+          "t0": 50.0,
+          "t1": 53.131
         }
       ]
     },
@@ -1080,106 +1180,6 @@
           "text": "Jack",
           "t0": 46.38,
           "t1": 47.211
-        }
-      ]
-    },
-    "p68": {
-      "audio": "p68.mp3",
-      "folio": 68,
-      "folios": [
-        68
-      ],
-      "strand": "informational",
-      "title": "Sea Otters Float on Their Backs",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 53.131,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Have you ever seen an otter sleep on the blue ocean?",
-          "t0": 3.14,
-          "t1": 7.54
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Otters live in cold water near the shore.",
-          "t0": 7.54,
-          "t1": 11.2
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Thick, soft fur covers their bodies from head to tail.",
-          "t0": 11.2,
-          "t1": 16.14
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Water never touches their dry skin underneath.",
-          "t0": 16.14,
-          "t1": 19.72
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "At mealtime, an otter dives down to find a crab or a clam.",
-          "t0": 19.72,
-          "t1": 25.66
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "It brings the food up with a flat, gray rock.",
-          "t0": 25.66,
-          "t1": 29.56
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The otter floats on its back in the waves.",
-          "t0": 29.56,
-          "t1": 32.72
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "It sets the rock on its belly and taps the hard shell.",
-          "t0": 32.72,
-          "t1": 37.34
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "At nap time, otters wrap long, green seaweed around their legs.",
-          "t0": 37.34,
-          "t1": 43.06
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "The seaweed holds them in one place.",
-          "t0": 43.06,
-          "t1": 46.14
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Two otters even hold hands while they sleep!",
-          "t0": 46.14,
-          "t1": 50.0
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Waves cannot push the pair apart.",
-          "t0": 50.0,
-          "t1": 53.131
         }
       ]
     },
@@ -1546,6 +1546,106 @@
       "source_mode": "gemini_aoede_natural_v32"
     }
   },
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
+    "folios": [
+      6
+    ],
+    "strand": "literature",
+    "title": "The Bear and the Little Rabbit",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 43.051,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "\"Please let me share your warm cave!\" calls a rabbit.",
+        "t0": 2.68,
+        "t1": 6.7
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Outside, cold wind blows and white snow falls.",
+        "t0": 6.7,
+        "t1": 11.18
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "A big, brown bear sits inside his cave with a bowl of berries.",
+        "t0": 11.18,
+        "t1": 14.6
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "At first, the bear shakes his head.",
+        "t0": 14.6,
+        "t1": 18.48
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"This cave is only for me!\" he says.",
+        "t0": 18.48,
+        "t1": 20.94
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Then he sees the little rabbit shaking in the snow.",
+        "t0": 20.94,
+        "t1": 25.36
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The bear opens his door right away.",
+        "t0": 25.36,
+        "t1": 28.08
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "\"Come in, friend, and eat with me.\"",
+        "t0": 28.08,
+        "t1": 30.42
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Now both animals sit by the soft, dry leaves.",
+        "t0": 30.42,
+        "t1": 34.76
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "They share the berries together.",
+        "t0": 34.76,
+        "t1": 36.84
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "The rabbit gives a sweet carrot to the bear.",
+        "t0": 36.84,
+        "t1": 39.82
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "A kind friend brings joy on a snow day.",
+        "t0": 39.82,
+        "t1": 43.051
+      }
+    ]
+  },
   "p20": {
     "audio": "p20.mp3",
     "folio": 20,
@@ -1646,103 +1746,96 @@
       }
     ]
   },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
+  "p08": {
+    "audio": "p08.mp3",
+    "folio": 8,
     "folios": [
-      6
+      8
     ],
-    "strand": "literature",
-    "title": "The Bear and the Little Rabbit",
+    "strand": "informational",
+    "title": "How Bears Sleep Through Winter",
     "voice": "Aoede",
     "model": "gemini-2.5-pro-preview-tts",
     "rate": "+0%",
-    "duration": 43.051,
+    "duration": 51.931,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "\"Please let me share your warm cave!\" calls a rabbit.",
-        "t0": 2.68,
-        "t1": 6.7
+        "text": "How does a big, brown bear live when snow covers the woods?",
+        "t0": 3.0,
+        "t1": 8.12
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Outside, cold wind blows and white snow falls.",
-        "t0": 6.7,
-        "t1": 11.18
+        "text": "In winter, berries and fish stay under the ice.",
+        "t0": 8.12,
+        "t1": 12.8
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "A big, brown bear sits inside his cave with a bowl of berries.",
-        "t0": 11.18,
-        "t1": 14.6
+        "text": "So the bear uses a smart plan to save energy.",
+        "t0": 12.8,
+        "t1": 16.6
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "At first, the bear shakes his head.",
-        "t0": 14.6,
-        "t1": 18.48
+        "text": "All summer and fall, the bear eats fish, nuts, and sweet fruit.",
+        "t0": 16.6,
+        "t1": 22.94
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "\"This cave is only for me!\" he says.",
-        "t0": 18.48,
-        "t1": 20.94
+        "text": "Its body stores fat under a thick, soft coat of fur.",
+        "t0": 22.94,
+        "t1": 27.6
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Then he sees the little rabbit shaking in the snow.",
-        "t0": 20.94,
-        "t1": 25.36
+        "text": "That fur and fat block the chill like a blanket!",
+        "t0": 27.6,
+        "t1": 31.38
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "The bear opens his door right away.",
-        "t0": 25.36,
-        "t1": 28.08
+        "text": "When snow falls, the bear finds a quiet cave under the rocks.",
+        "t0": 31.38,
+        "t1": 36.94
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "\"Come in, friend, and eat with me.\"",
-        "t0": 28.08,
-        "t1": 30.42
+        "text": "It curls up and sleeps for weeks.",
+        "t0": 36.94,
+        "t1": 39.86
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Now both animals sit by the soft, dry leaves.",
-        "t0": 30.42,
-        "t1": 34.76
+        "text": "It does not eat or drink during that rest.",
+        "t0": 39.86,
+        "t1": 43.24
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "They share the berries together.",
-        "t0": 34.76,
-        "t1": 36.84
+        "text": "In spring, warm, bright sunlight melts the snow.",
+        "t0": 43.24,
+        "t1": 47.52
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "The rabbit gives a sweet carrot to the bear.",
-        "t0": 36.84,
-        "t1": 39.82
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "A kind friend brings joy on a snow day.",
-        "t0": 39.82,
-        "t1": 43.051
+        "text": "The hungry bear wakes up and walks out to find food.",
+        "t0": 47.52,
+        "t1": 51.931
       }
     ]
   },
@@ -1846,99 +1939,6 @@
       }
     ]
   },
-  "p08": {
-    "audio": "p08.mp3",
-    "folio": 8,
-    "folios": [
-      8
-    ],
-    "strand": "informational",
-    "title": "How Bears Sleep Through Winter",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 51.931,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "How does a big, brown bear live when snow covers the woods?",
-        "t0": 3.0,
-        "t1": 8.12
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "In winter, berries and fish stay under the ice.",
-        "t0": 8.12,
-        "t1": 12.8
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "So the bear uses a smart plan to save energy.",
-        "t0": 12.8,
-        "t1": 16.6
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "All summer and fall, the bear eats fish, nuts, and sweet fruit.",
-        "t0": 16.6,
-        "t1": 22.94
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Its body stores fat under a thick, soft coat of fur.",
-        "t0": 22.94,
-        "t1": 27.6
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "That fur and fat block the chill like a blanket!",
-        "t0": 27.6,
-        "t1": 31.38
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "When snow falls, the bear finds a quiet cave under the rocks.",
-        "t0": 31.38,
-        "t1": 36.94
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "It curls up and sleeps for weeks.",
-        "t0": 36.94,
-        "t1": 39.86
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "It does not eat or drink during that rest.",
-        "t0": 39.86,
-        "t1": 43.24
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "In spring, warm, bright sunlight melts the snow.",
-        "t0": 43.24,
-        "t1": 47.52
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "The hungry bear wakes up and walks out to find food.",
-        "t0": 47.52,
-        "t1": 51.931
-      }
-    ]
-  },
   "p36": {
     "audio": "p36.mp3",
     "folio": 36,
@@ -2036,78 +2036,6 @@
         "text": "Now you have a healthy plant on your sill.",
         "t0": 39.08,
         "t1": 43.411
-      }
-    ]
-  },
-  "p52": {
-    "audio": "p52.mp3",
-    "folio": 52,
-    "folios": [
-      52
-    ],
-    "strand": "literature",
-    "title": "Walking in Our City Park",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 29.691,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "line",
-        "text": "In the center of our nice, green park,",
-        "t0": 2.5,
-        "t1": 5.76
-      },
-      {
-        "idx": 2,
-        "kind": "line",
-        "text": "Squirrels climb up the oak tree bark.",
-        "t0": 5.76,
-        "t1": 8.9
-      },
-      {
-        "idx": 3,
-        "kind": "line",
-        "text": "A gentle swan glides past the bridge,",
-        "t0": 8.9,
-        "t1": 12.66
-      },
-      {
-        "idx": 4,
-        "kind": "line",
-        "text": "And blue birds sing up on the ridge.",
-        "t0": 12.66,
-        "t1": 15.86
-      },
-      {
-        "idx": 5,
-        "kind": "line",
-        "text": "We sit on a bench with pencil and page,",
-        "t0": 15.86,
-        "t1": 19.04
-      },
-      {
-        "idx": 6,
-        "kind": "line",
-        "text": "And draw a bear upon a small stage.",
-        "t0": 19.04,
-        "t1": 22.6
-      },
-      {
-        "idx": 7,
-        "kind": "line",
-        "text": "A bright, red kite flies in the sky,",
-        "t0": 22.6,
-        "t1": 26.24
-      },
-      {
-        "idx": 8,
-        "kind": "line",
-        "text": "We smile and wave as friends walk by!",
-        "t0": 26.24,
-        "t1": 29.691
       }
     ]
   },
@@ -2211,6 +2139,78 @@
       }
     ]
   },
+  "p52": {
+    "audio": "p52.mp3",
+    "folio": 52,
+    "folios": [
+      52
+    ],
+    "strand": "literature",
+    "title": "Walking in Our City Park",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 29.691,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "line",
+        "text": "In the center of our nice, green park,",
+        "t0": 2.5,
+        "t1": 5.76
+      },
+      {
+        "idx": 2,
+        "kind": "line",
+        "text": "Squirrels climb up the oak tree bark.",
+        "t0": 5.76,
+        "t1": 8.9
+      },
+      {
+        "idx": 3,
+        "kind": "line",
+        "text": "A gentle swan glides past the bridge,",
+        "t0": 8.9,
+        "t1": 12.66
+      },
+      {
+        "idx": 4,
+        "kind": "line",
+        "text": "And blue birds sing up on the ridge.",
+        "t0": 12.66,
+        "t1": 15.86
+      },
+      {
+        "idx": 5,
+        "kind": "line",
+        "text": "We sit on a bench with pencil and page,",
+        "t0": 15.86,
+        "t1": 19.04
+      },
+      {
+        "idx": 6,
+        "kind": "line",
+        "text": "And draw a bear upon a small stage.",
+        "t0": 19.04,
+        "t1": 22.6
+      },
+      {
+        "idx": 7,
+        "kind": "line",
+        "text": "A bright, red kite flies in the sky,",
+        "t0": 22.6,
+        "t1": 26.24
+      },
+      {
+        "idx": 8,
+        "kind": "line",
+        "text": "We smile and wave as friends walk by!",
+        "t0": 26.24,
+        "t1": 29.691
+      }
+    ]
+  },
   "p46": {
     "audio": "p46.mp3",
     "folio": 46,
@@ -2308,6 +2308,106 @@
         "text": "The happy family enjoys breakfast together.",
         "t0": 40.56,
         "t1": 44.091
+      }
+    ]
+  },
+  "p54": {
+    "audio": "p54.mp3",
+    "folio": 54,
+    "folios": [
+      54
+    ],
+    "strand": "informational",
+    "title": "Reading Our Town Map",
+    "voice": "Aoede",
+    "model": "gemini-2.5-pro-preview-tts",
+    "rate": "+0%",
+    "duration": 51.251,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "A map helps every family find places in town.",
+        "t0": 2.28,
+        "t1": 6.32
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Look at the four letters on the star in the corner.",
+        "t0": 6.32,
+        "t1": 10.32
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "N means north, S means south, E means east, and W means west.",
+        "t0": 10.32,
+        "t1": 15.46
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Every street and shop has a clear spot on the page.",
+        "t0": 15.46,
+        "t1": 21.58
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Start at our school on Main Street.",
+        "t0": 21.58,
+        "t1": 24.42
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Walk north one block to reach the big, quiet library.",
+        "t0": 24.42,
+        "t1": 27.68
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Kids read free books at the long tables inside.",
+        "t0": 27.68,
+        "t1": 32.9
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Walk east from the library to visit the green park.",
+        "t0": 32.9,
+        "t1": 36.68
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Children ride bikes along the path.",
+        "t0": 36.68,
+        "t1": 39.66
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "On the south side, a shop sells warm bread and sweet pies.",
+        "t0": 39.66,
+        "t1": 45.14
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Dad buys a fresh loaf for dinner.",
+        "t0": 45.14,
+        "t1": 47.78
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "A good map guides you home every time!",
+        "t0": 47.78,
+        "t1": 51.251
       }
     ]
   },
@@ -2411,103 +2511,103 @@
       }
     ]
   },
-  "p54": {
-    "audio": "p54.mp3",
-    "folio": 54,
+  "p68": {
+    "audio": "p68.mp3",
+    "folio": 68,
     "folios": [
-      54
+      68
     ],
     "strand": "informational",
-    "title": "Reading Our Town Map",
+    "title": "Sea Otters Float on Their Backs",
     "voice": "Aoede",
     "model": "gemini-2.5-pro-preview-tts",
     "rate": "+0%",
-    "duration": 51.251,
+    "duration": 53.131,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "A map helps every family find places in town.",
-        "t0": 2.28,
-        "t1": 6.32
+        "text": "Have you ever seen an otter sleep on the blue ocean?",
+        "t0": 3.14,
+        "t1": 7.54
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Look at the four letters on the star in the corner.",
-        "t0": 6.32,
-        "t1": 10.32
+        "text": "Otters live in cold water near the shore.",
+        "t0": 7.54,
+        "t1": 11.2
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "N means north, S means south, E means east, and W means west.",
-        "t0": 10.32,
-        "t1": 15.46
+        "text": "Thick, soft fur covers their bodies from head to tail.",
+        "t0": 11.2,
+        "t1": 16.14
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Every street and shop has a clear spot on the page.",
-        "t0": 15.46,
-        "t1": 21.58
+        "text": "Water never touches their dry skin underneath.",
+        "t0": 16.14,
+        "t1": 19.72
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Start at our school on Main Street.",
-        "t0": 21.58,
-        "t1": 24.42
+        "text": "At mealtime, an otter dives down to find a crab or a clam.",
+        "t0": 19.72,
+        "t1": 25.66
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Walk north one block to reach the big, quiet library.",
-        "t0": 24.42,
-        "t1": 27.68
+        "text": "It brings the food up with a flat, gray rock.",
+        "t0": 25.66,
+        "t1": 29.56
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Kids read free books at the long tables inside.",
-        "t0": 27.68,
-        "t1": 32.9
+        "text": "The otter floats on its back in the waves.",
+        "t0": 29.56,
+        "t1": 32.72
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Walk east from the library to visit the green park.",
-        "t0": 32.9,
-        "t1": 36.68
+        "text": "It sets the rock on its belly and taps the hard shell.",
+        "t0": 32.72,
+        "t1": 37.34
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Children ride bikes along the path.",
-        "t0": 36.68,
-        "t1": 39.66
+        "text": "At nap time, otters wrap long, green seaweed around their legs.",
+        "t0": 37.34,
+        "t1": 43.06
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "On the south side, a shop sells warm bread and sweet pies.",
-        "t0": 39.66,
-        "t1": 45.14
+        "text": "The seaweed holds them in one place.",
+        "t0": 43.06,
+        "t1": 46.14
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Dad buys a fresh loaf for dinner.",
-        "t0": 45.14,
-        "t1": 47.78
+        "text": "Two otters even hold hands while they sleep!",
+        "t0": 46.14,
+        "t1": 50.0
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "A good map guides you home every time!",
-        "t0": 47.78,
-        "t1": 51.251
+        "text": "Waves cannot push the pair apart.",
+        "t0": 50.0,
+        "t1": 53.131
       }
     ]
   },
@@ -2622,106 +2722,6 @@
         "text": "Jack",
         "t0": 46.38,
         "t1": 47.211
-      }
-    ]
-  },
-  "p68": {
-    "audio": "p68.mp3",
-    "folio": 68,
-    "folios": [
-      68
-    ],
-    "strand": "informational",
-    "title": "Sea Otters Float on Their Backs",
-    "voice": "Aoede",
-    "model": "gemini-2.5-pro-preview-tts",
-    "rate": "+0%",
-    "duration": 53.131,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Have you ever seen an otter sleep on the blue ocean?",
-        "t0": 3.14,
-        "t1": 7.54
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Otters live in cold water near the shore.",
-        "t0": 7.54,
-        "t1": 11.2
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Thick, soft fur covers their bodies from head to tail.",
-        "t0": 11.2,
-        "t1": 16.14
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Water never touches their dry skin underneath.",
-        "t0": 16.14,
-        "t1": 19.72
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "At mealtime, an otter dives down to find a crab or a clam.",
-        "t0": 19.72,
-        "t1": 25.66
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "It brings the food up with a flat, gray rock.",
-        "t0": 25.66,
-        "t1": 29.56
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The otter floats on its back in the waves.",
-        "t0": 29.56,
-        "t1": 32.72
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "It sets the rock on its belly and taps the hard shell.",
-        "t0": 32.72,
-        "t1": 37.34
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "At nap time, otters wrap long, green seaweed around their legs.",
-        "t0": 37.34,
-        "t1": 43.06
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "The seaweed holds them in one place.",
-        "t0": 43.06,
-        "t1": 46.14
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Two otters even hold hands while they sleep!",
-        "t0": 46.14,
-        "t1": 50.0
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Waves cannot push the pair apart.",
-        "t0": 50.0,
-        "t1": 53.131
       }
     ]
   },

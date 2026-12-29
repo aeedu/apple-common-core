@@ -190,6 +190,92 @@
         }
       ]
     },
+    "p22": {
+      "audio": "p22.mp3",
+      "folio": 22,
+      "folios": [
+        22
+      ],
+      "strand": "informational",
+      "title": "Green Trees Give Us Clean Air",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 31.08,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Look at the trees along our street.",
+          "t0": 2.3,
+          "t1": 4.74
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Trees work for people and animals every day.",
+          "t0": 4.74,
+          "t1": 7.82
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Their leaves make shade on summer afternoons.",
+          "t0": 7.82,
+          "t1": 10.98
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Families sit under the branches to rest.",
+          "t0": 10.98,
+          "t1": 13.74
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Trees also help us breathe air.",
+          "t0": 13.74,
+          "t1": 16.02
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Leaves take in dust and send out air for us.",
+          "t0": 16.02,
+          "t1": 19.16
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Roots hold the soil in place when rain falls.",
+          "t0": 19.16,
+          "t1": 22.36
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Birds build nests in the branches.",
+          "t0": 22.36,
+          "t1": 24.78
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Squirrels eat nuts and seeds from the tree.",
+          "t0": 24.78,
+          "t1": 27.68
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "When we plant a tree, we help the Earth.",
+          "t0": 27.68,
+          "t1": 31.08
+        }
+      ]
+    },
     "p06": {
       "audio": "p06.mp3",
       "folio": 6,
@@ -280,185 +366,6 @@
           "text": "Everyone sings, and Grandma makes a wish.",
           "t0": 28.8,
           "t1": 32.11
-        }
-      ]
-    },
-    "p22": {
-      "audio": "p22.mp3",
-      "folio": 22,
-      "folios": [
-        22
-      ],
-      "strand": "informational",
-      "title": "Green Trees Give Us Clean Air",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 31.08,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Look at the trees along our street.",
-          "t0": 2.3,
-          "t1": 4.74
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Trees work for people and animals every day.",
-          "t0": 4.74,
-          "t1": 7.82
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Their leaves make shade on summer afternoons.",
-          "t0": 7.82,
-          "t1": 10.98
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Families sit under the branches to rest.",
-          "t0": 10.98,
-          "t1": 13.74
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Trees also help us breathe air.",
-          "t0": 13.74,
-          "t1": 16.02
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Leaves take in dust and send out air for us.",
-          "t0": 16.02,
-          "t1": 19.16
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Roots hold the soil in place when rain falls.",
-          "t0": 19.16,
-          "t1": 22.36
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Birds build nests in the branches.",
-          "t0": 22.36,
-          "t1": 24.78
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Squirrels eat nuts and seeds from the tree.",
-          "t0": 24.78,
-          "t1": 27.68
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "When we plant a tree, we help the Earth.",
-          "t0": 27.68,
-          "t1": 31.08
-        }
-      ]
-    },
-    "p34": {
-      "audio": "p34.mp3",
-      "folio": 34,
-      "folios": [
-        34
-      ],
-      "strand": "literature",
-      "title": "Stone Soup in the Town Square",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 32.95,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "A traveler walks down a road in a coat.",
-          "t0": 2.18,
-          "t1": 5.16
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "He knocks on doors, but people keep their food inside.",
-          "t0": 5.16,
-          "t1": 8.9
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "So the traveler sets a pot in the square.",
-          "t0": 8.9,
-          "t1": 11.76
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "He fills it with water and drops in a stone.",
-          "t0": 11.76,
-          "t1": 14.82
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "\"I am making soup,\" he tells the crowd.",
-          "t0": 14.82,
-          "t1": 17.68
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "\"It just needs a bit of carrot.\"",
-          "t0": 17.68,
-          "t1": 19.94
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "A woman brings carrots from her basket.",
-          "t0": 19.94,
-          "t1": 22.46
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "A baker adds beans and bread.",
-          "t0": 22.46,
-          "t1": 24.92
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Soon steam rises from the pot.",
-          "t0": 24.92,
-          "t1": 27.26
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Every neighbor brings a bowl to the table.",
-          "t0": 27.26,
-          "t1": 30.18
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Sharing turns a stone into a feast.",
-          "t0": 30.18,
-          "t1": 32.95
         }
       ]
     },
@@ -634,6 +541,99 @@
         }
       ]
     },
+    "p34": {
+      "audio": "p34.mp3",
+      "folio": 34,
+      "folios": [
+        34
+      ],
+      "strand": "literature",
+      "title": "Stone Soup in the Town Square",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 32.95,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "A traveler walks down a road in a coat.",
+          "t0": 2.18,
+          "t1": 5.16
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "He knocks on doors, but people keep their food inside.",
+          "t0": 5.16,
+          "t1": 8.9
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "So the traveler sets a pot in the square.",
+          "t0": 8.9,
+          "t1": 11.76
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "He fills it with water and drops in a stone.",
+          "t0": 11.76,
+          "t1": 14.82
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"I am making soup,\" he tells the crowd.",
+          "t0": 14.82,
+          "t1": 17.68
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"It just needs a bit of carrot.\"",
+          "t0": 17.68,
+          "t1": 19.94
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "A woman brings carrots from her basket.",
+          "t0": 19.94,
+          "t1": 22.46
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "A baker adds beans and bread.",
+          "t0": 22.46,
+          "t1": 24.92
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Soon steam rises from the pot.",
+          "t0": 24.92,
+          "t1": 27.26
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Every neighbor brings a bowl to the table.",
+          "t0": 27.26,
+          "t1": 30.18
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Sharing turns a stone into a feast.",
+          "t0": 30.18,
+          "t1": 32.95
+        }
+      ]
+    },
     "p52": {
       "audio": "p52.mp3",
       "folio": 52,
@@ -703,6 +703,192 @@
           "text": "Until the stars come out at night!",
           "t0": 28.5,
           "t1": 31.811
+        }
+      ]
+    },
+    "p80": {
+      "audio": "p80.mp3",
+      "folio": 80,
+      "folios": [
+        80
+      ],
+      "strand": "literature",
+      "title": "The Squirrel in the Purple Coat",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 29.3,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "In the woods lives a squirrel named Pip.",
+          "t0": 1.94,
+          "t1": 4.8
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Pip wears a purple coat over his fur.",
+          "t0": 4.8,
+          "t1": 7.24
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Each morning, he brushes his tail before lunch.",
+          "t0": 7.24,
+          "t1": 10.38
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Then he fills his pockets with nuts.",
+          "t0": 10.38,
+          "t1": 12.82
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"Hello, Pip,\" chirps a bird on a fern.",
+          "t0": 12.82,
+          "t1": 15.6
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"My wings feel cold in this wind!\"",
+          "t0": 15.6,
+          "t1": 18.18
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Pip opens his door inside the oak tree.",
+          "t0": 18.18,
+          "t1": 20.72
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "He pulls out a scarf of wool.",
+          "t0": 20.72,
+          "t1": 22.72
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "The bird puts on the scarf and sings on a branch.",
+          "t0": 22.72,
+          "t1": 25.98
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Pip buttons up his coat and pours two cups of tea.",
+          "t0": 25.98,
+          "t1": 29.3
+        }
+      ]
+    },
+    "p68": {
+      "audio": "p68.mp3",
+      "folio": 68,
+      "folios": [
+        68
+      ],
+      "strand": "literature",
+      "title": "Our Family Thanksgiving Table",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 35.67,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "November 26, 2026",
+          "t0": 2.4,
+          "t1": 4.3
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Dear Aunt Grace,",
+          "t0": 4.3,
+          "t1": 5.8
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Happy Thanksgiving from our home in New York.",
+          "t0": 5.8,
+          "t1": 7.94
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "All morning, Dad cooks a turkey in the kitchen.",
+          "t0": 7.94,
+          "t1": 11.82
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "I help Mom set forks and plates on the table.",
+          "t0": 11.82,
+          "t1": 16.64
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Grandma brings corn bread and apple pie from her farm.",
+          "t0": 16.64,
+          "t1": 20.0
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "My sister draws paper leaves for every chair.",
+          "t0": 20.0,
+          "t1": 23.04
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Before we eat, each person shares one thing we are thankful for.",
+          "t0": 23.04,
+          "t1": 27.24
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "After dinner, we watch football and play games in the yard.",
+          "t0": 27.24,
+          "t1": 31.3
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "We miss you today and send a hug.",
+          "t0": 31.3,
+          "t1": 33.78
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Love,",
+          "t0": 33.78,
+          "t1": 34.74
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Luke",
+          "t0": 34.74,
+          "t1": 35.67
         }
       ]
     },
@@ -892,192 +1078,6 @@
         }
       ]
     },
-    "p68": {
-      "audio": "p68.mp3",
-      "folio": 68,
-      "folios": [
-        68
-      ],
-      "strand": "literature",
-      "title": "Our Family Thanksgiving Table",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 35.67,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "November 26, 2026",
-          "t0": 2.4,
-          "t1": 4.3
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Dear Aunt Grace,",
-          "t0": 4.3,
-          "t1": 5.8
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Happy Thanksgiving from our home in New York.",
-          "t0": 5.8,
-          "t1": 7.94
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "All morning, Dad cooks a turkey in the kitchen.",
-          "t0": 7.94,
-          "t1": 11.82
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "I help Mom set forks and plates on the table.",
-          "t0": 11.82,
-          "t1": 16.64
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Grandma brings corn bread and apple pie from her farm.",
-          "t0": 16.64,
-          "t1": 20.0
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "My sister draws paper leaves for every chair.",
-          "t0": 20.0,
-          "t1": 23.04
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Before we eat, each person shares one thing we are thankful for.",
-          "t0": 23.04,
-          "t1": 27.24
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "After dinner, we watch football and play games in the yard.",
-          "t0": 27.24,
-          "t1": 31.3
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "We miss you today and send a hug.",
-          "t0": 31.3,
-          "t1": 33.78
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Love,",
-          "t0": 33.78,
-          "t1": 34.74
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Luke",
-          "t0": 34.74,
-          "t1": 35.67
-        }
-      ]
-    },
-    "p80": {
-      "audio": "p80.mp3",
-      "folio": 80,
-      "folios": [
-        80
-      ],
-      "strand": "literature",
-      "title": "The Squirrel in the Purple Coat",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 29.3,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "In the woods lives a squirrel named Pip.",
-          "t0": 1.94,
-          "t1": 4.8
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Pip wears a purple coat over his fur.",
-          "t0": 4.8,
-          "t1": 7.24
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Each morning, he brushes his tail before lunch.",
-          "t0": 7.24,
-          "t1": 10.38
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Then he fills his pockets with nuts.",
-          "t0": 10.38,
-          "t1": 12.82
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "\"Hello, Pip,\" chirps a bird on a fern.",
-          "t0": 12.82,
-          "t1": 15.6
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "\"My wings feel cold in this wind!\"",
-          "t0": 15.6,
-          "t1": 18.18
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Pip opens his door inside the oak tree.",
-          "t0": 18.18,
-          "t1": 20.72
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "He pulls out a scarf of wool.",
-          "t0": 20.72,
-          "t1": 22.72
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "The bird puts on the scarf and sings on a branch.",
-          "t0": 22.72,
-          "t1": 25.98
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Pip buttons up his coat and pours two cups of tea.",
-          "t0": 25.98,
-          "t1": 29.3
-        }
-      ]
-    },
     "p82": {
       "audio": "p82.mp3",
       "folio": 82,
@@ -1161,92 +1161,6 @@
           "text": "Both turtles like sun and water.",
           "t0": 25.86,
           "t1": 28.35
-        }
-      ]
-    },
-    "p92": {
-      "audio": "p92.mp3",
-      "folio": 92,
-      "folios": [
-        92
-      ],
-      "strand": "literature",
-      "title": "The Warm Sun and the North Wind",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 35.6,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "The North Wind and the Sun watch a man walk down a road.",
-          "t0": 2.46,
-          "t1": 6.7
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "The man wears a cloak.",
-          "t0": 6.7,
-          "t1": 8.24
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "\"I am stronger than you,\" brags the Wind.",
-          "t0": 8.24,
-          "t1": 10.78
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "\"Let us see who makes that man take off his cloak.\"",
-          "t0": 10.78,
-          "t1": 14.9
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "First, the Wind blows through the trees.",
-          "t0": 14.9,
-          "t1": 17.92
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Air shakes the branches, so the man wraps his cloak tight.",
-          "t0": 17.92,
-          "t1": 22.0
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The Wind puffs and puffs, yet the coat stays on.",
-          "t0": 22.0,
-          "t1": 25.6
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Next, the Sun shines down from the sky.",
-          "t0": 25.6,
-          "t1": 28.8
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Soon the man feels warm and takes off his cloak with a smile.",
-          "t0": 28.8,
-          "t1": 32.86
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Gentle words work better than force.",
-          "t0": 32.86,
-          "t1": 35.6
         }
       ]
     },
@@ -1342,6 +1256,92 @@
           "t1": 34.28
         }
       ]
+    },
+    "p92": {
+      "audio": "p92.mp3",
+      "folio": 92,
+      "folios": [
+        92
+      ],
+      "strand": "literature",
+      "title": "The Warm Sun and the North Wind",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 35.6,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "The North Wind and the Sun watch a man walk down a road.",
+          "t0": 2.46,
+          "t1": 6.7
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "The man wears a cloak.",
+          "t0": 6.7,
+          "t1": 8.24
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"I am stronger than you,\" brags the Wind.",
+          "t0": 8.24,
+          "t1": 10.78
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "\"Let us see who makes that man take off his cloak.\"",
+          "t0": 10.78,
+          "t1": 14.9
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "First, the Wind blows through the trees.",
+          "t0": 14.9,
+          "t1": 17.92
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Air shakes the branches, so the man wraps his cloak tight.",
+          "t0": 17.92,
+          "t1": 22.0
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The Wind puffs and puffs, yet the coat stays on.",
+          "t0": 22.0,
+          "t1": 25.6
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Next, the Sun shines down from the sky.",
+          "t0": 25.6,
+          "t1": 28.8
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Soon the man feels warm and takes off his cloak with a smile.",
+          "t0": 28.8,
+          "t1": 32.86
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Gentle words work better than force.",
+          "t0": 32.86,
+          "t1": 35.6
+        }
+      ]
     }
   },
   "openers": {
@@ -1385,16 +1385,6 @@
       "text": "Unit 4. Day Sky & Night Sky Wonders · Long i & Long u. Read Long i (kite, light, sky) and Long u (flute, cube, new). Read a rhyming kite poem and discover why the moon shines at night.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u6_opener": {
-      "audio": "u6_opener.mp3",
-      "unit_num": 6,
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "rate": "+0%",
-      "duration": 22.011,
-      "text": "Unit 6. Woodland Friends & Water Homes · er, ir & ur. Read Bossy R teams er (fern), ir (bird, shirt), and ur (nurse, surf). Read a squirrel fantasy story and compare pond turtles and sea turtles.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u5_opener": {
       "audio": "u5_opener.mp3",
       "unit_num": 5,
@@ -1403,6 +1393,16 @@
       "rate": "+0%",
       "duration": 24.371,
       "text": "Unit 5. Farms, Harvest & Giving Thanks · ar and or. Read and spell Bossy R words with ar (barn, star, jar) and or (corn, horn). Read a George Washington Carver biography and a Thanksgiving letter.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u6_opener": {
+      "audio": "u6_opener.mp3",
+      "unit_num": 6,
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "rate": "+0%",
+      "duration": 22.011,
+      "text": "Unit 6. Woodland Friends & Water Homes · er, ir & ur. Read Bossy R teams er (fern), ir (bird, shirt), and ur (nurse, surf). Read a squirrel fantasy story and compare pond turtles and sea turtles.",
       "source_mode": "gemini_aoede_natural_v32"
     }
   },
@@ -1592,6 +1592,92 @@
       }
     ]
   },
+  "p22": {
+    "audio": "p22.mp3",
+    "folio": 22,
+    "folios": [
+      22
+    ],
+    "strand": "informational",
+    "title": "Green Trees Give Us Clean Air",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 31.08,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Look at the trees along our street.",
+        "t0": 2.3,
+        "t1": 4.74
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Trees work for people and animals every day.",
+        "t0": 4.74,
+        "t1": 7.82
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Their leaves make shade on summer afternoons.",
+        "t0": 7.82,
+        "t1": 10.98
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Families sit under the branches to rest.",
+        "t0": 10.98,
+        "t1": 13.74
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Trees also help us breathe air.",
+        "t0": 13.74,
+        "t1": 16.02
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Leaves take in dust and send out air for us.",
+        "t0": 16.02,
+        "t1": 19.16
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Roots hold the soil in place when rain falls.",
+        "t0": 19.16,
+        "t1": 22.36
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Birds build nests in the branches.",
+        "t0": 22.36,
+        "t1": 24.78
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Squirrels eat nuts and seeds from the tree.",
+        "t0": 24.78,
+        "t1": 27.68
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "When we plant a tree, we help the Earth.",
+        "t0": 27.68,
+        "t1": 31.08
+      }
+    ]
+  },
   "p06": {
     "audio": "p06.mp3",
     "folio": 6,
@@ -1682,185 +1768,6 @@
         "text": "Everyone sings, and Grandma makes a wish.",
         "t0": 28.8,
         "t1": 32.11
-      }
-    ]
-  },
-  "p22": {
-    "audio": "p22.mp3",
-    "folio": 22,
-    "folios": [
-      22
-    ],
-    "strand": "informational",
-    "title": "Green Trees Give Us Clean Air",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 31.08,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Look at the trees along our street.",
-        "t0": 2.3,
-        "t1": 4.74
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Trees work for people and animals every day.",
-        "t0": 4.74,
-        "t1": 7.82
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Their leaves make shade on summer afternoons.",
-        "t0": 7.82,
-        "t1": 10.98
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Families sit under the branches to rest.",
-        "t0": 10.98,
-        "t1": 13.74
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Trees also help us breathe air.",
-        "t0": 13.74,
-        "t1": 16.02
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Leaves take in dust and send out air for us.",
-        "t0": 16.02,
-        "t1": 19.16
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Roots hold the soil in place when rain falls.",
-        "t0": 19.16,
-        "t1": 22.36
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Birds build nests in the branches.",
-        "t0": 22.36,
-        "t1": 24.78
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Squirrels eat nuts and seeds from the tree.",
-        "t0": 24.78,
-        "t1": 27.68
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "When we plant a tree, we help the Earth.",
-        "t0": 27.68,
-        "t1": 31.08
-      }
-    ]
-  },
-  "p34": {
-    "audio": "p34.mp3",
-    "folio": 34,
-    "folios": [
-      34
-    ],
-    "strand": "literature",
-    "title": "Stone Soup in the Town Square",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 32.95,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "A traveler walks down a road in a coat.",
-        "t0": 2.18,
-        "t1": 5.16
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "He knocks on doors, but people keep their food inside.",
-        "t0": 5.16,
-        "t1": 8.9
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "So the traveler sets a pot in the square.",
-        "t0": 8.9,
-        "t1": 11.76
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "He fills it with water and drops in a stone.",
-        "t0": 11.76,
-        "t1": 14.82
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "\"I am making soup,\" he tells the crowd.",
-        "t0": 14.82,
-        "t1": 17.68
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "\"It just needs a bit of carrot.\"",
-        "t0": 17.68,
-        "t1": 19.94
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "A woman brings carrots from her basket.",
-        "t0": 19.94,
-        "t1": 22.46
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "A baker adds beans and bread.",
-        "t0": 22.46,
-        "t1": 24.92
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Soon steam rises from the pot.",
-        "t0": 24.92,
-        "t1": 27.26
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Every neighbor brings a bowl to the table.",
-        "t0": 27.26,
-        "t1": 30.18
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Sharing turns a stone into a feast.",
-        "t0": 30.18,
-        "t1": 32.95
       }
     ]
   },
@@ -2036,6 +1943,99 @@
       }
     ]
   },
+  "p34": {
+    "audio": "p34.mp3",
+    "folio": 34,
+    "folios": [
+      34
+    ],
+    "strand": "literature",
+    "title": "Stone Soup in the Town Square",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 32.95,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "A traveler walks down a road in a coat.",
+        "t0": 2.18,
+        "t1": 5.16
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "He knocks on doors, but people keep their food inside.",
+        "t0": 5.16,
+        "t1": 8.9
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "So the traveler sets a pot in the square.",
+        "t0": 8.9,
+        "t1": 11.76
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "He fills it with water and drops in a stone.",
+        "t0": 11.76,
+        "t1": 14.82
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"I am making soup,\" he tells the crowd.",
+        "t0": 14.82,
+        "t1": 17.68
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"It just needs a bit of carrot.\"",
+        "t0": 17.68,
+        "t1": 19.94
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "A woman brings carrots from her basket.",
+        "t0": 19.94,
+        "t1": 22.46
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "A baker adds beans and bread.",
+        "t0": 22.46,
+        "t1": 24.92
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Soon steam rises from the pot.",
+        "t0": 24.92,
+        "t1": 27.26
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Every neighbor brings a bowl to the table.",
+        "t0": 27.26,
+        "t1": 30.18
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Sharing turns a stone into a feast.",
+        "t0": 30.18,
+        "t1": 32.95
+      }
+    ]
+  },
   "p52": {
     "audio": "p52.mp3",
     "folio": 52,
@@ -2105,6 +2105,192 @@
         "text": "Until the stars come out at night!",
         "t0": 28.5,
         "t1": 31.811
+      }
+    ]
+  },
+  "p80": {
+    "audio": "p80.mp3",
+    "folio": 80,
+    "folios": [
+      80
+    ],
+    "strand": "literature",
+    "title": "The Squirrel in the Purple Coat",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 29.3,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "In the woods lives a squirrel named Pip.",
+        "t0": 1.94,
+        "t1": 4.8
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Pip wears a purple coat over his fur.",
+        "t0": 4.8,
+        "t1": 7.24
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Each morning, he brushes his tail before lunch.",
+        "t0": 7.24,
+        "t1": 10.38
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Then he fills his pockets with nuts.",
+        "t0": 10.38,
+        "t1": 12.82
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"Hello, Pip,\" chirps a bird on a fern.",
+        "t0": 12.82,
+        "t1": 15.6
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"My wings feel cold in this wind!\"",
+        "t0": 15.6,
+        "t1": 18.18
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Pip opens his door inside the oak tree.",
+        "t0": 18.18,
+        "t1": 20.72
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "He pulls out a scarf of wool.",
+        "t0": 20.72,
+        "t1": 22.72
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "The bird puts on the scarf and sings on a branch.",
+        "t0": 22.72,
+        "t1": 25.98
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Pip buttons up his coat and pours two cups of tea.",
+        "t0": 25.98,
+        "t1": 29.3
+      }
+    ]
+  },
+  "p68": {
+    "audio": "p68.mp3",
+    "folio": 68,
+    "folios": [
+      68
+    ],
+    "strand": "literature",
+    "title": "Our Family Thanksgiving Table",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 35.67,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "November 26, 2026",
+        "t0": 2.4,
+        "t1": 4.3
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Dear Aunt Grace,",
+        "t0": 4.3,
+        "t1": 5.8
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Happy Thanksgiving from our home in New York.",
+        "t0": 5.8,
+        "t1": 7.94
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "All morning, Dad cooks a turkey in the kitchen.",
+        "t0": 7.94,
+        "t1": 11.82
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "I help Mom set forks and plates on the table.",
+        "t0": 11.82,
+        "t1": 16.64
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Grandma brings corn bread and apple pie from her farm.",
+        "t0": 16.64,
+        "t1": 20.0
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "My sister draws paper leaves for every chair.",
+        "t0": 20.0,
+        "t1": 23.04
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Before we eat, each person shares one thing we are thankful for.",
+        "t0": 23.04,
+        "t1": 27.24
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "After dinner, we watch football and play games in the yard.",
+        "t0": 27.24,
+        "t1": 31.3
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "We miss you today and send a hug.",
+        "t0": 31.3,
+        "t1": 33.78
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Love,",
+        "t0": 33.78,
+        "t1": 34.74
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Luke",
+        "t0": 34.74,
+        "t1": 35.67
       }
     ]
   },
@@ -2294,192 +2480,6 @@
       }
     ]
   },
-  "p68": {
-    "audio": "p68.mp3",
-    "folio": 68,
-    "folios": [
-      68
-    ],
-    "strand": "literature",
-    "title": "Our Family Thanksgiving Table",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 35.67,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "November 26, 2026",
-        "t0": 2.4,
-        "t1": 4.3
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Dear Aunt Grace,",
-        "t0": 4.3,
-        "t1": 5.8
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Happy Thanksgiving from our home in New York.",
-        "t0": 5.8,
-        "t1": 7.94
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "All morning, Dad cooks a turkey in the kitchen.",
-        "t0": 7.94,
-        "t1": 11.82
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "I help Mom set forks and plates on the table.",
-        "t0": 11.82,
-        "t1": 16.64
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Grandma brings corn bread and apple pie from her farm.",
-        "t0": 16.64,
-        "t1": 20.0
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "My sister draws paper leaves for every chair.",
-        "t0": 20.0,
-        "t1": 23.04
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Before we eat, each person shares one thing we are thankful for.",
-        "t0": 23.04,
-        "t1": 27.24
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "After dinner, we watch football and play games in the yard.",
-        "t0": 27.24,
-        "t1": 31.3
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "We miss you today and send a hug.",
-        "t0": 31.3,
-        "t1": 33.78
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Love,",
-        "t0": 33.78,
-        "t1": 34.74
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Luke",
-        "t0": 34.74,
-        "t1": 35.67
-      }
-    ]
-  },
-  "p80": {
-    "audio": "p80.mp3",
-    "folio": 80,
-    "folios": [
-      80
-    ],
-    "strand": "literature",
-    "title": "The Squirrel in the Purple Coat",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 29.3,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "In the woods lives a squirrel named Pip.",
-        "t0": 1.94,
-        "t1": 4.8
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Pip wears a purple coat over his fur.",
-        "t0": 4.8,
-        "t1": 7.24
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Each morning, he brushes his tail before lunch.",
-        "t0": 7.24,
-        "t1": 10.38
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Then he fills his pockets with nuts.",
-        "t0": 10.38,
-        "t1": 12.82
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "\"Hello, Pip,\" chirps a bird on a fern.",
-        "t0": 12.82,
-        "t1": 15.6
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "\"My wings feel cold in this wind!\"",
-        "t0": 15.6,
-        "t1": 18.18
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Pip opens his door inside the oak tree.",
-        "t0": 18.18,
-        "t1": 20.72
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "He pulls out a scarf of wool.",
-        "t0": 20.72,
-        "t1": 22.72
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "The bird puts on the scarf and sings on a branch.",
-        "t0": 22.72,
-        "t1": 25.98
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Pip buttons up his coat and pours two cups of tea.",
-        "t0": 25.98,
-        "t1": 29.3
-      }
-    ]
-  },
   "p82": {
     "audio": "p82.mp3",
     "folio": 82,
@@ -2563,92 +2563,6 @@
         "text": "Both turtles like sun and water.",
         "t0": 25.86,
         "t1": 28.35
-      }
-    ]
-  },
-  "p92": {
-    "audio": "p92.mp3",
-    "folio": 92,
-    "folios": [
-      92
-    ],
-    "strand": "literature",
-    "title": "The Warm Sun and the North Wind",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 35.6,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "The North Wind and the Sun watch a man walk down a road.",
-        "t0": 2.46,
-        "t1": 6.7
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "The man wears a cloak.",
-        "t0": 6.7,
-        "t1": 8.24
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "\"I am stronger than you,\" brags the Wind.",
-        "t0": 8.24,
-        "t1": 10.78
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "\"Let us see who makes that man take off his cloak.\"",
-        "t0": 10.78,
-        "t1": 14.9
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "First, the Wind blows through the trees.",
-        "t0": 14.9,
-        "t1": 17.92
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Air shakes the branches, so the man wraps his cloak tight.",
-        "t0": 17.92,
-        "t1": 22.0
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The Wind puffs and puffs, yet the coat stays on.",
-        "t0": 22.0,
-        "t1": 25.6
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Next, the Sun shines down from the sky.",
-        "t0": 25.6,
-        "t1": 28.8
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Soon the man feels warm and takes off his cloak with a smile.",
-        "t0": 28.8,
-        "t1": 32.86
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Gentle words work better than force.",
-        "t0": 32.86,
-        "t1": 35.6
       }
     ]
   },
@@ -2742,6 +2656,92 @@
         "text": "We buy the fruit and eat a snack at home.",
         "t0": 31.18,
         "t1": 34.28
+      }
+    ]
+  },
+  "p92": {
+    "audio": "p92.mp3",
+    "folio": 92,
+    "folios": [
+      92
+    ],
+    "strand": "literature",
+    "title": "The Warm Sun and the North Wind",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 35.6,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "The North Wind and the Sun watch a man walk down a road.",
+        "t0": 2.46,
+        "t1": 6.7
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "The man wears a cloak.",
+        "t0": 6.7,
+        "t1": 8.24
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"I am stronger than you,\" brags the Wind.",
+        "t0": 8.24,
+        "t1": 10.78
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "\"Let us see who makes that man take off his cloak.\"",
+        "t0": 10.78,
+        "t1": 14.9
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "First, the Wind blows through the trees.",
+        "t0": 14.9,
+        "t1": 17.92
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Air shakes the branches, so the man wraps his cloak tight.",
+        "t0": 17.92,
+        "t1": 22.0
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The Wind puffs and puffs, yet the coat stays on.",
+        "t0": 22.0,
+        "t1": 25.6
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Next, the Sun shines down from the sky.",
+        "t0": 25.6,
+        "t1": 28.8
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Soon the man feels warm and takes off his cloak with a smile.",
+        "t0": 28.8,
+        "t1": 32.86
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Gentle words work better than force.",
+        "t0": 32.86,
+        "t1": 35.6
       }
     ]
   }

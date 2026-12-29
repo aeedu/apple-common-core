@@ -1,0 +1,4914 @@
+{
+  "book_code": "3B",
+  "version": "V32",
+  "voice": "Aoede",
+  "source_mode": "gemini_aoede_natural_v32",
+  "tracks": {
+    "p22": {
+      "audio": "p22.mp3",
+      "folio": 22,
+      "folios": [
+        22,
+        23
+      ],
+      "strand": "informational",
+      "title": "Liam's Letter From Backyard Science Camp",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 113.12,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "July 18, 2026",
+          "t0": 2.74,
+          "t1": 3.82
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Dear Devon,",
+          "t0": 3.82,
+          "t1": 5.34
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Backyard science camp at Oak Park is even better than I expected.",
+          "t0": 5.34,
+          "t1": 10.58
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Every morning our group leader, Rachel, shows us how to do real experiments outdoors.",
+          "t0": 10.58,
+          "t1": 15.82
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "She tells us that scientists do not always need a lab building.",
+          "t0": 15.82,
+          "t1": 19.96
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "A lawn, a trail, or a park corner holds plenty of questions to study.",
+          "t0": 19.96,
+          "t1": 24.68
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Today's activity was called World in a Circle.",
+          "t0": 24.68,
+          "t1": 27.88
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Rachel handed each camper a plastic hoop and asked us to lay it flat on the meadow grass.",
+          "t0": 27.88,
+          "t1": 33.16
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "At first glance, my circle looked like plain lawn with nothing moving inside it.",
+          "t0": 33.16,
+          "t1": 37.84
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Then Rachel lent me a magnifying glass and asked me to kneel closer for five minutes.",
+          "t0": 37.84,
+          "t1": 43.0
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Through the glass, the patch of dirt turned into a neighborhood.",
+          "t0": 43.0,
+          "t1": 46.92
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "A line of ants marched along a clover stem carrying crumbs toward a tunnel.",
+          "t0": 46.92,
+          "t1": 51.52
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "A beetle with a bronze shell climbed a blade of grass while a spider spun thread between two weeds.",
+          "t0": 51.52,
+          "t1": 57.78
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "I even spotted moss growing beneath a damp pebble beside three tiny sprouts.",
+          "t0": 58.08,
+          "t1": 62.76
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Rachel explained that our circle was a micro-habitat.",
+          "t0": 62.76,
+          "t1": 66.56
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Each organism inside the ring depended on the soil, shade, or other creatures nearby.",
+          "t0": 66.56,
+          "t1": 71.66
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Clover roots held moisture in the dirt, which helped the moss stay cool.",
+          "t0": 71.66,
+          "t1": 76.06
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Meanwhile, the insects used leaves for shelter and food.",
+          "t0": 76.06,
+          "t1": 79.88
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "I drew a sketch of my hoop in my notebook and labeled every plant and bug I counted.",
+          "t0": 79.88,
+          "t1": 83.84
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Before lunch, we compared our circles across the field.",
+          "t0": 83.84,
+          "t1": 86.22
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Campers whose hoops sat under the oak trees counted more worms, beetles, and damp moss.",
+          "t0": 86.22,
+          "t1": 92.5
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Campers in the sun counted bees, grasshoppers, and clover blossoms.",
+          "t0": 92.5,
+          "t1": 97.76
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "We learned that sunlight and shade change which living things share the same park.",
+          "t0": 97.76,
+          "t1": 102.56
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Tomorrow Rachel is teaching us how to measure rain with recycled bottles.",
+          "t0": 102.56,
+          "t1": 106.48
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "When I come home on Friday, let's place a hoop behind our porch and map our own yard!",
+          "t0": 106.48,
+          "t1": 111.08
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Your brother,",
+          "t0": 111.08,
+          "t1": 112.36
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Liam",
+          "t0": 112.36,
+          "t1": 113.12
+        }
+      ]
+    },
+    "p36": {
+      "audio": "p36.mp3",
+      "folio": 36,
+      "folios": [
+        36,
+        37
+      ],
+      "strand": "literature",
+      "title": "Buster the Helping Guide Dog",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 162.46,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "\"Ruff!",
+          "t0": 2.0,
+          "t1": 2.64
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Ruff!\" barked Buster from the hallway.",
+          "t0": 2.64,
+          "t1": 5.1
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"What is going on out there?\"",
+          "t0": 5.1,
+          "t1": 7.14
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Dad called from the kitchen sink.",
+          "t0": 7.14,
+          "t1": 9.04
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"I got it, Dad!\" answered Evan.",
+          "t0": 9.04,
+          "t1": 11.38
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"Somebody left a carton of sneakers at the foot of the stairs.",
+          "t0": 11.38,
+          "t1": 14.94
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Clara and Buster were heading down, so Buster warned us right away.\"",
+          "t0": 14.94,
+          "t1": 19.28
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Evan hurried over, lifted the box out of the hall, and patted Buster's neck.",
+          "t0": 19.28,
+          "t1": 23.9
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "\"Thanks, Evan,\" said his sister Clara with a grin.",
+          "t0": 23.9,
+          "t1": 26.94
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Buster is not an ordinary family pet.",
+          "t0": 26.94,
+          "t1": 29.88
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Dad brought Buster into their home because Clara is blind and cannot see obstacles in her path.",
+          "t0": 29.88,
+          "t1": 35.3
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Buster is a working guide dog who helps Clara travel through the house and around town.",
+          "t0": 35.3,
+          "t1": 40.42
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "After Clara stepped out to the porch, Evan leaned against the kitchen counter with a question.",
+          "t0": 40.42,
+          "t1": 46.1
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "\"Dad, how does Buster always know when to bark or stop?\"",
+          "t0": 46.1,
+          "t1": 49.7
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Evan asked.",
+          "t0": 49.7,
+          "t1": 50.6
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Dad wiped his hands on a towel and pulled out a chair.",
+          "t0": 50.6,
+          "t1": 54.07
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "\"Before Buster ever met our family, he spent an entire year at a guide-dog school,\"",
+          "t0": 54.37,
+          "t1": 59.81
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Dad explained.",
+          "t0": 59.81,
+          "t1": 60.33
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "\"A patient trainer worked with him on stairs, doorways, buses, and sidewalks every single day.\"",
+          "t0": 60.33,
+          "t1": 66.31
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "\"What happens when we walk to the library?\"",
+          "t0": 66.31,
+          "t1": 69.01
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Evan asked.",
+          "t0": 69.01,
+          "t1": 69.93
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "\"Watch the leather harness,\"",
+          "t0": 69.93,
+          "t1": 71.99
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Dad replied.",
+          "t0": 71.99,
+          "t1": 72.79
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "\"Whenever Clara clips on that handle, Buster switches into work mode.",
+          "t0": 72.79,
+          "t1": 77.13
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "He ignores squirrels, dropped snacks, and barking dogs across the street.",
+          "t0": 77.13,
+          "t1": 81.27
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "At every curb and stairway, he plants his paws and stops until Clara checks the step with her foot.\"",
+          "t0": 81.27,
+          "t1": 86.97
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Evan's eyes widened.",
+          "t0": 86.97,
+          "t1": 88.93
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "\"Does Buster understand traffic lights too?\"",
+          "t0": 88.93,
+          "t1": 91.67
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "\"Not colors,\"",
+          "t0": 91.67,
+          "t1": 92.09
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "Dad answered.",
+          "t0": 92.09,
+          "t1": 93.17
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "\"Dogs do not read red and green lamps the way people do.",
+          "t0": 93.17,
+          "t1": 97.37
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "Instead, Clara listens to the sound of passing cars to judge when traffic has stopped.",
+          "t0": 97.37,
+          "t1": 101.77
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "Then she gives a voice command such as Forward, Left, or Right.",
+          "t0": 101.77,
+          "t1": 105.37
+        },
+        {
+          "idx": 34,
+          "kind": "sentence",
+          "text": "Here is the smartest part of Buster's training, though.\"",
+          "t0": 105.37,
+          "t1": 108.81
+        },
+        {
+          "idx": 35,
+          "kind": "sentence",
+          "text": "\"If Clara says Forward while a bicycle or delivery van turns silently into the crosswalk, Buster refuses to step off the curb,\"",
+          "t0": 109.11,
+          "t1": 117.17
+        },
+        {
+          "idx": 36,
+          "kind": "sentence",
+          "text": "Dad said.",
+          "t0": 117.17,
+          "t1": 118.03
+        },
+        {
+          "idx": 37,
+          "kind": "sentence",
+          "text": "\"Trainers call that habit intelligent disobedience.",
+          "t0": 118.03,
+          "t1": 119.61
+        },
+        {
+          "idx": 38,
+          "kind": "sentence",
+          "text": "Buster holds his ground until the road clears, protecting Clara from a hazard she could not hear.\"",
+          "t0": 119.61,
+          "t1": 126.79
+        },
+        {
+          "idx": 39,
+          "kind": "sentence",
+          "text": "\"Can we still play fetch with him?\"",
+          "t0": 126.79,
+          "t1": 129.01
+        },
+        {
+          "idx": 40,
+          "kind": "sentence",
+          "text": "Evan asked.",
+          "t0": 129.01,
+          "t1": 129.91
+        },
+        {
+          "idx": 41,
+          "kind": "sentence",
+          "text": "\"Of course,\"",
+          "t0": 129.91,
+          "t1": 130.33
+        },
+        {
+          "idx": 42,
+          "kind": "sentence",
+          "text": "Dad laughed.",
+          "t0": 130.33,
+          "t1": 131.23
+        },
+        {
+          "idx": 43,
+          "kind": "sentence",
+          "text": "\"As soon as Clara unclips the harness inside the yard, Buster turns back into a dog who loves belly rubs and tennis balls.",
+          "t0": 131.23,
+          "t1": 138.93
+        },
+        {
+          "idx": 44,
+          "kind": "sentence",
+          "text": "Just remember one rule whenever you meet any guide dog wearing a harness in public.",
+          "t0": 138.93,
+          "t1": 143.43
+        },
+        {
+          "idx": 45,
+          "kind": "sentence",
+          "text": "Never pet or whistle at a working dog without asking the handler first, because distraction can put a person at risk.\"",
+          "t0": 143.43,
+          "t1": 150.03
+        },
+        {
+          "idx": 46,
+          "kind": "sentence",
+          "text": "Evan nodded and walked to the porch.",
+          "t0": 150.03,
+          "t1": 152.33
+        },
+        {
+          "idx": 47,
+          "kind": "sentence",
+          "text": "Clara was already buckling Buster's harness for their walk to the bakery.",
+          "t0": 152.33,
+          "t1": 156.15
+        },
+        {
+          "idx": 48,
+          "kind": "sentence",
+          "text": "Evan kept his hands in his pockets, smiled at his sister, and held the screen door wide open for the team.",
+          "t0": 156.15,
+          "t1": 162.46
+        }
+      ]
+    },
+    "p50": {
+      "audio": "p50.mp3",
+      "folio": 50,
+      "folios": [
+        50,
+        51
+      ],
+      "strand": "literature",
+      "title": "Little Red Hen and the Golden Loaf",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 168.98,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "One spring morning, Little Red Hen scratched near the barn fence and uncovered a handful of wheat seeds.",
+          "t0": 2.36,
+          "t1": 8.9
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "She carried them to her three farmyard neighbors: a cat curled on a barrel, a goose paddling in a trough, and a rat dozing under a wagon.",
+          "t0": 8.9,
+          "t1": 17.18
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"Who will help me plant this wheat?\" asked Little Red Hen.",
+          "t0": 17.18,
+          "t1": 21.14
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "\"Not I,\" yawned the cat.",
+          "t0": 21.14,
+          "t1": 24.34
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"Not I,\" honked the goose.",
+          "t0": 24.34,
+          "t1": 26.1
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "\"Not I,\" muttered the rat.",
+          "t0": 26.1,
+          "t1": 27.62
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "\"Then I will do it myself,\" said Little Red Hen.",
+          "t0": 27.62,
+          "t1": 31.0
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "She scratched shallow rows in the garden soil, dropped in every seed, and covered the rows before noon.",
+          "t0": 31.0,
+          "t1": 37.92
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "All summer, Little Red Hen pulled weeds and carried water while the other animals rested in the shade.",
+          "t0": 37.92,
+          "t1": 45.8
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "By August, the stalks stood waist-high and turned ripe and golden in the sun.",
+          "t0": 45.8,
+          "t1": 50.18
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "\"Who will help me cut this wheat?\" called Little Red Hen.",
+          "t0": 50.18,
+          "t1": 52.26
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "\"Not I,\" stretched the cat.",
+          "t0": 52.26,
+          "t1": 55.2
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "\"Not I,\" splashed the goose.",
+          "t0": 55.2,
+          "t1": 57.3
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "\"Not I,\" squeaked the rat.",
+          "t0": 57.3,
+          "t1": 59.44
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "\"Then I will cut it myself,\" replied Little Red Hen, and she worked steadily until evening.",
+          "t0": 59.74,
+          "t1": 64.94
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Next came the job of threshing the stalks to shake loose the grain.",
+          "t0": 64.94,
+          "t1": 68.64
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Once again, every neighbor refused to lift a wing or a paw.",
+          "t0": 68.64,
+          "t1": 72.5
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Little Red Hen threshed the sheaves alone, poured the grain into a sack, and asked, \"Who will help me carry this wheat to the mill?\"",
+          "t0": 72.5,
+          "t1": 79.66
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "\"Not I,\" chorused the cat, the goose, and the rat.",
+          "t0": 79.66,
+          "t1": 83.08
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "So Little Red Hen pushed the heavy wheelbarrow down the lane and waited while the miller's stones ground her grain into flour.",
+          "t0": 83.08,
+          "t1": 89.66
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Back in her kitchen, Little Red Hen swept the table and set out a bowl, yeast, and water.",
+          "t0": 89.66,
+          "t1": 95.12
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "\"Who will help me knead the dough and bake the bread?\" she called through the screen door.",
+          "t0": 95.12,
+          "t1": 99.7
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "\"Not I,\" purred the cat from the porch rail.",
+          "t0": 99.7,
+          "t1": 102.44
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "\"Not I,\" grumbled the goose from the puddle.",
+          "t0": 102.44,
+          "t1": 105.24
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "\"Not I,\" answered the rat from the hayloft.",
+          "t0": 105.24,
+          "t1": 108.14
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "\"Then I will bake it myself,\" sighed Little Red Hen.",
+          "t0": 108.44,
+          "t1": 112.14
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "She mixed the flour into dough, shaped a round loaf, and slid the pan into the oven.",
+          "t0": 112.14,
+          "t1": 117.9
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "An hour later, a rich scent drifted across the barn yard and woke every animal from its nap.",
+          "t0": 117.9,
+          "t1": 123.86
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "Little Red Hen carried the golden loaf onto the porch table and asked, \"Now who will help me eat this bread?\"",
+          "t0": 123.86,
+          "t1": 130.86
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "\"I will!\" leaped the cat.",
+          "t0": 130.86,
+          "t1": 132.92
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "\"I will!\" flapped the goose.",
+          "t0": 132.92,
+          "t1": 134.34
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "\"I will!\" scrambled the rat, all racing up the steps together.",
+          "t0": 134.34,
+          "t1": 139.78
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "Little Red Hen shook her head calmly.",
+          "t0": 139.78,
+          "t1": 142.38
+        },
+        {
+          "idx": 34,
+          "kind": "sentence",
+          "text": "\"No, you will not,\" she answered.",
+          "t0": 142.38,
+          "t1": 144.42
+        },
+        {
+          "idx": 35,
+          "kind": "sentence",
+          "text": "\"You refused to plant, cut, thresh, grind, or bake with me.",
+          "t0": 144.42,
+          "t1": 148.54
+        },
+        {
+          "idx": 36,
+          "kind": "sentence",
+          "text": "My chicks helped sweep the kitchen and carry water, so they and I shall eat this loaf.\"",
+          "t0": 148.54,
+          "t1": 155.34
+        },
+        {
+          "idx": 37,
+          "kind": "sentence",
+          "text": "Little Red Hen sliced the bread and shared every warm piece with her chicks.",
+          "t0": 155.34,
+          "t1": 159.86
+        },
+        {
+          "idx": 38,
+          "kind": "sentence",
+          "text": "The cat, the goose, and the rat sat quietly by the fence, realizing that anyone who hopes to share the harvest must first share the work.",
+          "t0": 160.16,
+          "t1": 168.98
+        }
+      ]
+    },
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
+      "folios": [
+        6,
+        7
+      ],
+      "strand": "literature",
+      "title": "The Golden Prince and the Little Swallow",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 191.33,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "High above a town stood a statue of a prince on a stone column.",
+          "t0": 2.62,
+          "t1": 6.44
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Thin sheets of gold covered him from head to toe.",
+          "t0": 6.44,
+          "t1": 9.58
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Two blue sapphires shone in his eyes.",
+          "t0": 9.58,
+          "t1": 12.28
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "A ruby glowed on the handle of his sword.",
+          "t0": 12.28,
+          "t1": 14.76
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Everyone in the streets called him the Happy Prince.",
+          "t0": 14.76,
+          "t1": 17.64
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "One autumn evening, a swallow flew over the roofs.",
+          "t0": 17.64,
+          "t1": 21.02
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "His flock had already flown south toward Egypt for the winter.",
+          "t0": 21.02,
+          "t1": 24.76
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "The bird needed shelter for the night, so he settled between the statue's feet.",
+          "t0": 24.76,
+          "t1": 29.6
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "He tucked his beak under a wing and closed his eyes.",
+          "t0": 29.6,
+          "t1": 32.7
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Plip!",
+          "t0": 32.7,
+          "t1": 33.42
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "A drop of water splashed on the swallow's head.",
+          "t0": 33.42,
+          "t1": 36.32
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "He blinked up at the stars.",
+          "t0": 36.32,
+          "t1": 38.16
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Not a cloud crossed the sky.",
+          "t0": 38.16,
+          "t1": 40.04
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Then a second drop fell onto his wing.",
+          "t0": 40.04,
+          "t1": 42.48
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "The bird looked up and saw tears on the prince's cheeks.",
+          "t0": 42.48,
+          "t1": 45.92
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "\"Who are you, and why do you weep?\" asked the swallow.",
+          "t0": 45.92,
+          "t1": 49.48
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "\"I am the Happy Prince,\" the statue replied.",
+          "t0": 49.48,
+          "t1": 52.71
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "\"Walls kept sorrow out of my palace while I lived.",
+          "t0": 53.01,
+          "t1": 56.11
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Now I see every hardship across the town.",
+          "t0": 56.11,
+          "t1": 58.79
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "My feet are fastened to stone, so I cannot move.",
+          "t0": 58.79,
+          "t1": 62.53
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Swallow, will you be my messenger tonight?\"",
+          "t0": 62.53,
+          "t1": 65.29
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "The prince pointed toward a window down a lane.",
+          "t0": 65.29,
+          "t1": 68.15
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "\"A seamstress sits by a table sewing silk,\" he said.",
+          "t0": 68.15,
+          "t1": 71.91
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "\"Her son lies in bed with a fever.",
+          "t0": 71.91,
+          "t1": 74.49
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "She has no coins for medicine.",
+          "t0": 74.49,
+          "t1": 76.63
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Please lift the ruby from my sword and place it beside her thimble.\"",
+          "t0": 76.63,
+          "t1": 80.41
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "The swallow hesitated because winter was near.",
+          "t0": 80.41,
+          "t1": 83.39
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "Still, the prince looked so sad that the bird agreed.",
+          "t0": 83.39,
+          "t1": 86.93
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "He plucked out the ruby and glided over the roofs.",
+          "t0": 86.93,
+          "t1": 90.21
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "He dropped the gem beside the mother's hand and fanned the boy's forehead with his wings.",
+          "t0": 90.21,
+          "t1": 95.01
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "When the bird returned, he felt strangely warm despite the frost.",
+          "t0": 95.01,
+          "t1": 99.23
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "\"That warmth comes from doing a deed of kindness,\" the prince said.",
+          "t0": 99.23,
+          "t1": 103.49
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "At sunset the next day, the prince asked for help once more.",
+          "t0": 103.49,
+          "t1": 107.73
+        },
+        {
+          "idx": 34,
+          "kind": "sentence",
+          "text": "\"Across the square lives a student in an attic,\" he said.",
+          "t0": 108.03,
+          "t1": 111.63
+        },
+        {
+          "idx": 35,
+          "kind": "sentence",
+          "text": "\"His fire has died, and his hands are too cold to finish his play.",
+          "t0": 111.63,
+          "t1": 115.87
+        },
+        {
+          "idx": 36,
+          "kind": "sentence",
+          "text": "Take one sapphire from my eye and leave it on his desk.\"",
+          "t0": 115.87,
+          "t1": 119.45
+        },
+        {
+          "idx": 37,
+          "kind": "sentence",
+          "text": "\"I cannot take your eye!\" cried the swallow.",
+          "t0": 119.45,
+          "t1": 121.39
+        },
+        {
+          "idx": 38,
+          "kind": "sentence",
+          "text": "\"Please obey me,\" answered the prince.",
+          "t0": 121.39,
+          "t1": 124.09
+        },
+        {
+          "idx": 39,
+          "kind": "sentence",
+          "text": "\"His need matters more than my sight.\"",
+          "t0": 124.09,
+          "t1": 127.47
+        },
+        {
+          "idx": 40,
+          "kind": "sentence",
+          "text": "The swallow flew through a roof gap and left the gem by the student's inkpot.",
+          "t0": 127.47,
+          "t1": 131.83
+        },
+        {
+          "idx": 41,
+          "kind": "sentence",
+          "text": "The writer cheered because he could now buy firewood.",
+          "t0": 131.83,
+          "t1": 134.91
+        },
+        {
+          "idx": 42,
+          "kind": "sentence",
+          "text": "On the third evening, the prince spotted a girl crying in the plaza.",
+          "t0": 134.91,
+          "t1": 138.83
+        },
+        {
+          "idx": 43,
+          "kind": "sentence",
+          "text": "She had dropped her bundle of matches into a gutter.",
+          "t0": 138.83,
+          "t1": 141.49
+        },
+        {
+          "idx": 44,
+          "kind": "sentence",
+          "text": "\"Give her my second sapphire,\" the prince requested.",
+          "t0": 141.49,
+          "t1": 144.83
+        },
+        {
+          "idx": 45,
+          "kind": "sentence",
+          "text": "\"If I take it, you will be blind,\" the swallow whispered.",
+          "t0": 144.83,
+          "t1": 148.63
+        },
+        {
+          "idx": 46,
+          "kind": "sentence",
+          "text": "\"Do as I ask,\" said the prince.",
+          "t0": 148.63,
+          "t1": 150.89
+        },
+        {
+          "idx": 47,
+          "kind": "sentence",
+          "text": "The bird swooped down and slipped the jewel into her palm.",
+          "t0": 150.89,
+          "t1": 154.47
+        },
+        {
+          "idx": 48,
+          "kind": "sentence",
+          "text": "She ran home laughing.",
+          "t0": 154.47,
+          "t1": 156.21
+        },
+        {
+          "idx": 49,
+          "kind": "sentence",
+          "text": "Back at the column, the swallow rested on the prince's shoulder.",
+          "t0": 156.21,
+          "t1": 159.99
+        },
+        {
+          "idx": 50,
+          "kind": "sentence",
+          "text": "\"You gave away your sight to help others,\" the bird told him.",
+          "t0": 160.29,
+          "t1": 164.23
+        },
+        {
+          "idx": 51,
+          "kind": "sentence",
+          "text": "\"I will not fly to Egypt.",
+          "t0": 164.23,
+          "t1": 166.01
+        },
+        {
+          "idx": 52,
+          "kind": "sentence",
+          "text": "I will stay with you and be your eyes.\"",
+          "t0": 166.01,
+          "t1": 168.61
+        },
+        {
+          "idx": 53,
+          "kind": "sentence",
+          "text": "Day after day, the swallow scouted the town and reported what he saw.",
+          "t0": 168.61,
+          "t1": 173.01
+        },
+        {
+          "idx": 54,
+          "kind": "sentence",
+          "text": "At the prince's command, he peeled off leaf after leaf of gold from the statue.",
+          "t0": 173.01,
+          "t1": 177.81
+        },
+        {
+          "idx": 55,
+          "kind": "sentence",
+          "text": "He carried each flake to children shivering in doorways.",
+          "t0": 177.81,
+          "t1": 181.23
+        },
+        {
+          "idx": 56,
+          "kind": "sentence",
+          "text": "Soon the prince stood dull and gray, while the children's cheeks glowed with health.",
+          "t0": 181.23,
+          "t1": 186.51
+        },
+        {
+          "idx": 57,
+          "kind": "sentence",
+          "text": "Snow fell over the roofs, and the loyal bird kept his promise through winter.",
+          "t0": 186.51,
+          "t1": 191.33
+        }
+      ]
+    },
+    "p87": {
+      "audio": "p87.mp3",
+      "folio": 87,
+      "folios": [
+        87
+      ],
+      "strand": "literature",
+      "title": "The Little Turtle",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 26.9,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "There was a little turtle.",
+          "t0": 3.0,
+          "t1": 5.2
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "He lived in a box.",
+          "t0": 5.2,
+          "t1": 5.72
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "He swam in a puddle.",
+          "t0": 5.72,
+          "t1": 7.46
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "He climbed on the rocks.",
+          "t0": 7.46,
+          "t1": 10.04
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "He snapped at a mosquito.",
+          "t0": 10.04,
+          "t1": 12.62
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "He snapped at a flea.",
+          "t0": 12.62,
+          "t1": 14.98
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "He snapped at a minnow.",
+          "t0": 14.98,
+          "t1": 15.42
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "And he snapped at me.",
+          "t0": 15.42,
+          "t1": 18.1
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "He caught the mosquito.",
+          "t0": 18.1,
+          "t1": 20.52
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "He caught the flea.",
+          "t0": 20.52,
+          "t1": 22.04
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "He caught the minnow.",
+          "t0": 22.04,
+          "t1": 24.14
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "But he didn't catch me.",
+          "t0": 24.14,
+          "t1": 26.9
+        }
+      ]
+    },
+    "p56": {
+      "audio": "p56.mp3",
+      "folio": 56,
+      "folios": [
+        56,
+        57
+      ],
+      "strand": "literature",
+      "title": "The Fox and the Tall Stork",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 157.42,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Beside a bend in the river lived a fox who loved playing pranks on his neighbors.",
+          "t0": 2.0,
+          "t1": 6.82
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "One crisp evening, Fox met Stork wading among the reeds and flashed a sly grin.",
+          "t0": 6.82,
+          "t1": 12.48
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "\"Good neighbor, come dine at my cottage tomorrow,\"",
+          "t0": 12.48,
+          "t1": 15.98
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Fox offered.",
+          "t0": 15.98,
+          "t1": 16.8
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "\"I am cooking a pot of broth that will warm your feathers.\"",
+          "t0": 16.8,
+          "t1": 19.8
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Stork bowed politely and accepted the invitation.",
+          "t0": 19.8,
+          "t1": 23.16
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "The next afternoon, she brushed her wings and walked up the path to Fox's door.",
+          "t0": 23.16,
+          "t1": 27.64
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "A savory smell of carrots and herbs floated from the stove.",
+          "t0": 27.64,
+          "t1": 31.5
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Fox ushered her to the table, yet he had a trick hidden behind his smile.",
+          "t0": 31.5,
+          "t1": 35.78
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Instead of ladling the broth into bowls, Fox poured the soup onto two flat, shallow stone plates.",
+          "t0": 35.78,
+          "t1": 41.98
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "\"Eat up, dear guest!\"",
+          "t0": 41.98,
+          "t1": 43.92
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Fox chuckled as he lapped his own plate clean in seconds.",
+          "t0": 43.92,
+          "t1": 47.1
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Stork lowered her beak to the dish and tried to sip.",
+          "t0": 47.1,
+          "t1": 50.46
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Because her bill was built like a pair of long chopsticks, she could only wet the tip.",
+          "t0": 50.76,
+          "t1": 55.92
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Tap, tap, tap went her beak against the stone while the broth spread thin across the rim.",
+          "t0": 55.92,
+          "t1": 61.1
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Fox hid a laugh behind his paw and asked, \"Is my cooking not to your taste, Stork?\"",
+          "t0": 61.1,
+          "t1": 66.16
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Stork saw at once that Fox had planned this trick to embarrass her.",
+          "t0": 66.16,
+          "t1": 69.94
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Even though her stomach rumbled, she refused to shout or lose her manners.",
+          "t0": 69.94,
+          "t1": 73.98
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "\"The soup smells lovely, Fox,\"",
+          "t0": 73.98,
+          "t1": 76.14
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Stork answered calmly.",
+          "t0": 76.14,
+          "t1": 77.72
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "\"Please come to my cottage on Friday so I can return your hospitality.\"",
+          "t0": 77.72,
+          "t1": 81.6
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "On Friday evening, Fox trotted to Stork's riverbank door with an empty stomach.",
+          "t0": 81.6,
+          "t1": 86.12
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "He expected a feast of roasted fish and gravy.",
+          "t0": 86.12,
+          "t1": 88.82
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Inside the cottage, a rich stew steamed in the kettle.",
+          "t0": 88.82,
+          "t1": 92.28
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Stork welcomed him warmly, set two places at the table, and poured the stew into two tall clay pitchers with narrow necks.",
+          "t0": 92.28,
+          "t1": 99.1
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "\"Please enjoy the meal, neighbor,\" said Stork.",
+          "t0": 99.1,
+          "t1": 102.27
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "She dipped her slender bill straight down the neck of her pitcher and ate every bite with ease.",
+          "t0": 102.57,
+          "t1": 108.03
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "Fox stood on his toes and poked his snout at the top of his jar.",
+          "t0": 108.03,
+          "t1": 111.93
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "His muzzle was far too wide to pass the rim, so he could only lick the tiny drops of broth clinging to the clay lip.",
+          "t0": 111.93,
+          "t1": 118.31
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "Fox's ears flattened and his face grew hot with frustration.",
+          "t0": 118.31,
+          "t1": 122.29
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "He opened his mouth to complain that no guest could eat from such a vessel, then paused.",
+          "t0": 122.29,
+          "t1": 127.59
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "He remembered the flat stone plate on his own table just two days earlier.",
+          "t0": 127.59,
+          "t1": 131.87
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "\"You taught me a fair lesson, Stork,\"",
+          "t0": 131.87,
+          "t1": 134.55
+        },
+        {
+          "idx": 34,
+          "kind": "sentence",
+          "text": "Fox admitted quietly.",
+          "t0": 134.55,
+          "t1": 135.97
+        },
+        {
+          "idx": 35,
+          "kind": "sentence",
+          "text": "\"I played a selfish prank on you, and now I see how rotten it feels.\"",
+          "t0": 135.97,
+          "t1": 140.29
+        },
+        {
+          "idx": 36,
+          "kind": "sentence",
+          "text": "Stork smiled gently, fetched a wide wooden bowl from her shelf, and poured half of the remaining stew for Fox.",
+          "t0": 140.29,
+          "t1": 147.09
+        },
+        {
+          "idx": 37,
+          "kind": "sentence",
+          "text": "\"A good host thinks of what a guest needs,\" she said.",
+          "t0": 147.09,
+          "t1": 150.75
+        },
+        {
+          "idx": 38,
+          "kind": "sentence",
+          "text": "Fox thanked her sincerely, and from that evening onward, he never played an unfair trick on a neighbor again.",
+          "t0": 151.05,
+          "t1": 157.42
+        }
+      ]
+    },
+    "p86": {
+      "audio": "p86.mp3",
+      "folio": 86,
+      "folios": [
+        86
+      ],
+      "strand": "literature",
+      "title": "Five Senses Along the Pine Trail",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 39.32,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Step on the trail beneath the pines,",
+          "t0": 2.18,
+          "t1": 4.5
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Where morning sunlight weaves its lines.",
+          "t0": 4.5,
+          "t1": 7.12
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "You spy a squirrel dart up a tree",
+          "t0": 7.12,
+          "t1": 9.22
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "And spot a busy bumblebee.",
+          "t0": 9.22,
+          "t1": 11.2
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Now hush your boots and listen near,",
+          "t0": 11.2,
+          "t1": 13.58
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "A drumming song rings crisp and clear.",
+          "t0": 13.58,
+          "t1": 16.2
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "A woodpecker taps out a beat",
+          "t0": 16.2,
+          "t1": 18.24
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "While crispy leaves rustle by your feet.",
+          "t0": 18.24,
+          "t1": 20.42
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Breathe in the scent of cedar bark,",
+          "t0": 20.42,
+          "t1": 22.84
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "And touch cool moss beside the park.",
+          "t0": 22.84,
+          "t1": 25.28
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "A passing cloud drops chilly rain",
+          "t0": 25.28,
+          "t1": 27.5
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "To wash the ferns along the lane.",
+          "t0": 27.5,
+          "t1": 29.54
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Then pause to bite an apple sweet,",
+          "t0": 29.54,
+          "t1": 32.02
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "A crunchy, trail-side picnic treat.",
+          "t0": 32.02,
+          "t1": 34.52
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Just step aside if skunk walks by,",
+          "t0": 34.52,
+          "t1": 36.88
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "And wave a swift and safe goodbye!",
+          "t0": 36.88,
+          "t1": 39.32
+        }
+      ]
+    },
+    "p70": {
+      "audio": "p70.mp3",
+      "folio": 70,
+      "folios": [
+        70,
+        71
+      ],
+      "strand": "informational",
+      "title": "Recycle Old Paper Into a Painted Bowl",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 143.64,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "Part 1: Why Paper Deserves a Second Life",
+          "t0": 2.42,
+          "t1": 6.1
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Every school week, classrooms and homes go through piles of newspapers, notebooks, and cereal boxes.",
+          "t0": 6.1,
+          "t1": 12.4
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "When paper gets tossed into the trash, trucks haul it to a landfill where garbage sits buried for years.",
+          "t0": 12.4,
+          "t1": 18.02
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Factories must then cut down more trees and burn more energy to manufacture fresh sheets.",
+          "t0": 18.02,
+          "t1": 23.16
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "One answer is to recycle.",
+          "t0": 23.16,
+          "t1": 25.16
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Recycling turns old paper fibers into cardboard, paper bags, and drawing pads.",
+          "t0": 25.16,
+          "t1": 30.28
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Look at the recycling symbol on a blue bin: its three chasing arrows show a continuous loop.",
+          "t0": 30.28,
+          "t1": 35.88
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "First, people sort and collect used paper.",
+          "t0": 35.88,
+          "t1": 38.9
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Second, mills pulp the scraps into new stock.",
+          "t0": 38.9,
+          "t1": 42.04
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Third, families choose recycled goods so the loop keeps turning.",
+          "t0": 42.04,
+          "t1": 45.84
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Recycling one ton of paper saves roughly seventeen trees and thousands of gallons of water.",
+          "t0": 45.84,
+          "t1": 51.08
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "You do not even have to wait for a factory truck to give newspaper a second job.",
+          "t0": 51.08,
+          "t1": 55.58
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "At home or in art class, you can reuse yesterday's newsprint to build a sturdy painted bowl for coins, paper clips, or keys.",
+          "t0": 55.88,
+          "t1": 64.68
+        },
+        {
+          "idx": 14,
+          "kind": "subhead",
+          "text": "Part 2: How to Make a Paper-Craft Bowl",
+          "t0": 64.68,
+          "t1": 67.38
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Materials Needed: 1 stack of old newspaper, 1 cup of flour, 1 cup of water, 1 plastic bowl for a mold, plastic wrap, a mixing spoon, and craft paint.",
+          "t0": 67.38,
+          "t1": 78.96
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Step 1 · Prepare the Mold and Strips.",
+          "t0": 78.96,
+          "t1": 81.94
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Turn the plastic bowl upside down.",
+          "t0": 81.94,
+          "t1": 84.44
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Cover the outside with plastic wrap so the dried paper will not stick.",
+          "t0": 84.44,
+          "t1": 88.68
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Tear the newspaper into strips about one inch wide.",
+          "t0": 88.68,
+          "t1": 92.14
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Torn edges blend together more smoothly than scissor cuts.",
+          "t0": 92.14,
+          "t1": 95.98
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Step 2 · Whisk the Paste.",
+          "t0": 95.98,
+          "t1": 97.98
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Pour one cup of flour and one cup of warm water into a mixing bowl.",
+          "t0": 97.98,
+          "t1": 102.34
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Stir until the paste feels smooth like pancake batter.",
+          "t0": 102.34,
+          "t1": 105.88
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Break up every lump before you begin.",
+          "t0": 105.88,
+          "t1": 108.46
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Step 3 · Dip and Layer the Strips.",
+          "t0": 108.46,
+          "t1": 111.16
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Dip one strip into the paste.",
+          "t0": 111.16,
+          "t1": 113.54
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Wipe off extra drips with two fingers and press it flat across the mold.",
+          "t0": 113.84,
+          "t1": 118.06
+        },
+        {
+          "idx": 28,
+          "kind": "sentence",
+          "text": "Overlap strips until you cover the whole bowl.",
+          "t0": 118.06,
+          "t1": 120.84
+        },
+        {
+          "idx": 29,
+          "kind": "sentence",
+          "text": "Add three full layers so the walls harden into a firm shell.",
+          "t0": 120.84,
+          "t1": 124.76
+        },
+        {
+          "idx": 30,
+          "kind": "sentence",
+          "text": "Set the mold in a dry spot overnight.",
+          "t0": 124.76,
+          "t1": 127.18
+        },
+        {
+          "idx": 31,
+          "kind": "sentence",
+          "text": "Step 4 · Lift and Paint.",
+          "t0": 127.18,
+          "t1": 129.1
+        },
+        {
+          "idx": 32,
+          "kind": "sentence",
+          "text": "Wait until the paper shell feels completely hard and dry.",
+          "t0": 129.1,
+          "t1": 132.58
+        },
+        {
+          "idx": 33,
+          "kind": "sentence",
+          "text": "Lift it gently off the mold and peel away the plastic wrap.",
+          "t0": 132.58,
+          "t1": 136.0
+        },
+        {
+          "idx": 34,
+          "kind": "sentence",
+          "text": "Trim any uneven rim with craft scissors.",
+          "t0": 136.0,
+          "t1": 138.78
+        },
+        {
+          "idx": 35,
+          "kind": "sentence",
+          "text": "Paint stripes or leaves on the outside, and let your recycled desk bowl dry!",
+          "t0": 138.78,
+          "t1": 143.64
+        }
+      ]
+    },
+    "p102": {
+      "audio": "p102.mp3",
+      "folio": 102,
+      "folios": [
+        102,
+        103
+      ],
+      "strand": "informational",
+      "title": "How Arctic Foxes Survive Frozen Winters",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 111.53,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "Built for Blizzards Across the Far North",
+          "t0": 2.64,
+          "t1": 5.36
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Winter across the Arctic tundra tests every living creature.",
+          "t0": 5.36,
+          "t1": 8.98
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Temperatures plunge far below zero, icy gusts sweep across treeless flats, and deep snow hides plants for months.",
+          "t0": 8.98,
+          "t1": 16.48
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Yet the compact Arctic fox stays active all polar winter.",
+          "t0": 16.48,
+          "t1": 19.92
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Every part of its body works together to hold in precious heat.",
+          "t0": 19.92,
+          "t1": 23.72
+        },
+        {
+          "idx": 6,
+          "kind": "subhead",
+          "text": "A Coat That Changes With the Seasons",
+          "t0": 23.72,
+          "t1": 26.14
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "An Arctic fox grows one of the warmest fur coats on Earth.",
+          "t0": 26.14,
+          "t1": 29.64
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Dense wooly underfur sits beneath longer guard hairs to insulate the fox against fifty-below-zero wind.",
+          "t0": 29.64,
+          "t1": 35.88
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Even better, its coat changes color twice a year for camouflage.",
+          "t0": 35.88,
+          "t1": 40.04
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "During snowy winter months, bright white fur blends cleanly into ice drifts.",
+          "t0": 40.04,
+          "t1": 45.04
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "When summer thaws the soil, the fox sheds into brown-gray fur matching rocks and moss.",
+          "t0": 45.04,
+          "t1": 50.74
+        },
+        {
+          "idx": 12,
+          "kind": "subhead",
+          "text": "Compact Ears & Built-In Snow Boots",
+          "t0": 50.74,
+          "t1": 53.18
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Long thin ears lose body heat quickly in freezing air.",
+          "t0": 53.18,
+          "t1": 56.64
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "That is why an Arctic fox has short, rounded ears and a stubby muzzle.",
+          "t0": 56.64,
+          "t1": 61.4
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Thick hair even covers the soles of its feet!",
+          "t0": 61.7,
+          "t1": 64.6
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Those furry pads grip slick ice while protecting tender toes from frostbite like cozy winter boots.",
+          "t0": 64.6,
+          "t1": 70.14
+        },
+        {
+          "idx": 17,
+          "kind": "subhead",
+          "text": "A Bushy Scarf & Smart Winter Den",
+          "t0": 70.14,
+          "t1": 72.84
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "When fierce blizzards howl across the snowfield, the fox curls into a tight ball.",
+          "t0": 72.84,
+          "t1": 77.68
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "It tucks its nose under its long bushy tail, which warms freezing air before each breath reaches its lungs.",
+          "t0": 77.68,
+          "t1": 83.4
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Fox families also dig deep multi-room burrows into dry hillside ridges.",
+          "t0": 83.4,
+          "t1": 87.9
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Some ancient tundra dens have sheltered generations of fox pups for decades.",
+          "t0": 87.9,
+          "t1": 92.16
+        },
+        {
+          "idx": 22,
+          "kind": "subhead",
+          "text": "Listening Beneath the Snowpack",
+          "t0": 92.16,
+          "t1": 94.12
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Finding meals under two feet of crusted snow takes sharp ears.",
+          "t0": 94.12,
+          "t1": 97.9
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "An Arctic fox tilts its head and listens closely for tiny lemmings scurrying along hidden tunnels below.",
+          "t0": 97.9,
+          "t1": 103.52
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Once it pinpoints a faint rustle, the fox leaps high into the air and dives nose-first into the drift to catch dinner before the next storm rolls in.",
+          "t0": 103.52,
+          "t1": 111.53
+        }
+      ]
+    },
+    "p98": {
+      "audio": "p98.mp3",
+      "folio": 98,
+      "folios": [
+        98,
+        99
+      ],
+      "strand": "informational",
+      "title": "Margaret Knight's Flat-Bottom Paper Bag",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 134.57,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "A Tippy Problem at the Grocery Counter",
+          "t0": 2.22,
+          "t1": 4.66
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "In 1867, twenty-nine-year-old Margaret Knight worked inside a busy paper bag factory in Springfield, Massachusetts.",
+          "t0": 4.66,
+          "t1": 11.96
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Back then, store bags looked just like giant flat mailing envelopes.",
+          "t0": 11.96,
+          "t1": 16.22
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Because their bottoms tapered to a narrow point, clerks could not stand a bag upright on a counter.",
+          "t0": 16.22,
+          "t1": 21.8
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Apples rolled sideways, loaves tipped over, and shoppers struggled to balance groceries in one arm.",
+          "t0": 21.8,
+          "t1": 28.26
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Workers could fold square flat bottoms by hand, yet hand-glued bags took far too long and cost too much for neighborhood grocers.",
+          "t0": 28.26,
+          "t1": 35.78
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Margaret looked closely at those floppy envelopes and asked a sharp question.",
+          "t0": 35.78,
+          "t1": 40.34
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Could one sturdy machine cut, crease, fold, and glue square-bottom bags automatically?",
+          "t0": 40.34,
+          "t1": 46.12
+        },
+        {
+          "idx": 9,
+          "kind": "subhead",
+          "text": "Carving a Wooden Test Machine",
+          "t0": 46.12,
+          "t1": 48.44
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "After long factory shifts ended each evening, Margaret stayed at her oak workbench with a pencil and carving knife.",
+          "t0": 48.44,
+          "t1": 54.92
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Month after month, she shaped wooden rollers and metal arms into a working model.",
+          "t0": 54.92,
+          "t1": 59.87
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Whenever paper tore or jammed between parts, she adjusted the folding blades and tested another sheet.",
+          "t0": 60.17,
+          "t1": 66.11
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Slowly, the machine began pressing crisp square corners every single time.",
+          "t0": 66.11,
+          "t1": 70.95
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "By 1868, Margaret built a stronger iron version in a Boston machine shop so she could apply for a United States patent.",
+          "t0": 70.95,
+          "t1": 78.31
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "While machinists cast her metal parts, a visitor named Charles Annan spied on her work.",
+          "t0": 78.31,
+          "t1": 83.67
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "He memorized her folding blades, rushed home, and filed his own patent claim first!",
+          "t0": 83.67,
+          "t1": 89.11
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "When Margaret learned what happened, she refused to back down.",
+          "t0": 89.11,
+          "t1": 93.27
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "In court, Annan argued that a woman could never understand such complex iron gears.",
+          "t0": 93.27,
+          "t1": 98.03
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Margaret calmly opened her thick notebooks.",
+          "t0": 98.03,
+          "t1": 100.75
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "She displayed years of dated sketches, early paper samples, wooden prototypes, and statements from coworkers who had watched every test.",
+          "t0": 100.75,
+          "t1": 108.83
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "The evidence spoke louder than any boast.",
+          "t0": 108.83,
+          "t1": 111.57
+        },
+        {
+          "idx": 22,
+          "kind": "subhead",
+          "text": "An Everyday Invention Still Standing Tall",
+          "t0": 111.57,
+          "t1": 115.03
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "In 1871, the court issued a firm ruling awarding Margaret Knight her rightful patent.",
+          "t0": 115.03,
+          "t1": 120.35
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Soon factories across the United States ran her folding machines, turning out sturdy upright bags by the thousands.",
+          "t0": 120.65,
+          "t1": 126.97
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Margaret earned more than twenty patents in her life.",
+          "t0": 126.97,
+          "t1": 129.71
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Next time a paper bag stands tall on a table, remember Margaret Knight.",
+          "t0": 129.71,
+          "t1": 134.57
+        }
+      ]
+    }
+  },
+  "openers": {
+    "u1_opener": {
+      "audio": "u1_opener.mp3",
+      "unit_num": 1,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 17.86,
+      "text": "Unit 1. The Golden Prince & the Little Swallow. Use sentence context clues and compare shades of feeling words. Track character motivation, turning points, and a story's central moral. Write two sentences about a time someone gave up something helpful to support a neighbor or friend.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u2_opener": {
+      "audio": "u2_opener.mp3",
+      "unit_num": 2,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 18.43,
+      "text": "Unit 2. Backyard Science Camp. Identify the five parts of a friendly letter and read everyday abbreviations. Ask 5W1H questions and organize a letter's main idea with supporting details. Write two questions you would investigate during an afternoon at an outdoor park science camp.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u3_opener": {
+      "audio": "u3_opener.mp3",
+      "unit_num": 3,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 23.86,
+      "text": "Unit 3. Buster the Helping Guide Dog. Build and decode words with agent and quality suffixes (-er, -or, -ful, -less). Analyze character responses, dialogue clues, author's purpose, and cause-effect chains. Write two sentences explaining why a working dog's focus is different from a playful pet's routine.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "unit_num": 4,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 19.86,
+      "text": "Unit 4. The Fox & the Tall Stork. Use prefix dis- and fable context clues to unpack character behavior. Compare two mirrored dinner scenes and explain a classic Aesop moral. Write two sentences about how you make sure every guest feels comfortable at your table or in your classroom.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "unit_num": 5,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 19.64,
+      "text": "Unit 5. Giving Old Paper a New Job. Read procedural sequence signals and everyday craft-step vocabulary. Use materials lists, numbered steps, and compare informing vs. explaining how. Write two everyday paper items from your classroom or home that can be recycled or reused.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u6_opener": {
+      "audio": "u6_opener.mp3",
+      "unit_num": 6,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 23.08,
+      "text": "Unit 6. Five Senses in the Woods & Classic Verse. Connect sensory imagery words to sight, sound, smell, touch, and taste. Analyze stanzas, rhythm beats, AABB/ABCB rhyme schemes, and compare two poems. Write two sensory details describing a walk through a park or forest (one sound and one smell or touch).",
+      "source_mode": "gemini_aoede_natural_v32"
+    }
+  },
+  "p22": {
+    "audio": "p22.mp3",
+    "folio": 22,
+    "folios": [
+      22,
+      23
+    ],
+    "strand": "informational",
+    "title": "Liam's Letter From Backyard Science Camp",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 113.12,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "July 18, 2026",
+        "t0": 2.74,
+        "t1": 3.82
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Dear Devon,",
+        "t0": 3.82,
+        "t1": 5.34
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Backyard science camp at Oak Park is even better than I expected.",
+        "t0": 5.34,
+        "t1": 10.58
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Every morning our group leader, Rachel, shows us how to do real experiments outdoors.",
+        "t0": 10.58,
+        "t1": 15.82
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "She tells us that scientists do not always need a lab building.",
+        "t0": 15.82,
+        "t1": 19.96
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "A lawn, a trail, or a park corner holds plenty of questions to study.",
+        "t0": 19.96,
+        "t1": 24.68
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Today's activity was called World in a Circle.",
+        "t0": 24.68,
+        "t1": 27.88
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Rachel handed each camper a plastic hoop and asked us to lay it flat on the meadow grass.",
+        "t0": 27.88,
+        "t1": 33.16
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "At first glance, my circle looked like plain lawn with nothing moving inside it.",
+        "t0": 33.16,
+        "t1": 37.84
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Then Rachel lent me a magnifying glass and asked me to kneel closer for five minutes.",
+        "t0": 37.84,
+        "t1": 43.0
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Through the glass, the patch of dirt turned into a neighborhood.",
+        "t0": 43.0,
+        "t1": 46.92
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "A line of ants marched along a clover stem carrying crumbs toward a tunnel.",
+        "t0": 46.92,
+        "t1": 51.52
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "A beetle with a bronze shell climbed a blade of grass while a spider spun thread between two weeds.",
+        "t0": 51.52,
+        "t1": 57.78
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "I even spotted moss growing beneath a damp pebble beside three tiny sprouts.",
+        "t0": 58.08,
+        "t1": 62.76
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Rachel explained that our circle was a micro-habitat.",
+        "t0": 62.76,
+        "t1": 66.56
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Each organism inside the ring depended on the soil, shade, or other creatures nearby.",
+        "t0": 66.56,
+        "t1": 71.66
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Clover roots held moisture in the dirt, which helped the moss stay cool.",
+        "t0": 71.66,
+        "t1": 76.06
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Meanwhile, the insects used leaves for shelter and food.",
+        "t0": 76.06,
+        "t1": 79.88
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "I drew a sketch of my hoop in my notebook and labeled every plant and bug I counted.",
+        "t0": 79.88,
+        "t1": 83.84
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Before lunch, we compared our circles across the field.",
+        "t0": 83.84,
+        "t1": 86.22
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Campers whose hoops sat under the oak trees counted more worms, beetles, and damp moss.",
+        "t0": 86.22,
+        "t1": 92.5
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Campers in the sun counted bees, grasshoppers, and clover blossoms.",
+        "t0": 92.5,
+        "t1": 97.76
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "We learned that sunlight and shade change which living things share the same park.",
+        "t0": 97.76,
+        "t1": 102.56
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Tomorrow Rachel is teaching us how to measure rain with recycled bottles.",
+        "t0": 102.56,
+        "t1": 106.48
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "When I come home on Friday, let's place a hoop behind our porch and map our own yard!",
+        "t0": 106.48,
+        "t1": 111.08
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Your brother,",
+        "t0": 111.08,
+        "t1": 112.36
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Liam",
+        "t0": 112.36,
+        "t1": 113.12
+      }
+    ]
+  },
+  "p36": {
+    "audio": "p36.mp3",
+    "folio": 36,
+    "folios": [
+      36,
+      37
+    ],
+    "strand": "literature",
+    "title": "Buster the Helping Guide Dog",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 162.46,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "\"Ruff!",
+        "t0": 2.0,
+        "t1": 2.64
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Ruff!\" barked Buster from the hallway.",
+        "t0": 2.64,
+        "t1": 5.1
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"What is going on out there?\"",
+        "t0": 5.1,
+        "t1": 7.14
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Dad called from the kitchen sink.",
+        "t0": 7.14,
+        "t1": 9.04
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"I got it, Dad!\" answered Evan.",
+        "t0": 9.04,
+        "t1": 11.38
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"Somebody left a carton of sneakers at the foot of the stairs.",
+        "t0": 11.38,
+        "t1": 14.94
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Clara and Buster were heading down, so Buster warned us right away.\"",
+        "t0": 14.94,
+        "t1": 19.28
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Evan hurried over, lifted the box out of the hall, and patted Buster's neck.",
+        "t0": 19.28,
+        "t1": 23.9
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "\"Thanks, Evan,\" said his sister Clara with a grin.",
+        "t0": 23.9,
+        "t1": 26.94
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Buster is not an ordinary family pet.",
+        "t0": 26.94,
+        "t1": 29.88
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Dad brought Buster into their home because Clara is blind and cannot see obstacles in her path.",
+        "t0": 29.88,
+        "t1": 35.3
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Buster is a working guide dog who helps Clara travel through the house and around town.",
+        "t0": 35.3,
+        "t1": 40.42
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "After Clara stepped out to the porch, Evan leaned against the kitchen counter with a question.",
+        "t0": 40.42,
+        "t1": 46.1
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "\"Dad, how does Buster always know when to bark or stop?\"",
+        "t0": 46.1,
+        "t1": 49.7
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Evan asked.",
+        "t0": 49.7,
+        "t1": 50.6
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Dad wiped his hands on a towel and pulled out a chair.",
+        "t0": 50.6,
+        "t1": 54.07
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "\"Before Buster ever met our family, he spent an entire year at a guide-dog school,\"",
+        "t0": 54.37,
+        "t1": 59.81
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Dad explained.",
+        "t0": 59.81,
+        "t1": 60.33
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "\"A patient trainer worked with him on stairs, doorways, buses, and sidewalks every single day.\"",
+        "t0": 60.33,
+        "t1": 66.31
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "\"What happens when we walk to the library?\"",
+        "t0": 66.31,
+        "t1": 69.01
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Evan asked.",
+        "t0": 69.01,
+        "t1": 69.93
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "\"Watch the leather harness,\"",
+        "t0": 69.93,
+        "t1": 71.99
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Dad replied.",
+        "t0": 71.99,
+        "t1": 72.79
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "\"Whenever Clara clips on that handle, Buster switches into work mode.",
+        "t0": 72.79,
+        "t1": 77.13
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "He ignores squirrels, dropped snacks, and barking dogs across the street.",
+        "t0": 77.13,
+        "t1": 81.27
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "At every curb and stairway, he plants his paws and stops until Clara checks the step with her foot.\"",
+        "t0": 81.27,
+        "t1": 86.97
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Evan's eyes widened.",
+        "t0": 86.97,
+        "t1": 88.93
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "\"Does Buster understand traffic lights too?\"",
+        "t0": 88.93,
+        "t1": 91.67
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "\"Not colors,\"",
+        "t0": 91.67,
+        "t1": 92.09
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "Dad answered.",
+        "t0": 92.09,
+        "t1": 93.17
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "\"Dogs do not read red and green lamps the way people do.",
+        "t0": 93.17,
+        "t1": 97.37
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "Instead, Clara listens to the sound of passing cars to judge when traffic has stopped.",
+        "t0": 97.37,
+        "t1": 101.77
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "Then she gives a voice command such as Forward, Left, or Right.",
+        "t0": 101.77,
+        "t1": 105.37
+      },
+      {
+        "idx": 34,
+        "kind": "sentence",
+        "text": "Here is the smartest part of Buster's training, though.\"",
+        "t0": 105.37,
+        "t1": 108.81
+      },
+      {
+        "idx": 35,
+        "kind": "sentence",
+        "text": "\"If Clara says Forward while a bicycle or delivery van turns silently into the crosswalk, Buster refuses to step off the curb,\"",
+        "t0": 109.11,
+        "t1": 117.17
+      },
+      {
+        "idx": 36,
+        "kind": "sentence",
+        "text": "Dad said.",
+        "t0": 117.17,
+        "t1": 118.03
+      },
+      {
+        "idx": 37,
+        "kind": "sentence",
+        "text": "\"Trainers call that habit intelligent disobedience.",
+        "t0": 118.03,
+        "t1": 119.61
+      },
+      {
+        "idx": 38,
+        "kind": "sentence",
+        "text": "Buster holds his ground until the road clears, protecting Clara from a hazard she could not hear.\"",
+        "t0": 119.61,
+        "t1": 126.79
+      },
+      {
+        "idx": 39,
+        "kind": "sentence",
+        "text": "\"Can we still play fetch with him?\"",
+        "t0": 126.79,
+        "t1": 129.01
+      },
+      {
+        "idx": 40,
+        "kind": "sentence",
+        "text": "Evan asked.",
+        "t0": 129.01,
+        "t1": 129.91
+      },
+      {
+        "idx": 41,
+        "kind": "sentence",
+        "text": "\"Of course,\"",
+        "t0": 129.91,
+        "t1": 130.33
+      },
+      {
+        "idx": 42,
+        "kind": "sentence",
+        "text": "Dad laughed.",
+        "t0": 130.33,
+        "t1": 131.23
+      },
+      {
+        "idx": 43,
+        "kind": "sentence",
+        "text": "\"As soon as Clara unclips the harness inside the yard, Buster turns back into a dog who loves belly rubs and tennis balls.",
+        "t0": 131.23,
+        "t1": 138.93
+      },
+      {
+        "idx": 44,
+        "kind": "sentence",
+        "text": "Just remember one rule whenever you meet any guide dog wearing a harness in public.",
+        "t0": 138.93,
+        "t1": 143.43
+      },
+      {
+        "idx": 45,
+        "kind": "sentence",
+        "text": "Never pet or whistle at a working dog without asking the handler first, because distraction can put a person at risk.\"",
+        "t0": 143.43,
+        "t1": 150.03
+      },
+      {
+        "idx": 46,
+        "kind": "sentence",
+        "text": "Evan nodded and walked to the porch.",
+        "t0": 150.03,
+        "t1": 152.33
+      },
+      {
+        "idx": 47,
+        "kind": "sentence",
+        "text": "Clara was already buckling Buster's harness for their walk to the bakery.",
+        "t0": 152.33,
+        "t1": 156.15
+      },
+      {
+        "idx": 48,
+        "kind": "sentence",
+        "text": "Evan kept his hands in his pockets, smiled at his sister, and held the screen door wide open for the team.",
+        "t0": 156.15,
+        "t1": 162.46
+      }
+    ]
+  },
+  "p50": {
+    "audio": "p50.mp3",
+    "folio": 50,
+    "folios": [
+      50,
+      51
+    ],
+    "strand": "literature",
+    "title": "Little Red Hen and the Golden Loaf",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 168.98,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "One spring morning, Little Red Hen scratched near the barn fence and uncovered a handful of wheat seeds.",
+        "t0": 2.36,
+        "t1": 8.9
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "She carried them to her three farmyard neighbors: a cat curled on a barrel, a goose paddling in a trough, and a rat dozing under a wagon.",
+        "t0": 8.9,
+        "t1": 17.18
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"Who will help me plant this wheat?\" asked Little Red Hen.",
+        "t0": 17.18,
+        "t1": 21.14
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "\"Not I,\" yawned the cat.",
+        "t0": 21.14,
+        "t1": 24.34
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"Not I,\" honked the goose.",
+        "t0": 24.34,
+        "t1": 26.1
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "\"Not I,\" muttered the rat.",
+        "t0": 26.1,
+        "t1": 27.62
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "\"Then I will do it myself,\" said Little Red Hen.",
+        "t0": 27.62,
+        "t1": 31.0
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "She scratched shallow rows in the garden soil, dropped in every seed, and covered the rows before noon.",
+        "t0": 31.0,
+        "t1": 37.92
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "All summer, Little Red Hen pulled weeds and carried water while the other animals rested in the shade.",
+        "t0": 37.92,
+        "t1": 45.8
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "By August, the stalks stood waist-high and turned ripe and golden in the sun.",
+        "t0": 45.8,
+        "t1": 50.18
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "\"Who will help me cut this wheat?\" called Little Red Hen.",
+        "t0": 50.18,
+        "t1": 52.26
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "\"Not I,\" stretched the cat.",
+        "t0": 52.26,
+        "t1": 55.2
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "\"Not I,\" splashed the goose.",
+        "t0": 55.2,
+        "t1": 57.3
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "\"Not I,\" squeaked the rat.",
+        "t0": 57.3,
+        "t1": 59.44
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "\"Then I will cut it myself,\" replied Little Red Hen, and she worked steadily until evening.",
+        "t0": 59.74,
+        "t1": 64.94
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Next came the job of threshing the stalks to shake loose the grain.",
+        "t0": 64.94,
+        "t1": 68.64
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Once again, every neighbor refused to lift a wing or a paw.",
+        "t0": 68.64,
+        "t1": 72.5
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Little Red Hen threshed the sheaves alone, poured the grain into a sack, and asked, \"Who will help me carry this wheat to the mill?\"",
+        "t0": 72.5,
+        "t1": 79.66
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "\"Not I,\" chorused the cat, the goose, and the rat.",
+        "t0": 79.66,
+        "t1": 83.08
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "So Little Red Hen pushed the heavy wheelbarrow down the lane and waited while the miller's stones ground her grain into flour.",
+        "t0": 83.08,
+        "t1": 89.66
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Back in her kitchen, Little Red Hen swept the table and set out a bowl, yeast, and water.",
+        "t0": 89.66,
+        "t1": 95.12
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "\"Who will help me knead the dough and bake the bread?\" she called through the screen door.",
+        "t0": 95.12,
+        "t1": 99.7
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "\"Not I,\" purred the cat from the porch rail.",
+        "t0": 99.7,
+        "t1": 102.44
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "\"Not I,\" grumbled the goose from the puddle.",
+        "t0": 102.44,
+        "t1": 105.24
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "\"Not I,\" answered the rat from the hayloft.",
+        "t0": 105.24,
+        "t1": 108.14
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "\"Then I will bake it myself,\" sighed Little Red Hen.",
+        "t0": 108.44,
+        "t1": 112.14
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "She mixed the flour into dough, shaped a round loaf, and slid the pan into the oven.",
+        "t0": 112.14,
+        "t1": 117.9
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "An hour later, a rich scent drifted across the barn yard and woke every animal from its nap.",
+        "t0": 117.9,
+        "t1": 123.86
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "Little Red Hen carried the golden loaf onto the porch table and asked, \"Now who will help me eat this bread?\"",
+        "t0": 123.86,
+        "t1": 130.86
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "\"I will!\" leaped the cat.",
+        "t0": 130.86,
+        "t1": 132.92
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "\"I will!\" flapped the goose.",
+        "t0": 132.92,
+        "t1": 134.34
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "\"I will!\" scrambled the rat, all racing up the steps together.",
+        "t0": 134.34,
+        "t1": 139.78
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "Little Red Hen shook her head calmly.",
+        "t0": 139.78,
+        "t1": 142.38
+      },
+      {
+        "idx": 34,
+        "kind": "sentence",
+        "text": "\"No, you will not,\" she answered.",
+        "t0": 142.38,
+        "t1": 144.42
+      },
+      {
+        "idx": 35,
+        "kind": "sentence",
+        "text": "\"You refused to plant, cut, thresh, grind, or bake with me.",
+        "t0": 144.42,
+        "t1": 148.54
+      },
+      {
+        "idx": 36,
+        "kind": "sentence",
+        "text": "My chicks helped sweep the kitchen and carry water, so they and I shall eat this loaf.\"",
+        "t0": 148.54,
+        "t1": 155.34
+      },
+      {
+        "idx": 37,
+        "kind": "sentence",
+        "text": "Little Red Hen sliced the bread and shared every warm piece with her chicks.",
+        "t0": 155.34,
+        "t1": 159.86
+      },
+      {
+        "idx": 38,
+        "kind": "sentence",
+        "text": "The cat, the goose, and the rat sat quietly by the fence, realizing that anyone who hopes to share the harvest must first share the work.",
+        "t0": 160.16,
+        "t1": 168.98
+      }
+    ]
+  },
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
+    "folios": [
+      6,
+      7
+    ],
+    "strand": "literature",
+    "title": "The Golden Prince and the Little Swallow",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 191.33,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "High above a town stood a statue of a prince on a stone column.",
+        "t0": 2.62,
+        "t1": 6.44
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Thin sheets of gold covered him from head to toe.",
+        "t0": 6.44,
+        "t1": 9.58
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Two blue sapphires shone in his eyes.",
+        "t0": 9.58,
+        "t1": 12.28
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "A ruby glowed on the handle of his sword.",
+        "t0": 12.28,
+        "t1": 14.76
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Everyone in the streets called him the Happy Prince.",
+        "t0": 14.76,
+        "t1": 17.64
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "One autumn evening, a swallow flew over the roofs.",
+        "t0": 17.64,
+        "t1": 21.02
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "His flock had already flown south toward Egypt for the winter.",
+        "t0": 21.02,
+        "t1": 24.76
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "The bird needed shelter for the night, so he settled between the statue's feet.",
+        "t0": 24.76,
+        "t1": 29.6
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "He tucked his beak under a wing and closed his eyes.",
+        "t0": 29.6,
+        "t1": 32.7
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Plip!",
+        "t0": 32.7,
+        "t1": 33.42
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "A drop of water splashed on the swallow's head.",
+        "t0": 33.42,
+        "t1": 36.32
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "He blinked up at the stars.",
+        "t0": 36.32,
+        "t1": 38.16
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Not a cloud crossed the sky.",
+        "t0": 38.16,
+        "t1": 40.04
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Then a second drop fell onto his wing.",
+        "t0": 40.04,
+        "t1": 42.48
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "The bird looked up and saw tears on the prince's cheeks.",
+        "t0": 42.48,
+        "t1": 45.92
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "\"Who are you, and why do you weep?\" asked the swallow.",
+        "t0": 45.92,
+        "t1": 49.48
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "\"I am the Happy Prince,\" the statue replied.",
+        "t0": 49.48,
+        "t1": 52.71
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "\"Walls kept sorrow out of my palace while I lived.",
+        "t0": 53.01,
+        "t1": 56.11
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Now I see every hardship across the town.",
+        "t0": 56.11,
+        "t1": 58.79
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "My feet are fastened to stone, so I cannot move.",
+        "t0": 58.79,
+        "t1": 62.53
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Swallow, will you be my messenger tonight?\"",
+        "t0": 62.53,
+        "t1": 65.29
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "The prince pointed toward a window down a lane.",
+        "t0": 65.29,
+        "t1": 68.15
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "\"A seamstress sits by a table sewing silk,\" he said.",
+        "t0": 68.15,
+        "t1": 71.91
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "\"Her son lies in bed with a fever.",
+        "t0": 71.91,
+        "t1": 74.49
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "She has no coins for medicine.",
+        "t0": 74.49,
+        "t1": 76.63
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Please lift the ruby from my sword and place it beside her thimble.\"",
+        "t0": 76.63,
+        "t1": 80.41
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "The swallow hesitated because winter was near.",
+        "t0": 80.41,
+        "t1": 83.39
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "Still, the prince looked so sad that the bird agreed.",
+        "t0": 83.39,
+        "t1": 86.93
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "He plucked out the ruby and glided over the roofs.",
+        "t0": 86.93,
+        "t1": 90.21
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "He dropped the gem beside the mother's hand and fanned the boy's forehead with his wings.",
+        "t0": 90.21,
+        "t1": 95.01
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "When the bird returned, he felt strangely warm despite the frost.",
+        "t0": 95.01,
+        "t1": 99.23
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "\"That warmth comes from doing a deed of kindness,\" the prince said.",
+        "t0": 99.23,
+        "t1": 103.49
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "At sunset the next day, the prince asked for help once more.",
+        "t0": 103.49,
+        "t1": 107.73
+      },
+      {
+        "idx": 34,
+        "kind": "sentence",
+        "text": "\"Across the square lives a student in an attic,\" he said.",
+        "t0": 108.03,
+        "t1": 111.63
+      },
+      {
+        "idx": 35,
+        "kind": "sentence",
+        "text": "\"His fire has died, and his hands are too cold to finish his play.",
+        "t0": 111.63,
+        "t1": 115.87
+      },
+      {
+        "idx": 36,
+        "kind": "sentence",
+        "text": "Take one sapphire from my eye and leave it on his desk.\"",
+        "t0": 115.87,
+        "t1": 119.45
+      },
+      {
+        "idx": 37,
+        "kind": "sentence",
+        "text": "\"I cannot take your eye!\" cried the swallow.",
+        "t0": 119.45,
+        "t1": 121.39
+      },
+      {
+        "idx": 38,
+        "kind": "sentence",
+        "text": "\"Please obey me,\" answered the prince.",
+        "t0": 121.39,
+        "t1": 124.09
+      },
+      {
+        "idx": 39,
+        "kind": "sentence",
+        "text": "\"His need matters more than my sight.\"",
+        "t0": 124.09,
+        "t1": 127.47
+      },
+      {
+        "idx": 40,
+        "kind": "sentence",
+        "text": "The swallow flew through a roof gap and left the gem by the student's inkpot.",
+        "t0": 127.47,
+        "t1": 131.83
+      },
+      {
+        "idx": 41,
+        "kind": "sentence",
+        "text": "The writer cheered because he could now buy firewood.",
+        "t0": 131.83,
+        "t1": 134.91
+      },
+      {
+        "idx": 42,
+        "kind": "sentence",
+        "text": "On the third evening, the prince spotted a girl crying in the plaza.",
+        "t0": 134.91,
+        "t1": 138.83
+      },
+      {
+        "idx": 43,
+        "kind": "sentence",
+        "text": "She had dropped her bundle of matches into a gutter.",
+        "t0": 138.83,
+        "t1": 141.49
+      },
+      {
+        "idx": 44,
+        "kind": "sentence",
+        "text": "\"Give her my second sapphire,\" the prince requested.",
+        "t0": 141.49,
+        "t1": 144.83
+      },
+      {
+        "idx": 45,
+        "kind": "sentence",
+        "text": "\"If I take it, you will be blind,\" the swallow whispered.",
+        "t0": 144.83,
+        "t1": 148.63
+      },
+      {
+        "idx": 46,
+        "kind": "sentence",
+        "text": "\"Do as I ask,\" said the prince.",
+        "t0": 148.63,
+        "t1": 150.89
+      },
+      {
+        "idx": 47,
+        "kind": "sentence",
+        "text": "The bird swooped down and slipped the jewel into her palm.",
+        "t0": 150.89,
+        "t1": 154.47
+      },
+      {
+        "idx": 48,
+        "kind": "sentence",
+        "text": "She ran home laughing.",
+        "t0": 154.47,
+        "t1": 156.21
+      },
+      {
+        "idx": 49,
+        "kind": "sentence",
+        "text": "Back at the column, the swallow rested on the prince's shoulder.",
+        "t0": 156.21,
+        "t1": 159.99
+      },
+      {
+        "idx": 50,
+        "kind": "sentence",
+        "text": "\"You gave away your sight to help others,\" the bird told him.",
+        "t0": 160.29,
+        "t1": 164.23
+      },
+      {
+        "idx": 51,
+        "kind": "sentence",
+        "text": "\"I will not fly to Egypt.",
+        "t0": 164.23,
+        "t1": 166.01
+      },
+      {
+        "idx": 52,
+        "kind": "sentence",
+        "text": "I will stay with you and be your eyes.\"",
+        "t0": 166.01,
+        "t1": 168.61
+      },
+      {
+        "idx": 53,
+        "kind": "sentence",
+        "text": "Day after day, the swallow scouted the town and reported what he saw.",
+        "t0": 168.61,
+        "t1": 173.01
+      },
+      {
+        "idx": 54,
+        "kind": "sentence",
+        "text": "At the prince's command, he peeled off leaf after leaf of gold from the statue.",
+        "t0": 173.01,
+        "t1": 177.81
+      },
+      {
+        "idx": 55,
+        "kind": "sentence",
+        "text": "He carried each flake to children shivering in doorways.",
+        "t0": 177.81,
+        "t1": 181.23
+      },
+      {
+        "idx": 56,
+        "kind": "sentence",
+        "text": "Soon the prince stood dull and gray, while the children's cheeks glowed with health.",
+        "t0": 181.23,
+        "t1": 186.51
+      },
+      {
+        "idx": 57,
+        "kind": "sentence",
+        "text": "Snow fell over the roofs, and the loyal bird kept his promise through winter.",
+        "t0": 186.51,
+        "t1": 191.33
+      }
+    ]
+  },
+  "p87": {
+    "audio": "p87.mp3",
+    "folio": 87,
+    "folios": [
+      87
+    ],
+    "strand": "literature",
+    "title": "The Little Turtle",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 26.9,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "There was a little turtle.",
+        "t0": 3.0,
+        "t1": 5.2
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "He lived in a box.",
+        "t0": 5.2,
+        "t1": 5.72
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "He swam in a puddle.",
+        "t0": 5.72,
+        "t1": 7.46
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "He climbed on the rocks.",
+        "t0": 7.46,
+        "t1": 10.04
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "He snapped at a mosquito.",
+        "t0": 10.04,
+        "t1": 12.62
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "He snapped at a flea.",
+        "t0": 12.62,
+        "t1": 14.98
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "He snapped at a minnow.",
+        "t0": 14.98,
+        "t1": 15.42
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "And he snapped at me.",
+        "t0": 15.42,
+        "t1": 18.1
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "He caught the mosquito.",
+        "t0": 18.1,
+        "t1": 20.52
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "He caught the flea.",
+        "t0": 20.52,
+        "t1": 22.04
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "He caught the minnow.",
+        "t0": 22.04,
+        "t1": 24.14
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "But he didn't catch me.",
+        "t0": 24.14,
+        "t1": 26.9
+      }
+    ]
+  },
+  "p56": {
+    "audio": "p56.mp3",
+    "folio": 56,
+    "folios": [
+      56,
+      57
+    ],
+    "strand": "literature",
+    "title": "The Fox and the Tall Stork",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 157.42,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Beside a bend in the river lived a fox who loved playing pranks on his neighbors.",
+        "t0": 2.0,
+        "t1": 6.82
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "One crisp evening, Fox met Stork wading among the reeds and flashed a sly grin.",
+        "t0": 6.82,
+        "t1": 12.48
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "\"Good neighbor, come dine at my cottage tomorrow,\"",
+        "t0": 12.48,
+        "t1": 15.98
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Fox offered.",
+        "t0": 15.98,
+        "t1": 16.8
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "\"I am cooking a pot of broth that will warm your feathers.\"",
+        "t0": 16.8,
+        "t1": 19.8
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Stork bowed politely and accepted the invitation.",
+        "t0": 19.8,
+        "t1": 23.16
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "The next afternoon, she brushed her wings and walked up the path to Fox's door.",
+        "t0": 23.16,
+        "t1": 27.64
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "A savory smell of carrots and herbs floated from the stove.",
+        "t0": 27.64,
+        "t1": 31.5
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Fox ushered her to the table, yet he had a trick hidden behind his smile.",
+        "t0": 31.5,
+        "t1": 35.78
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Instead of ladling the broth into bowls, Fox poured the soup onto two flat, shallow stone plates.",
+        "t0": 35.78,
+        "t1": 41.98
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "\"Eat up, dear guest!\"",
+        "t0": 41.98,
+        "t1": 43.92
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Fox chuckled as he lapped his own plate clean in seconds.",
+        "t0": 43.92,
+        "t1": 47.1
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Stork lowered her beak to the dish and tried to sip.",
+        "t0": 47.1,
+        "t1": 50.46
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Because her bill was built like a pair of long chopsticks, she could only wet the tip.",
+        "t0": 50.76,
+        "t1": 55.92
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Tap, tap, tap went her beak against the stone while the broth spread thin across the rim.",
+        "t0": 55.92,
+        "t1": 61.1
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Fox hid a laugh behind his paw and asked, \"Is my cooking not to your taste, Stork?\"",
+        "t0": 61.1,
+        "t1": 66.16
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Stork saw at once that Fox had planned this trick to embarrass her.",
+        "t0": 66.16,
+        "t1": 69.94
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Even though her stomach rumbled, she refused to shout or lose her manners.",
+        "t0": 69.94,
+        "t1": 73.98
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "\"The soup smells lovely, Fox,\"",
+        "t0": 73.98,
+        "t1": 76.14
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Stork answered calmly.",
+        "t0": 76.14,
+        "t1": 77.72
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "\"Please come to my cottage on Friday so I can return your hospitality.\"",
+        "t0": 77.72,
+        "t1": 81.6
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "On Friday evening, Fox trotted to Stork's riverbank door with an empty stomach.",
+        "t0": 81.6,
+        "t1": 86.12
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "He expected a feast of roasted fish and gravy.",
+        "t0": 86.12,
+        "t1": 88.82
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Inside the cottage, a rich stew steamed in the kettle.",
+        "t0": 88.82,
+        "t1": 92.28
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Stork welcomed him warmly, set two places at the table, and poured the stew into two tall clay pitchers with narrow necks.",
+        "t0": 92.28,
+        "t1": 99.1
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "\"Please enjoy the meal, neighbor,\" said Stork.",
+        "t0": 99.1,
+        "t1": 102.27
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "She dipped her slender bill straight down the neck of her pitcher and ate every bite with ease.",
+        "t0": 102.57,
+        "t1": 108.03
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "Fox stood on his toes and poked his snout at the top of his jar.",
+        "t0": 108.03,
+        "t1": 111.93
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "His muzzle was far too wide to pass the rim, so he could only lick the tiny drops of broth clinging to the clay lip.",
+        "t0": 111.93,
+        "t1": 118.31
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "Fox's ears flattened and his face grew hot with frustration.",
+        "t0": 118.31,
+        "t1": 122.29
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "He opened his mouth to complain that no guest could eat from such a vessel, then paused.",
+        "t0": 122.29,
+        "t1": 127.59
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "He remembered the flat stone plate on his own table just two days earlier.",
+        "t0": 127.59,
+        "t1": 131.87
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "\"You taught me a fair lesson, Stork,\"",
+        "t0": 131.87,
+        "t1": 134.55
+      },
+      {
+        "idx": 34,
+        "kind": "sentence",
+        "text": "Fox admitted quietly.",
+        "t0": 134.55,
+        "t1": 135.97
+      },
+      {
+        "idx": 35,
+        "kind": "sentence",
+        "text": "\"I played a selfish prank on you, and now I see how rotten it feels.\"",
+        "t0": 135.97,
+        "t1": 140.29
+      },
+      {
+        "idx": 36,
+        "kind": "sentence",
+        "text": "Stork smiled gently, fetched a wide wooden bowl from her shelf, and poured half of the remaining stew for Fox.",
+        "t0": 140.29,
+        "t1": 147.09
+      },
+      {
+        "idx": 37,
+        "kind": "sentence",
+        "text": "\"A good host thinks of what a guest needs,\" she said.",
+        "t0": 147.09,
+        "t1": 150.75
+      },
+      {
+        "idx": 38,
+        "kind": "sentence",
+        "text": "Fox thanked her sincerely, and from that evening onward, he never played an unfair trick on a neighbor again.",
+        "t0": 151.05,
+        "t1": 157.42
+      }
+    ]
+  },
+  "p86": {
+    "audio": "p86.mp3",
+    "folio": 86,
+    "folios": [
+      86
+    ],
+    "strand": "literature",
+    "title": "Five Senses Along the Pine Trail",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 39.32,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Step on the trail beneath the pines,",
+        "t0": 2.18,
+        "t1": 4.5
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Where morning sunlight weaves its lines.",
+        "t0": 4.5,
+        "t1": 7.12
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "You spy a squirrel dart up a tree",
+        "t0": 7.12,
+        "t1": 9.22
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "And spot a busy bumblebee.",
+        "t0": 9.22,
+        "t1": 11.2
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Now hush your boots and listen near,",
+        "t0": 11.2,
+        "t1": 13.58
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "A drumming song rings crisp and clear.",
+        "t0": 13.58,
+        "t1": 16.2
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "A woodpecker taps out a beat",
+        "t0": 16.2,
+        "t1": 18.24
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "While crispy leaves rustle by your feet.",
+        "t0": 18.24,
+        "t1": 20.42
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Breathe in the scent of cedar bark,",
+        "t0": 20.42,
+        "t1": 22.84
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "And touch cool moss beside the park.",
+        "t0": 22.84,
+        "t1": 25.28
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "A passing cloud drops chilly rain",
+        "t0": 25.28,
+        "t1": 27.5
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "To wash the ferns along the lane.",
+        "t0": 27.5,
+        "t1": 29.54
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Then pause to bite an apple sweet,",
+        "t0": 29.54,
+        "t1": 32.02
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "A crunchy, trail-side picnic treat.",
+        "t0": 32.02,
+        "t1": 34.52
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Just step aside if skunk walks by,",
+        "t0": 34.52,
+        "t1": 36.88
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "And wave a swift and safe goodbye!",
+        "t0": 36.88,
+        "t1": 39.32
+      }
+    ]
+  },
+  "p70": {
+    "audio": "p70.mp3",
+    "folio": 70,
+    "folios": [
+      70,
+      71
+    ],
+    "strand": "informational",
+    "title": "Recycle Old Paper Into a Painted Bowl",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 143.64,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "Part 1: Why Paper Deserves a Second Life",
+        "t0": 2.42,
+        "t1": 6.1
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Every school week, classrooms and homes go through piles of newspapers, notebooks, and cereal boxes.",
+        "t0": 6.1,
+        "t1": 12.4
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "When paper gets tossed into the trash, trucks haul it to a landfill where garbage sits buried for years.",
+        "t0": 12.4,
+        "t1": 18.02
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Factories must then cut down more trees and burn more energy to manufacture fresh sheets.",
+        "t0": 18.02,
+        "t1": 23.16
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "One answer is to recycle.",
+        "t0": 23.16,
+        "t1": 25.16
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Recycling turns old paper fibers into cardboard, paper bags, and drawing pads.",
+        "t0": 25.16,
+        "t1": 30.28
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Look at the recycling symbol on a blue bin: its three chasing arrows show a continuous loop.",
+        "t0": 30.28,
+        "t1": 35.88
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "First, people sort and collect used paper.",
+        "t0": 35.88,
+        "t1": 38.9
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Second, mills pulp the scraps into new stock.",
+        "t0": 38.9,
+        "t1": 42.04
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Third, families choose recycled goods so the loop keeps turning.",
+        "t0": 42.04,
+        "t1": 45.84
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Recycling one ton of paper saves roughly seventeen trees and thousands of gallons of water.",
+        "t0": 45.84,
+        "t1": 51.08
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "You do not even have to wait for a factory truck to give newspaper a second job.",
+        "t0": 51.08,
+        "t1": 55.58
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "At home or in art class, you can reuse yesterday's newsprint to build a sturdy painted bowl for coins, paper clips, or keys.",
+        "t0": 55.88,
+        "t1": 64.68
+      },
+      {
+        "idx": 14,
+        "kind": "subhead",
+        "text": "Part 2: How to Make a Paper-Craft Bowl",
+        "t0": 64.68,
+        "t1": 67.38
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Materials Needed: 1 stack of old newspaper, 1 cup of flour, 1 cup of water, 1 plastic bowl for a mold, plastic wrap, a mixing spoon, and craft paint.",
+        "t0": 67.38,
+        "t1": 78.96
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Step 1 · Prepare the Mold and Strips.",
+        "t0": 78.96,
+        "t1": 81.94
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Turn the plastic bowl upside down.",
+        "t0": 81.94,
+        "t1": 84.44
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Cover the outside with plastic wrap so the dried paper will not stick.",
+        "t0": 84.44,
+        "t1": 88.68
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Tear the newspaper into strips about one inch wide.",
+        "t0": 88.68,
+        "t1": 92.14
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Torn edges blend together more smoothly than scissor cuts.",
+        "t0": 92.14,
+        "t1": 95.98
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Step 2 · Whisk the Paste.",
+        "t0": 95.98,
+        "t1": 97.98
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Pour one cup of flour and one cup of warm water into a mixing bowl.",
+        "t0": 97.98,
+        "t1": 102.34
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Stir until the paste feels smooth like pancake batter.",
+        "t0": 102.34,
+        "t1": 105.88
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Break up every lump before you begin.",
+        "t0": 105.88,
+        "t1": 108.46
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Step 3 · Dip and Layer the Strips.",
+        "t0": 108.46,
+        "t1": 111.16
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Dip one strip into the paste.",
+        "t0": 111.16,
+        "t1": 113.54
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Wipe off extra drips with two fingers and press it flat across the mold.",
+        "t0": 113.84,
+        "t1": 118.06
+      },
+      {
+        "idx": 28,
+        "kind": "sentence",
+        "text": "Overlap strips until you cover the whole bowl.",
+        "t0": 118.06,
+        "t1": 120.84
+      },
+      {
+        "idx": 29,
+        "kind": "sentence",
+        "text": "Add three full layers so the walls harden into a firm shell.",
+        "t0": 120.84,
+        "t1": 124.76
+      },
+      {
+        "idx": 30,
+        "kind": "sentence",
+        "text": "Set the mold in a dry spot overnight.",
+        "t0": 124.76,
+        "t1": 127.18
+      },
+      {
+        "idx": 31,
+        "kind": "sentence",
+        "text": "Step 4 · Lift and Paint.",
+        "t0": 127.18,
+        "t1": 129.1
+      },
+      {
+        "idx": 32,
+        "kind": "sentence",
+        "text": "Wait until the paper shell feels completely hard and dry.",
+        "t0": 129.1,
+        "t1": 132.58
+      },
+      {
+        "idx": 33,
+        "kind": "sentence",
+        "text": "Lift it gently off the mold and peel away the plastic wrap.",
+        "t0": 132.58,
+        "t1": 136.0
+      },
+      {
+        "idx": 34,
+        "kind": "sentence",
+        "text": "Trim any uneven rim with craft scissors.",
+        "t0": 136.0,
+        "t1": 138.78
+      },
+      {
+        "idx": 35,
+        "kind": "sentence",
+        "text": "Paint stripes or leaves on the outside, and let your recycled desk bowl dry!",
+        "t0": 138.78,
+        "t1": 143.64
+      }
+    ]
+  },
+  "p102": {
+    "audio": "p102.mp3",
+    "folio": 102,
+    "folios": [
+      102,
+      103
+    ],
+    "strand": "informational",
+    "title": "How Arctic Foxes Survive Frozen Winters",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 111.53,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "Built for Blizzards Across the Far North",
+        "t0": 2.64,
+        "t1": 5.36
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Winter across the Arctic tundra tests every living creature.",
+        "t0": 5.36,
+        "t1": 8.98
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Temperatures plunge far below zero, icy gusts sweep across treeless flats, and deep snow hides plants for months.",
+        "t0": 8.98,
+        "t1": 16.48
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Yet the compact Arctic fox stays active all polar winter.",
+        "t0": 16.48,
+        "t1": 19.92
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Every part of its body works together to hold in precious heat.",
+        "t0": 19.92,
+        "t1": 23.72
+      },
+      {
+        "idx": 6,
+        "kind": "subhead",
+        "text": "A Coat That Changes With the Seasons",
+        "t0": 23.72,
+        "t1": 26.14
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "An Arctic fox grows one of the warmest fur coats on Earth.",
+        "t0": 26.14,
+        "t1": 29.64
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Dense wooly underfur sits beneath longer guard hairs to insulate the fox against fifty-below-zero wind.",
+        "t0": 29.64,
+        "t1": 35.88
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Even better, its coat changes color twice a year for camouflage.",
+        "t0": 35.88,
+        "t1": 40.04
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "During snowy winter months, bright white fur blends cleanly into ice drifts.",
+        "t0": 40.04,
+        "t1": 45.04
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "When summer thaws the soil, the fox sheds into brown-gray fur matching rocks and moss.",
+        "t0": 45.04,
+        "t1": 50.74
+      },
+      {
+        "idx": 12,
+        "kind": "subhead",
+        "text": "Compact Ears & Built-In Snow Boots",
+        "t0": 50.74,
+        "t1": 53.18
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Long thin ears lose body heat quickly in freezing air.",
+        "t0": 53.18,
+        "t1": 56.64
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "That is why an Arctic fox has short, rounded ears and a stubby muzzle.",
+        "t0": 56.64,
+        "t1": 61.4
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Thick hair even covers the soles of its feet!",
+        "t0": 61.7,
+        "t1": 64.6
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Those furry pads grip slick ice while protecting tender toes from frostbite like cozy winter boots.",
+        "t0": 64.6,
+        "t1": 70.14
+      },
+      {
+        "idx": 17,
+        "kind": "subhead",
+        "text": "A Bushy Scarf & Smart Winter Den",
+        "t0": 70.14,
+        "t1": 72.84
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "When fierce blizzards howl across the snowfield, the fox curls into a tight ball.",
+        "t0": 72.84,
+        "t1": 77.68
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "It tucks its nose under its long bushy tail, which warms freezing air before each breath reaches its lungs.",
+        "t0": 77.68,
+        "t1": 83.4
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Fox families also dig deep multi-room burrows into dry hillside ridges.",
+        "t0": 83.4,
+        "t1": 87.9
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Some ancient tundra dens have sheltered generations of fox pups for decades.",
+        "t0": 87.9,
+        "t1": 92.16
+      },
+      {
+        "idx": 22,
+        "kind": "subhead",
+        "text": "Listening Beneath the Snowpack",
+        "t0": 92.16,
+        "t1": 94.12
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Finding meals under two feet of crusted snow takes sharp ears.",
+        "t0": 94.12,
+        "t1": 97.9
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "An Arctic fox tilts its head and listens closely for tiny lemmings scurrying along hidden tunnels below.",
+        "t0": 97.9,
+        "t1": 103.52
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Once it pinpoints a faint rustle, the fox leaps high into the air and dives nose-first into the drift to catch dinner before the next storm rolls in.",
+        "t0": 103.52,
+        "t1": 111.53
+      }
+    ]
+  },
+  "p98": {
+    "audio": "p98.mp3",
+    "folio": 98,
+    "folios": [
+      98,
+      99
+    ],
+    "strand": "informational",
+    "title": "Margaret Knight's Flat-Bottom Paper Bag",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 134.57,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "A Tippy Problem at the Grocery Counter",
+        "t0": 2.22,
+        "t1": 4.66
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "In 1867, twenty-nine-year-old Margaret Knight worked inside a busy paper bag factory in Springfield, Massachusetts.",
+        "t0": 4.66,
+        "t1": 11.96
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Back then, store bags looked just like giant flat mailing envelopes.",
+        "t0": 11.96,
+        "t1": 16.22
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Because their bottoms tapered to a narrow point, clerks could not stand a bag upright on a counter.",
+        "t0": 16.22,
+        "t1": 21.8
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Apples rolled sideways, loaves tipped over, and shoppers struggled to balance groceries in one arm.",
+        "t0": 21.8,
+        "t1": 28.26
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Workers could fold square flat bottoms by hand, yet hand-glued bags took far too long and cost too much for neighborhood grocers.",
+        "t0": 28.26,
+        "t1": 35.78
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Margaret looked closely at those floppy envelopes and asked a sharp question.",
+        "t0": 35.78,
+        "t1": 40.34
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Could one sturdy machine cut, crease, fold, and glue square-bottom bags automatically?",
+        "t0": 40.34,
+        "t1": 46.12
+      },
+      {
+        "idx": 9,
+        "kind": "subhead",
+        "text": "Carving a Wooden Test Machine",
+        "t0": 46.12,
+        "t1": 48.44
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "After long factory shifts ended each evening, Margaret stayed at her oak workbench with a pencil and carving knife.",
+        "t0": 48.44,
+        "t1": 54.92
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Month after month, she shaped wooden rollers and metal arms into a working model.",
+        "t0": 54.92,
+        "t1": 59.87
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Whenever paper tore or jammed between parts, she adjusted the folding blades and tested another sheet.",
+        "t0": 60.17,
+        "t1": 66.11
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Slowly, the machine began pressing crisp square corners every single time.",
+        "t0": 66.11,
+        "t1": 70.95
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "By 1868, Margaret built a stronger iron version in a Boston machine shop so she could apply for a United States patent.",
+        "t0": 70.95,
+        "t1": 78.31
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "While machinists cast her metal parts, a visitor named Charles Annan spied on her work.",
+        "t0": 78.31,
+        "t1": 83.67
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "He memorized her folding blades, rushed home, and filed his own patent claim first!",
+        "t0": 83.67,
+        "t1": 89.11
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "When Margaret learned what happened, she refused to back down.",
+        "t0": 89.11,
+        "t1": 93.27
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "In court, Annan argued that a woman could never understand such complex iron gears.",
+        "t0": 93.27,
+        "t1": 98.03
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Margaret calmly opened her thick notebooks.",
+        "t0": 98.03,
+        "t1": 100.75
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "She displayed years of dated sketches, early paper samples, wooden prototypes, and statements from coworkers who had watched every test.",
+        "t0": 100.75,
+        "t1": 108.83
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "The evidence spoke louder than any boast.",
+        "t0": 108.83,
+        "t1": 111.57
+      },
+      {
+        "idx": 22,
+        "kind": "subhead",
+        "text": "An Everyday Invention Still Standing Tall",
+        "t0": 111.57,
+        "t1": 115.03
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "In 1871, the court issued a firm ruling awarding Margaret Knight her rightful patent.",
+        "t0": 115.03,
+        "t1": 120.35
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Soon factories across the United States ran her folding machines, turning out sturdy upright bags by the thousands.",
+        "t0": 120.65,
+        "t1": 126.97
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Margaret earned more than twenty patents in her life.",
+        "t0": 126.97,
+        "t1": 129.71
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Next time a paper bag stands tall on a table, remember Margaret Knight.",
+        "t0": 129.71,
+        "t1": 134.57
+      }
+    ]
+  }
+}

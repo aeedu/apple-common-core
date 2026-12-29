@@ -1,5 +1,6 @@
 {
   "code": "2B",
+  "hub_dir_slug": "2b",
   "short_title": "Folktales, Animal Adaptations & Young Inventors",
   "theme_italic": "Folktales, Animal Adaptations & Young Inventors",
   "stage_caption": "AE Edu · Common Core · 2B",
@@ -47,12 +48,12 @@
       "page_type": "unit_opener",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Scrapefoot & the Three Bears · Folktale Choices",
-      "title": "Scrapefoot & the Three Bears · Folktale Choices",
+      "header": "The Four Musicians · Teamwork & Clever Plans",
+      "title": "The Four Musicians · Teamwork & Clever Plans",
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/2b_u1_opener_forest_castle.png",
+      "art": "./hub_2b/art/v36_2b_u1_four_musicians_road.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [],
@@ -60,14 +61,14 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Say It Aloud — Why should a visitor knock and wait before stepping into a neighbor's home?"
+          "text": "Say It Aloud — How can four friends with different talents solve a problem better together?"
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": "Write",
-              "stem": "Unit 1 Launch Question: Write one polite way you greet a neighbor or friend at their door.",
+              "stem": "Unit 1 Launch Question: Write one team project where different helpers made the plan succeed.",
               "lines": 2
             }
           ]
@@ -79,8 +80,8 @@
       "unit_num": 1,
       "section": "Unit 1",
       "page_type": "lesson",
-      "strand": "foundational",
-      "strand_label": "Reading: Foundational Skills",
+      "strand": "word_study",
+      "strand_label": "Reading & Language Arts",
       "header": "Unit 1 · Word Study: Compound Words",
       "title": "",
       "genre": "",
@@ -94,82 +95,87 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Unlocking Compound Words by Splitting Two Smaller Words",
+          "heading": "Splitting & Building Compound Words (Word 1 + Word 2)",
           "tag": "WORD STUDY TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> A <b>compound word</b> joins two smaller words together to make one new word with no space (<b>up + stairs = upstairs</b>).<br/><strong>Step 2:</strong> Put the meanings of both small words together to unlock the compound word right away!<br/><strong>Step 3:</strong> <b>Check Both Parts:</b> <i>sun + light = <b>sunlight</b></i> (light from the sun) &bull; <i>bed + room = <b>bedroom</b></i> (a room with a bed)!",
+          "intro": "<strong>Step 1:</strong> A <b>compound word</b> joins two smaller words into one new word (<i>wood + land = <b>woodland</b></i>).<br/><strong>Step 2:</strong> Use both smaller word meanings to figure out the full compound word!",
           "headers": [
-            "Word 1 + Word 2",
+            "Part 1",
+            "Part 2",
             "Compound Word",
-            "Combined Meaning in Context"
+            "Meaning"
           ],
           "rows": [
             [
-              "<b>up + stairs</b>",
-              "<b>upstairs</b>",
-              "Up the stairs to a higher floor"
+              "wood",
+              "land",
+              "<b>woodland</b>",
+              "land covered with forest trees"
             ],
             [
-              "<b>in + side</b>",
-              "<b>inside</b>",
-              "In the inner part of a room or house"
+              "back",
+              "pack",
+              "<b>backpack</b>",
+              "a pack carried on your back"
             ],
             [
-              "<b>wood + shed</b>",
-              "<b>woodshed</b>",
-              "A small shed built to store dry wood"
+              "farm",
+              "yard",
+              "<b>farmyard</b>",
+              "the open yard beside a farm barn"
             ],
             [
-              "<b>after + noon</b>",
-              "<b>afternoon</b>",
-              "The part of the day after twelve noon"
+              "moon",
+              "light",
+              "<b>moonlight</b>",
+              "glow shining from the moon at night"
             ]
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Practice — Circle the best answer: A, B, C, or D."
+          "text": "Practice — Use the two word parts to choose the best answer in items 1–4. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "Which two smaller words join to make the compound word upstairs?",
+              "q": "Which two small words join to make the compound word woodland?",
               "options": [
-                "up + stairs",
-                "under + stars",
-                "up + chairs",
-                "upon + air"
+                "wood + land",
+                "wool + sand",
+                "wind + pond",
+                "walk + trail"
               ]
             },
             {
               "num": 2,
-              "q": "What does the compound word woodshed mean?",
+              "q": "The four friends walked until dusk faded into silver moonlight. What is moonlight?",
               "options": [
-                "A tall pine tree branch",
-                "A bridge over a creek",
-                "A shed that holds dry wood",
-                "A bowl filled with soup"
+                "A morning breakfast bell",
+                "Soft light shining from the moon",
+                "A lantern hung on a barn wall",
+                "A wooden lute case"
               ]
             },
             {
               "num": 3,
-              "q": "Which word below is a true compound word made of two whole words?",
+              "q": "A musician is a person who makes music. Which word is a compound word naming a yard beside a farm?",
               "options": [
-                "castle",
-                "inside",
-                "cushion",
-                "sneaky"
+                "rooster",
+                "harmony",
+                "farmyard",
+                "donkey"
               ]
             },
             {
               "num": 4,
-              "q": "When does an afternoon forest walk happen?",
+              "q": "The donkey tucked a wooden lute beside his canvas backpack. What is a backpack?",
               "options": [
-                "Before sunrise at dawn",
-                "Late at midnight",
-                "All winter long",
-                "In the hours after noon"
+                "A cabin made of oak logs",
+                "A blanket folded on a stool",
+                "A wagon rolled along a hill",
+                "A bag strapped onto a back"
               ]
             }
           ]
@@ -183,36 +189,35 @@
       "page_type": "reading",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Unit 1 · Classic British Folktale (Part 1 of 2)",
-      "title": "Scrapefoot the Clever Fox at the Bears' Castle",
-      "genre": "Classic British Folktale (Comparing Folktale Visitors & Character Choices)",
+      "header": "Unit 1 · Classic Folktale (Part 1 of 2)",
+      "title": "The Four Musicians and the Cabin in the Woods",
+      "genre": "Classic Folktale",
       "is_poem": false,
       "continues_on_next": true,
-      "art": "./hub_2b/art/2b_u1_r1_scrapefoot_door.png",
+      "art": "./hub_2b/art/v36_2b_u1_four_musicians_road.jpg",
       "art_caption": "",
       "key_words": [
         [
-          "castle",
-          "a large strong stone home with tall walls"
+          "donkey",
+          "a sturdy hoofed farm animal with long ears"
         ],
         [
-          "sneaky",
-          "moving quietly so nobody sees or hears you"
+          "musician",
+          "someone who plays instruments or sings songs"
         ],
         [
-          "sour",
-          "sharp and unpleasant to taste, like old milk"
+          "cabin",
+          "a small house built from rough timber logs"
         ],
         [
-          "cushion",
-          "a soft pillow placed on a chair or seat"
+          "harmony",
+          "musical sounds blended together in a pleasing way"
         ]
       ],
       "reading_helper": [],
       "paragraphs": [
-        "Once upon a time, three bears lived inside a castle in the woods. One was a great bear, one was a middle bear, and one was a little bear. Nearby lived a sneaky fox named Scrapefoot. He feared the bears, yet he wondered what sat inside their home. One morning, the bears walked into the forest. Scrapefoot crept to the doorway and peeked inside.",
-        "Nobody was home, so the fox tiptoed into the hall. He noticed three chairs beside the fireplace. First he climbed onto the big chair. The oak seat felt hard as stone. Next he tried the middle chair, which had bumpy cushions. At last he climbed onto the little chair. It felt comfortable until crack! One leg broke right under him.",
-        "Scrapefoot shook his fur and walked over to a table. Three bowls of milk sat waiting on top. Thirsty from his walk, he tasted the big bowl. That milk was sour! The middle bowl tasted bitter too. Then he sipped the little bowl. That milk tasted sweet, so Scrapefoot drank every drop."
+        "An old gray donkey named Barnaby had hauled grain sacks for years. Now his legs felt stiff and sore. He longed for a fresh start. \"I cannot haul sacks now,\" Barnaby said. \"I will walk to Maple Town and play as a musician.\" He packed his brown lute and set off down the dirt road.",
+        "Down the lane, Barnaby met a sad brown hound by a wood fence. \"Walk with me,\" Barnaby said. \"I will play my lute while you tap a drum.\" The dog wagged his tail and joined in. Next they met a striped cat on an old oak stump. Soon a bright red rooster hopped down from a farm gate. Not one of them had a home left on the farm. So all four pals set off side by side toward Maple Town."
       ],
       "blocks": []
     },
@@ -223,27 +228,27 @@
       "page_type": "reading",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Unit 1 · Classic British Folktale (Part 2 of 2)",
-      "title": "Scrapefoot the Clever Fox at the Bears' Castle",
+      "header": "Unit 1 · Classic Folktale (Part 2 of 2)",
+      "title": "The Four Musicians and the Cabin in the Woods",
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/2b_u1_r1_scrapefoot_bears_bed.png",
+      "art": "./hub_2b/art/v36_2b_u1_four_musicians_cabin.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [
         [
-          "peeked inside",
-          "looked quietly through a small opening"
+          "fresh start",
+          "a hopeful new beginning after a hard time"
         ],
         [
-          "learned his lesson",
-          "understood why his choice was a mistake"
+          "took to their heels",
+          "ran away as fast as they could"
         ]
       ],
       "paragraphs": [
-        "After his snack, the fox climbed upstairs and tried three beds. The big bed felt lumpy, and the middle bed felt stiff. The little bed felt soft as moss, so Scrapefoot curled up and fell fast asleep.",
-        "Minutes later, heavy steps thumped up the stairs. \"WHO HAS BEEN SITTING IN MY CHAIR?\" boomed Great Bear. \"Someone drank my milk!\" called Middle Bear. \"Look, he is sleeping in my bed!\" cried Little Bear. Before the bears could catch him, Scrapefoot jumped out the window into the trees. He learned his lesson never to sneak into a home again. Rubbing his paws in the ferns, he promised to knock before stepping inside. Upstairs, the bears fixed the chair and ate porridge in peace."
+        "Night fell, yet Maple Town was still far off. Rooster flew up a tall pine tree to look around. He saw a warm glow from a small log cabin in the woods. All four pals crept up to the sill. Barnaby peeked right in the glass. Inside sat three greedy bandits with bags of coins and a hot pot of soup. The four hungry pals made a smart plan.",
+        "Barnaby put his front hooves on the wood sill. Hound jumped up on Barnaby's back. Tabby climbed on top of Hound, and Rooster stood right on top. At Barnaby's nod, they let out wild harmony at once. Barnaby brayed loud, Hound barked, Tabby yowled, and Rooster crowed! The scared bandits thought a huge beast stood at the glass. They took to their heels and ran out the back door. They did not come back at all. The four pals ate the hot soup and made the snug cabin their music hall."
       ],
       "blocks": []
     },
@@ -267,74 +272,74 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Tracking Character Choices, Setting & Major Events",
-          "tag": "LITERATURE TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> <b>Characters &amp; Setting:</b> Notice <i>who</i> visits (<b>Scrapefoot the red fox</b>) and <i>where</i> the bears live (<b>a stone castle deep in the woods</b>).<br/><strong>Step 2:</strong> <b>Major Events:</b> Track each choice Scrapefoot makes with the three chairs, three bowls of milk, and three beds upstairs!",
+          "heading": "Tracking Characters, Setting & Problem-Solution Events",
+          "tag": "READING SKILL TEACHING BOX",
+          "intro": "<strong>Step 1:</strong> Track how each <b>character</b> joins the group and contributes a special talent.<br/><strong>Step 2:</strong> Notice how the <b>setting</b> shifts from a sunlit woodland road to a moonlit log cabin.",
           "headers": [],
           "rows": []
         },
         {
           "type": "worked_example_card",
-          "title": "KEY DEFINITIONS & RULES · CHECKING EXACT FOLKTALE EVIDENCE",
+          "title": "KEY DEFINITIONS · HOW TEAMWORK SOLVES THE PROBLEM",
           "steps": [
-            "<b>Question:</b> Why did Scrapefoot sneak up to the wooden door? &rarr; Paragraph 1 says he wanted to see what the bears kept inside their home!"
+            "<b>Clue (p. 7):</b> Stacking one atop another and singing all at once scared away three greedy bandits without a fight!"
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Story Comprehension — Use pages 6–7 to answer items 1–5. Circle A, B, C, or D."
+          "text": "Part A · Comprehension Check — Use pages 6–7 to answer items 1–5. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "Where did the three bears live in this old British folktale?",
+              "q": "Why did Barnaby the gray donkey set out for Maple Town?",
               "options": [
-                "On a wooden riverboat near town",
-                "In a stone castle in the woods",
-                "Inside a dry sunny desert tent",
-                "High in a tall hollow oak tree"
+                "To become a musician after growing stiff",
+                "To buy a bigger farmyard barn",
+                "To search for three stolen wagons",
+                "To build a brick house by a pond"
               ]
             },
             {
               "num": 2,
-              "q": "What happened right after Scrapefoot curled up in the little chair?",
+              "q": "Which companion fluttered up a tall pine tree to spot the glowing log cabin?",
               "options": [
-                "He drank a full jug of water",
-                "He fell fast asleep until noon",
-                "The small seat broke under him",
-                "Papa Bear opened the front door"
+                "Barnaby the donkey",
+                "The red rooster",
+                "The brown hound",
+                "The striped tabby cat"
               ]
             },
             {
               "num": 3,
-              "q": "Which bowl of milk did Scrapefoot lick up to the very last drop?",
+              "q": "Who was sitting inside the woodland cabin when Barnaby peeked through the window?",
               "options": [
-                "The little cool and sweet bowl",
-                "The big sour bowl on the end",
-                "The middle bitter bowl",
-                "A tall narrow glass jar"
+                "A friendly forest ranger",
+                "Three sleepy woodland bears",
+                "Three greedy bandits with bags of coins",
+                "A town band tuning violins"
               ]
             },
             {
               "num": 4,
-              "q": "How did Scrapefoot escape before the three bears could catch him?",
+              "q": "Why did the startled bandits run out of the cabin and never return?",
               "options": [
-                "He hid inside a dark closet",
-                "He dug a tunnel under the rug",
-                "He rode away on a farm cart",
-                "He leaped through the low window"
+                "The soup pot boiled over the stove",
+                "Rain poured through the timber roof",
+                "Maple Town guards knocked at the door",
+                "The four stacked voices sounded like a monster"
               ]
             },
             {
               "num": 5,
-              "q": "On page 7, why are Great Bear's words printed in BIG letters while Little Bear's words are small?",
+              "q": "What central lesson does 'The Four Musicians and the Cabin in the Woods' teach?",
               "options": [
-                "To show Great Bear's loud booming voice and Little Bear's tiny cry",
-                "To hide the bears' names from the fox",
-                "To show which bear fell asleep upstairs",
-                "To list all three bowls of sour milk"
+                "Friends who combine talents can solve big problems",
+                "Only young animals can travel down forest roads",
+                "Never sing songs after sunset in the woods",
+                "Working alone always finishes chores faster"
               ]
             }
           ]
@@ -344,7 +349,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Think & Write: 6. What lesson did Scrapefoot learn after racing back into the trees?",
+              "stem": "Part B · Written Evidence Response: 6. How did all four animals work together outside the cabin window on page 7?",
               "lines": 2
             }
           ]
@@ -358,7 +363,7 @@
       "page_type": "lesson",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Unit 1 · Graphic Organizer: S.W.B.S.T. Folktale Plot Matrix",
+      "header": "Unit 1 · Graphic Organizer: S.W.B.S.T. Folktale Plot",
       "title": "",
       "genre": "",
       "is_poem": false,
@@ -371,36 +376,36 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · S.W.B.S.T. Folktale Plot Matrix — Retell pages 6–7 using Somebody, Wanted, But, and So & Then."
+          "text": "Part A · S.W.B.S.T. Folktale Summary — Use pages 6–7 to finish the S.W.B.S.T. organizer cleanly."
         },
         {
           "type": "science_stages_matrix",
-          "title": "Scrapefoot the Clever Fox at the Bears' Castle",
+          "title": "The Four Musicians and the Cabin in the Woods",
           "stages": [
             {
               "stage": "Somebody",
-              "clue": "Main Visitor",
-              "example": "A sneaky red fox named Scrapefoot who lived near the three bears' stone castle.",
+              "clue": "Main Characters",
+              "example": "Barnaby the donkey, a brown hound, a striped tabby cat, and a red rooster.",
               "starter": "",
               "lines": 2
             },
             {
               "stage": "Wanted",
-              "clue": "1. What He Wanted",
+              "clue": "1. Their Goal",
               "example": "",
               "starter": "",
-              "lines": 4
+              "lines": 5
             },
             {
               "stage": "But",
-              "clue": "2. What Went Wrong",
+              "clue": "2. The Problem",
               "example": "",
               "starter": "",
               "lines": 4
             },
             {
               "stage": "So & Then",
-              "clue": "3. How It Ended",
+              "clue": "3. Clever Ending",
               "example": "",
               "starter": "",
               "lines": 4
@@ -412,7 +417,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Similes That Help You Feel the Scene: 4. In the story, the big chair felt 'hard as stone' and the little bed felt 'soft as moss.' Explain what those two clues tell you.",
+              "stem": "Part B · Character Choice Check: 4. Why was Barnaby a strong team leader for the four musicians? Give one detail from page 6 or 7.",
               "lines": 2
             }
           ]
@@ -426,7 +431,7 @@
       "page_type": "lesson",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Unit 1 · Comparing Visitors: Scrapefoot vs. Goldilocks",
+      "header": "Unit 1 · Comparing Folktales: Four Musicians vs. Three Pigs",
       "title": "",
       "genre": "",
       "is_poem": false,
@@ -439,15 +444,15 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Comparing Two Versions of the Three Bears Folktale",
-          "tag": "COMPARING FOLKTALES BOX",
-          "intro": "<strong>Step 1:</strong> Long before Goldilocks was told with a little girl, British storytellers told this tale with a mischievous red fox named <b>Scrapefoot</b>!<br/><strong>Step 2:</strong> Strong readers compare <b>who</b> visits, <b>what</b> stands on the table, and <b>how</b> each visitor escapes at the end.",
+          "heading": "Comparing How Animal Teams Face Trouble in Two Classic Folktales",
+          "tag": "COMPARING FOLKTALES",
+          "intro": "<strong>Step 1:</strong> Think back to <b>The Three Little Pigs (2A)</b> and compare it with <b>The Four Musicians (pp. 6–7)</b>!<br/><strong>Step 2:</strong> Notice what is <b>alike</b> (animal teamwork outsmarts danger) and what is <b>different</b> (how each group wins).",
           "headers": [],
           "rows": []
         },
         {
           "type": "skill_pill",
-          "text": "Folktale Venn Diagram · Two Uninvited Visitors — Compare Scrapefoot (pages 6–7) with the classic Goldilocks tale."
+          "text": "Part A · Folktale Venn Diagram — Compare 'The Four Musicians' (Unit 1) and 'The Three Little Pigs' (2A)."
         }
       ]
     },
@@ -471,56 +476,57 @@
       "blocks": [
         {
           "type": "worked_example_card",
-          "title": "KEY DEFINITIONS & RULES · SAME LESSON, DIFFERENT DETAILS",
+          "title": "KEY COMPARISON · BRAINS OVER BRUTE FORCE",
           "steps": [
-            "<b>Shared Folktale Pattern:</b> Both visitors test <b>three chairs, three bowls,</b> and <b>three beds</b> without asking first!"
+            "<b>Alike:</b> Both the Four Musicians and the Three Little Pigs outsmarted trouble without fighting!",
+            "<b>Different:</b> The pigs relied on careful brick building, while the musicians relied on creative teamwork."
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Compare & Contrast Check — Use pages 6–7 and page 10 to answer items 1–4. Circle A, B, C, or D."
+          "text": "Part A · Comparing Both Folktales — Answer items 1–4 comparing 'The Four Musicians' and 'The Three Little Pigs.'"
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "How is the food on the bears' table in Scrapefoot DIFFERENT from Goldilocks?",
+              "q": "How are the Four Musicians and the Three Little Pigs ALIKE?",
               "options": [
-                "The bears serve baked fish stew",
-                "The bears set out bowls of milk",
-                "The bears bake crusty wheat bread",
-                "The bears leave jars of honey"
+                "Both groups sail boats across a bay",
+                "Both use smart plans to stay safe",
+                "Both bake loaves of bread at a mill",
+                "Both search for a sunken chest"
               ]
             },
             {
               "num": 2,
-              "q": "In what order did Scrapefoot test the items on the first floor?",
+              "q": "Which detail happens ONLY in 'The Four Musicians and the Cabin in the Woods'?",
               "options": [
-                "Beds first, then chairs",
-                "Milk first, then windows",
-                "Chairs first, then milk bowls",
-                "Stairs first, then cushions"
+                "Four animals stack by a glowing window to sing",
+                "A wolf blows down a straw roof",
+                "Brothers mix mortar for red bricks",
+                "A farmer sells bundles of grain"
               ]
             },
             {
               "num": 3,
-              "q": "How are Scrapefoot and Goldilocks ALIKE in both stories?",
+              "q": "Why was Rooster's perch at the top of the stack especially helpful?",
               "options": [
-                "Both knock and wait politely for Papa Bear",
-                "Both glue and fix the broken oak chair",
-                "Both enter uninvited and use Little Bear's things",
-                "Both bake sweet gifts for kind Mama Bear"
+                "He could lock the oak cabin door",
+                "He carried the heavy iron soup pot",
+                "His loud crowing topped off the scary sound",
+                "He hauled bricks up the meadow hill"
               ]
             },
             {
               "num": 4,
-              "q": "Which shared lesson do BOTH Three Bears folktales teach?",
+              "q": "Which lesson fits BOTH classic folktales?",
               "options": [
-                "Fresh milk stays colder inside stone castles",
-                "Red foxes sleep much longer than woodland bears",
-                "Low bedroom windows work better than front doors",
-                "Respect neighbors' homes and ask before entering"
+                "Always build houses out of straw",
+                "Never share dinner with travelers",
+                "Run away before making a plan",
+                "Clever thinking beats greedy bullies"
               ]
             }
           ]
@@ -530,8 +536,8 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Think & Write: 5. Which version of the Three Bears story do you enjoy more, and why?",
-              "lines": 2
+              "stem": "Part B · Your Comparison Takeaway: 5. Which team's plan was more clever — the Four Musicians' concert or the third pig's brick house? Explain why.",
+              "lines": 3
             }
           ]
         }
@@ -559,33 +565,33 @@
           "type": "rule_table",
           "heading": "Shortening Verbs + not With an Apostrophe (')",
           "tag": "GRAMMAR 1 TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> A <b>contraction</b> squeezes two words into one shorter word.<br/><strong>Step 2:</strong> When you join a helping verb with <b>not</b>, drop the letter <b>o</b> in <i>not</i> and put an <b>apostrophe (')</b> in its exact spot!",
+          "intro": "<strong>Step 1:</strong> A <b>contraction</b> joins two words and uses an <b>apostrophe (')</b> where the letter <b>o</b> in <i>not</i> drops out!<br/><strong>Step 2:</strong> Check exact pairs: <i>did not &rarr; <b>didn't</b></i> · <i>was not &rarr; <b>wasn't</b></i> · <i>were not &rarr; <b>weren't</b></i> · <i>could not &rarr; <b>couldn't</b></i> · <i>do not &rarr; <b>don't</b></i>.",
           "headers": [
-            "Two Full Words",
-            "Contraction With '",
-            "Story Sentence Model"
+            "Two Words",
+            "Contraction",
+            "Unit 1 Example"
           ],
           "rows": [
             [
-              "is not &bull; was not",
-              "<b>isn't &bull; wasn't</b>",
-              "Nobody <b>wasn't</b> &rarr; Papa Bear <b>wasn't</b> home yet."
+              "did + not",
+              "<b>didn't</b>",
+              "Barnaby <b>didn't</b> give up when he felt stiff."
             ],
             [
-              "did not &bull; do not",
-              "<b>didn't &bull; don't</b>",
-              "Scrapefoot <b>didn't</b> knock on the wooden door."
+              "could + not",
+              "<b>couldn't</b>",
+              "The bandits <b>couldn't</b> tell four friends made the sound."
             ],
             [
-              "could not &bull; were not",
-              "<b>couldn't &bull; weren't</b>",
-              "The three bears <b>weren't</b> in the hall."
+              "were + not",
+              "<b>weren't</b>",
+              "The four companions <b>weren't</b> lonely anymore."
             ]
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Pick the Right Contraction — Circle the contraction that puts the apostrophe in the right place."
+          "text": "Part A · Pick the Right Contraction — Circle the contraction with the apostrophe in the exact right spot in items 1–7."
         },
         {
           "type": "fill_items",
@@ -593,23 +599,23 @@
           "items": [
             {
               "num": 1,
-              "html": "Scrapefoot ______ knock before peeking inside. (did not)",
+              "html": "Old Barnaby ______ carry heavy grain sacks anymore.",
               "choices": [
-                "didn't",
-                "did'nt"
+                "couldn't",
+                "could'nt"
               ]
             },
             {
               "num": 2,
-              "html": "The three bears ______ inside their castle. (were not)",
+              "html": "The brown hound ______ want to stay alone by the fence.",
               "choices": [
-                "were'nt",
-                "weren't"
+                "did'nt",
+                "didn't"
               ]
             },
             {
               "num": 3,
-              "html": "The big bowl of milk ______ sweet at all! (was not)",
+              "html": "Maple Town ______ close enough to reach before dusk.",
               "choices": [
                 "wasn't",
                 "was'nt"
@@ -617,34 +623,34 @@
             },
             {
               "num": 4,
-              "html": "The bears ______ catch the fast red fox. (could not)",
+              "html": "The greedy bandits ______ expecting a midnight concert!",
               "choices": [
-                "could'nt",
-                "couldn't"
+                "were'nt",
+                "weren't"
               ]
             },
             {
               "num": 5,
-              "html": "Polite guests ______ sneak into a home. (do not)",
+              "html": "\"______ worry, friends!\" said Barnaby with a wink.",
               "choices": [
-                "don't",
-                "do'nt"
+                "Don't",
+                "Do'nt"
               ]
             },
             {
               "num": 6,
-              "html": "That broken chair ______ safe to sit on now. (is not)",
+              "html": "The scared robbers ______ look back once down the trail.",
               "choices": [
-                "is'nt",
-                "isn't"
+                "didn't",
+                "didnt'"
               ]
             },
             {
               "num": 7,
-              "html": "Little Bear ______ happy to see his empty bowl. (was not)",
+              "html": "A real monster ______ hiding outside the cabin window.",
               "choices": [
-                "wasn't",
-                "was'nt"
+                "was'nt",
+                "wasn't"
               ]
             }
           ]
@@ -671,56 +677,56 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part B · Write Contractions From the Word Bank — Write the best contraction from the Word Bank on each line."
+          "text": "Part B · Contractions in Context — Write the matching contraction from the bank to complete items 8–12."
         },
         {
           "type": "fill_items",
           "mode": "write_blank",
           "word_bank": [
             "didn't",
+            "wasn't",
             "weren't",
             "couldn't",
-            "isn't",
             "don't"
           ],
           "items": [
             {
               "num": 8,
-              "html": "The three bears ______ home when Scrapefoot crept up."
+              "html": "Tabby ______ have a home left in the farmyard."
             },
             {
               "num": 9,
-              "html": "Scrapefoot ______ like the sour milk in the big bowl."
+              "html": "The glowing cabin ______ empty when dusk fell."
             },
             {
               "num": 10,
-              "html": "The small wooden chair ______ hold the fox without breaking!"
+              "html": "The four musicians ______ afraid of working together."
             },
             {
               "num": 11,
-              "html": "Sneaking inside uninvited ______ a polite choice."
+              "html": "The bandits ______ believe what they heard outside."
             },
             {
               "num": 12,
-              "html": "We ______ touch a friend's things without asking first."
+              "html": "Good teammates ______ leave any friend behind."
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor — Fix the misplaced or missing apostrophes. Write neatly."
+          "text": "Part C · Sentence Doctor — Fix the apostrophe placement, capitals, and end marks in items 13–14."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": 13,
-              "stem": "Scrapefoot did'nt wait because the bears werent home.",
+              "stem": "barnaby could'nt haul heavy grain sacks down the road",
               "lines": 2
             },
             {
               "num": 14,
-              "stem": "The big oak seat wasnt soft, so he could'nt rest.",
+              "stem": "the startled bandits did'nt return to the log cabin",
               "lines": 2
             }
           ]
@@ -730,7 +736,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Write With didn't or don't: 15. Write one sentence about good manners using didn't or don't.",
+              "stem": "Part D · Write With a Contraction: 15. Write one sentence about the Four Musicians using didn't, couldn't, or weren't.",
               "lines": 2
             }
           ]
@@ -759,22 +765,22 @@
           "type": "rule_table",
           "heading": "Adding 's to Show Who Owns Something",
           "tag": "GRAMMAR 2 TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> Add an <b>apostrophe + s ('s)</b> to a singular noun to show ownership (who something belongs to): <i><b>Little Bear's</b> bed, <b>Scrapefoot's</b> fur</i>.<br/><strong>Step 2:</strong> Do <b>not</b> add an apostrophe to a plain plural noun that just means more than one (<i>three <b>chairs</b>, bumpy <b>cushions</b></i>)!",
+          "intro": "<strong>Step 1:</strong> Add <b>'s</b> to a singular noun to show ownership (<i><b>Barnaby's</b> wooden lute</i>, <i><b>Rooster's</b> bright feathers</i>).<br/><strong>Step 2:</strong> NEVER put an apostrophe on a plain plural noun that does not own anything (<i>four <b>musicians</b></i>, <i>three <b>bandits</b></i>)!",
           "headers": [
-            "Singular Owner + 's",
-            "What Belongs to Them",
-            "Plain Plural (No 's!)"
+            "Form",
+            "Job",
+            "Unit 1 Model"
           ],
           "rows": [
             [
-              "<b>Little Bear's</b>",
-              "<b>Little Bear's</b> milk and small bed",
-              "three <b>bowls</b> of milk"
+              "<b>noun + 's</b>",
+              "shows 1 owner",
+              "<b>Barnaby's</b> pack · <b>Hound's</b> back"
             ],
             [
-              "<b>Scrapefoot's</b>",
-              "<b>Scrapefoot's</b> red fur and paws",
-              "bumpy <b>cushions</b>"
+              "<b>noun + s</b>",
+              "plain plural (2+)",
+              "three <b>bandits</b> · four <b>friends</b>"
             ]
           ]
         },
@@ -782,12 +788,12 @@
           "type": "worked_example_card",
           "title": "KEY DEFINITIONS & RULES · OWNER VS. MORE THAN ONE",
           "steps": [
-            "<b>Owner ('s):</b> <i><b>Papa Bear's</b> oak seat felt hard.</i> &bull; <b>Plural (-s):</b> <i>Three <b>beds</b> stood upstairs.</i>"
+            "<b>Not Quite:</b> <i>Hound hopped onto Barnabys back while four friend's sang.</i> &rarr; <b>Strong:</b> <i>Hound hopped onto <b>Barnaby's</b> back while four <b>friends</b> sang.</i>"
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Choose Possessive 's or Plain Plural -s — Circle the word that fits each sentence."
+          "text": "Part A · Choose Possessive 's or Plain Plural -s — Circle the exact noun form in items 1–7."
         },
         {
           "type": "fill_items",
@@ -795,58 +801,58 @@
           "items": [
             {
               "num": 1,
-              "html": "Scrapefoot fell asleep in ______ soft bed.",
+              "html": "Hound hopped cleanly onto ______ sturdy gray back.",
               "choices": [
-                "Little Bear's",
-                "Little Bears"
+                "Barnaby's",
+                "Barnabys"
               ]
             },
             {
               "num": 2,
-              "html": "Three wooden ______ stood inside the stone hall.",
+              "html": "Four cheerful ______ marched toward Maple Town together.",
               "choices": [
-                "chair's",
-                "chairs"
+                "musicians",
+                "musician's"
               ]
             },
             {
               "num": 3,
-              "html": "______ oak chair felt as hard as stone.",
+              "html": "Everyone heard ______ loud crowing from the top.",
               "choices": [
-                "Papa Bear's",
-                "Papa Bears"
+                "Rooster's",
+                "Roosters"
               ]
             },
             {
               "num": 4,
-              "html": "The middle seat had two bumpy ______ on top.",
+              "html": "Three greedy ______ ran out the back door in fear.",
               "choices": [
-                "cushion's",
-                "cushions"
+                "bandits",
+                "bandit's"
               ]
             },
             {
               "num": 5,
-              "html": "The clever ______ paws tiptoed up the stairs.",
+              "html": "Tabby balanced carefully on ______ broad brown shoulders.",
               "choices": [
-                "fox's",
-                "foxs"
+                "Hound's",
+                "Hounds"
               ]
             },
             {
               "num": 6,
-              "html": "Never sneak into a ______ home without asking!",
+              "html": "The friends sat beside the ______ glowing fireplace.",
               "choices": [
-                "neighbor's",
-                "neighbors"
+                "cabin's",
+                "cabins"
               ]
             },
             {
               "num": 7,
-              "html": "Heavy paws thumped up the stone ______.",
+              "html": "Barnaby strummed two wooden ______ for his companions.",
               "choices": [
-                "stair's",
-                "stairs"
+                "songs",
+                "song's"
               ]
             }
           ]
@@ -873,23 +879,23 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part B · Proofread Possessive Apostrophes — 8. Add two missing 's apostrophes for owners and fix one wrong chair's."
+          "text": "Part B · Fix Apostrophe Errors in a Paragraph — Find 3 apostrophe mistakes below (missing 's OR stray apostrophe on a plural). Rewrite cleanly."
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor — Fix the possessive nouns and contractions. Write neatly."
+          "text": "Part C · Sentence Doctor — Fix the possessive 's, plural -s, capitals, and end marks in items 8–9."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
-              "num": 9,
-              "stem": "Mama Bears milk was bitter, so the fox didnt drink it.",
+              "num": 8,
+              "stem": "tabbys orange tail waved above hounds shoulders",
               "lines": 2
             },
             {
-              "num": 10,
-              "stem": "Scrapefoot slept in the little bears bed upstairs.",
+              "num": 9,
+              "stem": "three greedy bandit's dropped their silver inside the cabin",
               "lines": 2
             }
           ]
@@ -899,7 +905,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Write With 's Ownership: 11. Write one sentence naming something that belongs to a friend or family member using 's.",
+              "stem": "Part D · Write a Possessive 's Sentence: 10. Write one sentence about Barnaby, Hound, Tabby, or Rooster using a possessive 's noun.",
               "lines": 2
             }
           ]
@@ -928,7 +934,7 @@
           "type": "rule_table",
           "heading": "Planning a Narrative Story: When a Curious Animal Visited",
           "tag": "WRITING TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> <b>Top Bun (Beginning):</b> Introduce <b>when</b> and <b>where</b> a curious animal visited (yard, porch, camp, or window).<br/><strong>Step 2:</strong> <b>Lettuce &amp; Patty (Middle):</b> Tell <b>two clear past-tense events</b> in order using <i>First, Next,</i> or <i>Then,</i>.<br/><strong>Step 3:</strong> <b>Bottom Bun (Ending):</b> Tell how the animal left safely and how you felt!",
+          "intro": "<strong>Step 1:</strong> <b>Top Bun (Beginning):</b> Introduce <b>when</b> and <b>where</b> a curious animal visited (yard, porch, camp, or window).<br/><strong>Step 2:</strong> <b>Lettuce &amp; Patty (Middle):</b> Tell <b>two clear past-tense events</b> in order using <i>First</i>, <i>Next</i>, or <i>Then</i>.<br/><strong>Step 3:</strong> <b>Bottom Bun (Ending):</b> Tell how the animal left safely and how you felt!",
           "headers": [],
           "rows": []
         },
@@ -1060,7 +1066,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Compound Words & Grammar (5 Points) — Circle the choice that makes each sentence right."
+          "text": "Part A · Compound Words & Grammar (5 Points) — Circle the word that fits each sentence cleanly in items 1–5."
         },
         {
           "type": "fill_items",
@@ -1068,100 +1074,100 @@
           "items": [
             {
               "num": 1,
-              "html": "The fox walked up the steps to the bedroom ______.",
+              "html": "The silver glow shining down at night is ______.",
               "choices": [
-                "upstairs",
-                "afternoon"
+                "moonlight",
+                "farmyard"
               ]
             },
             {
               "num": 2,
-              "html": "Scrapefoot ______ ask before stepping into the hall.",
+              "html": "The four travelers ______ reach Maple Town before dusk.",
               "choices": [
-                "didn't",
-                "did'nt"
+                "couldn't",
+                "could'nt"
               ]
             },
             {
               "num": 3,
-              "html": "The three bears ______ home from their forest walk.",
+              "html": "The startled bandits ______ return to the log cabin.",
               "choices": [
-                "were'nt",
-                "weren't"
+                "did'nt",
+                "didn't"
               ]
             },
             {
               "num": 4,
-              "html": "______ small chair broke with a loud crack!",
+              "html": "Hound hopped lightly onto ______ sturdy back.",
               "choices": [
-                "Little Bear's",
-                "Little Bears"
+                "Barnaby's",
+                "Barnabys"
               ]
             },
             {
               "num": 5,
-              "html": "Three bowls of milk sat on the wooden ______.",
+              "html": "Four loyal ______ turned the cabin into a music hall.",
               "choices": [
-                "table's",
-                "table"
+                "friends",
+                "friend's"
               ]
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Folktale Reading Check (3 Points) — Use pages 6–7 to answer items 6–8. Circle A, B, C, or D."
+          "text": "Part B · Folktale Reading Check (3 Points) — Use 'The Four Musicians and the Cabin in the Woods' (pp. 6–7). Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 6,
-              "q": "Why didn't Scrapefoot finish the big bowl of milk?",
+              "q": "How did the four friends find the glowing log cabin in the woods?",
               "options": [
-                "It tasted sour",
-                "It was frozen hard",
-                "The bowl was empty",
-                "A bee buzzed inside"
+                "Rooster fluttered up a fir tree and spotted it",
+                "Barnaby read a sign beside a bridge",
+                "A kind woodcutter invited them inside",
+                "Hound followed tracks left by bears"
               ]
             },
             {
               "num": 7,
-              "q": "How did the little bed upstairs feel to Scrapefoot?",
+              "q": "How did the four companions scare the greedy bandits away?",
               "options": [
-                "Lumpy like pebbles",
-                "Soft as moss",
-                "Stiff as dry bark",
-                "Wet from rain"
+                "They knocked over a pile of firewood",
+                "They stacked by the window and sang together",
+                "They rang a brass bell on the porch",
+                "They closed the shutters from outside"
               ]
             },
             {
               "num": 8,
-              "q": "What alerted Little Bear that someone had visited the castle?",
+              "q": "What happened at the end of the folktale?",
               "options": [
-                "Two muddy hiking boots sat beside the warm fire",
-                "A handwritten thank-you note lay on the floor",
-                "The castle's wooden front door was painted red",
-                "His chair was broken and his milk was gone"
+                "The friends marched back to the farmyard",
+                "The bandits traded their silver for a lute",
+                "The four friends made the cabin their music hall",
+                "Rooster flew off to Maple Town alone"
               ]
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (4 Points) — Fix the contractions and possessive 's nouns. Write neatly."
+          "text": "Part C · Sentence Doctor (4 Points) — Fix the contractions, apostrophes, capitals, and end marks (2 points each)."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": 9,
-              "stem": "The bears couldnt catch Scrapefoot at Papa Bears door.",
+              "stem": "barnabys lute wasnt broken after the long woodland walk",
               "lines": 2
             },
             {
               "num": 10,
-              "stem": "We do'nt sneak into a neighbors house uninvited.",
+              "stem": "the four musician's did'nt let three bandits spoil dinner",
               "lines": 2
             }
           ]
@@ -1190,13 +1196,13 @@
           "type": "rule_table",
           "heading": "Unit 1 Spelling Dictation & Oral Fluency Benchmark",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 1 words and two sentences neatly.<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute reading score for pages 6–7.",
+          "intro": "<strong>Step 1:</strong> <b>Part A (8 Points · 4 Words × 1 pt + 2 Sentences × 2 pts):</b> Write neatly on each line.<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute oral reading WPM and write a brief reflection.",
           "headers": [],
           "rows": []
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Spelling & Sentence Dictation (8 Points) — Listen to your teacher. Write each word or sentence neatly."
+          "text": "Part A · Spelling & Sentence Dictation (8 Points) — Listen carefully and write neatly on each line."
         },
         {
           "type": "fill_items",
@@ -1230,7 +1236,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM score and finish the reflection."
+          "text": "Part B · Reading Fluency & Self-Reflection — Read pages 6–7 aloud smoothly with lively animal voices."
         }
       ]
     },
@@ -2325,12 +2331,12 @@
       "page_type": "unit_opener",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "The Fox & the Tall Stork · Manners & Morals",
-      "title": "The Fox & the Tall Stork · Manners & Morals",
+      "header": "The Tortoise & the Hare · Steady Effort & Humility",
+      "title": "The Tortoise & the Hare · Steady Effort & Humility",
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/2b_u3_opener_riverbank_cottage.png",
+      "art": "./hub_2b/art/v36_2b_u3_tortoise_hare_start.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [],
@@ -2338,14 +2344,14 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Say It Aloud — How do you help a guest feel welcome when they eat at your table?"
+          "text": "Say It Aloud — Why does steady effort often beat bragging and rushing?"
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": "Write",
-              "stem": "Unit 3 Launch Question: Write one kind thing a good host does for a dinner guest.",
+              "stem": "Unit 3 Launch Question: Write one skill (reading, sports, music) where practicing steadily helped you improve.",
               "lines": 2
             }
           ]
@@ -2357,8 +2363,8 @@
       "unit_num": 3,
       "section": "Unit 3",
       "page_type": "lesson",
-      "strand": "foundational",
-      "strand_label": "Reading: Foundational Skills",
+      "strand": "word_study",
+      "strand_label": "Reading & Language Arts",
       "header": "Unit 3 · Word Study: Shades of Verb & Adjective Meaning",
       "title": "",
       "genre": "",
@@ -2372,77 +2378,77 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Choosing Exact Shades of Meaning (Gentle vs. Fast or Strong)",
+          "heading": "Comparing Shades of Meaning (From Gentle to Strong)",
           "tag": "WORD STUDY TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> Related words can share a similar idea while showing <b>different shades of strength</b> or manner.<br/><strong>Step 2:</strong> Notice how <b>sip &rarr; lap &rarr; gulp</b> change how a character drinks, and how <b>polite</b> vs. <b>rude / sly</b> contrast manners!<br/><strong>Step 3:</strong> <b>Character Match:</b> Tall Stork <b>sips</b> neatly with her pointed bill, while hungry Fox <b>laps</b> up soup in seconds!",
+          "intro": "<strong>Step 1:</strong> Related verbs and adjectives show <b>different degrees</b> of speed or feeling (<i>step &rarr; jog &rarr; sprint</i>).<br/><strong>Step 2:</strong> Choose the exact word that matches a character's pace or attitude!",
           "headers": [
-            "Word Group",
-            "Gentle / Calm Shade",
-            "Fast / Strong / Tricky Shade"
+            "Mild",
+            "Medium",
+            "Strong / Vivid"
           ],
           "rows": [
             [
-              "<b>Drinking Verbs</b>",
-              "<b>sip</b> (take tiny, neat tastes)",
-              "<b>lap</b> (scoop with a tongue) &bull; <b>gulp</b> (swallow big fast mouthfuls)"
+              "step",
+              "jog",
+              "<b>sprint</b> (run at full speed)"
             ],
             [
-              "<b>Speaking Verbs</b>",
-              "<b>chuckle</b> (laugh softly)",
-              "<b>shout</b> (call out very loudly)"
+              "smile",
+              "chuckle",
+              "<b>boast</b> (brag loudly with pride)"
             ],
             [
-              "<b>Manners Words</b>",
-              "<b>polite</b> &bull; <b>gentle</b> (kind)",
-              "<b>sly</b> (sneaky) &bull; <b>rude</b> (unkind)"
+              "tired",
+              "sleepy",
+              "<b>dozing</b> (fast asleep in shade)"
             ]
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Practice — Circle the best answer: A, B, C, or D."
+          "text": "Practice — Choose the word whose shade of meaning fits each clue best in items 1–4."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "Which verb means 'to take tiny, careful tastes of hot tea'?",
+              "q": "Which verb shows the FASTEST running speed at the start of the race?",
               "options": [
-                "gulp",
-                "spill",
-                "sip",
-                "splash"
+                "stroll",
+                "sprint",
+                "creep",
+                "plod"
               ]
             },
             {
               "num": 2,
-              "q": "How does an animal drink when it laps soup from a flat plate?",
+              "q": "Hare loved to boast about his swift legs in front of every squirrel. What does boast mean?",
               "options": [
-                "Scoops it quickly with its tongue",
-                "Drinks slowly through a paper straw",
-                "Freezes warm soup into hard cubes",
-                "Pours hot broth into a tall bottle"
+                "To brag loudly about yourself",
+                "To whisper a polite thank-you",
+                "To tie a yellow cloth ribbon",
+                "To munch clover in the grass"
               ]
             },
             {
               "num": 3,
-              "q": "If the fox chuckled after his trick, how did he laugh?",
+              "q": "Which verb best describes Tortoise walking calmly one even step after another?",
               "options": [
-                "He cried big sad tears",
-                "He roared loud like thunder",
-                "He whispered a shy question",
-                "He laughed softly to himself"
+                "zoomed",
+                "leaped",
+                "plodded",
+                "bolted"
               ]
             },
             {
               "num": 4,
-              "q": "Which word is the OPPOSITE of rude table manners?",
+              "q": "Which word shows a stronger feeling of respect than simply 'nice' when animals cheered?",
               "options": [
-                "polite",
-                "sly",
-                "greedy",
-                "noisy"
+                "okay",
+                "plain",
+                "fine",
+                "admiring"
               ]
             }
           ]
@@ -2457,34 +2463,34 @@
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
       "header": "Unit 3 · Classic Aesop Fable (Part 1 of 2)",
-      "title": "The Fox and the Tall Stork",
-      "genre": "Classic Aesop Fable (Cause, Effect & Golden-Rule Moral)",
+      "title": "The Tortoise and the Boastful Hare",
+      "genre": "Classic Aesop Fable",
       "is_poem": false,
       "continues_on_next": true,
-      "art": "./hub_2b/art/2b_u3_r1_fox_shallow_plate.png",
+      "art": "./hub_2b/art/v36_2b_u3_tortoise_hare_start.jpg",
       "art_caption": "",
       "key_words": [
         [
-          "stork",
-          "a tall wading bird with long legs and a long pointed bill"
+          "tortoise",
+          "a slow land turtle with a domed shell and sturdy legs"
         ],
         [
-          "shallow",
-          "very flat and not deep at all"
+          "boast",
+          "to brag proudly about how great you think you are"
         ],
         [
-          "narrow",
-          "thin from side to side with a small opening"
+          "clover",
+          "a low green meadow plant with three small leaves"
         ],
         [
-          "polite",
-          "showing kind, respectful manners toward guests"
+          "ribbon",
+          "a narrow strip of cloth stretched across a finish line"
         ]
       ],
       "reading_helper": [],
       "paragraphs": [
-        "One sunny day, a fox met a stork beside the river reeds. Hoping to play a trick on his friend, the fox bowed with a grin. \"Please come to my den tonight for soup,\" said the fox. The polite stork thanked him. She said she would come before dark.",
-        "That night, good smells drifted from the kitchen. Yet the fox did not pour the pea soup into bowls. Instead, he served it on two shallow plates. With his tongue, the fox lapped up his soup in seconds. Stork tapped the plate with her bill. She could get only two drops of soup."
+        "One bright spring day, a fast brown hare stood by a wood fence. He loved to boast to all the pals in the grass. \"No one in these woods can match my fast feet,\" he laughed. \"Just look at slow old Tortoise creep past the green stems.\"",
+        "Tortoise looked up with a calm grin. \"I may not leap like you, Hare, yet I will race you to the tall oak tree,\" he said. Hare clapped his paws and laughed. \"I will win this in two short ticks,\" he bragged. Wise Owl tied a yellow ribbon by the tall oak tree. Then Owl called out, \"Ready, set, go!\""
       ],
       "blocks": []
     },
@@ -2496,26 +2502,26 @@
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
       "header": "Unit 3 · Classic Aesop Fable (Part 2 of 2)",
-      "title": "The Fox and the Tall Stork",
+      "title": "The Tortoise and the Boastful Hare",
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/2b_u3_r1_stork_tall_jar.png",
+      "art": "./hub_2b/art/v36_2b_u3_tortoise_hare_finish.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [
         [
-          "play a trick",
-          "do something sneaky to laugh at someone"
+          "out of sight",
+          "so far ahead that you can no longer be seen"
         ],
         [
-          "in the same coin",
-          "treated back in the exact way you treated others"
+          "slow and steady",
+          "keeping a calm, regular effort without quitting"
         ]
       ],
       "paragraphs": [
-        "\"I hope you liked my soup,\" chuckled the fox as he licked his face. The stork did not shout or complain. Instead, she smiled and said, \"Thank you, Fox. Please join me at my cottage next night for dinner.\"",
-        "Next night, the hungry fox trotted to the cottage for baked fish stew. Stork greeted her guest kindly. She set two glass jars with narrow necks on the table. Stork dipped her bill down into her jar and ate every bite. Meanwhile, the fox could only lick the glass while his stomach growled. Walking home past the reeds, Fox learned a clear lesson. He had been paid back in the same coin. Treat guests the way you wish to be treated."
+        "Hare ran fast down the dirt path until Tortoise was far out of sight. Halfway to the oak, Hare stopped and looked back. \"Tortoise is way back by the fence,\" he grinned. \"I can snack on sweet green clover and take a short nap in the shade.\" Hare lay down on the soft grass. In just one blink, he fell fast asleep and began to snore.",
+        "All the while, Tortoise did not quit once. Step by step, he moved down the dirt trail. He walked past the wood fence and past the shade tree. Soon he stepped right past the sleeping Hare. Loud cheers from squirrels and chipmunks woke Hare with a start. Hare jumped up and ran as fast as he could, yet he came too late. Tortoise broke the yellow ribbon first and smiled kindly. \"Slow and steady wins the race,\" he said. From that day on, Hare stopped boasting."
       ],
       "blocks": []
     },
@@ -2539,64 +2545,64 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Finding the Central Moral Through Two Dinner Choices",
-          "tag": "FABLE TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> An <b>Aesop fable</b> is a short animal story that teaches a wise life rule called a <b>moral</b>.<br/><strong>Step 2:</strong> Compare how <b>Fox</b> served his guest on night one with how <b>Stork</b> served Fox on night two!",
+          "heading": "Finding the Turning Point & Central Moral of an Aesop Fable",
+          "tag": "FABLE COMPREHENSION BOX",
+          "intro": "<strong>Step 1:</strong> Every fable has a <b>turning point</b> where a character's choice changes the whole outcome.<br/><strong>Step 2:</strong> Ask: <i>What mistake did Hare make, and what good habit helped Tortoise succeed?</i>",
           "headers": [],
           "rows": []
         },
         {
           "type": "worked_example_card",
-          "title": "KEY DEFINITIONS & RULES · PAID BACK IN THE SAME COIN",
+          "title": "KEY DEFINITIONS · CAUSE LEADS TO THE MORAL",
           "steps": [
-            "<b>Idiom Clue:</b> Being paid back <b>in the same coin</b> means receiving the exact same treatment you gave to someone else!"
+            "<b>Turning Point (p. 37):</b> Overconfident Hare stops to nap in the clover, giving steady Tortoise time to pass him!"
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Fable Comprehension — Use pages 36–37 to answer items 1–4. Circle A, B, C, or D."
+          "text": "Part A · Comprehension Check — Use pages 36–37 to answer items 1–4. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "Why couldn't Stork eat the pea soup at Fox's den?",
+              "q": "Why did Tortoise challenge Hare to race to the tall oak tree?",
               "options": [
-                "The green pea soup tasted far too hot and spicy",
-                "Her long pointed bill could not scoop from a flat plate",
-                "Hungry Fox completely forgot to cook any warm dinner",
-                "Tired Stork arrived at the den long after midnight"
+                "Hare kept boasting and teasing Tortoise for being slow",
+                "Wise Owl promised a basket of clover to the winner",
+                "Tortoise wanted to race squirrels along the fence",
+                "Hare asked Tortoise to carry a heavy ribbon"
               ]
             },
             {
               "num": 2,
-              "q": "How did Stork respond right after Fox chuckled at his dinner table?",
+              "q": "What mistake did Hare make halfway down the race trail?",
               "options": [
-                "She shouted angrily and flipped the stone plate",
-                "She cried big tears all the way down the path",
-                "She stayed calm and invited Fox to dinner next",
-                "She walked to the castle to ask bears for milk"
+                "He turned down the wrong woodland fork",
+                "He stopped to snack and nap under a shady tree",
+                "He tripped over a pile of birch sticks",
+                "He forgot where Wise Owl tied the ribbon"
               ]
             },
             {
               "num": 3,
-              "q": "Why did Fox walk home with a grumbling stomach on the second night?",
+              "q": "What finally woke Hare up from his nap in the clover?",
               "options": [
-                "His wide muzzle could not reach inside the narrow glass jar",
-                "Calm Stork served cold sour milk on wide flat oak leaves",
-                "Heavy evening rain washed the quiet river cottage away",
-                "Generous Fox gave all of his baked fish stew to a neighbor"
+                "A chilly afternoon raindrop",
+                "A loud clap of thunder",
+                "Cheers from squirrels and chipmunks at the finish",
+                "Tortoise tapping gently on his shoulder"
               ]
             },
             {
               "num": 4,
-              "q": "Which sentence states the central moral of The Fox and the Tall Stork?",
+              "q": "What central moral does this classic Aesop fable teach?",
               "options": [
-                "Pea soup tastes better than baked fish stew",
-                "Birds should never live near river reeds",
-                "Glass jars break faster than stone plates",
-                "Treat others the way you wish to be treated"
+                "Fast runners never need to practice",
+                "Napping outdoors is unhealthy in spring",
+                "Never race near tall oak trees",
+                "Steady focus beats pride and carelessness"
               ]
             }
           ]
@@ -2606,7 +2612,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Think & Write: 5. What dishes could Fox have set out if he truly wanted both friends to enjoy dinner?",
+              "stem": "Part B · Written Evidence Response: 5. How did Tortoise behave after winning the race, and how did Hare change?",
               "lines": 2
             }
           ]
@@ -2633,24 +2639,24 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Cause & Effect in Two Dinners — Read each Cause and write the Effect that happened next."
+          "text": "Part A · Cause & Effect Race Chain — Read each Cause from pages 36–37, then write the exact Effect in a complete sentence."
         },
         {
           "type": "science_stages_matrix",
-          "title": "How Fox's Trick Led to His Own Lesson",
+          "title": "How Choices Decided the Meadow Race",
           "stages": [
             {
               "stage": "Model Pair 1",
-              "example": "Cause: Wanting to play a trick, sly Fox served pea soup on two flat, shallow stone plates. -> Effect: Fox lapped up his soup fast, while Stork got only two tiny drops with her long bill."
+              "example": "Cause: Hare boasted loudly and teased slow Tortoise beside the fence. -> Effect: Tortoise calmly invited Hare to race all the way to the tall oak tree."
             },
             {
-              "stage": "Cause: Next evening, calm Stork served baked fish stew inside two tall jars with narrow necks.",
+              "stage": "Cause: Hare thought he was miles ahead, so he lay down in the clover for a nap.",
               "clue": "Write the Effect",
               "starter": "",
               "lines": 2
             },
             {
-              "stage": "Cause: Fox walked home hungry with a grumbling stomach after licking the outside glass.",
+              "stage": "Cause: Tortoise broke the yellow ribbon first and smiled kindly.",
               "clue": "Write the Effect",
               "starter": "",
               "lines": 2
@@ -2662,8 +2668,8 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Character Trait Evidence: 3. Name one word that describes Stork and prove it with an action from Paragraph 3 or 4.",
-              "lines": 4
+              "stem": "Part B · Real-Life Moral Connection: 3. Explain one way a student at school can follow 'Slow and steady wins the race.'",
+              "lines": 3
             }
           ]
         }
@@ -2691,27 +2697,27 @@
           "type": "rule_table",
           "heading": "Plurals That Change Spelling Without Adding -s",
           "tag": "GRAMMAR 1 TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> Most nouns add <b>-s</b> or <b>-es</b> for more than one (<i>one plate &rarr; two plates</i>).<br/><strong>Step 2:</strong> <b>Irregular plural nouns</b> change their inside vowels or ending letters instead! Never add <i>-s</i> onto <b>children, mice, teeth, feet,</b> or <b>geese</b>.",
+          "intro": "<strong>Step 1:</strong> Some nouns do NOT add <b>-s</b> to mean more than one—their spelling changes completely!<br/><strong>Step 2:</strong> Memorize: <i>foot &rarr; <b>feet</b></i> · <i>tooth &rarr; <b>teeth</b></i> · <i>mouse &rarr; <b>mice</b></i> · <i>child &rarr; <b>children</b></i> · <i>goose &rarr; <b>geese</b></i> · <i>deer &rarr; <b>deer</b></i>.",
           "headers": [
             "One (Singular)",
-            "More Than One (Irregular Plural)",
-            "Never Write!"
+            "2+ (Irregular Plural)",
+            "Unit 3 Example"
           ],
           "rows": [
             [
-              "one <b>child</b> &bull; one <b>mouse</b>",
-              "two <b>children</b> &bull; three <b>mice</b>",
-              "childs / mouses"
+              "foot / tooth",
+              "<b>feet / teeth</b>",
+              "Hare bragged about his fast <b>feet</b>."
             ],
             [
-              "one <b>foot</b> &bull; one <b>tooth</b>",
-              "two <b>feet</b> &bull; sharp <b>teeth</b>",
-              "foots / tooths"
+              "mouse / child",
+              "<b>mice / children</b>",
+              "Two field <b>mice</b> cheered with woodland friends."
             ],
             [
-              "one <b>goose</b> &bull; one <b>fish</b>",
-              "white <b>geese</b> &bull; five <b>fish</b>",
-              "gooses / childrens"
+              "goose / deer",
+              "<b>geese / deer</b>",
+              "Three spotted <b>deer</b> watched near the oak."
             ]
           ]
         },
@@ -2719,12 +2725,12 @@
           "type": "worked_example_card",
           "title": "KEY DEFINITIONS & RULES · VOWEL-CHANGE PLURALS",
           "steps": [
-            "<b>OO &rarr; EE Pattern:</b> <i>f<b>oo</b>t &rarr; f<b>ee</b>t</i>, <i>t<b>oo</b>th &rarr; t<b>ee</b>th</i>, <i>g<b>oo</b>se &rarr; g<b>ee</b>se</i>!"
+            "<b>Not Quite:</b> <i>Two mouses and three deers watched Hare's fast foots.</i> &rarr; <b>Strong:</b> <i>Two <b>mice</b> and three <b>deer</b> watched Hare's fast <b>feet</b>.</i>"
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Pick the Right Plural Noun — Circle the irregular plural noun spelled the right way."
+          "text": "Part A · Pick the Right Plural Noun — Circle the accurate irregular plural noun in items 1–7."
         },
         {
           "type": "fill_items",
@@ -2732,7 +2738,7 @@
           "items": [
             {
               "num": 1,
-              "html": "Tall Stork stood on two long wading ______.",
+              "html": "Tortoise moved steadily on four sturdy ______.",
               "choices": [
                 "feet",
                 "foots"
@@ -2740,57 +2746,57 @@
             },
             {
               "num": 2,
-              "html": "Four white ______ swam past the river reeds.",
+              "html": "Three tiny field ______ clapped near the yellow ribbon.",
               "choices": [
-                "gooses",
-                "geese"
+                "mouses",
+                "mice"
               ]
             },
             {
               "num": 3,
-              "html": "Two field ______ hid quiet seeds near the den.",
-              "choices": [
-                "mice",
-                "mouses"
-              ]
-            },
-            {
-              "num": 4,
-              "html": "All the school ______ laughed at Fox's silly trick!",
-              "choices": [
-                "childs",
-                "children"
-              ]
-            },
-            {
-              "num": 5,
-              "html": "Hungry Fox showed his sharp white ______.",
+              "html": "Hare nibbled clover stems with his sharp front ______.",
               "choices": [
                 "teeth",
                 "tooths"
               ]
             },
             {
-              "num": 6,
-              "html": "Stork cooked fresh river ______ in her stew pot.",
+              "num": 4,
+              "html": "Four gray ______ honked from the sky above the finish line.",
               "choices": [
-                "fish",
-                "fishs"
+                "geese",
+                "gooses"
+              ]
+            },
+            {
+              "num": 5,
+              "html": "Two gentle ______ stood silently beside the oak trunk.",
+              "choices": [
+                "deers",
+                "deer"
+              ]
+            },
+            {
+              "num": 6,
+              "html": "Many ______ still enjoy Aesop's fable about steady effort.",
+              "choices": [
+                "children",
+                "childs"
               ]
             },
             {
               "num": 7,
-              "html": "Two kind ______ waved from the village bridge.",
+              "html": "Three cheerful ______ waved from the wooden park bench.",
               "choices": [
                 "women",
-                "omans"
+                "womans"
               ]
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part B · 2A Carryover Review: Determiners (a, an, the, this, that, these, those) — Circle the article or pointing word that fits each singular or plural noun."
+          "text": "Part B · 2A Carryover Review: Determiners (a, an, the, this, that, these, those) — Circle the exact determiner in items 8–11."
         },
         {
           "type": "fill_items",
@@ -2798,34 +2804,34 @@
           "items": [
             {
               "num": 8,
-              "html": "Fox spotted ______ owl perched high on a branch.",
+              "html": "Wise Owl tied a ribbon beside ______ tall oak tree.",
               "choices": [
-                "a",
-                "an"
+                "an",
+                "a"
               ]
             },
             {
               "num": 9,
-              "html": "Stork placed ______ two tall jars on her table.",
+              "html": "Tortoise won ______ exciting race through steady focus.",
               "choices": [
-                "the",
+                "an",
                 "a"
               ]
             },
             {
               "num": 10,
-              "html": "Look right here at ______ little mice near my feet!",
+              "html": "Look at ______ yellow clover blooms right here at our feet.",
               "choices": [
-                "this",
-                "these"
+                "these",
+                "that"
               ]
             },
             {
               "num": 11,
-              "html": "See ______ white geese swimming far across the pond!",
+              "html": "Point to ______ shady tree far back along the lane.",
               "choices": [
                 "that",
-                "those"
+                "these"
               ]
             }
           ]
@@ -2852,56 +2858,56 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part B · Irregular Plurals in Context — Write the plural form from the Word Bank on each line."
+          "text": "Part B · Irregular Plurals in Context — Write the exact irregular plural from the bank to complete items 12–16."
         },
         {
           "type": "fill_items",
           "mode": "write_blank",
           "word_bank": [
-            "children",
+            "feet",
             "mice",
             "teeth",
-            "feet",
-            "geese"
+            "geese",
+            "children"
           ],
           "items": [
             {
-              "num": 8,
-              "html": "Six noisy ______ honked above the river cottage."
-            },
-            {
-              "num": 9,
-              "html": "Three ______ read Aesop fables on the library rug."
-            },
-            {
-              "num": 10,
-              "html": "Tiny brown ______ scampered under the stone step."
-            },
-            {
-              "num": 11,
-              "html": "Brush your ______ cleanly after eating sweet stew!"
-            },
-            {
               "num": 12,
-              "html": "Fox walked home on four tired ______."
+              "html": "Hare sprang onto his ______ the moment cheers rang out."
+            },
+            {
+              "num": 13,
+              "html": "Two brown ______ peeked out from beneath a fallen log."
+            },
+            {
+              "num": 14,
+              "html": "A flock of wild ______ glided overhead past the oak."
+            },
+            {
+              "num": 15,
+              "html": "Rabbits and hares use strong ______ to chew clover."
+            },
+            {
+              "num": 16,
+              "html": "Wise fables teach ______ why patience beats bragging."
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor — Fix the wrong plural nouns in each sentence. Write neatly."
+          "text": "Part C · Sentence Doctor — Fix the irregular plurals, capitals, and end marks in items 17–18."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
-              "num": 13,
-              "stem": "Two childs watched three white gooses by the reeds.",
+              "num": 17,
+              "stem": "two field mouses and three deers cheered for tortoise",
               "lines": 2
             },
             {
-              "num": 14,
-              "stem": "The mouses ran fast on their tiny foots!",
+              "num": 18,
+              "stem": "hare dusted off his foots and stopped teasing the childs",
               "lines": 2
             }
           ]
@@ -2911,7 +2917,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Write With children, mice, or geese: 15. Write one sentence using children, mice, or geese.",
+              "stem": "Part D · Write With Irregular Plurals: 19. Write one sentence about the woodland race using at least two irregular plurals (feet, mice, deer, geese).",
               "lines": 2
             }
           ]
@@ -2940,36 +2946,20 @@
           "type": "rule_table",
           "heading": "Hugging Exact Spoken Words With Quotation Marks (\" \")",
           "tag": "GRAMMAR 2 TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> <b>Quotation marks (\" \")</b> go right before the first spoken word and right after the end mark of what a character says out loud.<br/><strong>Step 2:</strong> Keep the comma, exclamation mark, or question mark <b>inside</b> the closing quotation marks (<i>\"Please come in<b>,\"</b> said Stork.</i>)!",
-          "headers": [
-            "Dialogue Pattern",
-            "Exact Punctuation Model"
-          ],
-          "rows": [
-            [
-              "<b>Quote + Tag</b>",
-              "<b>\"</b>Please come to my den tonight<b>!\"</b> invited the fox."
-            ],
-            [
-              "<b>Statement + Tag</b>",
-              "<b>\"</b>Thank you for cooking<b>,\"</b> smiled the calm stork."
-            ],
-            [
-              "<b>Tag + Quote</b>",
-              "Stork said<b>, \"</b>Enjoy this warm fish stew<b>!\"</b>"
-            ]
-          ]
+          "intro": "<strong>Step 1:</strong> Put <b>quotation marks (\" \")</b> ONLY around the exact words a character speaks aloud.<br/><strong>Step 2:</strong> Begin spoken words with a <b>capital letter</b>, and keep commas, periods, ? and ! <b>inside</b> the closing quotes!",
+          "headers": [],
+          "rows": []
         },
         {
           "type": "worked_example_card",
           "title": "KEY DEFINITIONS & RULES · ONLY HUG THE SPOKEN WORDS",
           "steps": [
-            "<b>Watch Out:</b> Never put quotation marks around the speaker tag (<i>invited the fox</i> / <i>smiled Stork</i>)!"
+            "<b>Not Quite:</b> <i>\"Slow and steady wins the race, said Tortoise.\"</i> &rarr; <b>Strong:</b> <i><b>\"Slow and steady wins the race,\"</b> said Tortoise.</i>"
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Spot Proper Quotation Marks — Circle the choice that punctuates the spoken words the right way."
+          "text": "Part A · Spot Proper Quotation Marks — Circle the dialogue sentence that follows all four quotation rules in items 1–7."
         },
         {
           "type": "fill_items",
@@ -2977,58 +2967,58 @@
           "items": [
             {
               "num": 1,
-              "html": "______ invited the fox.",
+              "html": "______",
               "choices": [
-                "\"Please come for soup!\"",
-                "Please come for soup!"
+                "\"I will race you to the oak,\" said Tortoise.",
+                "\"I will race you to the oak, said Tortoise.\""
               ]
             },
             {
               "num": 2,
-              "html": "______ chuckled the sly fox.",
+              "html": "______",
               "choices": [
-                "\"I hope you liked it,\"",
-                "\"I hope you liked it\","
+                "Wise Owl called, \"ready, set, go!\"",
+                "Wise Owl called, \"Ready, set, go!\""
               ]
             },
             {
               "num": 3,
-              "html": "______ said the polite stork.",
+              "html": "______",
               "choices": [
-                "\"Join me tomorrow evening,\"",
-                "\"Join me tomorrow evening,\" said"
+                "\"I am the fastest!\" boasted Hare.",
+                "\"I am the fastest\"! boasted Hare."
               ]
             },
             {
               "num": 4,
-              "html": "Stork smiled and said______ \"Welcome to my cottage!\"",
+              "html": "______",
               "choices": [
-                ",",
-                "."
+                "\"I can nap here,\" yawned Hare.",
+                "\"I can nap here\", yawned Hare."
               ]
             },
             {
               "num": 5,
-              "html": "______ asked Fox by the tall jar.",
+              "html": "______",
               "choices": [
-                "\"How can I reach the stew?\"",
-                "How can I reach the stew?"
+                "Chipmunk cheered, \"Go, Tortoise!\"",
+                "Chipmunk cheered \"Go, Tortoise\"!"
               ]
             },
             {
               "num": 6,
-              "html": "The first word inside a spoken quote starts with a ______.",
+              "html": "______",
               "choices": [
-                "capital letter",
-                "small letter"
+                "\"Did Tortoise win?\" asked Squirrel.",
+                "\"Did Tortoise win?\" asked Squirrel.\""
               ]
             },
             {
               "num": 7,
-              "html": "______ whispered Fox on his walk home.",
+              "html": "______",
               "choices": [
-                "\"Manners matter,\"",
-                "Manners \"matter,\""
+                "Hare sighed, \"Bragging cost me the race.\"",
+                "Hare sighed, \"bragging cost me the race.\""
               ]
             }
           ]
@@ -3055,23 +3045,23 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part B · Add Missing Quotation Marks — 8. Rewrite these two fable lines with quotation marks in the right spots."
+          "text": "Part B · Punctuate Fable Dialogue — Add missing quotation marks, commas, and capitals to the two spoken lines below."
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor — Fix the quotation marks, capitals, and commas. Write neatly."
+          "text": "Part C · Sentence Doctor — Fix quotation marks, commas, capitals, and end marks in items 8–9."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
-              "num": 9,
-              "stem": "come taste this warm pea soup! grinned the fox.",
+              "num": 8,
+              "stem": "\"tortoise is miles behind, laughed hare.\"",
               "lines": 2
             },
             {
-              "num": 10,
-              "stem": "Stork asked \"would you like a tall glass jar?\"",
+              "num": 9,
+              "stem": "tortoise said \"slow and steady wins the race.\"",
               "lines": 2
             }
           ]
@@ -3081,7 +3071,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Write One Line of Polite Dialogue: 11. Write one polite spoken sentence with quotation marks and said.",
+              "stem": "Part D · Write Your Own Spoken Line: 10. Write one dialogue line telling what Hare said to congratulate Tortoise at the oak tree.",
               "lines": 2
             }
           ]
@@ -3108,57 +3098,57 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Writing an O.R.E.O. Opinion: Why Good Manners Matter",
+          "heading": "Writing an O.R.E.O. Opinion Paragraph (Why Humility & Steady Effort Matter)",
           "tag": "WRITING TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> <b>O (Opinion):</b> State clearly why you believe good manners matter with friends.<br/><strong>Step 2:</strong> <b>R (Reason) &amp; E (Example):</b> Give a strong reason and a real example from life or <i>The Fox and the Tall Stork</i>.<br/><strong>Step 3:</strong> <b>O (Opinion Restated):</b> Finish by restating your opinion in fresh words!",
+          "intro": "<strong>Step 1:</strong> <b>O &amp; R:</b> State why showing respect and steady effort beats bragging, and give a clear Reason.<br/><strong>Step 2:</strong> <b>E &amp; O:</b> Support your claim with a specific Example from 'The Tortoise and the Boastful Hare' and close freshly.",
           "headers": [],
           "rows": []
         },
         {
           "type": "guided_writing_model",
-          "heading": "Labeled O.R.E.O. Model · Why Good Manners Matter With Friends",
+          "heading": "Labeled O.R.E.O. Model · Why Humility & Steady Effort Win Respect",
           "parts": [
             {
               "label": "O · Opinion",
-              "text": "In my opinion, good manners help friends feel respected and welcome."
+              "text": "In my opinion, staying humble and working steadily matters much more than bragging."
             },
             {
               "label": "R · Reason",
-              "text": "One big reason is that rude tricks hurt trust and spoil fun times together."
+              "text": "One reason is that boasting makes people careless, while steady focus helps you finish strong."
             },
             {
               "label": "E · Example",
-              "text": "For example, when Fox served soup on a flat plate, Stork went hungry and paid him back!"
+              "text": "For example, Hare laughed at Tortoise and stopped to nap in the clover, yet calm Tortoise kept stepping and crossed the ribbon first."
             },
             {
-              "label": "O · Restate",
-              "text": "That is why treating guests kindly is always the wisest rule."
+              "label": "O · Closing",
+              "text": "For these reasons, kind manners and steady effort always earn true respect."
             }
           ]
         },
         {
           "type": "science_stages_matrix",
-          "title": "4-Box O.R.E.O. Opinion Blueprint · Plan Your Manners Paragraph",
+          "title": "4-Box O.R.E.O. Opinion Blueprint · Plan Your Manners & Effort Paragraph",
           "stages": [
             {
-              "stage": "1. O · Opinion (In my opinion, good manners ...):",
+              "stage": "O · Opinion (State clearly why kind manners or steady effort matters):",
+              "starter": "",
+              "lines": 2
+            },
+            {
+              "stage": "R · Reason (Tell WHY that habit helps friends or classmates):",
               "starter": "",
               "lines": 3
             },
             {
-              "stage": "2. R · Reason (Why do polite manners matter?):",
+              "stage": "E · Example (Give a detail from Tortoise & Hare or real life):",
               "starter": "",
               "lines": 3
             },
             {
-              "stage": "3. E · Example (Share a detail from Fox & Stork or real life):",
+              "stage": "O · Restated Opinion (Close freshly with Clearly, or For these reasons,):",
               "starter": "",
-              "lines": 3
-            },
-            {
-              "stage": "4. O · Opinion Restated (That is why ...):",
-              "starter": "",
-              "lines": 3
+              "lines": 2
             }
           ]
         }
@@ -3187,7 +3177,7 @@
           "items": [
             {
               "num": "Draft",
-              "stem": "Write your complete O.R.E.O. opinion paragraph about why good manners matter:",
+              "stem": "Write your complete O.R.E.O. opinion paragraph about why humility and steady effort matter:",
               "lines": 8
             }
           ]
@@ -3241,7 +3231,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Word Shades & Grammar (5 Points) — Circle the choice that makes each sentence right."
+          "text": "Part A · Word Shades & Grammar (5 Points) — Circle the exact word, irregular plural, or dialogue sentence in items 1–5."
         },
         {
           "type": "fill_items",
@@ -3249,100 +3239,100 @@
           "items": [
             {
               "num": 1,
-              "html": "Stork took tiny neat tastes as she ______ from the tall jar.",
+              "html": "To brag proudly about your own speed is to ______.",
               "choices": [
-                "sipped",
-                "gulped"
+                "boast",
+                "plod"
               ]
             },
             {
               "num": 2,
-              "html": "Three white ______ stood beside the river reeds.",
+              "html": "Two field ______ cheered beside the finish ribbon.",
               "choices": [
-                "geese",
-                "gooses"
+                "mice",
+                "mouses"
               ]
             },
             {
               "num": 3,
-              "html": "The school ______ clapped for Stork's fair lesson.",
+              "html": "Tortoise moved forward on four sturdy ______.",
               "choices": [
-                "childs",
-                "children"
+                "foots",
+                "feet"
               ]
             },
             {
               "num": 4,
-              "html": "______ smiled the calm stork.",
+              "html": "Three quiet ______ watched from beneath the tall oak.",
               "choices": [
-                "\"Thank you, Fox,\"",
-                "\"Thank you, Fox\","
+                "deer",
+                "deers"
               ]
             },
             {
               "num": 5,
-              "html": "Fox walked home on four tired ______.",
+              "html": "Choose the accurate quote: ______",
               "choices": [
-                "foots",
-                "feet"
+                "\"I won!\" smiled Tortoise.",
+                "\"I won! smiled Tortoise.\""
               ]
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Fable Reading Check (3 Points) — Use pages 36–37 to answer items 6–8. Circle A, B, C, or D."
+          "text": "Part B · Fable Reading Check (3 Points) — Use 'The Tortoise and the Boastful Hare' (pp. 36–37). Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 6,
-              "q": "Where did Fox and Stork first meet on a sunny afternoon?",
+              "q": "Where did Wise Owl tie the yellow finish ribbon?",
               "options": [
-                "Inside an oak castle",
-                "By the river reeds",
-                "On a snowy skating pond",
-                "At a desert oasis"
+                "Beside the farmer's grain cart",
+                "Across the trail by the tall oak tree",
+                "Inside a hollow log cabin",
+                "Along a rocky mountain creek"
               ]
             },
             {
               "num": 7,
-              "q": "What meal did Stork cook for Fox at her river cottage?",
+              "q": "Why did Tortoise reach the yellow ribbon ahead of fast Hare?",
               "options": [
-                "Warm oatmeal bowls",
-                "Sweet corn bread",
-                "Cold bowls of milk",
-                "Baked fish stew"
+                "Tortoise kept stepping steadily while Hare napped",
+                "Hare forgot where the meadow trail ended",
+                "Squirrels carried Tortoise past the fence",
+                "Wise Owl gave Tortoise a five-minute head start"
               ]
             },
             {
               "num": 8,
-              "q": "Why didn't Stork shout or complain at Fox's den?",
+              "q": "What lesson did Hare learn after losing the race?",
               "options": [
-                "She was calm, polite, and planned a fair lesson",
-                "She had a very sore throat from flying all day",
-                "She loved licking warm soup off flat stone plates",
-                "She completely forgot how to speak out loud"
+                "Always bring a wooden alarm clock",
+                "Never run races in yellow wildflowers",
+                "Stop boasting and respect steady effort",
+                "Only owls should judge forest contests"
               ]
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (4 Points) — Fix the irregular plurals and quotation marks. Write neatly."
+          "text": "Part C · Sentence Doctor (4 Points) — Fix the irregular plurals, quotation marks, capitals, and end marks (2 points each)."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": 9,
-              "stem": "please join me tomorrow! said Stork to the two mouses.",
+              "stem": "three woodland mouses watched hare stretch his fast foots",
               "lines": 2
             },
             {
               "num": 10,
-              "stem": "Four childs brushed their tooths after dinner.",
+              "stem": "tortoise said \"slow and steady wins the race.\"",
               "lines": 2
             }
           ]
@@ -3371,13 +3361,13 @@
           "type": "rule_table",
           "heading": "Unit 3 Spelling Dictation & Oral Fluency Benchmark",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 3 words and two sentences neatly.<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute reading score for pages 36–37.",
+          "intro": "<strong>Step 1:</strong> <b>Part A (8 Points · 4 Words × 1 pt + 2 Sentences × 2 pts):</b> Write neatly on each line.<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute oral reading WPM and write a short reflection.",
           "headers": [],
           "rows": []
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Spelling & Sentence Dictation (8 Points) — Listen to your teacher. Write each word or sentence neatly."
+          "text": "Part A · Spelling & Sentence Dictation (8 Points) — Listen carefully and write neatly on each line."
         },
         {
           "type": "fill_items",
@@ -3411,7 +3401,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM score and finish the reflection."
+          "text": "Part B · Reading Fluency & Self-Reflection — Read pages 36–37 aloud smoothly, changing voices for Hare and Tortoise."
         }
       ]
     },
@@ -3555,7 +3545,7 @@
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/v35_2b_p50_fox_papercraft.png",
+      "art": "./hub_2b/art/v36_2b_u1_four_musicians_road.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [],
@@ -3616,7 +3606,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Compare Two Story Choices (3 Points): 11. How was Owen and Clara's choice in the library DIFFERENT from Scrapefoot's choice in Unit 1?",
+              "stem": "Part D · Compare Two Teamwork Stories (3 Points): 11. How were Owen and Clara's actions in the library SIMILAR to Barnaby the Donkey and his three friends' actions in Unit 1 (pages 6–7)?",
               "lines": 4
             }
           ]
@@ -3711,12 +3701,12 @@
       "page_type": "unit_opener",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Pine Trails & National Parks · Five Senses",
-      "title": "Pine Trails & National Parks · Five Senses",
+      "header": "Red Rock Creek & National Parks · Five Senses",
+      "title": "Red Rock Creek & National Parks · Five Senses",
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/2b_u4_opener_pine_trail_hike.jpg",
+      "art": "./hub_2b/art/v36_2b_u4_campfire_creek.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [],
@@ -3724,14 +3714,14 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Say It Aloud — What sights, sounds, and smells do you notice on a walk outdoors?"
+          "text": "Say It Aloud — What sights, sounds, and smells do you notice first on an outdoor morning?"
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": "Write",
-              "stem": "Unit 4 Launch Question: Write one thing you love to see, hear, or smell at a park.",
+              "stem": "Unit 4 Launch Question: Write two sensory details (sight, sound, or smell) from a favorite park or trip.",
               "lines": 2
             }
           ]
@@ -3743,9 +3733,9 @@
       "unit_num": 4,
       "section": "Unit 4",
       "page_type": "lesson",
-      "strand": "foundational",
-      "strand_label": "Reading: Foundational Skills",
-      "header": "Unit 4 · Word Study: Sensory Words for Five Senses",
+      "strand": "word_study",
+      "strand_label": "Reading & Language Arts",
+      "header": "Unit 4 · Word Study: Sensory Words for All Five Senses",
       "title": "",
       "genre": "",
       "is_poem": false,
@@ -3758,90 +3748,77 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Painting Clear Pictures With All Five Senses",
+          "heading": "Choosing Vivid Sensory Words (Sight · Sound · Smell · Touch · Taste)",
           "tag": "WORD STUDY TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> <b>Sensory words</b> wake up a reader's five senses: <b>sight, sound, smell, taste,</b> and <b>touch</b>.<br/><strong>Step 2:</strong> Ask which body part notices the clue (eyes, ears, nose, tongue, or skin) to spot each sense fast!",
+          "intro": "<strong>Step 1:</strong> Poets and postcard writers use <b>sensory words</b> so readers can picture, hear, feel, smell, and taste a place!<br/><strong>Step 2:</strong> Check which sense each word wakes up: <i>crimson canyon</i> (sight), <i>crackling twigs</i> (sound), <i>toasty aroma</i> (smell).",
           "headers": [
             "Sense",
-            "Trail & Camp Clues"
+            "Campsite Clues",
+            "Outdoor Example"
           ],
           "rows": [
             [
-              "<b>Sight &amp; Sound</b>",
-              "<b>golden</b> drops, <b>white</b> steam &bull; <b>tap-tap-tap</b>, <b>hiss</b>"
+              "<b>Sight / Sound</b>",
+              "crimson cliffs · bubbling creek",
+              "The blue <b>kettle</b> hums over glowing coals."
             ],
             [
-              "<b>Smell &amp; Taste</b>",
-              "<b>cedar scent</b>, skunk smell &bull; <b>ripe</b> berry, <b>salty</b> snack"
+              "<b>Smell / Touch</b>",
+              "smoky aroma · mossy boulder",
+              "Crisp water splashes against a smooth <b>boulder</b>."
             ],
             [
-              "<b>Touch / Feel</b>",
-              "<b>sticky</b> pine drops, <b>chilly</b> raindrop, <b>warm</b> campfire"
+              "<b>Taste</b>",
+              "honey oatmeal · tart plum",
+              "Campers spoon steaming oatmeal from tin mugs."
             ]
           ]
         },
         {
-          "type": "worked_example_card",
-          "title": "KEY DEFINITIONS & RULES · ONE SCENE, MANY SENSES",
-          "steps": [
-            "<b>Example:</b> <i>The hot geyser began to <b>hiss</b> (sound) while mist <b>touched our cheeks</b> (touch)!</i>"
-          ]
-        },
-        {
           "type": "skill_pill",
-          "text": "Practice — Circle the best answer: A, B, C, or D."
+          "text": "Practice — Match each bold word to its sense or meaning in items 1–4. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "Which phrase from a trail walk appeals most to your sense of HEARING?",
+              "q": "A warm breakfast aroma drifted from the glowing fire ring. Which sense does aroma describe?",
               "options": [
-                "A woodpecker tap-tap-tap",
-                "Bright tall green grass",
-                "Sticky yellow pine resin",
-                "Sweet ripe wild berries"
+                "Smell",
+                "Hearing",
+                "Touch",
+                "Sight"
               ]
             },
             {
               "num": 2,
-              "q": "Which sense do you use when you notice the scent of cedar trees?",
+              "q": "The blue camp kettle whistled as steam rose into the sunrise. What is a kettle?",
               "options": [
-                "Sight",
-                "Touch",
-                "Hearing",
-                "Smell"
+                "A tall sandstone cliff",
+                "A metal pot for boiling water",
+                "A songbird on a mossy rock",
+                "A narrow trail through pines"
               ]
             },
             {
               "num": 3,
-              "q": "In 'sticky golden pine drops,' which word tells how the drops FEEL to touch?",
+              "q": "A red-breasted robin sang from a smooth mossy boulder. What is a boulder?",
               "options": [
-                "pine",
-                "sticky",
-                "golden",
-                "drops"
+                "A folded canvas backpack",
+                "A sweet campfire biscuit",
+                "A large rounded rock",
+                "A pile of pine needles"
               ]
             },
             {
               "num": 4,
-              "q": "Which detail appeals to your sense of TASTE?",
+              "q": "Morning sunlight lit the red walls of the deep canyon. What is a canyon?",
               "options": [
-                "Tall pine tops",
-                "A hollow log",
-                "A ripe berry treat",
-                "An eagle in flight"
-              ]
-            },
-            {
-              "num": 5,
-              "q": "Why do poets and postcard writers include sensory words?",
-              "options": [
-                "To help readers picture and feel the real place",
-                "To hide the secret town where the trip happened",
-                "To list tricky multiplication rules in order",
-                "To make short camp sentences much harder to read"
+                "A cozy log workshop",
+                "A flat grassy meadow",
+                "A wooden park bench",
+                "A deep valley with steep rocky cliffs"
               ]
             }
           ]
@@ -3856,55 +3833,55 @@
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
       "header": "Unit 4 · Reading 1: Sensory Nature Poem",
-      "title": "Five Senses Along the Pine Trail",
+      "title": "Campfire Morning at Red Rock Creek",
       "genre": "Sensory Nature Poem (Five Senses Imagery & Rhythm)",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/2b_u4_r1_pine_trail_senses.png",
+      "art": "./hub_2b/art/v36_2b_u4_campfire_creek.jpg",
       "art_caption": "",
       "key_words": [
         [
-          "trail",
-          "a dirt walking path winding through the woods"
+          "canyon",
+          "a deep valley framed by steep rocky cliff walls"
         ],
         [
-          "woodpecker",
-          "a forest bird that taps tree bark with its beak"
+          "kettle",
+          "a metal pot with a spout used for boiling water"
         ],
         [
-          "chilly",
-          "cool enough to make you shiver a bit"
+          "boulder",
+          "a large, heavy rounded rock resting outdoors"
         ],
         [
-          "scent",
-          "a smell floating through the air"
+          "aroma",
+          "a pleasant smell floating gently through the air"
         ]
       ],
       "reading_helper": [
         [
-          "watch out",
-          "be careful and stay alert"
+          "curl up",
+          "drift and swirl gently upward into the morning sky"
         ],
         [
-          "tiptoe back",
-          "walk away quietly on your toes"
+          "bend and crook",
+          "curve and wind around smooth creek rocks"
         ]
       ],
       "paragraphs": [
-        "Come walk along the quiet trail,",
-        "Where five bright senses tell a tale!",
-        "You see a squirrel leap so high,",
-        "And spot an eagle in the sky.",
-        "You hear a woodpecker tap-tap-tap,",
-        "Where sticky golden pine drops snap.",
-        "You taste a berry, ripe and sweet,",
-        "And feel cool moss beneath your feet!",
-        "A chilly raindrop taps your nose,",
-        "You smell the cedar as wind blows.",
-        "Yet watch out near that hollow trunk:",
-        "Don't sniff the scent of Mister Skunk!",
-        "Just wave politely, tiptoe back,",
-        "And hike home down the sunny track!"
+        "Gold sunrise climbs the canyon wall,",
+        "Where towering pines stand straight and tall.",
+        "You watch white steam curl up so high,",
+        "From our blue kettle toward the sky.",
+        "You hear dry campfire twigs go pop,",
+        "While creek waves tumble without stop.",
+        "A robin sings a cheerful tune,",
+        "Perched on a boulder until noon.",
+        "You smell the smoky pine aroma,",
+        "More rich than any town diploma.",
+        "You dip two fingers in the brook,",
+        "Where icy ripples bend and crook.",
+        "Then spoon up oats with honeyed spice,",
+        "This canyon breakfast tastes so nice!"
       ],
       "blocks": []
     },
@@ -3927,50 +3904,58 @@
       "paragraphs": [],
       "blocks": [
         {
+          "type": "rule_table",
+          "heading": "Finding Five-Senses Imagery & Rhyming Pairs in a Poem",
+          "tag": "POETRY CRAFT BOX",
+          "intro": "<strong>Step 1:</strong> Check the <b>line numbers</b> on page 54 to locate rhyming end words (<i>wall / tall, high / sky</i>).<br/><strong>Step 2:</strong> Spot which of the <b>five senses</b> each stanza wakes up in your imagination!",
+          "headers": [],
+          "rows": []
+        },
+        {
           "type": "skill_pill",
-          "text": "Part A · Poem Comprehension — Use page 54 to answer items 1–4. Circle A, B, C, or D."
+          "text": "Part A · Poem Comprehension & Rhyme Check — Use 'Campfire Morning at Red Rock Creek' (p. 54) to answer items 1–4."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "Which two animals does the hiker SEE in Stanza 1?",
+              "q": "In Lines 1–4, what TWO sights does the speaker notice at sunrise?",
               "options": [
-                "A desert camel and a horse",
-                "A squirrel and an eagle",
-                "A white goose and a rat",
-                "A brown bison and a trout"
+                "Gold light on the canyon wall and steam from the kettle",
+                "A red woodpecker tapping on a barn",
+                "Gray bison crossing a wooden highway",
+                "Snowflakes falling over a city street"
               ]
             },
             {
               "num": 2,
-              "q": "What taps the hiker's nose in Line 9?",
+              "q": "Which sense is highlighted in Stanza 2 (Lines 5–8) with twigs going pop and a robin singing?",
               "options": [
-                "A chilly raindrop",
-                "A falling acorn",
-                "A fuzzy bee",
-                "A pine branch"
+                "Taste",
+                "Hearing",
+                "Smell",
+                "Touch"
               ]
             },
             {
               "num": 3,
-              "q": "Why does the speaker warn you not to sniff near the hollow trunk?",
+              "q": "What happens when the speaker dips two fingers into the brook in Lines 11–12?",
               "options": [
-                "Wet mud covers the rocks",
-                "Smoke drifts from a stove",
-                "Mister Skunk is near that trunk",
-                "Thorns block the wooden bridge"
+                "A fish splashes onto the mossy boulder",
+                "The kettle tips into the campfire ring",
+                "Icy cold ripples touch the speaker's fingers",
+                "Honey spills onto a folded canvas map"
               ]
             },
             {
               "num": 4,
               "q": "Which pair of words rhymes at the end of Lines 13 and 14?",
               "options": [
-                "nose / blows",
-                "trail / tale",
-                "high / sky",
-                "back / track"
+                "wall / tall",
+                "pop / stop",
+                "brook / crook",
+                "spice / nice"
               ]
             }
           ]
@@ -3980,7 +3965,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Think & Write: 5. How should a polite hiker act when spotting Mister Skunk on the trail?",
+              "stem": "Part B · Think & Write: 5. Pick your favorite sensory line from page 54 and tell which sense it wakes up.",
               "lines": 2
             }
           ]
@@ -4067,7 +4052,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Five-Senses Evidence Matrix (Poem vs. Postcard) — Compare sensory details from the Pine Trail poem (p. 54) and Miles's postcard (p. 56)."
+          "text": "Part A · Five-Senses Evidence Matrix (Poem vs. Postcard) — Compare sensory details from the Red Rock Creek poem (p. 54) and Miles's postcard (p. 56)."
         },
         {
           "type": "science_stages_matrix",
@@ -4075,16 +4060,16 @@
           "stages": [
             {
               "stage": "Sound Detail",
-              "example": "Pine Trail Poem (p. 54): A woodpecker goes tap-tap-tap and pine drops snap. | Yellowstone Postcard (p. 56): The hot Old Faithful geyser begins to hiss on time."
+              "example": "Red Rock Creek Poem (p. 54): Campfire twigs pop and a robin sings on a boulder. | Yellowstone Postcard (p. 56): The hot Old Faithful geyser begins to hiss on time."
             },
             {
               "stage": "1. Sight Detail",
-              "clue": "Compare Pine Trail Poem (p. 54) and Yellowstone Postcard (p. 56)",
+              "clue": "Compare Red Rock Creek Poem (p. 54) and Yellowstone Postcard (p. 56)",
               "lines": 2
             },
             {
               "stage": "2. Touch & Taste",
-              "clue": "Compare Pine Trail Poem (p. 54) and Yellowstone Postcard (p. 56)",
+              "clue": "Compare Red Rock Creek Poem (p. 54) and Yellowstone Postcard (p. 56)",
               "lines": 2
             }
           ]
@@ -4302,7 +4287,7 @@
             },
             {
               "num": 12,
-              "html": "We ______ sniff near Mister Skunk's hollow trunk!"
+              "html": "We ______ walk too close to wild bison or hot geyser steam!"
             }
           ]
         },
@@ -4638,7 +4623,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Sensory Words & Grammar (5 Points) — Circle the choice that makes each sentence right."
+          "text": "Part A · Sensory Words & Grammar (5 Points) — Circle the exact word, contraction, or comma placement in items 1–5."
         },
         {
           "type": "fill_items",
@@ -4646,31 +4631,31 @@
           "items": [
             {
               "num": 1,
-              "html": "In 'a chilly raindrop taps your nose,' chilly appeals to ______.",
+              "html": "A pleasant smoky smell drifting from camp is an ______.",
               "choices": [
-                "touch",
-                "taste"
+                "aroma",
+                "boulder"
               ]
             },
             {
               "num": 2,
-              "html": "______ hiking down a wood path with our ranger! (We are)",
+              "html": "______ watching sunrise glow on the canyon cliffs!",
               "choices": [
-                "Were",
-                "We're"
+                "We're",
+                "Wer'e"
               ]
             },
             {
               "num": 3,
-              "html": "Look at that hot geyser, ______ starting to hiss! (it is)",
+              "html": "______ packing warm oats beside the blue kettle.",
               "choices": [
-                "it's",
-                "its"
+                "I'm",
+                "Im'"
               ]
             },
             {
               "num": 4,
-              "html": "Which postcard greeting uses a comma the right way?",
+              "html": "Pick the exact postcard greeting: ______",
               "choices": [
                 "Dear Grandpa,",
                 "Dear, Grandpa"
@@ -4678,10 +4663,10 @@
             },
             {
               "num": 5,
-              "html": "Which closing capitalizes only the first word?",
+              "html": "Pick the exact US city and state: ______",
               "choices": [
-                "Your Grandson,",
-                "Your grandson,"
+                "Cody, Wyoming",
+                "Cody Wyoming,"
               ]
             }
           ]
@@ -4695,51 +4680,51 @@
           "questions": [
             {
               "num": 6,
-              "q": "In the Pine Trail poem (page 54), what does the hiker feel beneath their feet?",
+              "q": "In the Red Rock Creek poem (p. 54), where does the robin sing its morning tune?",
               "options": [
-                "Hot desert sand",
-                "Cool soft moss",
-                "Deep winter snow",
-                "Sharp seashells"
+                "Inside a canvas tent",
+                "Perched on a mossy boulder",
+                "On top of the blue kettle",
+                "Under a sandstone cliff"
               ]
             },
             {
               "num": 7,
-              "q": "On Miles's Yellowstone postcard (page 56), what animals were eating green grass?",
+              "q": "Which detail appears in BOTH the Red Rock Creek poem and Miles's Yellowstone postcard?",
               "options": [
-                "White flocks of sheep",
-                "Spotted ocean seals",
-                "Tall wading storks",
-                "Shaggy brown bison"
+                "Rising white steam outdoors",
+                "A giant herd of bison",
+                "A striped skunk near a log",
+                "Snowshoes strapped to boots"
               ]
             },
             {
               "num": 8,
-              "q": "Which tree appears in BOTH the Pine Trail poem and Miles's postcard?",
+              "q": "What breakfast food does the speaker eat at the end of the poem on page 54?",
               "options": [
-                "Pine trees",
-                "Palm trees",
-                "Apple trees",
-                "Peach trees"
+                "Buttered corn muffins",
+                "Crisp maple apples",
+                "Oats with honeyed spice",
+                "Toasted pumpkin seeds"
               ]
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (4 Points) — Fix the contractions, capitals, and commas. Write neatly."
+          "text": "Part C · Sentence Doctor (4 Points) — Fix the contractions, postcard commas, capitals, and end marks (2 points each)."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": 9,
-              "stem": "On july 14 2026 we saw geysers in cody wyoming.",
+              "stem": "dear grandpa were camping beside red rock creek in utah",
               "lines": 2
             },
             {
               "num": 10,
-              "stem": "Im glad were camping, and I ca'nt wait to hike!",
+              "stem": "im hearing a robin sing near cody wyoming on july 14 2026",
               "lines": 2
             }
           ]
@@ -4768,13 +4753,13 @@
           "type": "rule_table",
           "heading": "Unit 4 Spelling Dictation & Oral Fluency Benchmark",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 4 words and two postcard lines neatly.<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute reading scores for pages 54 and 56.",
+          "intro": "<strong>Step 1:</strong> <b>Part A (8 Points · 4 Words × 1 pt + 2 Sentences × 2 pts):</b> Write neatly on each line.<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute oral reading WPM and write a short reflection.",
           "headers": [],
           "rows": []
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Spelling & Sentence Dictation (8 Points) — Listen to your teacher. Write each word or sentence neatly."
+          "text": "Part A · Spelling & Sentence Dictation (8 Points) — Listen carefully and write neatly on each line."
         },
         {
           "type": "fill_items",
@@ -4808,7 +4793,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and finish the reflection."
+          "text": "Part B · Reading Fluency & Self-Reflection — Read page 54 with crisp poem rhythm and page 56 like a friendly postcard."
         }
       ]
     },
@@ -4819,12 +4804,12 @@
       "page_type": "unit_opener",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Little Red Hen · Teamwork & Shared Effort",
-      "title": "Little Red Hen · Teamwork & Shared Effort",
+      "header": "The Giant Pumpkin · Teamwork & Shared Effort",
+      "title": "The Giant Pumpkin · Teamwork & Shared Effort",
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/2b_u5_opener_golden_wheat_farm.png",
+      "art": "./hub_2b/art/v36_2b_u5_giant_pumpkin_pull.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [],
@@ -4832,14 +4817,14 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Say It Aloud — Why does a big classroom or family job go better when everyone helps?"
+          "text": "Say It Aloud — Why does even the smallest helper matter when a family tackles a giant job?"
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": "Write",
-              "stem": "Unit 5 Launch Question: Write one helpful chore you do at home or in your classroom.",
+              "stem": "Unit 5 Launch Question: Write one chore your family or class finishes faster when everyone pitches in.",
               "lines": 2
             }
           ]
@@ -4851,9 +4836,9 @@
       "unit_num": 5,
       "section": "Unit 5",
       "page_type": "lesson",
-      "strand": "foundational",
-      "strand_label": "Reading: Foundational Skills",
-      "header": "Unit 5 · Word Study: Sequence & Time-Order Clues",
+      "strand": "word_study",
+      "strand_label": "Reading & Language Arts",
+      "header": "Unit 5 · Word Study: Sequence & Time-Order Clues Across Seasons",
       "title": "",
       "genre": "",
       "is_poem": false,
@@ -4866,77 +4851,77 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Tracking Time-Order & Season Phrases Across a Story",
+          "heading": "Tracking Time-Order & Season Words in a Growing Story",
           "tag": "WORD STUDY TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> Authors use <b>sequence words</b> (<b>First, Next, Then, Soon, Now</b>) and <b>season clues</b> (<b>One spring morning, All summer</b>) to move a story forward.<br/><strong>Step 2:</strong> Underline these time clues to keep multi-step farm or cooking events in exact order!<br/><strong>Step 3:</strong> <b>Order Rule:</b> Grain must grow <b>ripe</b> and visit the stone <b>mill</b> <i>before</i> anyone can mix flour into bread dough!",
+          "intro": "<strong>Step 1:</strong> <b>Season clues</b> (<i>In spring, By midsummer, In crisp autumn</i>) show how plants grow over months.<br/><strong>Step 2:</strong> <b>Sequence clues</b> (<i>First, Next, Soon, At last</i>) keep every farm helper in clear order!",
           "headers": [
-            "Story Time Clue",
-            "When It Happens in the Process"
+            "Farm Word",
+            "When / What It Means",
+            "Unit 5 Example"
           ],
           "rows": [
             [
-              "<b>One spring morning</b>",
-              "Beginning: finding and planting golden wheat seeds in soil"
+              "<b>sprout</b>",
+              "a tender new plant poking out of soil",
+              "In May, a green <b>sprout</b> popped up."
             ],
             [
-              "<b>All summer</b>",
-              "Middle 1: watering green sprouts until tall, ripe stalks grow"
+              "<b>harvest</b>",
+              "gathering ripe crops in autumn",
+              "October brought a grand pumpkin <b>harvest</b>."
             ],
             [
-              "<b>Back in her tidy kitchen</b>",
-              "Middle 2: mixing ground flour and baking warm bread dough"
-            ],
-            [
-              "<b>Soon / Now</b>",
-              "Ending: pulling a crusty golden loaf out of the hot oven"
+              "<b>porch</b>",
+              "a covered wooden deck beside a house",
+              "Everyone shared pie on the sunny <b>porch</b>."
             ]
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Practice — Circle the best answer: A, B, C, or D."
+          "text": "Practice — Choose the season or farm word that matches each clue best in items 1–4."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "Which time phrase works best at the VERY BEGINNING of a planting story?",
+              "q": "In May, a tiny green sprout pushed through the damp garden soil. What is a sprout?",
               "options": [
-                "One spring morning,",
-                "At the very end,",
-                "After the bread baked,",
-                "Finally at supper,"
+                "A young plant just starting to grow",
+                "A ripe orange pie baked in a tin",
+                "A red maple leaf on the fence",
+                "A wooden porch bench"
               ]
             },
             {
               "num": 2,
-              "q": "What does the time clue 'All summer' tell you about watering the wheat?",
+              "q": "Farmer Sam knew October was time for the autumn harvest. What does harvest mean?",
               "options": [
-                "It took only two seconds",
-                "It happened on one snowy night",
-                "It lasted for many warm weeks",
-                "It never happened at all"
+                "Planting seeds in icy snow",
+                "Gathering ripe crops from the garden",
+                "Painting red barns in July",
+                "Chasing squirrels across a meadow"
               ]
             },
             {
               "num": 3,
-              "q": "In 'Soon a delicious warm scent drifted out,' what does Soon signal?",
+              "q": "Which time-order word signals the VERY LAST step when the giant pumpkin finally popped free?",
               "options": [
-                "Many years ago",
-                "A short time later",
-                "Before the seeds sprouted",
-                "Never in the future"
+                "First",
+                "Earlier",
+                "At last",
+                "Before"
               ]
             },
             {
               "num": 4,
-              "q": "Which farm step MUST happen BEFORE carrying wheat sacks to the stone mill?",
+              "q": "The whole family gathered around bowls of soup on the wooden porch. What is a porch?",
               "options": [
-                "Slicing up the warm baked loaf",
-                "Eating up all the warm bread crumbs",
-                "Pulling golden dough from the hot oven",
-                "Cutting the tall, ripe wheat stalks"
+                "A garden shovel for digging",
+                "A curly green vine in soil",
+                "A barn loft filled with straw",
+                "A covered deck built onto a house"
               ]
             }
           ]
@@ -4950,36 +4935,35 @@
       "page_type": "reading",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Unit 5 · Classic Moral Folktale (Part 1 of 2)",
-      "title": "Little Red Hen and the Golden Loaf",
-      "genre": "Classic Moral Folktale (Sequence, Dialogue & Shared-Work Moral)",
+      "header": "Unit 5 · Classic Folktale (Part 1 of 2)",
+      "title": "The Giant Pumpkin on Maple Hill Farm",
+      "genre": "Classic Cumulative Folktale",
       "is_poem": false,
       "continues_on_next": true,
-      "art": "./hub_2b/art/2b_u5_r1_hen_planting_wheat.png",
+      "art": "./hub_2b/art/v36_2b_u5_giant_pumpkin_pull.jpg",
       "art_caption": "",
       "key_words": [
         [
-          "wheat",
-          "tall golden grain plants used to make flour for bread"
+          "pumpkin",
+          "a large round orange autumn squash grown on a vine"
         ],
         [
-          "ripe",
-          "fully grown and ready to harvest"
+          "sprout",
+          "a tender young shoot poking up from garden soil"
         ],
         [
-          "mill",
-          "a building with stone wheels that grind grain into flour"
+          "harvest",
+          "the season or act of gathering ripe farm crops"
         ],
         [
-          "scent",
-          "a pleasant smell filling the air"
+          "porch",
+          "a covered wooden deck attached to a farmhouse"
         ]
       ],
       "reading_helper": [],
       "paragraphs": [
-        "On a farm lived Little Red Hen with her three chicks. Sharing the yard were a cat, a goose, and a rat. One spring morning, Little Red Hen scratched in the dirt and found a handful of wheat seeds.",
-        "\"Who will help me plant these seeds?\" asked Little Red Hen. \"Not I,\" yawned the cat on the fence. \"Not I,\" honked the goose by the puddle. \"Not I,\" squeaked the rat in the hay. \"Then I will plant them myself,\" said Little Red Hen. She tucked every seed into the soil.",
-        "All summer she watered the sprouts until ripe stalks swayed in the wind. \"Who will help me cut the wheat and take it to the mill?\" she called. Once again, the cat, the goose, and the rat did not help. So Little Red Hen cut the grain and hauled the sacks to the mill all by herself."
+        "In April, Farmer Sam put one plump pumpkin seed into rich dark soil on Maple Hill Farm. By May, a bright green sprout popped up to greet the sun. All warm summer long, Sam kept the green vine wet. By October harvest time, a huge orange pumpkin sat in the patch. It stood taller than Sam's garden wheelbarrow.",
+        "Sam took hold of the thick stem and pulled hard. \"Heave-ho,\" he puffed. The huge pumpkin would not budge at all. Sam called out to Grandma Ruth. \"Come help me pull this up.\" Grandma held onto Sam's coat, and both pulled with all their might. Still the great squash did not move one inch. Next Grandma waved to young Ben. \"Hold tight right behind me,\" she called. Ben held Grandma, Grandma held Sam, and all three tugged. Yet the deep root held tight in the dark earth."
       ],
       "blocks": []
     },
@@ -4990,27 +4974,27 @@
       "page_type": "reading",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Unit 5 · Classic Moral Folktale (Part 2 of 2)",
-      "title": "Little Red Hen and the Golden Loaf",
+      "header": "Unit 5 · Classic Folktale (Part 2 of 2)",
+      "title": "The Giant Pumpkin on Maple Hill Farm",
       "genre": "",
       "is_poem": false,
       "continues_on_next": false,
-      "art": "./hub_2b/art/2b_u5_r1_hen_golden_loaf.png",
+      "art": "./hub_2b/art/v36_2b_u5_giant_pumpkin_pie.jpg",
       "art_caption": "",
       "key_words": [],
       "reading_helper": [
         [
-          "all by herself",
-          "doing every part of the job alone without help"
+          "would not budge",
+          "refused to move even a single inch"
         ],
         [
-          "gather round",
-          "come close together around a table"
+          "stuck fast",
+          "held tightly in place and hard to pull loose"
         ]
       ],
       "paragraphs": [
-        "Back in her kitchen, she asked, \"Who will help me mix the flour and bake the dough?\" \"Not I,\" said all three neighbors. Soon a warm scent drifted out her window. She pulled a loaf from the oven.",
-        "\"Now, who will help me eat this bread?\" asked Little Red Hen. \"I will!\" shouted the cat, the goose, and the rat as they ran to her porch. \"Oh, no,\" clucked Little Red Hen. \"Those who do not share the work do not share the feast. Gather round, my chicks.\" Together, the hen and her chicks ate every crumb."
+        "Ben called out for Buster, his brown farm pup. Buster bit the vine and dug in all four paws. Still the giant pumpkin stayed stuck fast in the dirt. Just then, a small gray mouse named Pip crept out from the gold blooms. \"May I help too?\" squeaked Pip. Ben smiled down at him. \"Each small bit counts, so grab right on.\"",
+        "Pip took hold of the vine tip right behind Buster. \"One, two, three, pull!\" yelled Farmer Sam. POP! Up rolled the huge pumpkin right out of the ground. All five pals fell onto the soft grass and laughed. That day, Grandma Ruth made hot gold soup, two pies, and crisp seeds. Out on the bright maple porch, Sam set full bowls for Grandma, Ben, Buster, and Pip. Even the smallest helper had made the whole team win."
       ],
       "blocks": []
     },
@@ -5034,64 +5018,64 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "How Repeated Dialogue Builds a Shared-Work Moral",
-          "tag": "FOLKTALE TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> Folktales often repeat a <b>refrain</b> (a line spoken again and again): <i>\"Who will help me...?\"</i> followed by <i>\"Not I!\"</i><br/><strong>Step 2:</strong> When the question changes to <i>\"Who will help me <b>eat</b> this fresh bread?\"</i> the lazy neighbors suddenly shout <i>\"I will!\"</i>, revealing the story's moral.",
+          "heading": "Tracking Cumulative Helpers & Discovering the Moral",
+          "tag": "FOLKTALE COMPREHENSION BOX",
+          "intro": "<strong>Step 1:</strong> Watch how each helper joins the pulling chain in order: <b>Sam &rarr; Grandma Ruth &rarr; Ben &rarr; Buster &rarr; Pip</b>!<br/><strong>Step 2:</strong> Notice why the author saved the <b>smallest helper</b> for last.",
           "headers": [],
           "rows": []
         },
         {
           "type": "worked_example_card",
-          "title": "KEY DEFINITIONS & RULES · EARNING A SHARE OF THE REWARD",
+          "title": "KEY DEFINITIONS · WHY EVERY HELPER COUNTS",
           "steps": [
-            "<b>Central Moral:</b> <i>\"Those who refuse to share the work do not share the feast.\"</i>"
+            "<b>Clue (p. 69):</b> The pumpkin stayed stuck until tiny mouse Pip added the final bit of tug—showing every helper matters!"
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Folktale Comprehension — Use pages 68–69 to answer items 1–4. Circle A, B, C, or D."
+          "text": "Part A · Comprehension Check — Use pages 68–69 to answer items 1–4. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 1,
-              "q": "Which three barnyard neighbors refused to help Little Red Hen?",
+              "q": "When did Farmer Sam plant the pumpkin seed, and when was it ready to harvest?",
               "options": [
-                "A dog, a duck, and a goat",
-                "A cat, a goose, and a rat",
-                "A fox, a stork, and a crow",
-                "A horse, a cow, and a pig"
+                "Planted in April and harvested in October",
+                "Planted in December and harvested in May",
+                "Planted in July and harvested in August",
+                "Planted in October and harvested in April"
               ]
             },
             {
               "num": 2,
-              "q": "Why did Little Red Hen carry heavy sacks of wheat to the stone mill?",
+              "q": "In what order did the helpers join Farmer Sam along the pumpkin vine?",
               "options": [
-                "To grind the grain into flour for bread",
-                "To hide the seeds from winter snow",
-                "To trade the sacks for three bowls of milk",
-                "To build a stone wall around her coop"
+                "Pip -> Buster -> Ben -> Grandma Ruth",
+                "Grandma Ruth -> Ben -> Buster -> Pip",
+                "Ben -> Grandma Ruth -> Pip -> Buster",
+                "Buster -> Grandma Ruth -> Ben -> Pip"
               ]
             },
             {
               "num": 3,
-              "q": "What finally made the cat, the goose, and the rat rush to the hen's porch?",
+              "q": "How did Ben respond when tiny gray mouse Pip asked to help pull?",
               "options": [
-                "A cold rainstorm shook the barn",
-                "They wanted to sweep her tidy floor",
-                "They smelled the fresh baked golden loaf",
-                "They found more wheat seeds in the hay"
+                "He told Pip to wait inside the red barn",
+                "He asked Pip to watch from the porch",
+                "He welcomed Pip and said every little bit counts",
+                "He handed Pip a shovel to dig alone"
               ]
             },
             {
               "num": 4,
-              "q": "Who got to enjoy every warm crumb of the bread at the end?",
+              "q": "What central lesson does 'The Giant Pumpkin on Maple Hill Farm' teach?",
               "options": [
-                "The sleepy gray cat all by himself",
-                "All three of the lazy barnyard neighbors",
-                "The busy stone miller down the country road",
-                "Little Red Hen and her helpful chicks"
+                "Pumpkins grow only beside marigold bushes",
+                "Only the tallest farmers can harvest autumn crops",
+                "Baking pie takes less time than digging soil",
+                "Even the smallest helper makes a team complete"
               ]
             }
           ]
@@ -5101,7 +5085,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Think & Write: 5. Do you think Little Red Hen made a fair choice at the end? Explain why.",
+              "stem": "Part B · Written Evidence Response: 5. How did the family celebrate together on the porch after harvesting the giant pumpkin?",
               "lines": 2
             }
           ]
@@ -5115,7 +5099,7 @@
       "page_type": "lesson",
       "strand": "literature",
       "strand_label": "Reading & Writing: Literature",
-      "header": "Unit 5 · Graphic Organizer: 4-Stage Seed-to-Loaf Matrix",
+      "header": "Unit 5 · Graphic Organizer: 4-Stage Seed-to-Feast Matrix",
       "title": "",
       "genre": "",
       "is_poem": false,
@@ -5128,36 +5112,36 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · 4-Stage Seed-to-Loaf Sequence Matrix — Trace every step Little Red Hen completed from spring seeds to baked bread."
+          "text": "Part A · 4-Stage Seed-to-Feast Sequence Matrix — Trace every season and step on Maple Hill Farm from spring seed to autumn porch feast."
         },
         {
           "type": "science_stages_matrix",
-          "title": "Little Red Hen and the Golden Loaf",
+          "title": "The Giant Pumpkin on Maple Hill Farm",
           "stages": [
             {
-              "stage": "Stage 1 · Spring",
-              "clue": "Planting Seeds",
-              "example": "Little Red Hen found golden wheat seeds and tucked every seed neatly into the soil.",
+              "stage": "Stage 1",
+              "clue": "Planting the Seed (April)",
+              "example": "Farmer Sam tucked one plump pumpkin seed into dark soil and watched a green sprout pop up in May.",
               "starter": "",
               "lines": 2
             },
             {
-              "stage": "Stage 2 · Summer",
-              "clue": "1. Growing & Cutting",
-              "example": "",
-              "starter": "",
-              "lines": 5
-            },
-            {
-              "stage": "Stage 3 · Stone Mill",
-              "clue": "2. Grinding Flour",
+              "stage": "Stage 2",
+              "clue": "1. Growing Huge (Summer)",
               "example": "",
               "starter": "",
               "lines": 4
             },
             {
-              "stage": "Stage 4 · Kitchen",
-              "clue": "3. Baking & Sharing",
+              "stage": "Stage 3",
+              "clue": "2. Pulling Together (Harvest)",
+              "example": "",
+              "starter": "",
+              "lines": 4
+            },
+            {
+              "stage": "Stage 4",
+              "clue": "3. Porch Feast (Sharing)",
               "example": "",
               "starter": "",
               "lines": 4
@@ -5169,7 +5153,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part B · Rewrite the Ending With Helpful Neighbors: 4. What would have happened if the cat, goose, and rat HAD helped plant, mill, and bake?",
+              "stem": "Part B · Moral Check: 4. Why was it fair that tiny mouse Pip got a share of roasted seeds and pie on the porch?",
               "lines": 2
             }
           ]
@@ -5198,32 +5182,40 @@
           "type": "rule_table",
           "heading": "Choosing Subject Pronouns (Doers) vs. Object Pronouns (Receivers)",
           "tag": "GRAMMAR 1 TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> A <b>subject pronoun</b> (<b>I, he, she, it, we, they</b>) comes in the naming part and <b>does</b> the action (<i><b>She</b> planted wheat seeds. &bull; <b>They</b> smelled the warm loaf.</i>).<br/><strong>Step 2:</strong> An <b>object pronoun</b> (<b>me, him, her, it, us, them</b>) comes <b>after an action verb or preposition</b> like <i>with, for, to</i> (<i>\"Who will help <b>me</b> plant <b>them</b>?\"</i>)!",
+          "intro": "<strong>Step 1:</strong> <b>Subject pronouns</b> (<i>I, he, she, we, they</i>) DO the action before the verb (<i><b>We</b> pulled the vine</i>).<br/><strong>Step 2:</strong> <b>Object pronouns</b> (<i>me, him, her, us, them</i>) RECEIVE the action after a verb or preposition (<i>Come help <b>me</b>!</i>).",
           "headers": [
-            "Subject Pronouns (Do the Action)",
-            "Object Pronouns (After Verbs / with / to / for)"
+            "Subject (Doer)",
+            "Object (Receiver)",
+            "Unit 5 Example"
           ],
           "rows": [
             [
-              "<b>I</b> &bull; <b>he</b> &bull; <b>she</b> &bull; <b>it</b>",
-              "<b>me</b> &bull; <b>him</b> &bull; <b>her</b> &bull; <b>it</b>"
+              "<b>I / we</b>",
+              "<b>me / us</b>",
+              "Grandma and <b>I</b> tugged. Sam called <b>us</b>."
             ],
             [
-              "<b>we</b> &bull; <b>they</b> &bull; <b>you</b>",
-              "<b>us</b> &bull; <b>them</b> &bull; <b>you</b>"
+              "<b>he / she</b>",
+              "<b>him / her</b>",
+              "<b>She</b> baked pie. Ben thanked <b>her</b>."
+            ],
+            [
+              "<b>they</b>",
+              "<b>them</b>",
+              "<b>They</b> cheered. Sam served soup to <b>them</b>."
             ]
           ]
         },
         {
           "type": "worked_example_card",
-          "title": "KEY DEFINITIONS & RULES · POLITE NAMING ORDER (MY CHICKS AND I / ME)",
+          "title": "KEY DEFINITIONS & RULES · POLITE NAMING ORDER (BEN AND I / ME)",
           "steps": [
-            "<b>Polite Rule:</b> Put yourself last! Say <i><b>The chicks and I</b> baked bread</i> (subject) and <i>Share the warm loaf with <b>the chicks and me</b></i> (object)!"
+            "<b>Not Quite:</b> <i>Me and Ben watered the vine, and Grandma waved to Ben and I.</i> &rarr; <b>Strong:</b> <i><b>Ben and I</b> watered the vine, and Grandma waved to <b>Ben and me</b>.</i>"
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Pick the Subject or Object Pronoun — Circle the pronoun that fits each sentence job."
+          "text": "Part A · Pick the Subject or Object Pronoun — Circle the exact subject or object pronoun in items 1–7."
         },
         {
           "type": "fill_items",
@@ -5231,58 +5223,58 @@
           "items": [
             {
               "num": 1,
-              "html": "\"Who will help ______ plant these golden wheat seeds?\" asked the hen.",
+              "html": "Farmer Sam called Grandma Ruth and asked ______ to pull.",
               "choices": [
-                "I",
-                "me"
+                "her",
+                "she"
               ]
             },
             {
               "num": 2,
-              "html": "Little Red Hen tucked every seed in soil and watered ______ all summer.",
-              "choices": [
-                "they",
-                "them"
-              ]
-            },
-            {
-              "num": 3,
-              "html": "______ carried heavy sacks of grain to the stone mill.",
+              "html": "______ gripped the curly green vine behind Sam.",
               "choices": [
                 "She",
                 "Her"
               ]
             },
             {
-              "num": 4,
-              "html": "The sleepy cat, goose, and rat would not help ______ bake.",
+              "num": 3,
+              "html": "\"Hold tight behind ______!\" cheered Grandma Ruth.",
               "choices": [
-                "she",
-                "her"
+                "me",
+                "I"
+              ]
+            },
+            {
+              "num": 4,
+              "html": "______ and Buster tugged with all their strength.",
+              "choices": [
+                "Ben",
+                "Him"
               ]
             },
             {
               "num": 5,
-              "html": "______ smelled the fresh bread from the barnyard porch!",
+              "html": "Pip asked politely if ______ could join the harvest team.",
               "choices": [
-                "They",
-                "Them"
+                "he",
+                "him"
               ]
             },
             {
               "num": 6,
-              "html": "The three fluffy chicks and ______ set the kitchen table.",
+              "html": "Everyone laughed when the giant pumpkin rolled beside ______.",
               "choices": [
-                "I",
-                "me"
+                "them",
+                "they"
               ]
             },
             {
               "num": 7,
-              "html": "Little Red Hen shared every warm crumb with ______!",
+              "html": "Grandma Ruth and ______ set warm bowls on the porch table.",
               "choices": [
-                "we",
-                "us"
+                "I",
+                "me"
               ]
             }
           ]
@@ -5309,56 +5301,56 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part B · Subject & Object Pronouns in Context — Write the best pronoun from the Word Bank on each line."
+          "text": "Part B · Subject & Object Pronouns in Context — Write the exact pronoun from the bank to finish items 8–12."
         },
         {
           "type": "fill_items",
           "mode": "write_blank",
           "word_bank": [
+            "I",
             "me",
-            "her",
-            "him",
+            "we",
             "us",
             "them"
           ],
           "items": [
             {
               "num": 8,
-              "html": "Grandpa baked warm rolls and passed a basket to ______ at supper."
+              "html": "Ben and ______ watered the pumpkin vine every evening."
             },
             {
               "num": 9,
-              "html": "Little Red Hen asked the rat, yet nobody helped ______ cut the wheat."
+              "html": "Farmer Sam handed a crisp roasted seed to ______."
             },
             {
               "num": 10,
-              "html": "When Toby dropped his pencils, Clara helped ______ pick every one up."
+              "html": "Together, ______ rolled the enormous orange squash onto the grass."
             },
             {
               "num": 11,
-              "html": "Please hand ______ that wooden spoon so I can stir the dough."
+              "html": "Grandma Ruth baked two golden pumpkin pies for ______."
             },
             {
               "num": 12,
-              "html": "The hen called her three chicks and fed ______ fresh golden bread!"
+              "html": "Buster and Pip wagged happily when Sam praised ______."
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor — Fix the mixed-up subject and object pronouns. Write neatly."
+          "text": "Part C · Sentence Doctor — Fix the subject/object pronouns, naming order, capitals, and end marks in items 13–14."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": 13,
-              "stem": "Her and the chicks watered the tall green wheat.",
+              "stem": "me and ben helped farmer sam pull the giant vine",
               "lines": 2
             },
             {
               "num": 14,
-              "stem": "Me and Sam carried the flour sacks for they!",
+              "stem": "grandma ruth served warm pumpkin soup to buster and i",
               "lines": 2
             }
           ]
@@ -5368,7 +5360,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Write With us or them: 15. Write one sentence about helping family or friends using us or them.",
+              "stem": "Part D · Write With Subject & Object Pronouns: 15. Write one sentence about working with a friend using '___ and I' OR '___ and me' accurately.",
               "lines": 2
             }
           ]
@@ -5397,25 +5389,28 @@
           "type": "rule_table",
           "heading": "Talking About Future Actions With will and am/is/are going to",
           "tag": "GRAMMAR 2 TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> Use <b>will + base verb</b> to promise or ask about a future action (<i>\"Who <b>will help</b> me?\" &bull; \"I <b>will plant</b> them!\"</i>).<br/><strong>Step 2:</strong> You can also show a future plan with <b>am / is / are + going to + base verb</b> (<i>We <b>are going to bake</b> bread tomorrow.</i>). Never add <i>-ed</i> or <i>-s</i> after <b>will</b> or <b>going to</b>!",
+          "intro": "<strong>Step 1:</strong> Use <b>will + base verb</b> to promise or predict a future action (<i>Sam <b>will plant</b> two seeds next April</i>).<br/><strong>Step 2:</strong> Use <b>am / is / are + going to + base verb</b> for a future plan already made (<i>Grandma <b>is going to bake</b> pie tonight</i>).",
           "headers": [
-            "Future Builder",
-            "Correct Base-Verb Model"
+            "Future Pattern",
+            "Helping Verb",
+            "Unit 5 Model"
           ],
           "rows": [
             [
               "<b>will + base verb</b>",
-              "Little Red Hen <b>will water</b> the green sprouts."
+              "will",
+              "Pip <b>will help</b> the farm team again."
             ],
             [
-              "<b>am/is/are going to + verb</b>",
-              "The chicks <b>are going to share</b> the warm loaf!"
+              "<b>be + going to + verb</b>",
+              "am / is / are",
+              "Ben and Sam <b>are going to roast</b> seeds."
             ]
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Pick the Correct Future Verb — Circle the verb form that shows future time cleanly."
+          "text": "Part A · Pick the Correct Future Verb — Circle the accurate future verb form in items 1–7."
         },
         {
           "type": "fill_items",
@@ -5423,58 +5418,58 @@
           "items": [
             {
               "num": 1,
-              "html": "\"Who ______ me cut this ripe wheat?\" asked the hen.",
+              "html": "Next April, Farmer Sam ______ fresh pumpkin seeds in the hill garden.",
               "choices": [
-                "will help",
-                "will helped"
+                "will plant",
+                "planted"
               ]
             },
             {
               "num": 2,
-              "html": "Tomorrow morning, I ______ my grandma water the garden.",
+              "html": "Tonight, Grandma Ruth ______ bake two spiced pies.",
               "choices": [
-                "am going to help",
-                "is going to help"
+                "is going to",
+                "are going to"
               ]
             },
             {
               "num": 3,
-              "html": "Next week, the tall wheat stalks ______ into flour.",
+              "html": "Ben and Buster ______ water the young sprouts every morning.",
               "choices": [
-                "will turns",
-                "will turn"
+                "are going to",
+                "is going to"
               ]
             },
             {
               "num": 4,
-              "html": "The three fluffy chicks ______ the table for supper.",
+              "html": "I ______ save a bowl of crunchy seeds for tiny mouse Pip!",
               "choices": [
-                "are going to set",
-                "is going to set"
+                "am going to",
+                "is going to"
               ]
             },
             {
               "num": 5,
-              "html": "Little Red Hen ______ a golden loaf this evening.",
+              "html": "By next autumn, the curly vine ______ across the whole patch.",
               "choices": [
-                "is going to bake",
-                "are going to bake"
+                "will stretch",
+                "stretched"
               ]
             },
             {
               "num": 6,
-              "html": "Next time, the sleepy cat ______ to sweep the porch!",
+              "html": "Tomorrow afternoon, our neighbors ______ join us on the maple porch.",
               "choices": [
-                "will offer",
-                "will offered"
+                "will join",
+                "joined"
               ]
             },
             {
               "num": 7,
-              "html": "We ______ our classroom chores together after lunch.",
+              "html": "Everyone ______ cheer when the next giant pumpkin pops out!",
               "choices": [
-                "will finish",
-                "will finishes"
+                "will cheer",
+                "cheered"
               ]
             }
           ]
@@ -5501,23 +5496,23 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part B · Proofread Future-Time Plans — 8. Fix three future-verb errors in this classroom chore plan."
+          "text": "Part B · Fix Future Tense Plans — Fix the 3 mismatched verbs below so the whole paragraph tells about NEXT autumn's plan."
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor — Fix the future verbs in each sentence. Write neatly."
+          "text": "Part C · Sentence Doctor — Fix the future verb forms, capitals, and end marks in items 8–9."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
-              "num": 9,
-              "stem": "Next spring, Little Red Hen will planted more wheat seeds.",
+              "num": 8,
+              "stem": "tomorrow grandma ruth are going to cook golden pumpkin soup",
               "lines": 2
             },
             {
-              "num": 10,
-              "stem": "The three chicks is going to shared the warm bread.",
+              "num": 9,
+              "stem": "next autumn farmer sam and ben shared pies with pip",
               "lines": 2
             }
           ]
@@ -5527,7 +5522,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Write a Future Promise With will: 11. Write one sentence telling how you will help at home tomorrow.",
+              "stem": "Part D · Write Your Future Plan: 10. Write one sentence about a future goal using 'I am going to...' or 'I will...'.",
               "lines": 2
             }
           ]
@@ -5554,31 +5549,31 @@
       "blocks": [
         {
           "type": "rule_table",
-          "heading": "Writing an O.R.E.O. Opinion: Should Everyone Share Chores?",
+          "heading": "Writing an O.R.E.O. Opinion Paragraph (Should Everyone Share Chores?)",
           "tag": "WRITING TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> <b>O (Opinion):</b> State clearly whether everyone should share chores at home or school.<br/><strong>Step 2:</strong> <b>R (Reason) &amp; E (Example):</b> Explain <i>why</i> teamwork is fair and give an example from class, home, or <i>Little Red Hen</i>.<br/><strong>Step 3:</strong> <b>O (Opinion Restated):</b> Close strong with a fresh reminder about sharing work!",
+          "intro": "<strong>Step 1:</strong> <b>O &amp; R:</b> State clearly why everyone—big and small—should share family or classroom chores.<br/><strong>Step 2:</strong> <b>E &amp; O:</b> Cite 'The Giant Pumpkin on Maple Hill Farm' as proof and finish with a fresh restated closing.",
           "headers": [],
           "rows": []
         },
         {
           "type": "guided_writing_model",
-          "heading": "Labeled O.R.E.O. Model · Why Everyone Should Share Chores",
+          "heading": "Labeled O.R.E.O. Model · Why Everyone Should Pitch In Together",
           "parts": [
             {
               "label": "O · Opinion",
-              "text": "In my opinion, everyone in a home or classroom should share daily chores."
+              "text": "In my opinion, every person in a family or class should pitch in to share chores."
             },
             {
               "label": "R · Reason",
-              "text": "One fair reason is that big jobs finish faster when nobody leaves one helper alone."
+              "text": "One big reason is that giant tasks feel lighter and finish faster when everyone helps."
             },
             {
               "label": "E · Example",
-              "text": "For example, Little Red Hen worked all by herself, while our class cleans up in five minutes together!"
+              "text": "For example, Sam could not budge the pumpkin alone, yet when Ruth, Ben, Buster, and Pip pulled, it popped out!"
             },
             {
-              "label": "O · Restate",
-              "text": "Clearly, sharing the work lets everyone enjoy the reward together."
+              "label": "O · Closing",
+              "text": "For these reasons, sharing chores fairly makes work joyful and builds proud teams."
             }
           ]
         },
@@ -5587,24 +5582,24 @@
           "title": "4-Box O.R.E.O. Opinion Blueprint · Plan Your Chores Paragraph",
           "stages": [
             {
-              "stage": "1. O · Opinion (Should everyone share chores at home or school?):",
+              "stage": "O · Opinion (State clearly why everyone should share chores):",
+              "starter": "",
+              "lines": 2
+            },
+            {
+              "stage": "R · Reason (Tell WHY teamwork makes hard jobs better):",
               "starter": "",
               "lines": 3
             },
             {
-              "stage": "2. R · Reason (Why is sharing work fairer and faster?):",
+              "stage": "E · Example (Give a detail from Maple Hill Farm or your own home/class):",
               "starter": "",
               "lines": 3
             },
             {
-              "stage": "3. E · Example (Give an example from Little Red Hen or your life):",
+              "stage": "O · Restated Opinion (Close freshly with For these reasons, ...):",
               "starter": "",
-              "lines": 3
-            },
-            {
-              "stage": "4. O · Opinion Restated (Wrap up your paragraph):",
-              "starter": "",
-              "lines": 3
+              "lines": 2
             }
           ]
         }
@@ -5687,7 +5682,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Sequence & Grammar (5 Points) — Circle the choice that makes each sentence right."
+          "text": "Part A · Sequence & Grammar (5 Points) — Circle the exact word, pronoun, or future verb in items 1–5."
         },
         {
           "type": "fill_items",
@@ -5695,100 +5690,100 @@
           "items": [
             {
               "num": 1,
-              "html": "______ she watered the green sprouts until tall stalks grew.",
+              "html": "Gathering ripe pumpkins in October is the autumn ______.",
               "choices": [
-                "All summer",
-                "At midnight"
+                "harvest",
+                "sprout"
               ]
             },
             {
               "num": 2,
-              "html": "\"Who will help ______ carry grain to the mill?\" asked the hen.",
+              "html": "Farmer Sam called Grandma Ruth to help ______ pull.",
+              "choices": [
+                "him",
+                "he"
+              ]
+            },
+            {
+              "num": 3,
+              "html": "Ben and ______ rolled the giant pumpkin across the grass.",
               "choices": [
                 "I",
                 "me"
               ]
             },
             {
-              "num": 3,
-              "html": "Little Red Hen shared the warm golden loaf with ______.",
-              "choices": [
-                "they",
-                "them"
-              ]
-            },
-            {
               "num": 4,
-              "html": "\"I ______ these golden seeds myself!\" said the hen.",
+              "html": "Next April, Sam ______ plant another plump seed.",
               "choices": [
-                "will plant",
-                "will planted"
+                "will",
+                "was"
               ]
             },
             {
               "num": 5,
-              "html": "Tomorrow our family ______ fresh rolls together.",
+              "html": "Grandma and Ben ______ bake golden pumpkin pies tonight.",
               "choices": [
-                "is going to bake",
-                "are going to bake"
+                "are going to",
+                "is going to"
               ]
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Folktale Reading Check (3 Points) — Use pages 68–69 to answer items 6–8. Circle A, B, C, or D."
+          "text": "Part B · Folktale Reading Check (3 Points) — Use 'The Giant Pumpkin on Maple Hill Farm' (pp. 68–69). Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
           "questions": [
             {
               "num": 6,
-              "q": "Where was the lazy brown rat resting when the hen asked for planting help?",
+              "q": "Who was the VERY LAST helper to grab the curly vine before the pumpkin popped out?",
               "options": [
-                "On top of the oven",
-                "Inside the stone mill",
-                "In the barnyard hay",
-                "High in an apple tree"
+                "Grandma Ruth",
+                "Buster the farm pup",
+                "Pip the tiny field mouse",
+                "Ben from the porch"
               ]
             },
             {
               "num": 7,
-              "q": "What repeated answer did the cat, goose, and rat give to every chore?",
+              "q": "Why could Farmer Sam not pull the giant pumpkin out by himself?",
               "options": [
-                "\"Not I!\"",
-                "\"Right away!\"",
-                "\"Let us help!\"",
-                "\"After lunch!\""
+                "It grew enormous with a stubborn deep root",
+                "Winter frost had frozen the barn door",
+                "He forgot to water the vine in summer",
+                "The wheelbarrow wheel had snapped off"
               ]
             },
             {
               "num": 8,
-              "q": "What wise lesson did Little Red Hen state on her porch?",
+              "q": "Where did the whole team share soup, pies, and roasted seeds?",
               "options": [
-                "Fresh baked bread tastes better cold than warm on the farm",
-                "Old stone mills can only grind golden wheat in cold winter",
-                "Noisy barnyard geese bake sweeter cakes than sleepy gray cats",
-                "Those who refuse to share the work do not share the feast"
+                "Inside a stone castle hall",
+                "On the sunny maple farmhouse porch",
+                "Beside a desert oasis stream",
+                "Under an oak tree by a race trail"
               ]
             }
           ]
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (4 Points) — Fix the subject/object pronouns and future verbs. Write neatly."
+          "text": "Part C · Sentence Doctor (4 Points) — Fix the pronouns, future verbs, capitals, and end marks (2 points each)."
         },
         {
           "type": "sentence_doctor",
           "items": [
             {
               "num": 9,
-              "stem": "Him yawned on the fence and said he will slept.",
+              "stem": "me and grandma ruth thanked pip for helping we",
               "lines": 2
             },
             {
               "num": 10,
-              "stem": "Tomorrow me and Ella is going to wiped the table for she.",
+              "stem": "next october sam and ben is going to share pumpkin pie",
               "lines": 2
             }
           ]
@@ -5817,13 +5812,13 @@
           "type": "rule_table",
           "heading": "Unit 5 Spelling Dictation & Oral Fluency Benchmark",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 5 words and two sentences neatly.<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute reading score for pages 68–69.",
+          "intro": "<strong>Step 1:</strong> <b>Part A (8 Points · 4 Words × 1 pt + 2 Sentences × 2 pts):</b> Write neatly on each line.<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute oral reading WPM and write a brief reflection.",
           "headers": [],
           "rows": []
         },
         {
           "type": "skill_pill",
-          "text": "Part A · Spelling & Sentence Dictation (8 Points) — Listen to your teacher. Write each word or sentence neatly."
+          "text": "Part A · Spelling & Sentence Dictation (8 Points) — Listen carefully and write neatly on each line."
         },
         {
           "type": "fill_items",
@@ -5857,7 +5852,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM score and finish the reflection."
+          "text": "Part B · Reading Fluency & Self-Reflection — Read pages 68–69 aloud smoothly with lively teamwork energy."
         }
       ]
     },
@@ -6792,7 +6787,7 @@
           "type": "rule_table",
           "heading": "Connecting Ideas Smoothly With and, but, so & because",
           "tag": "GRAMMAR 2 TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> Join two complete sentences with a <b>comma + and</b> (adds on), <b>, but</b> (shows contrast), or <b>, so</b> (shows result).<br/><strong>Step 2:</strong> Use <b>because</b> (with <b>no comma</b> before it!) to tell the <b>reason why</b> something happened!",
+          "intro": "<strong>Step 1:</strong> Join two complete sentences with a <b>comma + and</b> (adds on), <b>comma + but</b> (shows contrast), or <b>, so</b> (shows result).<br/><strong>Step 2:</strong> Use <b>because</b> (with <b>no comma</b> before it!) to tell the <b>reason why</b> something happened!",
           "headers": [
             "Connector",
             "Job It Does",
@@ -7474,7 +7469,7 @@
           "items": [
             {
               "num": "Write",
-              "stem": "Part D · Compare Two Aesop Fables (3 Points): 11. How did both Fox (Unit 3, pages 36–37) and the shepherd boy (page 98) hurt themselves by playing tricks?",
+              "stem": "Part D · Compare Two Aesop Fables (3 Points): 11. How did both boastful Hare (Unit 3, pages 36–37) and the shepherd boy (page 98) hurt themselves through careless choices?",
               "lines": 4
             }
           ]

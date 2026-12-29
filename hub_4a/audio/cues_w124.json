@@ -4,212 +4,6 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
-    "p22": {
-      "audio": "p22.mp3",
-      "folio": 22,
-      "folios": [
-        22,
-        23
-      ],
-      "strand": "informational",
-      "title": "Animals Built With Backbones",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 123.81,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "subhead",
-          "text": "What Makes an Animal a Vertebrate?",
-          "t0": 1.98,
-          "t1": 4.32
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Did you know that most creatures on Earth have no backbone at all?",
-          "t0": 4.32,
-          "t1": 8.34
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "Animals with spines down their backs make up only a small slice of all wildlife.",
-          "t0": 8.34,
-          "t1": 13.12
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Scientists name these bony creatures vertebrates.",
-          "t0": 13.12,
-          "t1": 16.3
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "Every vertebrate has an inner skeleton and muscles that help it move, plus eyes set near the front of its head.",
-          "t0": 16.3,
-          "t1": 22.96
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "When you press gently along the center of your own back, you can feel the row of bones that make up your spine.",
-          "t0": 22.96,
-          "t1": 29.72
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "Mammals, fish, and reptiles are three main vertebrate groups.",
-          "t0": 29.72,
-          "t1": 33.94
-        },
-        {
-          "idx": 8,
-          "kind": "subhead",
-          "text": "Mammals Keep Steady Body Heat",
-          "t0": 33.94,
-          "t1": 36.0
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Humans belong to the mammal group, which is known for smart thinking.",
-          "t0": 36.0,
-          "t1": 40.42
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Mammals are warm-blooded, so their body heat stays the same in snow or summer sun.",
-          "t0": 40.42,
-          "t1": 45.58
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Hair or fur grows on every mammal's body to keep it cozy.",
-          "t0": 45.58,
-          "t1": 49.34
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "Most mammals give birth to live babies, and mothers feed their young milk.",
-          "t0": 49.34,
-          "t1": 54.05
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Dogs, horses, bats, and ocean whales are all mammals, even though they live in very different habitats.",
-          "t0": 54.35,
-          "t1": 61.55
-        },
-        {
-          "idx": 14,
-          "kind": "subhead",
-          "text": "Fish Rule the Underwater World",
-          "t0": 61.55,
-          "t1": 63.97
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Fish form the largest group of vertebrates on the planet.",
-          "t0": 63.97,
-          "t1": 67.23
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Fish are cold-blooded, so their body heat rises or drops to match the water around them.",
-          "t0": 67.23,
-          "t1": 73.83
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Scales coat their skin, and scientists can tell a fish's age by counting rings on a scale.",
-          "t0": 73.83,
-          "t1": 79.19
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "A coat of slime lets fish glide through water with ease.",
-          "t0": 79.19,
-          "t1": 82.37
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Fish have no feet, so fins steer them upright while gills pull air right out of the water.",
-          "t0": 82.37,
-          "t1": 89.71
-        },
-        {
-          "idx": 20,
-          "kind": "subhead",
-          "text": "Reptiles and Millions of Years of Adaptation",
-          "t0": 89.71,
-          "t1": 90.51
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Reptiles are cold-blooded vertebrates that live on land or in water.",
-          "t0": 90.51,
-          "t1": 97.21
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "When a lizard feels chilly, it climbs onto a rock in the sun.",
-          "t0": 97.21,
-          "t1": 100.79
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "When it grows too warm, it slips into cool shade.",
-          "t0": 100.79,
-          "t1": 103.79
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Scales guard a reptile's skin so its body does not lose too much water.",
-          "t0": 103.79,
-          "t1": 108.35
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Most reptiles have four legs and a tail, yet snakes and a few lizards are land vertebrates with no legs at all.",
-          "t0": 108.65,
-          "t1": 115.05
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Many reptiles lay eggs and leave them to hatch on their own.",
-          "t0": 115.05,
-          "t1": 118.69
-        },
-        {
-          "idx": 27,
-          "kind": "sentence",
-          "text": "Over millions of years, vertebrates have learned to adapt to almost every place on Earth.",
-          "t0": 118.69,
-          "t1": 123.81
-        }
-      ]
-    },
     "p40": {
       "audio": "p40.mp3",
       "folio": 40,
@@ -584,6 +378,212 @@
           "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
           "t0": 123.19,
           "t1": 130.47
+        }
+      ]
+    },
+    "p22": {
+      "audio": "p22.mp3",
+      "folio": 22,
+      "folios": [
+        22,
+        23
+      ],
+      "strand": "informational",
+      "title": "Animals Built With Backbones",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 123.81,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "subhead",
+          "text": "What Makes an Animal a Vertebrate?",
+          "t0": 1.98,
+          "t1": 4.32
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Did you know that most creatures on Earth have no backbone at all?",
+          "t0": 4.32,
+          "t1": 8.34
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Animals with spines down their backs make up only a small slice of all wildlife.",
+          "t0": 8.34,
+          "t1": 13.12
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Scientists name these bony creatures vertebrates.",
+          "t0": 13.12,
+          "t1": 16.3
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Every vertebrate has an inner skeleton and muscles that help it move, plus eyes set near the front of its head.",
+          "t0": 16.3,
+          "t1": 22.96
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "When you press gently along the center of your own back, you can feel the row of bones that make up your spine.",
+          "t0": 22.96,
+          "t1": 29.72
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Mammals, fish, and reptiles are three main vertebrate groups.",
+          "t0": 29.72,
+          "t1": 33.94
+        },
+        {
+          "idx": 8,
+          "kind": "subhead",
+          "text": "Mammals Keep Steady Body Heat",
+          "t0": 33.94,
+          "t1": 36.0
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Humans belong to the mammal group, which is known for smart thinking.",
+          "t0": 36.0,
+          "t1": 40.42
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Mammals are warm-blooded, so their body heat stays the same in snow or summer sun.",
+          "t0": 40.42,
+          "t1": 45.58
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Hair or fur grows on every mammal's body to keep it cozy.",
+          "t0": 45.58,
+          "t1": 49.34
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "Most mammals give birth to live babies, and mothers feed their young milk.",
+          "t0": 49.34,
+          "t1": 54.05
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Dogs, horses, bats, and ocean whales are all mammals, even though they live in very different habitats.",
+          "t0": 54.35,
+          "t1": 61.55
+        },
+        {
+          "idx": 14,
+          "kind": "subhead",
+          "text": "Fish Rule the Underwater World",
+          "t0": 61.55,
+          "t1": 63.97
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Fish form the largest group of vertebrates on the planet.",
+          "t0": 63.97,
+          "t1": 67.23
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Fish are cold-blooded, so their body heat rises or drops to match the water around them.",
+          "t0": 67.23,
+          "t1": 73.83
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Scales coat their skin, and scientists can tell a fish's age by counting rings on a scale.",
+          "t0": 73.83,
+          "t1": 79.19
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "A coat of slime lets fish glide through water with ease.",
+          "t0": 79.19,
+          "t1": 82.37
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Fish have no feet, so fins steer them upright while gills pull air right out of the water.",
+          "t0": 82.37,
+          "t1": 89.71
+        },
+        {
+          "idx": 20,
+          "kind": "subhead",
+          "text": "Reptiles and Millions of Years of Adaptation",
+          "t0": 89.71,
+          "t1": 90.51
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Reptiles are cold-blooded vertebrates that live on land or in water.",
+          "t0": 90.51,
+          "t1": 97.21
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "When a lizard feels chilly, it climbs onto a rock in the sun.",
+          "t0": 97.21,
+          "t1": 100.79
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "When it grows too warm, it slips into cool shade.",
+          "t0": 100.79,
+          "t1": 103.79
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Scales guard a reptile's skin so its body does not lose too much water.",
+          "t0": 103.79,
+          "t1": 108.35
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Most reptiles have four legs and a tail, yet snakes and a few lizards are land vertebrates with no legs at all.",
+          "t0": 108.65,
+          "t1": 115.05
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Many reptiles lay eggs and leave them to hatch on their own.",
+          "t0": 115.05,
+          "t1": 118.69
+        },
+        {
+          "idx": 27,
+          "kind": "sentence",
+          "text": "Over millions of years, vertebrates have learned to adapt to almost every place on Earth.",
+          "t0": 118.69,
+          "t1": 123.81
         }
       ]
     },
@@ -2030,16 +2030,6 @@
       "text": "Unit 3. Sequoyah's Talking Leaves · American History Biography. Build historical nouns and adjectives with suffixes -ment, -tion, and -able. Trace how Sequoyah invented the 86-symbol Cherokee syllabary (1809–1821). Write 2 complete sentences about one important message or story you would want preserved in writing forever.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u5_opener": {
-      "audio": "u5_opener.mp3",
-      "unit_num": 5,
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 22.67,
-      "text": "Unit 5. Carving Four Presidents at Mount Rushmore · National Landmarks. Navigate digital website tabs, hyperlinks, sidebars, and photo captions. Distinguish facts from opinions and synthesize Mount Rushmore's 14-year build. Write 2 complete sentences naming a historical landmark you have visited or hope to visit one day.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
     "u4_opener": {
       "audio": "u4_opener.mp3",
       "unit_num": 4,
@@ -2048,6 +2038,16 @@
       "rate": "+0%",
       "duration": 22.04,
       "text": "Unit 4. Sally Ride Reaches Orbit · American Space Pioneers. Use dictionary guide words and Greek space roots (astro, naut). Analyze author's purpose, subheadings, and cause-and-effect in Sally Ride's life. Write 2 complete sentences about what you would want to observe or test first from space orbit.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u5_opener": {
+      "audio": "u5_opener.mp3",
+      "unit_num": 5,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 22.67,
+      "text": "Unit 5. Carving Four Presidents at Mount Rushmore · National Landmarks. Navigate digital website tabs, hyperlinks, sidebars, and photo captions. Distinguish facts from opinions and synthesize Mount Rushmore's 14-year build. Write 2 complete sentences naming a historical landmark you have visited or hope to visit one day.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u6_opener": {
@@ -2060,212 +2060,6 @@
       "text": "Unit 6. Cinderella & Abadeja · Comparing World Fairytales. Distinguish shades of feeling and cultural vocabulary in world folktales. Compare character point of view and themes across France's Cinderella and the Philippines' Abadeja. Write 2 complete sentences naming one fairytale or folktale you know and the lesson it teaches.",
       "source_mode": "gemini_aoede_natural_v32"
     }
-  },
-  "p22": {
-    "audio": "p22.mp3",
-    "folio": 22,
-    "folios": [
-      22,
-      23
-    ],
-    "strand": "informational",
-    "title": "Animals Built With Backbones",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 123.81,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "subhead",
-        "text": "What Makes an Animal a Vertebrate?",
-        "t0": 1.98,
-        "t1": 4.32
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Did you know that most creatures on Earth have no backbone at all?",
-        "t0": 4.32,
-        "t1": 8.34
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "Animals with spines down their backs make up only a small slice of all wildlife.",
-        "t0": 8.34,
-        "t1": 13.12
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Scientists name these bony creatures vertebrates.",
-        "t0": 13.12,
-        "t1": 16.3
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "Every vertebrate has an inner skeleton and muscles that help it move, plus eyes set near the front of its head.",
-        "t0": 16.3,
-        "t1": 22.96
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "When you press gently along the center of your own back, you can feel the row of bones that make up your spine.",
-        "t0": 22.96,
-        "t1": 29.72
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "Mammals, fish, and reptiles are three main vertebrate groups.",
-        "t0": 29.72,
-        "t1": 33.94
-      },
-      {
-        "idx": 8,
-        "kind": "subhead",
-        "text": "Mammals Keep Steady Body Heat",
-        "t0": 33.94,
-        "t1": 36.0
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Humans belong to the mammal group, which is known for smart thinking.",
-        "t0": 36.0,
-        "t1": 40.42
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Mammals are warm-blooded, so their body heat stays the same in snow or summer sun.",
-        "t0": 40.42,
-        "t1": 45.58
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Hair or fur grows on every mammal's body to keep it cozy.",
-        "t0": 45.58,
-        "t1": 49.34
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "Most mammals give birth to live babies, and mothers feed their young milk.",
-        "t0": 49.34,
-        "t1": 54.05
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Dogs, horses, bats, and ocean whales are all mammals, even though they live in very different habitats.",
-        "t0": 54.35,
-        "t1": 61.55
-      },
-      {
-        "idx": 14,
-        "kind": "subhead",
-        "text": "Fish Rule the Underwater World",
-        "t0": 61.55,
-        "t1": 63.97
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Fish form the largest group of vertebrates on the planet.",
-        "t0": 63.97,
-        "t1": 67.23
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Fish are cold-blooded, so their body heat rises or drops to match the water around them.",
-        "t0": 67.23,
-        "t1": 73.83
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Scales coat their skin, and scientists can tell a fish's age by counting rings on a scale.",
-        "t0": 73.83,
-        "t1": 79.19
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "A coat of slime lets fish glide through water with ease.",
-        "t0": 79.19,
-        "t1": 82.37
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Fish have no feet, so fins steer them upright while gills pull air right out of the water.",
-        "t0": 82.37,
-        "t1": 89.71
-      },
-      {
-        "idx": 20,
-        "kind": "subhead",
-        "text": "Reptiles and Millions of Years of Adaptation",
-        "t0": 89.71,
-        "t1": 90.51
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Reptiles are cold-blooded vertebrates that live on land or in water.",
-        "t0": 90.51,
-        "t1": 97.21
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "When a lizard feels chilly, it climbs onto a rock in the sun.",
-        "t0": 97.21,
-        "t1": 100.79
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "When it grows too warm, it slips into cool shade.",
-        "t0": 100.79,
-        "t1": 103.79
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Scales guard a reptile's skin so its body does not lose too much water.",
-        "t0": 103.79,
-        "t1": 108.35
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Most reptiles have four legs and a tail, yet snakes and a few lizards are land vertebrates with no legs at all.",
-        "t0": 108.65,
-        "t1": 115.05
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Many reptiles lay eggs and leave them to hatch on their own.",
-        "t0": 115.05,
-        "t1": 118.69
-      },
-      {
-        "idx": 27,
-        "kind": "sentence",
-        "text": "Over millions of years, vertebrates have learned to adapt to almost every place on Earth.",
-        "t0": 118.69,
-        "t1": 123.81
-      }
-    ]
   },
   "p40": {
     "audio": "p40.mp3",
@@ -2641,6 +2435,212 @@
         "text": "Even though many invertebrates seem small or slow, almost ninety-eight percent of all animals on Earth are invertebrates.",
         "t0": 123.19,
         "t1": 130.47
+      }
+    ]
+  },
+  "p22": {
+    "audio": "p22.mp3",
+    "folio": 22,
+    "folios": [
+      22,
+      23
+    ],
+    "strand": "informational",
+    "title": "Animals Built With Backbones",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 123.81,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "subhead",
+        "text": "What Makes an Animal a Vertebrate?",
+        "t0": 1.98,
+        "t1": 4.32
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Did you know that most creatures on Earth have no backbone at all?",
+        "t0": 4.32,
+        "t1": 8.34
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Animals with spines down their backs make up only a small slice of all wildlife.",
+        "t0": 8.34,
+        "t1": 13.12
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Scientists name these bony creatures vertebrates.",
+        "t0": 13.12,
+        "t1": 16.3
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Every vertebrate has an inner skeleton and muscles that help it move, plus eyes set near the front of its head.",
+        "t0": 16.3,
+        "t1": 22.96
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "When you press gently along the center of your own back, you can feel the row of bones that make up your spine.",
+        "t0": 22.96,
+        "t1": 29.72
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Mammals, fish, and reptiles are three main vertebrate groups.",
+        "t0": 29.72,
+        "t1": 33.94
+      },
+      {
+        "idx": 8,
+        "kind": "subhead",
+        "text": "Mammals Keep Steady Body Heat",
+        "t0": 33.94,
+        "t1": 36.0
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Humans belong to the mammal group, which is known for smart thinking.",
+        "t0": 36.0,
+        "t1": 40.42
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Mammals are warm-blooded, so their body heat stays the same in snow or summer sun.",
+        "t0": 40.42,
+        "t1": 45.58
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Hair or fur grows on every mammal's body to keep it cozy.",
+        "t0": 45.58,
+        "t1": 49.34
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "Most mammals give birth to live babies, and mothers feed their young milk.",
+        "t0": 49.34,
+        "t1": 54.05
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Dogs, horses, bats, and ocean whales are all mammals, even though they live in very different habitats.",
+        "t0": 54.35,
+        "t1": 61.55
+      },
+      {
+        "idx": 14,
+        "kind": "subhead",
+        "text": "Fish Rule the Underwater World",
+        "t0": 61.55,
+        "t1": 63.97
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Fish form the largest group of vertebrates on the planet.",
+        "t0": 63.97,
+        "t1": 67.23
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Fish are cold-blooded, so their body heat rises or drops to match the water around them.",
+        "t0": 67.23,
+        "t1": 73.83
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Scales coat their skin, and scientists can tell a fish's age by counting rings on a scale.",
+        "t0": 73.83,
+        "t1": 79.19
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "A coat of slime lets fish glide through water with ease.",
+        "t0": 79.19,
+        "t1": 82.37
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Fish have no feet, so fins steer them upright while gills pull air right out of the water.",
+        "t0": 82.37,
+        "t1": 89.71
+      },
+      {
+        "idx": 20,
+        "kind": "subhead",
+        "text": "Reptiles and Millions of Years of Adaptation",
+        "t0": 89.71,
+        "t1": 90.51
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Reptiles are cold-blooded vertebrates that live on land or in water.",
+        "t0": 90.51,
+        "t1": 97.21
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "When a lizard feels chilly, it climbs onto a rock in the sun.",
+        "t0": 97.21,
+        "t1": 100.79
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "When it grows too warm, it slips into cool shade.",
+        "t0": 100.79,
+        "t1": 103.79
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Scales guard a reptile's skin so its body does not lose too much water.",
+        "t0": 103.79,
+        "t1": 108.35
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Most reptiles have four legs and a tail, yet snakes and a few lizards are land vertebrates with no legs at all.",
+        "t0": 108.65,
+        "t1": 115.05
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Many reptiles lay eggs and leave them to hatch on their own.",
+        "t0": 115.05,
+        "t1": 118.69
+      },
+      {
+        "idx": 27,
+        "kind": "sentence",
+        "text": "Over millions of years, vertebrates have learned to adapt to almost every place on Earth.",
+        "t0": 118.69,
+        "t1": 123.81
       }
     ]
   },

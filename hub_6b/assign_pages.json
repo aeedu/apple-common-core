@@ -1,5 +1,6 @@
 {
   "code": "6B",
+  "hub_dir_slug": "6b",
   "short_title": "Legends of Light, Trailblazers & Earth Systems",
   "theme_italic": "Legends of Light, Trailblazers & Earth Systems",
   "stage_caption": "AE Edu · Common Core · 6B",
@@ -456,7 +457,7 @@
           "type": "rule_table",
           "heading": "Forming the Future Perfect Tense (will have + Past Participle) & Choosing Aspect",
           "tag": "GRAMMAR 1 TEACHING BOX",
-          "intro": "<strong>Step 1:</strong> <b>Future Perfect Formula:</b> Use <b>will have + past participle</b> to show an action that will already be finished <i>before</i> a specific deadline in the future (<i>By sunrise tomorrow, the pilot <b>will have crossed</b> the coast</i>).<br/><strong>Step 2:</strong> <b>Simple vs. Perfect Signal Clues:</b> Use <b>Simple Past</b> for one dated event (<i>In 1927, he landed</i>); use <b>Past Perfect</b> (<i>had + participle</i>) before a past event; use <b>Future Perfect</b> with future deadlines like <b>By noon Friday, / Before winter arrives,</b>.",
+          "intro": "<strong>Step 1:</strong> <b>Future Perfect Formula:</b> Use <b>will have + past participle</b> to show an action that will already be finished <i>before</i> a specific deadline in the future (<i>By sunrise tomorrow, the pilot <b>will have crossed</b> the coast</i>).<br/><strong>Step 2:</strong> <b>Simple vs. Perfect Signal Clues:</b> Use <b>Simple Past</b> for a dated event (<i>In 1927, he landed</i>); <b>Present Perfect</b> (<i>has/have + participle</i>) for actions continuing from the past (<i>Since 1929</i>); <b>Past Perfect</b> (<i>had + participle</i>) before a past event; and <b>Future Perfect</b> with future deadlines like <b>By noon Friday</b> or <b>Before winter arrives</b>.",
           "headers": [],
           "rows": []
         },
@@ -465,6 +466,7 @@
           "title": "KEY RULES & EXAMPLES · MATCHING DEADLINE CLUES TO PERFECT TENSES",
           "steps": [
             "<b>Past Perfect (before 1932):</b> By 1932, Earhart <b>had practiced</b> dial flying for months.",
+            "<b>Present Perfect (past to now):</b> Since 1929, the club <b>has guided</b> thousands of pilots.",
             "<b>Future Perfect (before a future mark):</b> By dusk tonight, our flight <b>will have covered</b> three thousand miles."
           ]
         },
@@ -494,10 +496,10 @@
             },
             {
               "num": 3,
-              "html": "By next June, our aviation museum ______ the restored biplane.",
+              "html": "By next June, our aviation museum ______ the vintage biplane.",
               "choices": [
-                "will have opened",
-                "opened"
+                "will have restored",
+                "restored"
               ]
             },
             {
@@ -779,7 +781,7 @@
             },
             {
               "label": "Counterpoint",
-              "text": "Some argue calm weather brings luck; however, both pilots hit fog and flames yet landed through training."
+              "text": "Some argue calm weather brings luck. However, Lindbergh overcame wing ice and thick ocean fog while Earhart survived sleet, a broken gauge, and leaking flames through steady training."
             }
           ]
         },
@@ -788,7 +790,7 @@
           "title": "Unit 1 Blueprint · Argumentative Essay: Preparation vs. Daring in Aviation",
           "stages": [
             {
-              "stage": "1. Claim & Thesis (State why preparation and training drove Lindbergh and Earhart's success):",
+              "stage": "1. Claim & Thesis (Take a clear stand: did disciplined preparation OR bold daring matter more for early flyers?):",
               "starter": "",
               "lines": 3
             },
@@ -803,7 +805,7 @@
               "lines": 3
             },
             {
-              "stage": "4. Counterpoint & Rebuttal (Some may claim...; however, the evidence proves...):",
+              "stage": "4. Counterpoint & Rebuttal (Address the opposing side—daring vs. preparation—then refute it with text evidence):",
               "starter": "",
               "lines": 3
             },
@@ -839,7 +841,7 @@
           "items": [
             {
               "num": "Draft",
-              "stem": "Write your multi-paragraph C.E.R. + Counterpoint essay using your page 18 blueprint (link ideas with Specifically, ; however, and Consequently,):",
+              "stem": "Write a focused 1–2 paragraph C.E.R. + Counterpoint response using your page 18 blueprint (link ideas with Specifically, However, and Consequently,):",
               "lines": 8
             }
           ]
@@ -955,7 +957,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (3 Points) — Fix the introductory comma, future perfect verb, and proper capitals."
+          "text": "Part C · Sentence Doctor (4 Points · 2 Points Each) — Fix the introductory comma, future perfect verb, and proper capitals."
         },
         {
           "type": "sentence_doctor",
@@ -996,7 +998,7 @@
           "type": "rule_table",
           "heading": "Unit 1 Spelling Dictation & Oral Fluency Benchmark (6 Points)",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 1 domain words and two complete sentences neatly (14 + 6 = 20 Unit 1 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
+          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 1 domain words and two complete sentences neatly (15 + 6 = 21 Unit 1 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
           "headers": [],
           "rows": []
         },
@@ -1036,7 +1038,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and answer item 7 in a complete sentence."
+          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and write an ungraded reflection sentence below."
         }
       ]
     },
@@ -1994,7 +1996,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (3 Points) — Fix the inappropriate verb-tense shift and nonessential clause commas."
+          "text": "Part C · Sentence Doctor (4 Points · 2 Points Each) — Fix the inappropriate verb-tense shift and nonessential clause commas."
         },
         {
           "type": "sentence_doctor",
@@ -2035,7 +2037,7 @@
           "type": "rule_table",
           "heading": "Unit 2 Spelling Dictation & Oral Fluency Benchmark (6 Points)",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 2 domain words and two complete sentences neatly (14 + 6 = 20 Unit 2 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
+          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 2 domain words and two complete sentences neatly (15 + 6 = 21 Unit 2 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
           "headers": [],
           "rows": []
         },
@@ -2075,7 +2077,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and answer item 7 in a complete sentence."
+          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and write an ungraded reflection sentence below."
         }
       ]
     },
@@ -2846,7 +2848,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Word Study, Grammar & Reading Check (10 Points) — Complete the 5 blanks cleanly, then circle A, B, C, or D for items 6–8."
+          "text": "Part A · Word Study, Grammar (5 × 1 pt) & Reading Check (3 × 2 pts = 11 Points) — Complete the 5 blanks cleanly, then circle A, B, C, or D for items 6–8."
         },
         {
           "type": "fill_items",
@@ -2931,7 +2933,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Sentence Doctor (4 Points) & Spelling Dictation (6 Points) — Fix the errors in item 9, then write the 3 words and 1 sentence dictated by your teacher."
+          "text": "Part B · Sentence Doctor (3 Points) & Spelling Dictation (6 Points) — Fix the errors in item 9, then write the 3 words and 1 sentence dictated by your teacher."
         },
         {
           "type": "sentence_doctor",
@@ -3058,7 +3060,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Tall-Tale Voice, Landmarks & Hyperbole Check (8 Points · 2 Points Each) — Use pages 55–57 to answer items 1–4. Circle A, B, C, or D."
+          "text": "Part A · Tall-Tale Voice, Landmarks & Hyperbole Check (8 Points · 2 Points Each) — Use pages 56–57 to answer items 1–4. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
@@ -3187,7 +3189,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part D · Cumulative Units 1–3 Sentence Doctor (3 Points) — Fix the opener comma, verb-tense shift, and redundant padding."
+          "text": "Part D · Cumulative Units 1–3 Sentence Doctor (4 Points · 2 Points Each) — Fix the opener comma, verb-tense shift, and redundant padding."
         },
         {
           "type": "sentence_doctor",
@@ -3981,7 +3983,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (3 Points) — Fix the misused colon and the dangling modifier."
+          "text": "Part C · Sentence Doctor (4 Points · 2 Points Each) — Fix the misused colon and the dangling modifier."
         },
         {
           "type": "sentence_doctor",
@@ -4022,7 +4024,7 @@
           "type": "rule_table",
           "heading": "Unit 4 Spelling Dictation & Oral Fluency Benchmark (6 Points)",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 4 domain words and two complete sentences neatly (14 + 6 = 20 Unit 4 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
+          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 4 domain words and two complete sentences neatly (15 + 6 = 21 Unit 4 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
           "headers": [],
           "rows": []
         },
@@ -4062,7 +4064,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and answer item 7 in a complete sentence."
+          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and write an ungraded reflection sentence below."
         }
       ]
     },
@@ -4852,7 +4854,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (3 Points) — Fix the missing appositive commas and the transition comma splice."
+          "text": "Part C · Sentence Doctor (4 Points · 2 Points Each) — Fix the missing appositive commas and the transition comma splice."
         },
         {
           "type": "sentence_doctor",
@@ -4893,7 +4895,7 @@
           "type": "rule_table",
           "heading": "Unit 5 Spelling Dictation & Oral Fluency Benchmark (6 Points)",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 5 domain words and two complete sentences neatly (14 + 6 = 20 Unit 5 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
+          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 5 domain words and two complete sentences neatly (15 + 6 = 21 Unit 5 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
           "headers": [],
           "rows": []
         },
@@ -4933,7 +4935,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and answer item 7 in a complete sentence."
+          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and write an ungraded reflection sentence below."
         }
       ]
     },
@@ -5678,7 +5680,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Sentence Doctor (3 Points) — Fix the poem title punctuation, verse slash, and comma splice."
+          "text": "Part C · Sentence Doctor (4 Points · 2 Points Each) — Fix the poem title punctuation, verse slash, and comma splice."
         },
         {
           "type": "sentence_doctor",
@@ -5719,7 +5721,7 @@
           "type": "rule_table",
           "heading": "Unit 6 Spelling Dictation & Oral Fluency Benchmark (6 Points)",
           "tag": "DICTATION & FLUENCY LOG",
-          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 6 domain words and two complete sentences neatly (14 + 6 = 20 Unit 6 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
+          "intro": "<strong>Step 1:</strong> <b>Part A:</b> Write four Unit 6 domain words and two complete sentences neatly (15 + 6 = 21 Unit 6 points).<br/><strong>Step 2:</strong> <b>Part B:</b> Record your 1-minute WPM fluency scores and complete your reflection.",
           "headers": [],
           "rows": []
         },
@@ -5759,7 +5761,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and answer item 7 in a complete sentence."
+          "text": "Part B · Reading Fluency & Self-Reflection — Record your 1-minute WPM scores and write an ungraded reflection sentence below."
         }
       ]
     },
@@ -5853,7 +5855,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Meteor Showers Science Check (8 Points · 2 Points Each) — Use pages 104–107 to answer items 1–4. Circle A, B, C, or D."
+          "text": "Part A · Meteor Showers Science Check (8 Points · 2 Points Each) — Use pages 106–107 to answer items 1–4. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
@@ -5982,7 +5984,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part D · Cumulative Units 4–6 Sentence Doctor (3 Points) — Fix the dangling modifier, comma splice, and quoted verse slash."
+          "text": "Part D · Cumulative Units 4–6 Sentence Doctor (4 Points · 2 Points Each) — Fix the dangling modifier, comma splice, and quoted verse slash."
         },
         {
           "type": "sentence_doctor",
@@ -6093,7 +6095,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part A · Council Myth Comprehension Check (8 Points · 2 Points Each) — Use pages 108–111 to answer items 1–4. Circle A, B, C, or D."
+          "text": "Part A · Council Myth Comprehension Check (8 Points · 2 Points Each) — Use pages 110–111 to answer items 1–4. Circle A, B, C, or D."
         },
         {
           "type": "mc_questions",
@@ -6232,7 +6234,7 @@
         },
         {
           "type": "skill_pill",
-          "text": "Part C · Cumulative 6B Sentence Doctor (3 Points) — Fix the verb-tense shift, redundancy, and missing opener/appositive commas."
+          "text": "Part C · Cumulative 6B Sentence Doctor (4 Points · 2 Points Each) — Fix the verb-tense shift, redundancy, and missing opener/appositive commas."
         },
         {
           "type": "sentence_doctor",
@@ -6283,7 +6285,7 @@
           "type": "rule_table",
           "heading": "Architecting a Five-Part C.E.R. Argument With Counterclaim & Rebuttal",
           "tag": "PRE-EXAM C.E.R. + COUNTERPOINT WORKSHOP",
-          "intro": "<strong>Step 1:</strong> <b>C — Hook &amp; Thesis Claim:</b> Frame the issue and state one sharp, debatable claim.<br/><strong>Step 2:</strong> <b>E &amp; R — Two Evidence + Reasoning Pillars:</b> Ground each pillar in concrete facts or quoted evidence and explain <i>why</i> it proves your claim.<br/><strong>Step 3:</strong> <b>Counterclaim &amp; Rebuttal + Synthesis:</b> Acknowledge a fair opposing view (<i>Critics argue...,</i>), refute it with stronger evidence (<i>However,...</i>), and close freshly.",
+          "intro": "<strong>Step 1:</strong> <b>C — Hook &amp; Thesis Claim:</b> Frame the issue and state one sharp, debatable claim.<br/><strong>Step 2:</strong> <b>E &amp; R — Two Evidence + Reasoning Pillars:</b> Ground each pillar in concrete facts or quoted evidence and explain <i>why</i> it proves your claim.<br/><strong>Step 3:</strong> <b>Counterclaim &amp; Rebuttal + Synthesis:</b> Acknowledge a fair opposing view (<i>Critics argue...</i>), refute it with stronger evidence (<i>However, ...</i>), and close freshly.",
           "headers": [],
           "rows": []
         },

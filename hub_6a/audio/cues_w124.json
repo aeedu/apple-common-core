@@ -4,6 +4,205 @@
   "voice": "Aoede",
   "source_mode": "gemini_aoede_natural_v32",
   "tracks": {
+    "p26": {
+      "audio": "p26.mp3",
+      "folio": 26,
+      "folios": [
+        26,
+        27
+      ],
+      "strand": "literature",
+      "title": "Paul Bunyan, Babe the Blue Ox, and the Great Lakes",
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 137.74,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Around winter bunkhouse stoves from Maine to Minnesota, logging crews laughed over wild tales about lumberjack Paul Bunyan.",
+          "t0": 3.94,
+          "t1": 11.46
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Swapping bigger boasts each night kept camp spirits warm.",
+          "t0": 11.46,
+          "t1": 15.24
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Loggers swore five storks took turns carrying newborn Paul to his parents in Bangor, Maine.",
+          "t0": 15.24,
+          "t1": 21.02
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Within two weeks, the cheerful baby outgrew his cradle.",
+          "t0": 21.02,
+          "t1": 25.14
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "His father nailed planks together to build a floating cradle raft anchored off the coast.",
+          "t0": 25.14,
+          "t1": 30.3
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Whenever baby Paul kicked his feet, seventy-foot swells washed over harbor piers until captains begged his family to move into the pine woods.",
+          "t0": 30.3,
+          "t1": 38.86
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "Lumberjacks stacked flapjacks onto platters beside campfires before dawn.",
+          "t0": 38.86,
+          "t1": 43.66
+        },
+        {
+          "idx": 8,
+          "kind": "subhead",
+          "text": "The Winter of the Blue Snow",
+          "t0": 43.66,
+          "t1": 45.62
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Grown forty feet in height, Paul could fell ten pines with one sweep of his double-blade axe.",
+          "t0": 45.62,
+          "t1": 51.62
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "Brushing his beard took the top off a spruce tree.",
+          "t0": 51.62,
+          "t1": 54.84
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Marching west to Minnesota, Paul camped through the Winter of the Blue Snow.",
+          "t0": 54.84,
+          "t1": 59.9
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "That January turned so frigid that snow fell sky-blue.",
+          "t0": 59.9,
+          "t1": 63.5
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Even funnier, spoken words froze solid in midair.",
+          "t0": 63.8,
+          "t1": 67.06
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Workers had to carry frozen talk indoors and thaw it beside the stove before hearing what their friends had said.",
+          "t0": 67.06,
+          "t1": 72.96
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Trudging through drifts after a blizzard, Paul heard a snort under the ice and dug out an ox calf dyed sky-blue from nose to tail.",
+          "t0": 72.96,
+          "t1": 80.74
+        },
+        {
+          "idx": 16,
+          "kind": "subhead",
+          "text": "Babe's Appetite and Shaping America's Map",
+          "t0": 80.74,
+          "t1": 83.8
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "Warming the calf beside his fire, Paul named him Babe.",
+          "t0": 83.8,
+          "t1": 86.06
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Babe grew overnight until the span between his horns measured forty-two axe handles across.",
+          "t0": 86.06,
+          "t1": 92.56
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "He ate a whole ton of baled hay for breakfast, wire and all.",
+          "t0": 92.56,
+          "t1": 95.3
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Feeding Paul's giant camp took teamwork too.",
+          "t0": 95.3,
+          "t1": 96.4
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Seven cooks tied slabs of bacon onto their boots and skated back and forth across an acre-wide griddle to grease it for morning pancakes.",
+          "t0": 96.4,
+          "t1": 105.22
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "Whenever a twisty dirt logging road slowed down timber sleds, Paul hitched Babe's chain to one end.",
+          "t0": 105.22,
+          "t1": 111.52
+        },
+        {
+          "idx": 23,
+          "kind": "sentence",
+          "text": "Babe let out one thunderous bellow, leaned forward, and straightened it out into forty miles of straight highway.",
+          "t0": 111.52,
+          "t1": 117.74
+        },
+        {
+          "idx": 24,
+          "kind": "sentence",
+          "text": "Dragging his pickaxe across Arizona one afternoon, Paul even scratched out the Grand Canyon.",
+          "t0": 118.04,
+          "t1": 123.86
+        },
+        {
+          "idx": 25,
+          "kind": "sentence",
+          "text": "Later, when a July drought left Babe thirsty, Paul scooped five watering basins across the north, leaving behind the five Great Lakes on our map today.",
+          "t0": 123.86,
+          "t1": 133.5
+        },
+        {
+          "idx": 26,
+          "kind": "sentence",
+          "text": "Loggers told those yarns around bunkhouses from Maine to Oregon.",
+          "t0": 133.5,
+          "t1": 137.74
+        }
+      ]
+    },
     "p10": {
       "audio": "p10.mp3",
       "folio": 10,
@@ -203,202 +402,202 @@
         }
       ]
     },
-    "p26": {
-      "audio": "p26.mp3",
-      "folio": 26,
+    "p06": {
+      "audio": "p06.mp3",
+      "folio": 6,
       "folios": [
-        26,
-        27
+        6,
+        7
       ],
-      "strand": "literature",
-      "title": "Paul Bunyan, Babe the Blue Ox, and the Great Lakes",
+      "strand": "informational",
+      "title": "Torch Above the Harbor: Lady Liberty's Welcome",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 137.74,
+      "duration": 152.75,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Around winter bunkhouse stoves from Maine to Minnesota, logging crews laughed over wild tales about lumberjack Paul Bunyan.",
-          "t0": 3.94,
-          "t1": 11.46
+          "text": "Rising three hundred five feet above the blue waves of New York Harbor stands a robed woman holding a bright torch.",
+          "t0": 3.34,
+          "t1": 10.0
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Swapping bigger boasts each night kept camp spirits warm.",
-          "t0": 11.46,
-          "t1": 15.24
+          "text": "Her official name is Liberty Enlightening the World.",
+          "t0": 10.0,
+          "t1": 13.12
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Loggers swore five storks took turns carrying newborn Paul to his parents in Bangor, Maine.",
-          "t0": 15.24,
-          "t1": 21.02
+          "text": "People everywhere call her the Statue of Liberty, or Lady Liberty!",
+          "t0": 13.12,
+          "t1": 17.42
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Within two weeks, the cheerful baby outgrew his cradle.",
-          "t0": 21.02,
-          "t1": 25.14
+          "text": "Opened in October 1886, the monument arrived as a gift from the citizens of France.",
+          "t0": 17.42,
+          "t1": 23.06
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "His father nailed planks together to build a floating cradle raft anchored off the coast.",
-          "t0": 25.14,
-          "t1": 30.3
+          "text": "It celebrated one hundred years of American freedom, and a broken chain carved beside her sandals stood for the end of tyranny.",
+          "t0": 23.06,
+          "t1": 30.64
         },
         {
           "idx": 6,
           "kind": "sentence",
-          "text": "Whenever baby Paul kicked his feet, seventy-foot swells washed over harbor piers until captains begged his family to move into the pine woods.",
-          "t0": 30.3,
-          "t1": 38.86
+          "text": "Her left hand holds a stone tablet dated July 4, 1776.",
+          "t0": 30.64,
+          "t1": 35.1
         },
         {
           "idx": 7,
-          "kind": "sentence",
-          "text": "Lumberjacks stacked flapjacks onto platters beside campfires before dawn.",
-          "t0": 38.86,
-          "t1": 43.66
+          "kind": "subhead",
+          "text": "Copper Sheets, Iron Ribs, and School Pennies",
+          "t0": 35.1,
+          "t1": 37.66
         },
         {
           "idx": 8,
-          "kind": "subhead",
-          "text": "The Winter of the Blue Snow",
-          "t0": 43.66,
-          "t1": 45.62
+          "kind": "sentence",
+          "text": "French sculptor Frederic Bartholdi planned the giant figure.",
+          "t0": 37.66,
+          "t1": 42.54
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Grown forty feet in height, Paul could fell ten pines with one sweep of his double-blade axe.",
-          "t0": 45.62,
-          "t1": 51.62
+          "text": "Engineer Gustave Eiffel, who later built Paris's famous tower, designed her strong iron frame inside!",
+          "t0": 42.54,
+          "t1": 48.74
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "Brushing his beard took the top off a spruce tree.",
-          "t0": 51.62,
-          "t1": 54.84
+          "text": "Flexible iron bars let her copper skin sway safely in harbor gales.",
+          "t0": 48.74,
+          "t1": 53.16
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Marching west to Minnesota, Paul camped through the Winter of the Blue Snow.",
-          "t0": 54.84,
-          "t1": 59.9
+          "text": "Workers hammered three hundred thin copper sheets no thicker than two pennies.",
+          "t0": 53.16,
+          "t1": 57.76
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "That January turned so frigid that snow fell sky-blue.",
-          "t0": 59.9,
-          "t1": 63.5
+          "text": "After standing tall in Paris, the statue was taken apart piece by piece.",
+          "t0": 57.76,
+          "t1": 61.82
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Even funnier, spoken words froze solid in midair.",
-          "t0": 63.8,
-          "t1": 67.06
+          "text": "Crews packed the metal into two hundred crates and sailed them across the Atlantic Ocean!",
+          "t0": 62.12,
+          "t1": 67.72
         },
         {
           "idx": 14,
           "kind": "sentence",
-          "text": "Workers had to carry frozen talk indoors and thaw it beside the stove before hearing what their friends had said.",
-          "t0": 67.06,
-          "t1": 72.96
+          "text": "Meanwhile, American families and school kids sent spare nickels and pennies to build the granite pedestal waiting on Liberty Island.",
+          "t0": 67.72,
+          "t1": 76.86
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "Trudging through drifts after a blizzard, Paul heard a snort under the ice and dug out an ox calf dyed sky-blue from nose to tail.",
-          "t0": 72.96,
-          "t1": 80.74
+          "text": "Across thirty years of rain and sea spray, the brown metal turned pale sea-green.",
+          "t0": 76.86,
+          "t1": 80.36
         },
         {
           "idx": 16,
           "kind": "subhead",
-          "text": "Babe's Appetite and Shaping America's Map",
-          "t0": 80.74,
-          "t1": 83.8
+          "text": "Emma Lazarus and a Worldwide Welcome",
+          "t0": 80.36,
+          "t1": 83.14
         },
         {
           "idx": 17,
           "kind": "sentence",
-          "text": "Warming the calf beside his fire, Paul named him Babe.",
-          "t0": 83.8,
-          "t1": 86.06
+          "text": "Between 1892 and 1954, over twelve million hopeful immigrants sailed past her raised arm toward nearby Ellis Island.",
+          "t0": 83.14,
+          "t1": 90.96
         },
         {
           "idx": 18,
           "kind": "sentence",
-          "text": "Babe grew overnight until the span between his horns measured forty-two axe handles across.",
-          "t0": 86.06,
-          "t1": 92.56
+          "text": "Crowded onto ship decks, parents lifted children to spot their welcome to America.",
+          "t0": 90.96,
+          "t1": 96.24
         },
         {
           "idx": 19,
           "kind": "sentence",
-          "text": "He ate a whole ton of baled hay for breakfast, wire and all.",
-          "t0": 92.56,
-          "t1": 95.3
+          "text": "To raise funds for the base in 1883, New York poet Emma Lazarus wrote a sonnet titled \"The New Colossus.\"",
+          "t0": 96.24,
+          "t1": 103.02
         },
         {
           "idx": 20,
           "kind": "sentence",
-          "text": "Feeding Paul's giant camp took teamwork too.",
-          "t0": 95.3,
-          "t1": 96.4
+          "text": "Unlike monuments built to boast of conquest, her poem pictured a guardian welcoming newcomers.",
+          "t0": 103.02,
+          "t1": 109.14
         },
         {
           "idx": 21,
           "kind": "sentence",
-          "text": "Seven cooks tied slabs of bacon onto their boots and skated back and forth across an acre-wide griddle to grease it for morning pancakes.",
-          "t0": 96.4,
-          "t1": 105.22
+          "text": "In it, she named the statue \"Mother of Exiles\" and gave her a gentle voice: Ships sounded harbor whistles while passengers crowded railings to glimpse the statue.",
+          "t0": 109.14,
+          "t1": 119.22
         },
         {
           "idx": 22,
           "kind": "sentence",
-          "text": "Whenever a twisty dirt logging road slowed down timber sleds, Paul hitched Babe's chain to one end.",
-          "t0": 105.22,
-          "t1": 111.52
+          "text": "\"From her beacon-hand glows world-wide welcome.",
+          "t0": 119.22,
+          "t1": 122.57
         },
         {
           "idx": 23,
           "kind": "sentence",
-          "text": "Babe let out one thunderous bellow, leaned forward, and straightened it out into forty miles of straight highway.",
-          "t0": 111.52,
-          "t1": 117.74
+          "text": "She added, \"Give me your tired, your poor, your huddled masses yearning to breathe free.",
+          "t0": 122.87,
+          "t1": 129.03
         },
         {
           "idx": 24,
           "kind": "sentence",
-          "text": "Dragging his pickaxe across Arizona one afternoon, Paul even scratched out the Grand Canyon.",
-          "t0": 118.04,
-          "t1": 123.86
+          "text": "Send these, the homeless, tempest-tost to me, I lift my lamp beside the golden door!'\"",
+          "t0": 129.03,
+          "t1": 135.07
         },
         {
           "idx": 25,
           "kind": "sentence",
-          "text": "Later, when a July drought left Babe thirsty, Paul scooped five watering basins across the north, leaving behind the five Great Lakes on our map today.",
-          "t0": 123.86,
-          "t1": 133.5
+          "text": "Cast in bronze inside the granite pedestal in 1903, those unforgettable lines transformed an international monument into an enduring emblem of humanitarian welcome.",
+          "t0": 135.07,
+          "t1": 145.17
         },
         {
           "idx": 26,
           "kind": "sentence",
-          "text": "Loggers told those yarns around bunkhouses from Maine to Oregon.",
-          "t0": 133.5,
-          "t1": 137.74
+          "text": "Even today, museum visitors read Lazarus's inscription and remember that courage and human hope shine brighter than fear.",
+          "t0": 145.17,
+          "t1": 152.75
         }
       ]
     },
@@ -612,205 +811,6 @@
           "text": "Lifting both hammers in triumph as workers cheered his name across the valley, brave John Henry became an enduring legend of human pride and heart.",
           "t0": 144.13,
           "t1": 153.17
-        }
-      ]
-    },
-    "p06": {
-      "audio": "p06.mp3",
-      "folio": 6,
-      "folios": [
-        6,
-        7
-      ],
-      "strand": "informational",
-      "title": "Torch Above the Harbor: Lady Liberty's Welcome",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 152.75,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "Rising three hundred five feet above the blue waves of New York Harbor stands a robed woman holding a bright torch.",
-          "t0": 3.34,
-          "t1": 10.0
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "Her official name is Liberty Enlightening the World.",
-          "t0": 10.0,
-          "t1": 13.12
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "People everywhere call her the Statue of Liberty, or Lady Liberty!",
-          "t0": 13.12,
-          "t1": 17.42
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Opened in October 1886, the monument arrived as a gift from the citizens of France.",
-          "t0": 17.42,
-          "t1": 23.06
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "It celebrated one hundred years of American freedom, and a broken chain carved beside her sandals stood for the end of tyranny.",
-          "t0": 23.06,
-          "t1": 30.64
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "Her left hand holds a stone tablet dated July 4, 1776.",
-          "t0": 30.64,
-          "t1": 35.1
-        },
-        {
-          "idx": 7,
-          "kind": "subhead",
-          "text": "Copper Sheets, Iron Ribs, and School Pennies",
-          "t0": 35.1,
-          "t1": 37.66
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "French sculptor Frederic Bartholdi planned the giant figure.",
-          "t0": 37.66,
-          "t1": 42.54
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Engineer Gustave Eiffel, who later built Paris's famous tower, designed her strong iron frame inside!",
-          "t0": 42.54,
-          "t1": 48.74
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Flexible iron bars let her copper skin sway safely in harbor gales.",
-          "t0": 48.74,
-          "t1": 53.16
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "Workers hammered three hundred thin copper sheets no thicker than two pennies.",
-          "t0": 53.16,
-          "t1": 57.76
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "After standing tall in Paris, the statue was taken apart piece by piece.",
-          "t0": 57.76,
-          "t1": 61.82
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Crews packed the metal into two hundred crates and sailed them across the Atlantic Ocean!",
-          "t0": 62.12,
-          "t1": 67.72
-        },
-        {
-          "idx": 14,
-          "kind": "sentence",
-          "text": "Meanwhile, American families and school kids sent spare nickels and pennies to build the granite pedestal waiting on Liberty Island.",
-          "t0": 67.72,
-          "t1": 76.86
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "Across thirty years of rain and sea spray, the brown metal turned pale sea-green.",
-          "t0": 76.86,
-          "t1": 80.36
-        },
-        {
-          "idx": 16,
-          "kind": "subhead",
-          "text": "Emma Lazarus and a Worldwide Welcome",
-          "t0": 80.36,
-          "t1": 83.14
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "Between 1892 and 1954, over twelve million hopeful immigrants sailed past her raised arm toward nearby Ellis Island.",
-          "t0": 83.14,
-          "t1": 90.96
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Crowded onto ship decks, parents lifted children to spot their welcome to America.",
-          "t0": 90.96,
-          "t1": 96.24
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "To raise funds for the base in 1883, New York poet Emma Lazarus wrote a sonnet titled \"The New Colossus.\"",
-          "t0": 96.24,
-          "t1": 103.02
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Unlike monuments built to boast of conquest, her poem pictured a guardian welcoming newcomers.",
-          "t0": 103.02,
-          "t1": 109.14
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "In it, she named the statue \"Mother of Exiles\" and gave her a gentle voice: Ships sounded harbor whistles while passengers crowded railings to glimpse the statue.",
-          "t0": 109.14,
-          "t1": 119.22
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "\"From her beacon-hand glows world-wide welcome.",
-          "t0": 119.22,
-          "t1": 122.57
-        },
-        {
-          "idx": 23,
-          "kind": "sentence",
-          "text": "She added, \"Give me your tired, your poor, your huddled masses yearning to breathe free.",
-          "t0": 122.87,
-          "t1": 129.03
-        },
-        {
-          "idx": 24,
-          "kind": "sentence",
-          "text": "Send these, the homeless, tempest-tost to me, I lift my lamp beside the golden door!'\"",
-          "t0": 129.03,
-          "t1": 135.07
-        },
-        {
-          "idx": 25,
-          "kind": "sentence",
-          "text": "Cast in bronze inside the granite pedestal in 1903, those unforgettable lines transformed an international monument into an enduring emblem of humanitarian welcome.",
-          "t0": 135.07,
-          "t1": 145.17
-        },
-        {
-          "idx": 26,
-          "kind": "sentence",
-          "text": "Even today, museum visitors read Lazarus's inscription and remember that courage and human hope shine brighter than fear.",
-          "t0": 145.17,
-          "t1": 152.75
         }
       ]
     },
@@ -1696,106 +1696,6 @@
         }
       ]
     },
-    "p95": {
-      "audio": "p95.mp3",
-      "folio": 95,
-      "folios": [
-        95
-      ],
-      "strand": "literature",
-      "title": "Summer in the South",
-      "voice": "Aoede",
-      "model": "gemini-live-1",
-      "rate": "+0%",
-      "duration": 31.3,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 1,
-          "kind": "sentence",
-          "text": "The Oriole sings in the greening grove",
-          "t0": 1.56,
-          "t1": 3.98
-        },
-        {
-          "idx": 2,
-          "kind": "sentence",
-          "text": "As if he were half-way waiting,",
-          "t0": 3.98,
-          "t1": 6.34
-        },
-        {
-          "idx": 3,
-          "kind": "sentence",
-          "text": "The rosebuds peep from their hoods of green,",
-          "t0": 6.34,
-          "t1": 9.26
-        },
-        {
-          "idx": 4,
-          "kind": "sentence",
-          "text": "Timid, and hesitating.",
-          "t0": 9.26,
-          "t1": 10.96
-        },
-        {
-          "idx": 5,
-          "kind": "sentence",
-          "text": "The rain comes down in a torrent sweep",
-          "t0": 10.96,
-          "t1": 13.7
-        },
-        {
-          "idx": 6,
-          "kind": "sentence",
-          "text": "And the nights smell warm and piney,",
-          "t0": 13.7,
-          "t1": 16.32
-        },
-        {
-          "idx": 7,
-          "kind": "sentence",
-          "text": "The garden thrives, but the tender shoots",
-          "t0": 16.32,
-          "t1": 20.38
-        },
-        {
-          "idx": 8,
-          "kind": "sentence",
-          "text": "Are yellow-green and tiny.",
-          "t0": 20.38,
-          "t1": 20.8
-        },
-        {
-          "idx": 9,
-          "kind": "sentence",
-          "text": "Then a flash of sun on a waiting hill,",
-          "t0": 20.8,
-          "t1": 23.44
-        },
-        {
-          "idx": 10,
-          "kind": "sentence",
-          "text": "Streams laugh that erst were quiet,",
-          "t0": 23.44,
-          "t1": 26.22
-        },
-        {
-          "idx": 11,
-          "kind": "sentence",
-          "text": "The sky smiles down with a dazzling blue",
-          "t0": 26.22,
-          "t1": 28.9
-        },
-        {
-          "idx": 12,
-          "kind": "sentence",
-          "text": "And the woods run mad with riot.",
-          "t0": 28.9,
-          "t1": 31.3
-        }
-      ]
-    },
     "p66": {
       "audio": "p66.mp3",
       "folio": 66,
@@ -1995,174 +1895,103 @@
         }
       ]
     },
-    "p82": {
-      "audio": "p82.mp3",
-      "folio": 82,
+    "p95": {
+      "audio": "p95.mp3",
+      "folio": 95,
       "folios": [
-        82,
-        83
+        95
       ],
-      "strand": "informational",
-      "title": "America's River of Grass: Protecting the Florida Everglades",
+      "strand": "literature",
+      "title": "Summer in the South",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 154.59,
+      "duration": 31.3,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Across southern Florida stretches an expanse that resembles an endless pasture at first glance.",
-          "t0": 4.06,
-          "t1": 9.8
+          "text": "The Oriole sings in the greening grove",
+          "t0": 1.56,
+          "t1": 3.98
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Dip a canoe paddle beneath the grass blades, however, and you feel water gliding south toward the sea.",
-          "t0": 9.8,
-          "t1": 15.74
+          "text": "As if he were half-way waiting,",
+          "t0": 3.98,
+          "t1": 6.34
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "The Everglades is not a still swamp at all.",
-          "t0": 15.74,
-          "t1": 19.08
+          "text": "The rosebuds peep from their hoods of green,",
+          "t0": 6.34,
+          "t1": 9.26
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "It is a fifty-mile-wide, six-inch-deep river creeping from Lake Okeechobee to Florida Bay at one hundred feet per hour.",
-          "t0": 19.08,
-          "t1": 27.36
+          "text": "Timid, and hesitating.",
+          "t0": 9.26,
+          "t1": 10.96
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "In 1947, writer Marjory Stoneman Douglas named this rare subtropical wetland America's \"river of grass.\"",
-          "t0": 27.36,
-          "t1": 33.28
+          "text": "The rain comes down in a torrent sweep",
+          "t0": 10.96,
+          "t1": 13.7
         },
         {
           "idx": 6,
-          "kind": "subhead",
-          "text": "Nine Connected Habitats and Rare Neighbors",
-          "t0": 33.28,
-          "t1": 36.3
+          "kind": "sentence",
+          "text": "And the nights smell warm and piney,",
+          "t0": 13.7,
+          "t1": 16.32
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "Designated a national park in 1947, the Everglades links nine habitats into one water filter.",
-          "t0": 36.3,
-          "t1": 42.74
+          "text": "The garden thrives, but the tender shoots",
+          "t0": 16.32,
+          "t1": 20.38
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Sawgrass prairies, tree islands, cypress woods, and mangrove coasts shelter wildlife.",
-          "t0": 42.74,
-          "t1": 48.78
+          "text": "Are yellow-green and tiny.",
+          "t0": 20.38,
+          "t1": 20.8
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "South Florida is the only spot on Earth where freshwater alligators and saltwater crocodiles swim side by side.",
-          "t0": 48.78,
-          "t1": 55.52
+          "text": "Then a flash of sun on a waiting hill,",
+          "t0": 20.8,
+          "t1": 23.44
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "During dry winter months, alligators excavate mud pools with their tails.",
-          "t0": 55.52,
-          "t1": 59.82
+          "text": "Streams laugh that erst were quiet,",
+          "t0": 23.44,
+          "t1": 26.22
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Those \"gator holes\" keep fish, turtles, and wading storks alive until summer rain returns.",
-          "t0": 59.82,
-          "t1": 66.75
+          "text": "The sky smiles down with a dazzling blue",
+          "t0": 26.22,
+          "t1": 28.9
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "Manatees graze seagrass in coastal bays, while panthers roam pine hills.",
-          "t0": 67.05,
-          "t1": 73.41
-        },
-        {
-          "idx": 13,
-          "kind": "sentence",
-          "text": "Herons waded among reeds hunting minnows and frogs at sunrise.",
-          "t0": 73.41,
-          "t1": 78.71
-        },
-        {
-          "idx": 14,
-          "kind": "subhead",
-          "text": "Fixing Old Canals to Save Water",
-          "t0": 78.71,
-          "t1": 81.57
-        },
-        {
-          "idx": 15,
-          "kind": "sentence",
-          "text": "One hundred years ago, builders did not see how Florida towns and birds counted on that slow water.",
-          "t0": 81.57,
-          "t1": 90.11
-        },
-        {
-          "idx": 16,
-          "kind": "sentence",
-          "text": "Crews dug over one thousand miles of canals and dirt walls to dry out half the marsh for farms and highways.",
-          "t0": 90.11,
-          "t1": 98.97
-        },
-        {
-          "idx": 17,
-          "kind": "sentence",
-          "text": "East-West highways also acted like dams blocking southern water flow.",
-          "t0": 98.97,
-          "t1": 104.79
-        },
-        {
-          "idx": 18,
-          "kind": "sentence",
-          "text": "Cut off from clean flow, wading-bird flocks shrank by ninety percent, saltwater crept into wells, and dozens of native animals grew threatened or endangered.",
-          "t0": 104.79,
-          "t1": 119.39
-        },
-        {
-          "idx": 19,
-          "kind": "sentence",
-          "text": "Engineers measured water levels at gauging stations across the marsh.",
-          "t0": 119.39,
-          "t1": 123.75
-        },
-        {
-          "idx": 20,
-          "kind": "sentence",
-          "text": "Today environmental engineers and biologists lead the biggest marsh restoration project in history.",
-          "t0": 123.75,
-          "t1": 131.95
-        },
-        {
-          "idx": 21,
-          "kind": "sentence",
-          "text": "Filling obsolete drainage canals and lifting miles of the Tamiami Trail highway onto elevated concrete skyway bridges lets clean water glide south again.",
-          "t0": 131.95,
-          "t1": 146.35
-        },
-        {
-          "idx": 22,
-          "kind": "sentence",
-          "text": "That innovative solution guards both wild sawgrass marshes and underground drinking aquifers for nine million residents.",
-          "t0": 146.35,
-          "t1": 154.59
+          "text": "And the woods run mad with riot.",
+          "t0": 28.9,
+          "t1": 31.3
         }
       ]
     },
@@ -2365,132 +2194,174 @@
         }
       ]
     },
-    "p110": {
-      "audio": "p110.mp3",
-      "folio": 110,
+    "p82": {
+      "audio": "p82.mp3",
+      "folio": 82,
       "folios": [
-        110,
-        111
+        82,
+        83
       ],
       "strand": "informational",
-      "title": "Islands Born From Ocean Fire: Hawaii's Volcano Chain",
+      "title": "America's River of Grass: Protecting the Florida Everglades",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 104.93,
+      "duration": 154.59,
       "source_mode": "gemini_aoede_natural_v32",
       "sentences": [
         {
           "idx": 1,
           "kind": "sentence",
-          "text": "Spread across fifteen hundred miles of ocean, the Hawaiian Islands curve on a map like an emerald necklace.",
-          "t0": 3.6,
-          "t1": 10.16
+          "text": "Across southern Florida stretches an expanse that resembles an endless pasture at first glance.",
+          "t0": 4.06,
+          "t1": 9.8
         },
         {
           "idx": 2,
           "kind": "sentence",
-          "text": "Unlike islands broken off from continents, every island in our fiftieth state rose straight up from the sea floor three miles below the waves.",
-          "t0": 10.16,
-          "t1": 18.72
+          "text": "Dip a canoe paddle beneath the grass blades, however, and you feel water gliding south toward the sea.",
+          "t0": 9.8,
+          "t1": 15.74
         },
         {
           "idx": 3,
           "kind": "sentence",
-          "text": "Volcanic cones built the chain across millions of years.",
-          "t0": 18.72,
-          "t1": 22.26
+          "text": "The Everglades is not a still swamp at all.",
+          "t0": 15.74,
+          "t1": 19.08
         },
         {
           "idx": 4,
           "kind": "sentence",
-          "text": "Earth's crust is split into shifting tectonic plates.",
-          "t0": 22.26,
-          "t1": 25.96
+          "text": "It is a fifty-mile-wide, six-inch-deep river creeping from Lake Okeechobee to Florida Bay at one hundred feet per hour.",
+          "t0": 19.08,
+          "t1": 27.36
         },
         {
           "idx": 5,
           "kind": "sentence",
-          "text": "Those rock slabs slide inch by inch across a hot layer below.",
-          "t0": 25.96,
-          "t1": 29.9
+          "text": "In 1947, writer Marjory Stoneman Douglas named this rare subtropical wetland America's \"river of grass.\"",
+          "t0": 27.36,
+          "t1": 33.28
         },
         {
           "idx": 6,
-          "kind": "sentence",
-          "text": "Under Hawaii burns a steady plume of heat called a hot spot.",
-          "t0": 29.9,
-          "t1": 32.84
+          "kind": "subhead",
+          "text": "Nine Connected Habitats and Rare Neighbors",
+          "t0": 33.28,
+          "t1": 36.3
         },
         {
           "idx": 7,
           "kind": "sentence",
-          "text": "While that plume stays in one spot, melted rock called magma pushes up through the Pacific Plate and pours out on the sea floor as red lava.",
-          "t0": 32.84,
-          "t1": 41.92
+          "text": "Designated a national park in 1947, the Everglades links nine habitats into one water filter.",
+          "t0": 36.3,
+          "t1": 42.74
         },
         {
           "idx": 8,
           "kind": "sentence",
-          "text": "Layer stacks upon layer until a volcanic summit breaks above the waves.",
-          "t0": 41.92,
-          "t1": 46.34
+          "text": "Sawgrass prairies, tree islands, cypress woods, and mangrove coasts shelter wildlife.",
+          "t0": 42.74,
+          "t1": 48.78
         },
         {
           "idx": 9,
           "kind": "sentence",
-          "text": "Basalt lava cooled into ridges along the ocean floor across millennia.",
-          "t0": 46.34,
-          "t1": 50.8
+          "text": "South Florida is the only spot on Earth where freshwater alligators and saltwater crocodiles swim side by side.",
+          "t0": 48.78,
+          "t1": 55.52
         },
         {
           "idx": 10,
           "kind": "sentence",
-          "text": "All the while, the sea plate glides northwest like a conveyor belt at three inches each year, roughly as fast as your fingernails grow.",
-          "t0": 50.8,
-          "t1": 58.63
+          "text": "During dry winter months, alligators excavate mud pools with their tails.",
+          "t0": 55.52,
+          "t1": 59.82
         },
         {
           "idx": 11,
           "kind": "sentence",
-          "text": "Bit by bit, it moves older islands off the fire plume, leaving room for the next island to rise behind it.",
-          "t0": 58.93,
-          "t1": 66.19
+          "text": "Those \"gator holes\" keep fish, turtles, and wading storks alive until summer rain returns.",
+          "t0": 59.82,
+          "t1": 66.75
         },
         {
           "idx": 12,
           "kind": "sentence",
-          "text": "That explains why the islands line up in age order from oldest in the northwest to youngest in the southeast.",
-          "t0": 66.19,
-          "t1": 72.85
+          "text": "Manatees graze seagrass in coastal bays, while panthers roam pine hills.",
+          "t0": 67.05,
+          "t1": 73.41
         },
         {
           "idx": 13,
           "kind": "sentence",
-          "text": "Cut off from rising magma, cones on Kauai and Oahu turned dormant eons ago.",
-          "t0": 72.85,
-          "t1": 78.29
+          "text": "Herons waded among reeds hunting minnows and frogs at sunrise.",
+          "t0": 73.41,
+          "t1": 78.71
         },
         {
           "idx": 14,
-          "kind": "sentence",
-          "text": "Across centuries of trade-wind rain, waterfalls weathered volcanic basalt into fertile soil filled with palms, tree ferns, and waterfalls.",
-          "t0": 78.29,
-          "t1": 87.65
+          "kind": "subhead",
+          "text": "Fixing Old Canals to Save Water",
+          "t0": 78.71,
+          "t1": 81.57
         },
         {
           "idx": 15,
           "kind": "sentence",
-          "text": "Back on Hawaii's southeastern island, active vents like Kilauea (kee-low-AY-uh) still pour glowing rock into steaming surf today, while a submarine volcano nearby builds the next Hawaiian island.",
-          "t0": 87.65,
-          "t1": 100.21
+          "text": "One hundred years ago, builders did not see how Florida towns and birds counted on that slow water.",
+          "t0": 81.57,
+          "t1": 90.11
         },
         {
           "idx": 16,
           "kind": "sentence",
-          "text": "Waves carved sea cliffs along coasts where volcanoes ceased erupting.",
-          "t0": 100.21,
-          "t1": 104.93
+          "text": "Crews dug over one thousand miles of canals and dirt walls to dry out half the marsh for farms and highways.",
+          "t0": 90.11,
+          "t1": 98.97
+        },
+        {
+          "idx": 17,
+          "kind": "sentence",
+          "text": "East-West highways also acted like dams blocking southern water flow.",
+          "t0": 98.97,
+          "t1": 104.79
+        },
+        {
+          "idx": 18,
+          "kind": "sentence",
+          "text": "Cut off from clean flow, wading-bird flocks shrank by ninety percent, saltwater crept into wells, and dozens of native animals grew threatened or endangered.",
+          "t0": 104.79,
+          "t1": 119.39
+        },
+        {
+          "idx": 19,
+          "kind": "sentence",
+          "text": "Engineers measured water levels at gauging stations across the marsh.",
+          "t0": 119.39,
+          "t1": 123.75
+        },
+        {
+          "idx": 20,
+          "kind": "sentence",
+          "text": "Today environmental engineers and biologists lead the biggest marsh restoration project in history.",
+          "t0": 123.75,
+          "t1": 131.95
+        },
+        {
+          "idx": 21,
+          "kind": "sentence",
+          "text": "Filling obsolete drainage canals and lifting miles of the Tamiami Trail highway onto elevated concrete skyway bridges lets clean water glide south again.",
+          "t0": 131.95,
+          "t1": 146.35
+        },
+        {
+          "idx": 22,
+          "kind": "sentence",
+          "text": "That innovative solution guards both wild sawgrass marshes and underground drinking aquifers for nine million residents.",
+          "t0": 146.35,
+          "t1": 154.59
         }
       ]
     },
@@ -2650,19 +2521,138 @@
           "t1": 113.67
         }
       ]
-    }
-  },
-  "openers": {
-    "u2_opener": {
-      "audio": "u2_opener.mp3",
-      "unit_num": 2,
+    },
+    "p110": {
+      "audio": "p110.mp3",
+      "folio": 110,
+      "folios": [
+        110,
+        111
+      ],
+      "strand": "informational",
+      "title": "Islands Born From Ocean Fire: Hawaii's Volcano Chain",
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 23.99,
-      "text": "Unit 2. Hammers, Axes & Tall-Tale Grit · American Frontier Folklore. Interpret bold tall-tale hyperbole and vivid frontier idioms in context. Separate tall-tale exaggeration from historical reality and compare two folk heroes. Write one playful exaggeration (hyperbole) describing a super-cold winter morning or a super-heavy backpack.",
-      "source_mode": "gemini_aoede_natural_v32"
-    },
+      "duration": 104.93,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 1,
+          "kind": "sentence",
+          "text": "Spread across fifteen hundred miles of ocean, the Hawaiian Islands curve on a map like an emerald necklace.",
+          "t0": 3.6,
+          "t1": 10.16
+        },
+        {
+          "idx": 2,
+          "kind": "sentence",
+          "text": "Unlike islands broken off from continents, every island in our fiftieth state rose straight up from the sea floor three miles below the waves.",
+          "t0": 10.16,
+          "t1": 18.72
+        },
+        {
+          "idx": 3,
+          "kind": "sentence",
+          "text": "Volcanic cones built the chain across millions of years.",
+          "t0": 18.72,
+          "t1": 22.26
+        },
+        {
+          "idx": 4,
+          "kind": "sentence",
+          "text": "Earth's crust is split into shifting tectonic plates.",
+          "t0": 22.26,
+          "t1": 25.96
+        },
+        {
+          "idx": 5,
+          "kind": "sentence",
+          "text": "Those rock slabs slide inch by inch across a hot layer below.",
+          "t0": 25.96,
+          "t1": 29.9
+        },
+        {
+          "idx": 6,
+          "kind": "sentence",
+          "text": "Under Hawaii burns a steady plume of heat called a hot spot.",
+          "t0": 29.9,
+          "t1": 32.84
+        },
+        {
+          "idx": 7,
+          "kind": "sentence",
+          "text": "While that plume stays in one spot, melted rock called magma pushes up through the Pacific Plate and pours out on the sea floor as red lava.",
+          "t0": 32.84,
+          "t1": 41.92
+        },
+        {
+          "idx": 8,
+          "kind": "sentence",
+          "text": "Layer stacks upon layer until a volcanic summit breaks above the waves.",
+          "t0": 41.92,
+          "t1": 46.34
+        },
+        {
+          "idx": 9,
+          "kind": "sentence",
+          "text": "Basalt lava cooled into ridges along the ocean floor across millennia.",
+          "t0": 46.34,
+          "t1": 50.8
+        },
+        {
+          "idx": 10,
+          "kind": "sentence",
+          "text": "All the while, the sea plate glides northwest like a conveyor belt at three inches each year, roughly as fast as your fingernails grow.",
+          "t0": 50.8,
+          "t1": 58.63
+        },
+        {
+          "idx": 11,
+          "kind": "sentence",
+          "text": "Bit by bit, it moves older islands off the fire plume, leaving room for the next island to rise behind it.",
+          "t0": 58.93,
+          "t1": 66.19
+        },
+        {
+          "idx": 12,
+          "kind": "sentence",
+          "text": "That explains why the islands line up in age order from oldest in the northwest to youngest in the southeast.",
+          "t0": 66.19,
+          "t1": 72.85
+        },
+        {
+          "idx": 13,
+          "kind": "sentence",
+          "text": "Cut off from rising magma, cones on Kauai and Oahu turned dormant eons ago.",
+          "t0": 72.85,
+          "t1": 78.29
+        },
+        {
+          "idx": 14,
+          "kind": "sentence",
+          "text": "Across centuries of trade-wind rain, waterfalls weathered volcanic basalt into fertile soil filled with palms, tree ferns, and waterfalls.",
+          "t0": 78.29,
+          "t1": 87.65
+        },
+        {
+          "idx": 15,
+          "kind": "sentence",
+          "text": "Back on Hawaii's southeastern island, active vents like Kilauea (kee-low-AY-uh) still pour glowing rock into steaming surf today, while a submarine volcano nearby builds the next Hawaiian island.",
+          "t0": 87.65,
+          "t1": 100.21
+        },
+        {
+          "idx": 16,
+          "kind": "sentence",
+          "text": "Waves carved sea cliffs along coasts where volcanoes ceased erupting.",
+          "t0": 100.21,
+          "t1": 104.93
+        }
+      ]
+    }
+  },
+  "openers": {
     "u1_opener": {
       "audio": "u1_opener.mp3",
       "unit_num": 1,
@@ -2673,14 +2663,14 @@
       "text": "Unit 1. Harbor Beacons & Bay Timber · Living American Symbols. Use contrast and cause-and-effect context clues to unlock unfamiliar historical vocabulary. Identify two main ideas, evaluate an author's claim, and trace chronological engineering. Name one historic monument, bridge, or traditional craft you admire and explain what it stands for in one complete sentence.",
       "source_mode": "gemini_aoede_natural_v32"
     },
-    "u4_opener": {
-      "audio": "u4_opener.mp3",
-      "unit_num": 4,
+    "u2_opener": {
+      "audio": "u2_opener.mp3",
+      "unit_num": 2,
       "voice": "Aoede",
       "model": "gemini-live-1",
       "rate": "+0%",
-      "duration": 22.43,
-      "text": "Unit 4. Council Fires & Woodland Stripes · Native Origin Myths. Distinguish nuanced character-trait pairs (proud vs. boastful, firm vs. domineering). Trace how character flaws and quiet courage drive two Indigenous woodland origin myths. Describe one time when calm persistence worked better than loud bragging to solve a disagreement.",
+      "duration": 23.99,
+      "text": "Unit 2. Hammers, Axes & Tall-Tale Grit · American Frontier Folklore. Interpret bold tall-tale hyperbole and vivid frontier idioms in context. Separate tall-tale exaggeration from historical reality and compare two folk heroes. Write one playful exaggeration (hyperbole) describing a super-cold winter morning or a super-heavy backpack.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u3_opener": {
@@ -2691,6 +2681,16 @@
       "rate": "+0%",
       "duration": 24.75,
       "text": "Unit 3. Founders, Flags & Proof · Testing Early American History. Decode civic and historical words built from classical roots (dem, gov, leg, cent). Separate Founding myths from documented precedents, affidavits, and dated records. Name two kinds of written primary-source proof (such as letters or receipts) that help historians verify past events.",
+      "source_mode": "gemini_aoede_natural_v32"
+    },
+    "u4_opener": {
+      "audio": "u4_opener.mp3",
+      "unit_num": 4,
+      "voice": "Aoede",
+      "model": "gemini-live-1",
+      "rate": "+0%",
+      "duration": 22.43,
+      "text": "Unit 4. Council Fires & Woodland Stripes · Native Origin Myths. Distinguish nuanced character-trait pairs (proud vs. boastful, firm vs. domineering). Trace how character flaws and quiet courage drive two Indigenous woodland origin myths. Describe one time when calm persistence worked better than loud bragging to solve a disagreement.",
       "source_mode": "gemini_aoede_natural_v32"
     },
     "u5_opener": {
@@ -2713,6 +2713,205 @@
       "text": "Unit 6. Winter Hush & Southern Sun · Classic Lyric Poetry. Analyze alliteration, consonance, personification, and ABABCC / XAXA stanza forms. Compare seasonal tone and imagery in Henry Wadsworth Longfellow and Paul Laurence Dunbar. Write one vivid sentence personifying either winter snow or a summer rainstorm as if it had human feelings.",
       "source_mode": "gemini_aoede_natural_v32"
     }
+  },
+  "p26": {
+    "audio": "p26.mp3",
+    "folio": 26,
+    "folios": [
+      26,
+      27
+    ],
+    "strand": "literature",
+    "title": "Paul Bunyan, Babe the Blue Ox, and the Great Lakes",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 137.74,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Around winter bunkhouse stoves from Maine to Minnesota, logging crews laughed over wild tales about lumberjack Paul Bunyan.",
+        "t0": 3.94,
+        "t1": 11.46
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Swapping bigger boasts each night kept camp spirits warm.",
+        "t0": 11.46,
+        "t1": 15.24
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Loggers swore five storks took turns carrying newborn Paul to his parents in Bangor, Maine.",
+        "t0": 15.24,
+        "t1": 21.02
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Within two weeks, the cheerful baby outgrew his cradle.",
+        "t0": 21.02,
+        "t1": 25.14
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "His father nailed planks together to build a floating cradle raft anchored off the coast.",
+        "t0": 25.14,
+        "t1": 30.3
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Whenever baby Paul kicked his feet, seventy-foot swells washed over harbor piers until captains begged his family to move into the pine woods.",
+        "t0": 30.3,
+        "t1": 38.86
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "Lumberjacks stacked flapjacks onto platters beside campfires before dawn.",
+        "t0": 38.86,
+        "t1": 43.66
+      },
+      {
+        "idx": 8,
+        "kind": "subhead",
+        "text": "The Winter of the Blue Snow",
+        "t0": 43.66,
+        "t1": 45.62
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Grown forty feet in height, Paul could fell ten pines with one sweep of his double-blade axe.",
+        "t0": 45.62,
+        "t1": 51.62
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "Brushing his beard took the top off a spruce tree.",
+        "t0": 51.62,
+        "t1": 54.84
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Marching west to Minnesota, Paul camped through the Winter of the Blue Snow.",
+        "t0": 54.84,
+        "t1": 59.9
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "That January turned so frigid that snow fell sky-blue.",
+        "t0": 59.9,
+        "t1": 63.5
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Even funnier, spoken words froze solid in midair.",
+        "t0": 63.8,
+        "t1": 67.06
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Workers had to carry frozen talk indoors and thaw it beside the stove before hearing what their friends had said.",
+        "t0": 67.06,
+        "t1": 72.96
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Trudging through drifts after a blizzard, Paul heard a snort under the ice and dug out an ox calf dyed sky-blue from nose to tail.",
+        "t0": 72.96,
+        "t1": 80.74
+      },
+      {
+        "idx": 16,
+        "kind": "subhead",
+        "text": "Babe's Appetite and Shaping America's Map",
+        "t0": 80.74,
+        "t1": 83.8
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "Warming the calf beside his fire, Paul named him Babe.",
+        "t0": 83.8,
+        "t1": 86.06
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Babe grew overnight until the span between his horns measured forty-two axe handles across.",
+        "t0": 86.06,
+        "t1": 92.56
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "He ate a whole ton of baled hay for breakfast, wire and all.",
+        "t0": 92.56,
+        "t1": 95.3
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Feeding Paul's giant camp took teamwork too.",
+        "t0": 95.3,
+        "t1": 96.4
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Seven cooks tied slabs of bacon onto their boots and skated back and forth across an acre-wide griddle to grease it for morning pancakes.",
+        "t0": 96.4,
+        "t1": 105.22
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "Whenever a twisty dirt logging road slowed down timber sleds, Paul hitched Babe's chain to one end.",
+        "t0": 105.22,
+        "t1": 111.52
+      },
+      {
+        "idx": 23,
+        "kind": "sentence",
+        "text": "Babe let out one thunderous bellow, leaned forward, and straightened it out into forty miles of straight highway.",
+        "t0": 111.52,
+        "t1": 117.74
+      },
+      {
+        "idx": 24,
+        "kind": "sentence",
+        "text": "Dragging his pickaxe across Arizona one afternoon, Paul even scratched out the Grand Canyon.",
+        "t0": 118.04,
+        "t1": 123.86
+      },
+      {
+        "idx": 25,
+        "kind": "sentence",
+        "text": "Later, when a July drought left Babe thirsty, Paul scooped five watering basins across the north, leaving behind the five Great Lakes on our map today.",
+        "t0": 123.86,
+        "t1": 133.5
+      },
+      {
+        "idx": 26,
+        "kind": "sentence",
+        "text": "Loggers told those yarns around bunkhouses from Maine to Oregon.",
+        "t0": 133.5,
+        "t1": 137.74
+      }
+    ]
   },
   "p10": {
     "audio": "p10.mp3",
@@ -2913,202 +3112,202 @@
       }
     ]
   },
-  "p26": {
-    "audio": "p26.mp3",
-    "folio": 26,
+  "p06": {
+    "audio": "p06.mp3",
+    "folio": 6,
     "folios": [
-      26,
-      27
+      6,
+      7
     ],
-    "strand": "literature",
-    "title": "Paul Bunyan, Babe the Blue Ox, and the Great Lakes",
+    "strand": "informational",
+    "title": "Torch Above the Harbor: Lady Liberty's Welcome",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 137.74,
+    "duration": 152.75,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Around winter bunkhouse stoves from Maine to Minnesota, logging crews laughed over wild tales about lumberjack Paul Bunyan.",
-        "t0": 3.94,
-        "t1": 11.46
+        "text": "Rising three hundred five feet above the blue waves of New York Harbor stands a robed woman holding a bright torch.",
+        "t0": 3.34,
+        "t1": 10.0
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Swapping bigger boasts each night kept camp spirits warm.",
-        "t0": 11.46,
-        "t1": 15.24
+        "text": "Her official name is Liberty Enlightening the World.",
+        "t0": 10.0,
+        "t1": 13.12
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Loggers swore five storks took turns carrying newborn Paul to his parents in Bangor, Maine.",
-        "t0": 15.24,
-        "t1": 21.02
+        "text": "People everywhere call her the Statue of Liberty, or Lady Liberty!",
+        "t0": 13.12,
+        "t1": 17.42
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Within two weeks, the cheerful baby outgrew his cradle.",
-        "t0": 21.02,
-        "t1": 25.14
+        "text": "Opened in October 1886, the monument arrived as a gift from the citizens of France.",
+        "t0": 17.42,
+        "t1": 23.06
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "His father nailed planks together to build a floating cradle raft anchored off the coast.",
-        "t0": 25.14,
-        "t1": 30.3
+        "text": "It celebrated one hundred years of American freedom, and a broken chain carved beside her sandals stood for the end of tyranny.",
+        "t0": 23.06,
+        "t1": 30.64
       },
       {
         "idx": 6,
         "kind": "sentence",
-        "text": "Whenever baby Paul kicked his feet, seventy-foot swells washed over harbor piers until captains begged his family to move into the pine woods.",
-        "t0": 30.3,
-        "t1": 38.86
+        "text": "Her left hand holds a stone tablet dated July 4, 1776.",
+        "t0": 30.64,
+        "t1": 35.1
       },
       {
         "idx": 7,
-        "kind": "sentence",
-        "text": "Lumberjacks stacked flapjacks onto platters beside campfires before dawn.",
-        "t0": 38.86,
-        "t1": 43.66
+        "kind": "subhead",
+        "text": "Copper Sheets, Iron Ribs, and School Pennies",
+        "t0": 35.1,
+        "t1": 37.66
       },
       {
         "idx": 8,
-        "kind": "subhead",
-        "text": "The Winter of the Blue Snow",
-        "t0": 43.66,
-        "t1": 45.62
+        "kind": "sentence",
+        "text": "French sculptor Frederic Bartholdi planned the giant figure.",
+        "t0": 37.66,
+        "t1": 42.54
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Grown forty feet in height, Paul could fell ten pines with one sweep of his double-blade axe.",
-        "t0": 45.62,
-        "t1": 51.62
+        "text": "Engineer Gustave Eiffel, who later built Paris's famous tower, designed her strong iron frame inside!",
+        "t0": 42.54,
+        "t1": 48.74
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "Brushing his beard took the top off a spruce tree.",
-        "t0": 51.62,
-        "t1": 54.84
+        "text": "Flexible iron bars let her copper skin sway safely in harbor gales.",
+        "t0": 48.74,
+        "t1": 53.16
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Marching west to Minnesota, Paul camped through the Winter of the Blue Snow.",
-        "t0": 54.84,
-        "t1": 59.9
+        "text": "Workers hammered three hundred thin copper sheets no thicker than two pennies.",
+        "t0": 53.16,
+        "t1": 57.76
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "That January turned so frigid that snow fell sky-blue.",
-        "t0": 59.9,
-        "t1": 63.5
+        "text": "After standing tall in Paris, the statue was taken apart piece by piece.",
+        "t0": 57.76,
+        "t1": 61.82
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Even funnier, spoken words froze solid in midair.",
-        "t0": 63.8,
-        "t1": 67.06
+        "text": "Crews packed the metal into two hundred crates and sailed them across the Atlantic Ocean!",
+        "t0": 62.12,
+        "t1": 67.72
       },
       {
         "idx": 14,
         "kind": "sentence",
-        "text": "Workers had to carry frozen talk indoors and thaw it beside the stove before hearing what their friends had said.",
-        "t0": 67.06,
-        "t1": 72.96
+        "text": "Meanwhile, American families and school kids sent spare nickels and pennies to build the granite pedestal waiting on Liberty Island.",
+        "t0": 67.72,
+        "t1": 76.86
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "Trudging through drifts after a blizzard, Paul heard a snort under the ice and dug out an ox calf dyed sky-blue from nose to tail.",
-        "t0": 72.96,
-        "t1": 80.74
+        "text": "Across thirty years of rain and sea spray, the brown metal turned pale sea-green.",
+        "t0": 76.86,
+        "t1": 80.36
       },
       {
         "idx": 16,
         "kind": "subhead",
-        "text": "Babe's Appetite and Shaping America's Map",
-        "t0": 80.74,
-        "t1": 83.8
+        "text": "Emma Lazarus and a Worldwide Welcome",
+        "t0": 80.36,
+        "t1": 83.14
       },
       {
         "idx": 17,
         "kind": "sentence",
-        "text": "Warming the calf beside his fire, Paul named him Babe.",
-        "t0": 83.8,
-        "t1": 86.06
+        "text": "Between 1892 and 1954, over twelve million hopeful immigrants sailed past her raised arm toward nearby Ellis Island.",
+        "t0": 83.14,
+        "t1": 90.96
       },
       {
         "idx": 18,
         "kind": "sentence",
-        "text": "Babe grew overnight until the span between his horns measured forty-two axe handles across.",
-        "t0": 86.06,
-        "t1": 92.56
+        "text": "Crowded onto ship decks, parents lifted children to spot their welcome to America.",
+        "t0": 90.96,
+        "t1": 96.24
       },
       {
         "idx": 19,
         "kind": "sentence",
-        "text": "He ate a whole ton of baled hay for breakfast, wire and all.",
-        "t0": 92.56,
-        "t1": 95.3
+        "text": "To raise funds for the base in 1883, New York poet Emma Lazarus wrote a sonnet titled \"The New Colossus.\"",
+        "t0": 96.24,
+        "t1": 103.02
       },
       {
         "idx": 20,
         "kind": "sentence",
-        "text": "Feeding Paul's giant camp took teamwork too.",
-        "t0": 95.3,
-        "t1": 96.4
+        "text": "Unlike monuments built to boast of conquest, her poem pictured a guardian welcoming newcomers.",
+        "t0": 103.02,
+        "t1": 109.14
       },
       {
         "idx": 21,
         "kind": "sentence",
-        "text": "Seven cooks tied slabs of bacon onto their boots and skated back and forth across an acre-wide griddle to grease it for morning pancakes.",
-        "t0": 96.4,
-        "t1": 105.22
+        "text": "In it, she named the statue \"Mother of Exiles\" and gave her a gentle voice: Ships sounded harbor whistles while passengers crowded railings to glimpse the statue.",
+        "t0": 109.14,
+        "t1": 119.22
       },
       {
         "idx": 22,
         "kind": "sentence",
-        "text": "Whenever a twisty dirt logging road slowed down timber sleds, Paul hitched Babe's chain to one end.",
-        "t0": 105.22,
-        "t1": 111.52
+        "text": "\"From her beacon-hand glows world-wide welcome.",
+        "t0": 119.22,
+        "t1": 122.57
       },
       {
         "idx": 23,
         "kind": "sentence",
-        "text": "Babe let out one thunderous bellow, leaned forward, and straightened it out into forty miles of straight highway.",
-        "t0": 111.52,
-        "t1": 117.74
+        "text": "She added, \"Give me your tired, your poor, your huddled masses yearning to breathe free.",
+        "t0": 122.87,
+        "t1": 129.03
       },
       {
         "idx": 24,
         "kind": "sentence",
-        "text": "Dragging his pickaxe across Arizona one afternoon, Paul even scratched out the Grand Canyon.",
-        "t0": 118.04,
-        "t1": 123.86
+        "text": "Send these, the homeless, tempest-tost to me, I lift my lamp beside the golden door!'\"",
+        "t0": 129.03,
+        "t1": 135.07
       },
       {
         "idx": 25,
         "kind": "sentence",
-        "text": "Later, when a July drought left Babe thirsty, Paul scooped five watering basins across the north, leaving behind the five Great Lakes on our map today.",
-        "t0": 123.86,
-        "t1": 133.5
+        "text": "Cast in bronze inside the granite pedestal in 1903, those unforgettable lines transformed an international monument into an enduring emblem of humanitarian welcome.",
+        "t0": 135.07,
+        "t1": 145.17
       },
       {
         "idx": 26,
         "kind": "sentence",
-        "text": "Loggers told those yarns around bunkhouses from Maine to Oregon.",
-        "t0": 133.5,
-        "t1": 137.74
+        "text": "Even today, museum visitors read Lazarus's inscription and remember that courage and human hope shine brighter than fear.",
+        "t0": 145.17,
+        "t1": 152.75
       }
     ]
   },
@@ -3322,205 +3521,6 @@
         "text": "Lifting both hammers in triumph as workers cheered his name across the valley, brave John Henry became an enduring legend of human pride and heart.",
         "t0": 144.13,
         "t1": 153.17
-      }
-    ]
-  },
-  "p06": {
-    "audio": "p06.mp3",
-    "folio": 6,
-    "folios": [
-      6,
-      7
-    ],
-    "strand": "informational",
-    "title": "Torch Above the Harbor: Lady Liberty's Welcome",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 152.75,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "Rising three hundred five feet above the blue waves of New York Harbor stands a robed woman holding a bright torch.",
-        "t0": 3.34,
-        "t1": 10.0
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "Her official name is Liberty Enlightening the World.",
-        "t0": 10.0,
-        "t1": 13.12
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "People everywhere call her the Statue of Liberty, or Lady Liberty!",
-        "t0": 13.12,
-        "t1": 17.42
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Opened in October 1886, the monument arrived as a gift from the citizens of France.",
-        "t0": 17.42,
-        "t1": 23.06
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "It celebrated one hundred years of American freedom, and a broken chain carved beside her sandals stood for the end of tyranny.",
-        "t0": 23.06,
-        "t1": 30.64
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "Her left hand holds a stone tablet dated July 4, 1776.",
-        "t0": 30.64,
-        "t1": 35.1
-      },
-      {
-        "idx": 7,
-        "kind": "subhead",
-        "text": "Copper Sheets, Iron Ribs, and School Pennies",
-        "t0": 35.1,
-        "t1": 37.66
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "French sculptor Frederic Bartholdi planned the giant figure.",
-        "t0": 37.66,
-        "t1": 42.54
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Engineer Gustave Eiffel, who later built Paris's famous tower, designed her strong iron frame inside!",
-        "t0": 42.54,
-        "t1": 48.74
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Flexible iron bars let her copper skin sway safely in harbor gales.",
-        "t0": 48.74,
-        "t1": 53.16
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "Workers hammered three hundred thin copper sheets no thicker than two pennies.",
-        "t0": 53.16,
-        "t1": 57.76
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "After standing tall in Paris, the statue was taken apart piece by piece.",
-        "t0": 57.76,
-        "t1": 61.82
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Crews packed the metal into two hundred crates and sailed them across the Atlantic Ocean!",
-        "t0": 62.12,
-        "t1": 67.72
-      },
-      {
-        "idx": 14,
-        "kind": "sentence",
-        "text": "Meanwhile, American families and school kids sent spare nickels and pennies to build the granite pedestal waiting on Liberty Island.",
-        "t0": 67.72,
-        "t1": 76.86
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "Across thirty years of rain and sea spray, the brown metal turned pale sea-green.",
-        "t0": 76.86,
-        "t1": 80.36
-      },
-      {
-        "idx": 16,
-        "kind": "subhead",
-        "text": "Emma Lazarus and a Worldwide Welcome",
-        "t0": 80.36,
-        "t1": 83.14
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "Between 1892 and 1954, over twelve million hopeful immigrants sailed past her raised arm toward nearby Ellis Island.",
-        "t0": 83.14,
-        "t1": 90.96
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Crowded onto ship decks, parents lifted children to spot their welcome to America.",
-        "t0": 90.96,
-        "t1": 96.24
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "To raise funds for the base in 1883, New York poet Emma Lazarus wrote a sonnet titled \"The New Colossus.\"",
-        "t0": 96.24,
-        "t1": 103.02
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Unlike monuments built to boast of conquest, her poem pictured a guardian welcoming newcomers.",
-        "t0": 103.02,
-        "t1": 109.14
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "In it, she named the statue \"Mother of Exiles\" and gave her a gentle voice: Ships sounded harbor whistles while passengers crowded railings to glimpse the statue.",
-        "t0": 109.14,
-        "t1": 119.22
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "\"From her beacon-hand glows world-wide welcome.",
-        "t0": 119.22,
-        "t1": 122.57
-      },
-      {
-        "idx": 23,
-        "kind": "sentence",
-        "text": "She added, \"Give me your tired, your poor, your huddled masses yearning to breathe free.",
-        "t0": 122.87,
-        "t1": 129.03
-      },
-      {
-        "idx": 24,
-        "kind": "sentence",
-        "text": "Send these, the homeless, tempest-tost to me, I lift my lamp beside the golden door!'\"",
-        "t0": 129.03,
-        "t1": 135.07
-      },
-      {
-        "idx": 25,
-        "kind": "sentence",
-        "text": "Cast in bronze inside the granite pedestal in 1903, those unforgettable lines transformed an international monument into an enduring emblem of humanitarian welcome.",
-        "t0": 135.07,
-        "t1": 145.17
-      },
-      {
-        "idx": 26,
-        "kind": "sentence",
-        "text": "Even today, museum visitors read Lazarus's inscription and remember that courage and human hope shine brighter than fear.",
-        "t0": 145.17,
-        "t1": 152.75
       }
     ]
   },
@@ -4406,106 +4406,6 @@
       }
     ]
   },
-  "p95": {
-    "audio": "p95.mp3",
-    "folio": 95,
-    "folios": [
-      95
-    ],
-    "strand": "literature",
-    "title": "Summer in the South",
-    "voice": "Aoede",
-    "model": "gemini-live-1",
-    "rate": "+0%",
-    "duration": 31.3,
-    "source_mode": "gemini_aoede_natural_v32",
-    "sentences": [
-      {
-        "idx": 1,
-        "kind": "sentence",
-        "text": "The Oriole sings in the greening grove",
-        "t0": 1.56,
-        "t1": 3.98
-      },
-      {
-        "idx": 2,
-        "kind": "sentence",
-        "text": "As if he were half-way waiting,",
-        "t0": 3.98,
-        "t1": 6.34
-      },
-      {
-        "idx": 3,
-        "kind": "sentence",
-        "text": "The rosebuds peep from their hoods of green,",
-        "t0": 6.34,
-        "t1": 9.26
-      },
-      {
-        "idx": 4,
-        "kind": "sentence",
-        "text": "Timid, and hesitating.",
-        "t0": 9.26,
-        "t1": 10.96
-      },
-      {
-        "idx": 5,
-        "kind": "sentence",
-        "text": "The rain comes down in a torrent sweep",
-        "t0": 10.96,
-        "t1": 13.7
-      },
-      {
-        "idx": 6,
-        "kind": "sentence",
-        "text": "And the nights smell warm and piney,",
-        "t0": 13.7,
-        "t1": 16.32
-      },
-      {
-        "idx": 7,
-        "kind": "sentence",
-        "text": "The garden thrives, but the tender shoots",
-        "t0": 16.32,
-        "t1": 20.38
-      },
-      {
-        "idx": 8,
-        "kind": "sentence",
-        "text": "Are yellow-green and tiny.",
-        "t0": 20.38,
-        "t1": 20.8
-      },
-      {
-        "idx": 9,
-        "kind": "sentence",
-        "text": "Then a flash of sun on a waiting hill,",
-        "t0": 20.8,
-        "t1": 23.44
-      },
-      {
-        "idx": 10,
-        "kind": "sentence",
-        "text": "Streams laugh that erst were quiet,",
-        "t0": 23.44,
-        "t1": 26.22
-      },
-      {
-        "idx": 11,
-        "kind": "sentence",
-        "text": "The sky smiles down with a dazzling blue",
-        "t0": 26.22,
-        "t1": 28.9
-      },
-      {
-        "idx": 12,
-        "kind": "sentence",
-        "text": "And the woods run mad with riot.",
-        "t0": 28.9,
-        "t1": 31.3
-      }
-    ]
-  },
   "p66": {
     "audio": "p66.mp3",
     "folio": 66,
@@ -4705,174 +4605,103 @@
       }
     ]
   },
-  "p82": {
-    "audio": "p82.mp3",
-    "folio": 82,
+  "p95": {
+    "audio": "p95.mp3",
+    "folio": 95,
     "folios": [
-      82,
-      83
+      95
     ],
-    "strand": "informational",
-    "title": "America's River of Grass: Protecting the Florida Everglades",
+    "strand": "literature",
+    "title": "Summer in the South",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 154.59,
+    "duration": 31.3,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Across southern Florida stretches an expanse that resembles an endless pasture at first glance.",
-        "t0": 4.06,
-        "t1": 9.8
+        "text": "The Oriole sings in the greening grove",
+        "t0": 1.56,
+        "t1": 3.98
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Dip a canoe paddle beneath the grass blades, however, and you feel water gliding south toward the sea.",
-        "t0": 9.8,
-        "t1": 15.74
+        "text": "As if he were half-way waiting,",
+        "t0": 3.98,
+        "t1": 6.34
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "The Everglades is not a still swamp at all.",
-        "t0": 15.74,
-        "t1": 19.08
+        "text": "The rosebuds peep from their hoods of green,",
+        "t0": 6.34,
+        "t1": 9.26
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "It is a fifty-mile-wide, six-inch-deep river creeping from Lake Okeechobee to Florida Bay at one hundred feet per hour.",
-        "t0": 19.08,
-        "t1": 27.36
+        "text": "Timid, and hesitating.",
+        "t0": 9.26,
+        "t1": 10.96
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "In 1947, writer Marjory Stoneman Douglas named this rare subtropical wetland America's \"river of grass.\"",
-        "t0": 27.36,
-        "t1": 33.28
+        "text": "The rain comes down in a torrent sweep",
+        "t0": 10.96,
+        "t1": 13.7
       },
       {
         "idx": 6,
-        "kind": "subhead",
-        "text": "Nine Connected Habitats and Rare Neighbors",
-        "t0": 33.28,
-        "t1": 36.3
+        "kind": "sentence",
+        "text": "And the nights smell warm and piney,",
+        "t0": 13.7,
+        "t1": 16.32
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "Designated a national park in 1947, the Everglades links nine habitats into one water filter.",
-        "t0": 36.3,
-        "t1": 42.74
+        "text": "The garden thrives, but the tender shoots",
+        "t0": 16.32,
+        "t1": 20.38
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Sawgrass prairies, tree islands, cypress woods, and mangrove coasts shelter wildlife.",
-        "t0": 42.74,
-        "t1": 48.78
+        "text": "Are yellow-green and tiny.",
+        "t0": 20.38,
+        "t1": 20.8
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "South Florida is the only spot on Earth where freshwater alligators and saltwater crocodiles swim side by side.",
-        "t0": 48.78,
-        "t1": 55.52
+        "text": "Then a flash of sun on a waiting hill,",
+        "t0": 20.8,
+        "t1": 23.44
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "During dry winter months, alligators excavate mud pools with their tails.",
-        "t0": 55.52,
-        "t1": 59.82
+        "text": "Streams laugh that erst were quiet,",
+        "t0": 23.44,
+        "t1": 26.22
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Those \"gator holes\" keep fish, turtles, and wading storks alive until summer rain returns.",
-        "t0": 59.82,
-        "t1": 66.75
+        "text": "The sky smiles down with a dazzling blue",
+        "t0": 26.22,
+        "t1": 28.9
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "Manatees graze seagrass in coastal bays, while panthers roam pine hills.",
-        "t0": 67.05,
-        "t1": 73.41
-      },
-      {
-        "idx": 13,
-        "kind": "sentence",
-        "text": "Herons waded among reeds hunting minnows and frogs at sunrise.",
-        "t0": 73.41,
-        "t1": 78.71
-      },
-      {
-        "idx": 14,
-        "kind": "subhead",
-        "text": "Fixing Old Canals to Save Water",
-        "t0": 78.71,
-        "t1": 81.57
-      },
-      {
-        "idx": 15,
-        "kind": "sentence",
-        "text": "One hundred years ago, builders did not see how Florida towns and birds counted on that slow water.",
-        "t0": 81.57,
-        "t1": 90.11
-      },
-      {
-        "idx": 16,
-        "kind": "sentence",
-        "text": "Crews dug over one thousand miles of canals and dirt walls to dry out half the marsh for farms and highways.",
-        "t0": 90.11,
-        "t1": 98.97
-      },
-      {
-        "idx": 17,
-        "kind": "sentence",
-        "text": "East-West highways also acted like dams blocking southern water flow.",
-        "t0": 98.97,
-        "t1": 104.79
-      },
-      {
-        "idx": 18,
-        "kind": "sentence",
-        "text": "Cut off from clean flow, wading-bird flocks shrank by ninety percent, saltwater crept into wells, and dozens of native animals grew threatened or endangered.",
-        "t0": 104.79,
-        "t1": 119.39
-      },
-      {
-        "idx": 19,
-        "kind": "sentence",
-        "text": "Engineers measured water levels at gauging stations across the marsh.",
-        "t0": 119.39,
-        "t1": 123.75
-      },
-      {
-        "idx": 20,
-        "kind": "sentence",
-        "text": "Today environmental engineers and biologists lead the biggest marsh restoration project in history.",
-        "t0": 123.75,
-        "t1": 131.95
-      },
-      {
-        "idx": 21,
-        "kind": "sentence",
-        "text": "Filling obsolete drainage canals and lifting miles of the Tamiami Trail highway onto elevated concrete skyway bridges lets clean water glide south again.",
-        "t0": 131.95,
-        "t1": 146.35
-      },
-      {
-        "idx": 22,
-        "kind": "sentence",
-        "text": "That innovative solution guards both wild sawgrass marshes and underground drinking aquifers for nine million residents.",
-        "t0": 146.35,
-        "t1": 154.59
+        "text": "And the woods run mad with riot.",
+        "t0": 28.9,
+        "t1": 31.3
       }
     ]
   },
@@ -5075,132 +4904,174 @@
       }
     ]
   },
-  "p110": {
-    "audio": "p110.mp3",
-    "folio": 110,
+  "p82": {
+    "audio": "p82.mp3",
+    "folio": 82,
     "folios": [
-      110,
-      111
+      82,
+      83
     ],
     "strand": "informational",
-    "title": "Islands Born From Ocean Fire: Hawaii's Volcano Chain",
+    "title": "America's River of Grass: Protecting the Florida Everglades",
     "voice": "Aoede",
     "model": "gemini-live-1",
     "rate": "+0%",
-    "duration": 104.93,
+    "duration": 154.59,
     "source_mode": "gemini_aoede_natural_v32",
     "sentences": [
       {
         "idx": 1,
         "kind": "sentence",
-        "text": "Spread across fifteen hundred miles of ocean, the Hawaiian Islands curve on a map like an emerald necklace.",
-        "t0": 3.6,
-        "t1": 10.16
+        "text": "Across southern Florida stretches an expanse that resembles an endless pasture at first glance.",
+        "t0": 4.06,
+        "t1": 9.8
       },
       {
         "idx": 2,
         "kind": "sentence",
-        "text": "Unlike islands broken off from continents, every island in our fiftieth state rose straight up from the sea floor three miles below the waves.",
-        "t0": 10.16,
-        "t1": 18.72
+        "text": "Dip a canoe paddle beneath the grass blades, however, and you feel water gliding south toward the sea.",
+        "t0": 9.8,
+        "t1": 15.74
       },
       {
         "idx": 3,
         "kind": "sentence",
-        "text": "Volcanic cones built the chain across millions of years.",
-        "t0": 18.72,
-        "t1": 22.26
+        "text": "The Everglades is not a still swamp at all.",
+        "t0": 15.74,
+        "t1": 19.08
       },
       {
         "idx": 4,
         "kind": "sentence",
-        "text": "Earth's crust is split into shifting tectonic plates.",
-        "t0": 22.26,
-        "t1": 25.96
+        "text": "It is a fifty-mile-wide, six-inch-deep river creeping from Lake Okeechobee to Florida Bay at one hundred feet per hour.",
+        "t0": 19.08,
+        "t1": 27.36
       },
       {
         "idx": 5,
         "kind": "sentence",
-        "text": "Those rock slabs slide inch by inch across a hot layer below.",
-        "t0": 25.96,
-        "t1": 29.9
+        "text": "In 1947, writer Marjory Stoneman Douglas named this rare subtropical wetland America's \"river of grass.\"",
+        "t0": 27.36,
+        "t1": 33.28
       },
       {
         "idx": 6,
-        "kind": "sentence",
-        "text": "Under Hawaii burns a steady plume of heat called a hot spot.",
-        "t0": 29.9,
-        "t1": 32.84
+        "kind": "subhead",
+        "text": "Nine Connected Habitats and Rare Neighbors",
+        "t0": 33.28,
+        "t1": 36.3
       },
       {
         "idx": 7,
         "kind": "sentence",
-        "text": "While that plume stays in one spot, melted rock called magma pushes up through the Pacific Plate and pours out on the sea floor as red lava.",
-        "t0": 32.84,
-        "t1": 41.92
+        "text": "Designated a national park in 1947, the Everglades links nine habitats into one water filter.",
+        "t0": 36.3,
+        "t1": 42.74
       },
       {
         "idx": 8,
         "kind": "sentence",
-        "text": "Layer stacks upon layer until a volcanic summit breaks above the waves.",
-        "t0": 41.92,
-        "t1": 46.34
+        "text": "Sawgrass prairies, tree islands, cypress woods, and mangrove coasts shelter wildlife.",
+        "t0": 42.74,
+        "t1": 48.78
       },
       {
         "idx": 9,
         "kind": "sentence",
-        "text": "Basalt lava cooled into ridges along the ocean floor across millennia.",
-        "t0": 46.34,
-        "t1": 50.8
+        "text": "South Florida is the only spot on Earth where freshwater alligators and saltwater crocodiles swim side by side.",
+        "t0": 48.78,
+        "t1": 55.52
       },
       {
         "idx": 10,
         "kind": "sentence",
-        "text": "All the while, the sea plate glides northwest like a conveyor belt at three inches each year, roughly as fast as your fingernails grow.",
-        "t0": 50.8,
-        "t1": 58.63
+        "text": "During dry winter months, alligators excavate mud pools with their tails.",
+        "t0": 55.52,
+        "t1": 59.82
       },
       {
         "idx": 11,
         "kind": "sentence",
-        "text": "Bit by bit, it moves older islands off the fire plume, leaving room for the next island to rise behind it.",
-        "t0": 58.93,
-        "t1": 66.19
+        "text": "Those \"gator holes\" keep fish, turtles, and wading storks alive until summer rain returns.",
+        "t0": 59.82,
+        "t1": 66.75
       },
       {
         "idx": 12,
         "kind": "sentence",
-        "text": "That explains why the islands line up in age order from oldest in the northwest to youngest in the southeast.",
-        "t0": 66.19,
-        "t1": 72.85
+        "text": "Manatees graze seagrass in coastal bays, while panthers roam pine hills.",
+        "t0": 67.05,
+        "t1": 73.41
       },
       {
         "idx": 13,
         "kind": "sentence",
-        "text": "Cut off from rising magma, cones on Kauai and Oahu turned dormant eons ago.",
-        "t0": 72.85,
-        "t1": 78.29
+        "text": "Herons waded among reeds hunting minnows and frogs at sunrise.",
+        "t0": 73.41,
+        "t1": 78.71
       },
       {
         "idx": 14,
-        "kind": "sentence",
-        "text": "Across centuries of trade-wind rain, waterfalls weathered volcanic basalt into fertile soil filled with palms, tree ferns, and waterfalls.",
-        "t0": 78.29,
-        "t1": 87.65
+        "kind": "subhead",
+        "text": "Fixing Old Canals to Save Water",
+        "t0": 78.71,
+        "t1": 81.57
       },
       {
         "idx": 15,
         "kind": "sentence",
-        "text": "Back on Hawaii's southeastern island, active vents like Kilauea (kee-low-AY-uh) still pour glowing rock into steaming surf today, while a submarine volcano nearby builds the next Hawaiian island.",
-        "t0": 87.65,
-        "t1": 100.21
+        "text": "One hundred years ago, builders did not see how Florida towns and birds counted on that slow water.",
+        "t0": 81.57,
+        "t1": 90.11
       },
       {
         "idx": 16,
         "kind": "sentence",
-        "text": "Waves carved sea cliffs along coasts where volcanoes ceased erupting.",
-        "t0": 100.21,
-        "t1": 104.93
+        "text": "Crews dug over one thousand miles of canals and dirt walls to dry out half the marsh for farms and highways.",
+        "t0": 90.11,
+        "t1": 98.97
+      },
+      {
+        "idx": 17,
+        "kind": "sentence",
+        "text": "East-West highways also acted like dams blocking southern water flow.",
+        "t0": 98.97,
+        "t1": 104.79
+      },
+      {
+        "idx": 18,
+        "kind": "sentence",
+        "text": "Cut off from clean flow, wading-bird flocks shrank by ninety percent, saltwater crept into wells, and dozens of native animals grew threatened or endangered.",
+        "t0": 104.79,
+        "t1": 119.39
+      },
+      {
+        "idx": 19,
+        "kind": "sentence",
+        "text": "Engineers measured water levels at gauging stations across the marsh.",
+        "t0": 119.39,
+        "t1": 123.75
+      },
+      {
+        "idx": 20,
+        "kind": "sentence",
+        "text": "Today environmental engineers and biologists lead the biggest marsh restoration project in history.",
+        "t0": 123.75,
+        "t1": 131.95
+      },
+      {
+        "idx": 21,
+        "kind": "sentence",
+        "text": "Filling obsolete drainage canals and lifting miles of the Tamiami Trail highway onto elevated concrete skyway bridges lets clean water glide south again.",
+        "t0": 131.95,
+        "t1": 146.35
+      },
+      {
+        "idx": 22,
+        "kind": "sentence",
+        "text": "That innovative solution guards both wild sawgrass marshes and underground drinking aquifers for nine million residents.",
+        "t0": 146.35,
+        "t1": 154.59
       }
     ]
   },
@@ -5358,6 +5229,135 @@
         "text": "Together, over three million preserved fossils help scientists map the exact climate, plants, and food webs of Ice Age California today.",
         "t0": 105.51,
         "t1": 113.67
+      }
+    ]
+  },
+  "p110": {
+    "audio": "p110.mp3",
+    "folio": 110,
+    "folios": [
+      110,
+      111
+    ],
+    "strand": "informational",
+    "title": "Islands Born From Ocean Fire: Hawaii's Volcano Chain",
+    "voice": "Aoede",
+    "model": "gemini-live-1",
+    "rate": "+0%",
+    "duration": 104.93,
+    "source_mode": "gemini_aoede_natural_v32",
+    "sentences": [
+      {
+        "idx": 1,
+        "kind": "sentence",
+        "text": "Spread across fifteen hundred miles of ocean, the Hawaiian Islands curve on a map like an emerald necklace.",
+        "t0": 3.6,
+        "t1": 10.16
+      },
+      {
+        "idx": 2,
+        "kind": "sentence",
+        "text": "Unlike islands broken off from continents, every island in our fiftieth state rose straight up from the sea floor three miles below the waves.",
+        "t0": 10.16,
+        "t1": 18.72
+      },
+      {
+        "idx": 3,
+        "kind": "sentence",
+        "text": "Volcanic cones built the chain across millions of years.",
+        "t0": 18.72,
+        "t1": 22.26
+      },
+      {
+        "idx": 4,
+        "kind": "sentence",
+        "text": "Earth's crust is split into shifting tectonic plates.",
+        "t0": 22.26,
+        "t1": 25.96
+      },
+      {
+        "idx": 5,
+        "kind": "sentence",
+        "text": "Those rock slabs slide inch by inch across a hot layer below.",
+        "t0": 25.96,
+        "t1": 29.9
+      },
+      {
+        "idx": 6,
+        "kind": "sentence",
+        "text": "Under Hawaii burns a steady plume of heat called a hot spot.",
+        "t0": 29.9,
+        "t1": 32.84
+      },
+      {
+        "idx": 7,
+        "kind": "sentence",
+        "text": "While that plume stays in one spot, melted rock called magma pushes up through the Pacific Plate and pours out on the sea floor as red lava.",
+        "t0": 32.84,
+        "t1": 41.92
+      },
+      {
+        "idx": 8,
+        "kind": "sentence",
+        "text": "Layer stacks upon layer until a volcanic summit breaks above the waves.",
+        "t0": 41.92,
+        "t1": 46.34
+      },
+      {
+        "idx": 9,
+        "kind": "sentence",
+        "text": "Basalt lava cooled into ridges along the ocean floor across millennia.",
+        "t0": 46.34,
+        "t1": 50.8
+      },
+      {
+        "idx": 10,
+        "kind": "sentence",
+        "text": "All the while, the sea plate glides northwest like a conveyor belt at three inches each year, roughly as fast as your fingernails grow.",
+        "t0": 50.8,
+        "t1": 58.63
+      },
+      {
+        "idx": 11,
+        "kind": "sentence",
+        "text": "Bit by bit, it moves older islands off the fire plume, leaving room for the next island to rise behind it.",
+        "t0": 58.93,
+        "t1": 66.19
+      },
+      {
+        "idx": 12,
+        "kind": "sentence",
+        "text": "That explains why the islands line up in age order from oldest in the northwest to youngest in the southeast.",
+        "t0": 66.19,
+        "t1": 72.85
+      },
+      {
+        "idx": 13,
+        "kind": "sentence",
+        "text": "Cut off from rising magma, cones on Kauai and Oahu turned dormant eons ago.",
+        "t0": 72.85,
+        "t1": 78.29
+      },
+      {
+        "idx": 14,
+        "kind": "sentence",
+        "text": "Across centuries of trade-wind rain, waterfalls weathered volcanic basalt into fertile soil filled with palms, tree ferns, and waterfalls.",
+        "t0": 78.29,
+        "t1": 87.65
+      },
+      {
+        "idx": 15,
+        "kind": "sentence",
+        "text": "Back on Hawaii's southeastern island, active vents like Kilauea (kee-low-AY-uh) still pour glowing rock into steaming surf today, while a submarine volcano nearby builds the next Hawaiian island.",
+        "t0": 87.65,
+        "t1": 100.21
+      },
+      {
+        "idx": 16,
+        "kind": "sentence",
+        "text": "Waves carved sea cliffs along coasts where volcanoes ceased erupting.",
+        "t0": 100.21,
+        "t1": 104.93
       }
     ]
   }

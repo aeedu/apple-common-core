@@ -663,7 +663,7 @@
             <div style="font-size:12px;font-weight:800;color:var(--col);text-transform:uppercase;letter-spacing:0.06em;">Book ${escH(BOOK_DATA.code)} &middot; Assigned Pages pp. ${range.start}&ndash;${range.end} (${pages.length} ${pages.length===1?'Page':'Pages'})</div>
             <h1 style="margin:2px 0 0;font-family:'SourceSerif4',Georgia,serif;font-size:23px;">${escH(titleTxt)}</h1>
           </div>
-          <a class="btn" href="./${BOOK_DATA.code.toLowerCase()}.html">Open Audio &amp; Video Hub &nearr;</a>
+          <a class="btn" href="./${(BOOK_DATA.hub_dir_slug || BOOK_DATA.code.toLowerCase()).replace(/_/g, '-')}.html">Open Audio &amp; Video Hub &nearr;</a>
         </div>
         ${noteHtml}
       `;
@@ -678,7 +678,7 @@
         let passageHtml = '';
         if (hasReading) {
           const audioFolio = pg.page_type === 'reading_cont' ? (pg.folio - 1) : pg.folio;
-          const mp3Path = `./hub_${BOOK_DATA.code.toLowerCase()}/audio/p${String(audioFolio).padStart(2, '0')}.mp3`;
+          const mp3Path = `./hub_${(BOOK_DATA.hub_dir_slug || BOOK_DATA.code.toLowerCase())}/audio/p${String(audioFolio).padStart(2, '0')}.mp3`;
           const titleBar = pg.title ? `
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
               <div>
@@ -876,7 +876,7 @@
 
     async function boot() {
       const params = new URLSearchParams(window.location.search);
-      const bookLow = (params.get('book') || '3a').toLowerCase().replace(/[^a-z0-9]/g, '');
+      const bookLow = (params.get('book') || '3a').toLowerCase().replace(/[^a-z0-9_-]/g, '').replace(/-/g, '_');
       try {
         const resp = await fetch(`./hub_${bookLow}/assign_pages.json`);
         if (!resp.ok) throw new Error('HTTP ' + resp.status);
@@ -890,11 +890,11 @@
       document.documentElement.style.setProperty('--tint', BOOK_DATA.tint);
       document.body.classList.toggle('is-k2', !!BOOK_DATA.is_k2);
       document.body.classList.toggle('is-k1', !!BOOK_DATA.use_staves);
-      document.getElementById('backBookLink').href = `./${BOOK_DATA.code.toLowerCase()}.html`;
+      document.getElementById('backBookLink').href = `./${(BOOK_DATA.hub_dir_slug || BOOK_DATA.code.toLowerCase()).replace(/_/g, '-')}.html`;
 
       const range = parseTargetRange(BOOK_DATA);
       window._ASSIGN_RANGE = range;
-      ASSIGN_KEY = `apple_cc_work_v1_${BOOK_DATA.code}_${range.start}_${range.end}`;
+      ASSIGN_KEY = `apple_cc_work_v1_${(BOOK_DATA.hub_dir_slug || BOOK_DATA.code)}_${range.start}_${range.end}`;
       loadSavedState();
       renderAssignedPages(range);
     }

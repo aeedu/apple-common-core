@@ -1,5 +1,6 @@
 {
   "code": "1A",
+  "hub_dir_slug": "1a",
   "short_title": "Long Vowels, Fables & Everyday Discoveries",
   "theme_italic": "Long Vowels, Fables & Everyday Discoveries",
   "stage_caption": "AE Edu · Common Core · 1A",
@@ -791,7 +792,7 @@
       "blocks": [
         {
           "type": "skill_pill",
-          "text": "Part B · Proofread a Craft Note — 8. Circle four words in the note that need M.I.N.T.S. capital letters."
+          "text": "Part B · Proofread a Craft Note — 8. Circle five words in the note that need M.I.N.T.S. capital letters."
         },
         {
           "type": "skill_pill",
@@ -873,7 +874,7 @@
           "stages": [
             {
               "stage": "1. First (What do you get ready first?):",
-              "starter": "First, lay",
+              "starter": "First,",
               "lines": 2
             },
             {
