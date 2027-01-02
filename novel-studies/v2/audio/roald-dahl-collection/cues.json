@@ -7,63 +7,63 @@
     "1": {
       "unit": 1,
       "chapters": "Book 1 · Part 1",
-      "title": "The Farm Next Door & Mrs. Winter's Cat Whiskers",
+      "title": "The Farm Next Door, Mrs. Winter & The Magic Flash",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U01.mp3",
-      "story_so_far_dur": 33.691,
+      "story_so_far_dur": 47.131,
       "story_so_far_cues": [
         {
           "idx": 0,
           "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 1, Book 1 · Part 1: The Farm Next Door & Mrs. Winter's Cat Whiskers.",
+          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 1, Book 1 · Part 1: The Farm Next Door, Mrs. Winter & The Magic Flash.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 13.14
+          "t1": 14.12
         },
         {
           "idx": 1,
           "kind": "body",
-          "text": "An eight-year-old girl lives next to Philip and William Gregg.",
+          "text": "An eight-year-old girl lives next to Philip and William Gregg, who hunt wild birds with Mr.",
           "is_body": true,
-          "t0": 13.14,
-          "t1": 18.04
+          "t0": 14.12,
+          "t1": 22.68
         },
         {
           "idx": 2,
           "kind": "body",
-          "text": "They are nice boys, except they hunt birds with Mr.",
+          "text": "Gregg every Saturday (pp. 1–6).",
           "is_body": true,
-          "t0": 18.04,
-          "t1": 23.02
+          "t0": 22.68,
+          "t1": 24.8
         },
         {
           "idx": 3,
           "kind": "body",
-          "text": "Gregg each week (pp. 1–5)!",
+          "text": "First, she recalls what happened when rude Mrs.",
           "is_body": true,
-          "t0": 23.02,
-          "t1": 24.88
+          "t0": 24.8,
+          "t1": 28.86
         },
         {
           "idx": 4,
           "kind": "body",
-          "text": "First, the girl tells what took place when mean Mrs.",
+          "text": "Winter called her stupid in spelling class (pp. 7–15).",
           "is_body": true,
-          "t0": 24.88,
-          "t1": 29.5
+          "t0": 28.86,
+          "t1": 33.6
         },
         {
           "idx": 5,
           "kind": "body",
-          "text": "Winter called her stupid in class (pp. 7–15).",
+          "text": "Then the Greggs walk past carrying a dead roe deer and laugh at her tears, making her see red and flash her Magic Finger at the whole family (pp. 16–20)!",
           "is_body": true,
-          "t0": 29.5,
-          "t1": 33.691
+          "t0": 33.6,
+          "t1": 47.131
         }
       ],
       "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U01.mp3",
-      "story_words_dur": 58.571,
+      "story_words_dur": 71.251,
       "story_words_cues": [
         {
           "idx": 0,
@@ -71,134 +71,134 @@
           "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 1 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 9.02
+          "t1": 9.86
         },
         {
           "idx": 1,
           "kind": "gloss",
-          "term": "almost everything",
-          "text": "almost everything — Mr. Gregg is kind in most ways, except for shooting birds (p. 2).",
-          "t0": 9.02,
-          "t1": 16.5
+          "term": "cross",
+          "text": "cross — A British word for angry or upset when someone acts unfairly (p. 6).",
+          "t0": 9.86,
+          "t1": 16.7
         },
         {
           "idx": 2,
           "kind": "gloss",
-          "term": "cross",
-          "text": "cross — A British word for mad or upset (p. 6).",
-          "t0": 16.5,
-          "t1": 20.8
+          "term": "can't help it",
+          "text": "can't help it — Cannot hold it back; the magic flash jumps out on its own (p. 7).",
+          "t0": 16.7,
+          "t1": 24.34
         },
         {
           "idx": 3,
           "kind": "gloss",
-          "term": "put the Magic Finger on",
-          "text": "put the Magic Finger on — Point her finger in anger so magic hits someone (p. 6).",
-          "t0": 20.8,
-          "t1": 27.68
+          "term": "see red",
+          "text": "see red — Feel sudden hot anger right before the Magic Finger fires (p. 10).",
+          "t0": 24.34,
+          "t1": 32.0
         },
         {
           "idx": 4,
           "kind": "gloss",
-          "term": "can't help it",
-          "text": "can't help it — Cannot hold it back; the flash jumps out on its own (p. 7).",
-          "t0": 27.68,
-          "t1": 34.34
+          "term": "tingle",
+          "text": "tingle — Feel a sharp prickly buzz in the tip of her right forefinger (p. 11).",
+          "t0": 32.0,
+          "t1": 39.28
         },
         {
           "idx": 5,
           "kind": "gloss",
-          "term": "see red",
-          "text": "see red — Feel sudden hot anger right before magic fires (p. 10).",
-          "t0": 34.34,
-          "t1": 40.28
+          "term": "whiskers",
+          "text": "whiskers — Long stiff cat hairs that sprout on Mrs. Winter's face in class (p. 12)!",
+          "t0": 39.28,
+          "t1": 46.98
         },
         {
           "idx": 6,
           "kind": "gloss",
-          "term": "tingle",
-          "text": "tingle — Feel a sharp buzz in the tip of her right finger (p. 11).",
-          "t0": 40.28,
-          "t1": 45.7
+          "term": "roe deer",
+          "text": "roe deer — A gentle small forest deer that Mr. Gregg and the boys shoot (p. 17).",
+          "t0": 46.98,
+          "t1": 55.0
         },
         {
           "idx": 7,
           "kind": "gloss",
-          "term": "whiskers",
-          "text": "whiskers — Long stiff cat hairs that grow on Mrs. Winter's face (p. 12)!",
-          "t0": 45.7,
-          "t1": 51.84
+          "term": "beastly",
+          "text": "beastly — A British slang word meaning cruel, awful, and unkind (p. 18).",
+          "t0": 55.0,
+          "t1": 61.94
         },
         {
           "idx": 8,
           "kind": "gloss",
-          "term": "bushy tail",
-          "text": "bushy tail — A big furry tail that grows out of Mrs. Winter's skirt (p. 14)!",
-          "t0": 51.84,
-          "t1": 58.571
+          "term": "Mind your own business!",
+          "text": "Mind your own business! — Mr. Gregg's rude reply telling the caring girl to stay out of it (p. 18).",
+          "t0": 61.94,
+          "t1": 71.251
         }
       ]
     },
     "2": {
       "unit": 2,
       "chapters": "Book 1 · Part 2",
-      "title": "Seeing Red, Sixteen Wild Ducks & Growing Tiny Wings!",
+      "title": "Tiny Wings, Giant Ducks & Building a High Twig Nest",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U02.mp3",
-      "story_so_far_dur": 48.171,
+      "story_so_far_dur": 44.691,
       "story_so_far_cues": [
         {
           "idx": 0,
           "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 2, Book 1 · Part 2: Seeing Red, Sixteen Wild Ducks & Growing Tiny Wings!.",
+          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 2, Book 1 · Part 2: Tiny Wings, Giant Ducks & Building a High Twig Nest.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 14.52
+          "t1": 14.04
         },
         {
           "idx": 1,
           "kind": "body",
-          "text": "Back on the farm, Mr.",
+          "text": "That night Mr.",
           "is_body": true,
-          "t0": 14.52,
-          "t1": 16.62
+          "t0": 14.04,
+          "t1": 14.92
         },
         {
           "idx": 2,
           "kind": "body",
-          "text": "Gregg and his boys walk past carrying a dead baby deer, and laugh when the crying girl begs them to stop!",
+          "text": "Gregg shoots sixteen wild ducks, then misses four ducks who follow him home (pp. 21–24).",
           "is_body": true,
-          "t0": 16.62,
-          "t1": 25.9
+          "t0": 14.92,
+          "t1": 21.66
         },
         {
           "idx": 3,
           "kind": "body",
-          "text": "She sees red and zaps all of them with her Magic Finger (pp. 17–20).",
+          "text": "Next morning, all four Greggs wake up tiny with duck wings! (Philip tells the girl later, p. 25.) Flying feels fun at first.",
           "is_body": true,
-          "t0": 25.9,
-          "t1": 31.36
+          "t0": 21.66,
+          "t1": 32.38
         },
         {
           "idx": 4,
           "kind": "body",
-          "text": "That evening Mr.",
+          "text": "Then four giant ducks walk into their house with human arms!",
           "is_body": true,
-          "t0": 31.36,
-          "t1": 32.2
+          "t0": 32.38,
+          "t1": 37.24
         },
         {
           "idx": 5,
           "kind": "body",
-          "text": "Gregg shoots sixteen wild ducks, until four strange ducks circle overhead, and next morning the Greggs wake up shrunk to the size of birds with wings instead of arms (pp. 21–32)!",
+          "text": "Locked out, the Greggs must build a twig nest in a tall oak tree and find food with no hands (pp. 26–44)!",
           "is_body": true,
-          "t0": 32.2,
-          "t1": 48.171
+          "t0": 37.24,
+          "t1": 44.691
         }
       ],
       "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U02.mp3",
-      "story_words_dur": 81.211,
+      "story_words_dur": 71.931,
       "story_words_cues": [
         {
           "idx": 0,
@@ -206,126 +206,126 @@
           "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 2 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 10.68
+          "t1": 9.32
         },
         {
           "idx": 1,
           "kind": "gloss",
-          "term": "roe deer",
-          "text": "roe deer — A gentle small forest deer that Mr. Gregg and the boys shoot (p. 17).",
-          "t0": 10.68,
-          "t1": 19.08
+          "term": "missed all four",
+          "text": "missed all four — A weird sign: sharp-shot Mr. Gregg misses four wild ducks in a row (p. 23)!",
+          "t0": 9.32,
+          "t1": 18.26
         },
         {
           "idx": 2,
           "kind": "gloss",
-          "term": "beastly",
-          "text": "beastly — A British slang word meaning cruel, awful, and unkind (p. 18).",
-          "t0": 19.08,
+          "term": "shrunk",
+          "text": "shrunk — Made tiny in the night, no bigger than a duck, with wings for arms (p. 27)!",
+          "t0": 18.26,
           "t1": 26.52
         },
         {
           "idx": 3,
           "kind": "gloss",
-          "term": "Mind your own business!",
-          "text": "Mind your own business! — Mr. Gregg's rude reply telling the caring girl to stay out of it (p. 18).",
+          "term": "flapping",
+          "text": "flapping — Moving bird wings up and down fast to lift off the grass (p. 30).",
           "t0": 26.52,
-          "t1": 36.54
+          "t1": 33.6
         },
         {
           "idx": 4,
           "kind": "gloss",
-          "term": "missed all four",
-          "text": "missed all four — Strange sign: sharp-shooting Mr. Gregg fires four times and misses every duck (p. 23)!",
-          "t0": 36.54,
-          "t1": 47.72
+          "term": "perched",
+          "text": "perched — Sat lightly high up on a tall oak branch like a bird (p. 31).",
+          "t0": 33.6,
+          "t1": 40.62
         },
         {
           "idx": 5,
           "kind": "gloss",
-          "term": "telephone Note",
-          "text": "telephone Note — Explains how our 1st-person narrator knows what happened inside the house (p. 25)!",
-          "t0": 47.72,
-          "t1": 57.52
+          "term": "swapped places",
+          "text": "swapped places — The Greggs got wings, and the four ducks got arms and the warm house (p. 34)!",
+          "t0": 40.62,
+          "t1": 49.04
         },
         {
           "idx": 6,
           "kind": "gloss",
-          "term": "shrunk",
-          "text": "shrunk — Grown tiny overnight, no taller than a large wild duck (p. 27)!",
-          "t0": 57.52,
-          "t1": 65.46
+          "term": "twigs",
+          "text": "twigs — Thin dry sticks held in their mouths to weave a bird nest (p. 38).",
+          "t0": 49.04,
+          "t1": 55.4
         },
         {
           "idx": 7,
           "kind": "gloss",
-          "term": "flapping",
-          "text": "flapping — Beating feathered wings up and down to lift off the ground (p. 30).",
-          "t0": 65.46,
-          "t1": 73.38
+          "term": "minced up",
+          "text": "minced up — British word for chopped tiny, like Philip's joke about worm food (p. 41)!",
+          "t0": 55.4,
+          "t1": 63.64
         },
         {
           "idx": 8,
           "kind": "gloss",
-          "term": "perched",
-          "text": "perched — Landed and balanced lightly high on a tall tree branch (p. 31).",
-          "t0": 73.38,
-          "t1": 81.211
+          "term": "pecked",
+          "text": "pecked — Bit raw apples off the grass with their mouths since they had no hands (p. 43).",
+          "t0": 63.64,
+          "t1": 71.931
         }
       ]
     },
     "3": {
       "unit": 3,
       "chapters": "Book 1 · Part 3",
-      "title": "Building a Twig Nest & Four Giant Ducks With Guns!",
+      "title": "The Stormy Night, Guns Below & A Surprising New Name",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U03.mp3",
-      "story_so_far_dur": 47.251,
+      "story_so_far_dur": 52.131,
       "story_so_far_cues": [
         {
           "idx": 0,
           "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 3, Book 1 · Part 3: Building a Twig Nest & Four Giant Ducks With Guns!.",
+          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 3, Book 1 · Part 3: The Stormy Night, Guns Below & A Surprising New Name.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 13.8
+          "t1": 14.8
         },
         {
           "idx": 1,
           "kind": "body",
-          "text": "The flying game stops fast when the tiny Greggs look down!",
+          "text": "Dark clouds gather and a howling night gale drenches the tiny Greggs inside their rocking oak tree nest (pp. 45–47).",
           "is_body": true,
-          "t0": 13.8,
-          "t1": 18.0
+          "t0": 14.8,
+          "t1": 24.92
         },
         {
           "idx": 2,
           "kind": "body",
-          "text": "Walking right into their house are the four wild ducks, now as tall as grown men, with human arms and hands instead of wings (pp. 33–36)!",
+          "text": "At dawn, the shivering family looks down at their own garden lawn, and freezes in terror as three giant ducks step out holding Mr.",
           "is_body": true,
-          "t0": 18.0,
-          "t1": 30.48
+          "t0": 24.92,
+          "t1": 36.44
         },
         {
           "idx": 3,
           "kind": "body",
-          "text": "Locked out as dark storm clouds gather, Mr.",
+          "text": "Gregg's own hunting guns (p. 48)!",
           "is_body": true,
-          "t0": 30.48,
-          "t1": 33.4
+          "t0": 36.44,
+          "t1": 39.92
         },
         {
           "idx": 4,
           "kind": "body",
-          "text": "Gregg has to build a giant twig nest high in an oak tree, search for food without hands, and face the ducks carrying his own guns below (pp. 37–48)!",
+          "text": "Read the final pages (pp. 45–64) to discover what heartbroken truth the tall duck shares and what solemn promise changes the Greggs forever!",
           "is_body": true,
-          "t0": 33.4,
-          "t1": 47.251
+          "t0": 39.92,
+          "t1": 52.131
         }
       ],
       "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U03.mp3",
-      "story_words_dur": 73.131,
+      "story_words_dur": 72.291,
       "story_words_cues": [
         {
           "idx": 0,
@@ -333,134 +333,126 @@
           "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 3 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 9.14
+          "t1": 9.12
         },
         {
           "idx": 1,
           "kind": "gloss",
-          "term": "swapped places",
-          "text": "swapped places — The Greggs got the ducks' wings, and the four ducks got the Greggs' arms and house (p. 34)!",
-          "t0": 9.14,
-          "t1": 18.5
+          "term": "gale",
+          "text": "gale — A fierce night wind and rain rocking the high twig nest wildly (p. 45).",
+          "t0": 9.12,
+          "t1": 15.76
         },
         {
           "idx": 2,
           "kind": "gloss",
-          "term": "twigs",
-          "text": "twigs — Thin dry sticks carried one by one in their mouths to weave a bird nest (p. 38).",
-          "t0": 18.5,
-          "t1": 26.2
+          "term": "holding the guns",
+          "text": "holding the guns — At dawn, three giant ducks aim Mr. Gregg's own shotguns up at the tree (p. 48)!",
+          "t0": 15.76,
+          "t1": 24.2
         },
         {
           "idx": 3,
           "kind": "gloss",
-          "term": "lined with feathers",
-          "text": "lined with feathers — Softened inside the scratchy stick nest so the children can sit (p. 39).",
-          "t0": 26.2,
-          "t1": 34.36
+          "term": "six of my children",
+          "text": "six of my children — The tall parent duck reveals Mr. Gregg shot six of her own ducklings (p. 51).",
+          "t0": 24.2,
+          "t1": 32.42
         },
         {
           "idx": 4,
           "kind": "gloss",
-          "term": "minced up",
-          "text": "minced up — British cooking word for chopped into tiny bits, like 'worm burgers' (p. 41)!",
-          "t0": 34.36,
-          "t1": 41.26
+          "term": "upon my honour",
+          "text": "upon my honour — A serious British vow Mr. Gregg swears never to shoot a bird again (p. 53).",
+          "t0": 32.42,
+          "t1": 40.36
         },
         {
           "idx": 5,
           "kind": "gloss",
-          "term": "slugs and worms",
-          "text": "slugs and worms — Slimy garden bugs Mrs. Gregg refuses to eat even with wings (p. 41)!",
-          "t0": 41.26,
-          "t1": 49.26
+          "term": "sledgehammer",
+          "text": "sledgehammer — A heavy iron hammer Mr. Gregg uses to smash all three guns flat (p. 57)!",
+          "t0": 40.36,
+          "t1": 47.86
         },
         {
           "idx": 6,
           "kind": "gloss",
-          "term": "pecked",
-          "text": "pecked — Ate raw apples off the ground with their mouths because they had no hands (p. 43).",
-          "t0": 49.26,
-          "t1": 56.66
+          "term": "graveyard",
+          "text": "graveyard — A neat flower garden where the Greggs bury the sixteen ducks respectfully (p. 58).",
+          "t0": 47.86,
+          "t1": 55.8
         },
         {
           "idx": 7,
           "kind": "gloss",
-          "term": "gale",
-          "text": "gale — Fierce night wind and rain rocking the high tree nest wildly (p. 45).",
-          "t0": 56.66,
-          "t1": 63.6
+          "term": "Mr. Egg",
+          "text": "Mr. Egg — Mr. Gregg drops 'Gr-' from his name to honor wild feathered friends (p. 60)!",
+          "t0": 55.8,
+          "t1": 63.12
         },
         {
           "idx": 8,
           "kind": "gloss",
-          "term": "holding the guns",
-          "text": "holding the guns — At dawn, three giant ducks aim Mr. Gregg's own shotguns straight up at the nest (p. 48)!",
-          "t0": 63.6,
-          "t1": 73.131
+          "term": "queer story",
+          "text": "queer story — In 1960s British English, 'queer' simply meant odd, strange, or unusual (p. 61).",
+          "t0": 63.12,
+          "t1": 72.291
         }
       ]
     },
     "4": {
       "unit": 4,
-      "chapters": "Book 1 · Part 4",
-      "title": "A Solemn Promise & A Surprising New Name",
+      "chapters": "Book 2 · Ch. 1–4",
+      "title": "Grumpy Grandma & Brewing the Marvellous Potion",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U04.mp3",
-      "story_so_far_dur": 38.971,
+      "story_so_far_dur": 43.731,
       "story_so_far_cues": [
         {
           "idx": 0,
           "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 4, Book 1 · Part 4: A Solemn Promise & A Surprising New Name.",
+          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 4, Book 2 · Ch. 1–4: Grumpy Grandma & Brewing the Marvellous Potion.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 11.46
+          "t1": 16.24
         },
         {
           "idx": 1,
           "kind": "body",
-          "text": "Looking up at the nest, the tallest duck asks how Mr.",
+          "text": "Young George Kranky lives on a calm farm with his mom, dad, and mean Grandma (pp. 1–5).",
           "is_body": true,
-          "t0": 11.46,
-          "t1": 15.48
+          "t0": 16.24,
+          "t1": 25.74
         },
         {
           "idx": 2,
           "kind": "body",
-          "text": "Gregg likes staring down his own gun, especially after shooting sixteen ducks yesterday, including six young children (pp. 49–52)!",
+          "text": "Grandma snaps at George and tells wild tales of eating bugs and slugs!",
           "is_body": true,
-          "t0": 15.48,
-          "t1": 24.52
+          "t0": 25.74,
+          "t1": 32.8
         },
         {
           "idx": 3,
           "kind": "body",
-          "text": "Mr.",
+          "text": "Left home at eleven, George skips her brown jug.",
           "is_body": true,
-          "t0": 24.52,
-          "t1": 26.78
+          "t0": 32.8,
+          "t1": 38.32
         },
         {
           "idx": 4,
           "kind": "body",
-          "text": "Gregg promises with all his heart never to shoot another creature again, and instantly the magic breaks!",
+          "text": "He raids each room to cook a wild pot (pp. 9–31)!",
           "is_body": true,
-          "t0": 26.78,
-          "t1": 33.7
-        },
-        {
-          "idx": 5,
-          "kind": "body",
-          "text": "Does he keep his word when his normal hands return (pp. 53–64)?",
-          "is_body": true,
-          "t0": 33.7,
-          "t1": 38.971
+          "t0": 38.32,
+          "t1": 43.731
         }
       ],
       "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U04.mp3",
-      "story_words_dur": 87.702,
+      "story_words_dur": 55.931,
       "story_words_cues": [
         {
           "idx": 0,
@@ -468,206 +460,87 @@
           "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 4 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 8.72
-        },
-        {
-          "idx": 1,
-          "kind": "gloss",
-          "term": "six of my children",
-          "text": "six of my children — The mother duck reveals six of yesterday's sixteen dead ducks were her own babies (p. 51).",
-          "t0": 8.72,
-          "t1": 15.94
-        },
-        {
-          "idx": 2,
-          "kind": "gloss",
-          "term": "upon my honour",
-          "text": "upon my honour — A serious British promise meaning 'I swear truthfully and will never break my word' (p. 53).",
-          "t0": 15.94,
-          "t1": 25.86
-        },
-        {
-          "idx": 3,
-          "kind": "gloss",
-          "term": "spell was broken",
-          "text": "spell was broken — The moment Mr. Gregg truly repents, the Greggs turn human-sized again (p. 54)!",
-          "t0": 25.86,
-          "t1": 35.42
-        },
-        {
-          "idx": 4,
-          "kind": "gloss",
-          "term": "sledgehammer",
-          "text": "sledgehammer — A heavy iron hammer Mr. Gregg uses to smash all three shotguns into tiny pieces (p. 57)!",
-          "t0": 35.42,
-          "t1": 41.22
-        },
-        {
-          "idx": 5,
-          "kind": "gloss",
-          "term": "graveyard",
-          "text": "graveyard — A flower-covered resting spot the Greggs dig for the sixteen ducks (p. 58).",
-          "t0": 41.22,
-          "t1": 48.8
-        },
-        {
-          "idx": 6,
-          "kind": "gloss",
-          "term": "Mr. Egg",
-          "text": "Mr. Egg — Mr. Gregg drops 'Gr' to honor his feathered friends forever as the Egg family (p. 60)!",
-          "t0": 48.8,
-          "t1": 56.4
-        },
-        {
-          "idx": 7,
-          "kind": "gloss",
-          "term": "queer story",
-          "text": "queer story — In 1960s British books, 'queer' simply meant strange, odd, and hard to believe (p. 61).",
-          "t0": 56.4,
-          "t1": 65.691
-        },
-        {
-          "idx": 8,
-          "kind": "gloss",
-          "term": "bang! bang! in the distance",
-          "text": "bang! bang! in the distance — Gunshots from Jim Cooper's family make the girl's finger start tingling all over again (p. 63)!",
-          "t0": 66.011,
-          "t1": 87.702
-        }
-      ]
-    },
-    "5": {
-      "unit": 5,
-      "chapters": "Book 2 · Ch. 1–4",
-      "title": "Grumpy Grandma & Brewing the Marvellous Potion",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U05.mp3",
-      "story_so_far_dur": 47.131,
-      "story_so_far_cues": [
-        {
-          "idx": 0,
-          "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 5, Book 2 · Ch. 1–4: Grumpy Grandma & Brewing the Marvellous Potion.",
-          "is_body": false,
-          "t0": 0.0,
-          "t1": 15.32
-        },
-        {
-          "idx": 1,
-          "kind": "body",
-          "text": "Eight-year-old George Kranky lives on a quiet British farm with his mom, dad, and grumpy Grandma (pp. 1–5).",
-          "is_body": true,
-          "t0": 15.32,
-          "t1": 26.06
-        },
-        {
-          "idx": 2,
-          "kind": "body",
-          "text": "Grandma snaps at George and tells scary tales about eating bugs and slugs!",
-          "is_body": true,
-          "t0": 26.06,
-          "t1": 33.44
-        },
-        {
-          "idx": 3,
-          "kind": "body",
-          "text": "Left alone at eleven o'clock, George skips her brown medicine bottle and raids every room to brew a bubbly potion in a huge pot (pp. 9–31)!",
-          "is_body": true,
-          "t0": 33.44,
-          "t1": 47.131
-        }
-      ],
-      "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U05.mp3",
-      "story_words_dur": 72.851,
-      "story_words_cues": [
-        {
-          "idx": 0,
-          "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 5 Story Words and Companion Glossary.",
-          "term": "",
-          "t0": 0.0,
-          "t1": 10.08
+          "t1": 8.6
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "grizzly",
-          "text": "grizzly — Whiny, grumpy, and always complaining like George's Grandma (p. 1).",
-          "t0": 10.08,
-          "t1": 17.78
+          "text": "grizzly — Mean, grumpy, and mad all day like George's Grandma (p. 1).",
+          "t0": 8.6,
+          "t1": 13.88
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "grouse",
-          "text": "grouse — A British verb meaning to grumble and find fault with everything (p. 2).",
-          "t0": 17.78,
-          "t1": 25.24
+          "text": "grouse — A British verb that means to moan and find fault all day (p. 2).",
+          "t0": 13.88,
+          "t1": 19.9
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "slurped",
-          "text": "slurped — Drank tea loudly with wet sucking sounds from a small teacup (p. 3).",
-          "t0": 25.24,
-          "t1": 32.82
+          "text": "slurped — Drank hot tea loud with wet sounds from a small cup (p. 3).",
+          "t0": 19.9,
+          "t1": 26.12
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "marvellous",
-          "text": "marvellous — British spelling of 'marvelous,' meaning wonderful or amazing (p. 10).",
-          "t0": 32.82,
-          "t1": 40.66
+          "text": "marvellous — British spelling of great or grand, full of fun (p. 10).",
+          "t0": 26.12,
+          "t1": 31.4
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "saucepan",
-          "text": "saucepan — A big deep cooking pot George sets on the kitchen stove (p. 15).",
-          "t0": 40.66,
-          "t1": 47.24
+          "text": "saucepan — A big deep cook pot George sets on the warm stove (p. 15).",
+          "t0": 31.4,
+          "t1": 37.08
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "shampoo & hair remover",
-          "text": "shampoo & hair remover — Bathroom bottles George pours straight into his giant pot (pp. 16–18).",
-          "t0": 47.24,
-          "t1": 56.3
+          "text": "shampoo & hair remover — Bath bottles George pours right into his giant pot (pp. 16–18).",
+          "t0": 37.08,
+          "t1": 43.06
         },
         {
           "idx": 7,
           "kind": "gloss",
           "term": "horseradish sauce",
-          "text": "horseradish sauce — A sharp, spicy British sauce George adds from the kitchen shelf (p. 22).",
-          "t0": 56.3,
-          "t1": 65.08
+          "text": "horseradish sauce — A sharp, hot British sauce George adds from the shelf (p. 22).",
+          "t0": 43.06,
+          "t1": 49.66
         },
         {
           "idx": 8,
           "kind": "gloss",
           "term": "flea powder",
-          "text": "flea powder — Strong farm powder from the shed that George dumps in next (p. 28).",
-          "t0": 65.08,
-          "t1": 72.851
+          "text": "flea powder — Strong farm dust from the shed that George dumps in next (p. 28).",
+          "t0": 49.66,
+          "t1": 55.931
         }
       ]
     },
-    "6": {
-      "unit": 6,
+    "5": {
+      "unit": 5,
       "chapters": "Book 2 · Ch. 5–8",
       "title": "Blue Sparks & Surprising Farm Results!",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
-      "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U06.mp3",
-      "story_so_far_dur": 49.091,
+      "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U05.mp3",
+      "story_so_far_dur": 44.131,
       "story_so_far_cues": [
         {
           "idx": 0,
           "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 6, Book 2 · Ch. 5–8: Blue Sparks & Surprising Farm Results!.",
+          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 5, Book 2 · Ch. 5–8: Blue Sparks & Surprising Farm Results!.",
           "is_body": false,
           "t0": 0.0,
           "t1": 14.38
@@ -675,38 +548,189 @@
         {
           "idx": 1,
           "kind": "body",
-          "text": "George boils the giant saucepan on the stove while singing a funny rhyme!",
+          "text": "George boils the big pot on the stove and sings a fun rhyme!",
           "is_body": true,
           "t0": 14.38,
-          "t1": 21.04
+          "t1": 20.12
         },
         {
           "idx": 2,
           "kind": "body",
-          "text": "Blue sparks dance and thick smoke curls up before he fills Grandma's brown bottle (pp. 32–42).",
+          "text": "Blue sparks dance and thick smoke curls up before he fills her jug (pp. 32–42).",
           "is_body": true,
-          "t0": 21.04,
-          "t1": 29.84
+          "t0": 20.12,
+          "t1": 28.1
         },
         {
           "idx": 3,
           "kind": "body",
-          "text": "At eleven o'clock, Grandma swallows one warm spoonful.",
+          "text": "At eleven, Grandma drinks one warm spoonful.",
           "is_body": true,
-          "t0": 29.84,
-          "t1": 35.62
+          "t0": 28.1,
+          "t1": 33.0
         },
         {
           "idx": 4,
           "kind": "body",
-          "text": "First she shoots straight up in the air, then she stretches taller and taller until her head bursts right through the farmhouse roof (pp. 43–61)!",
+          "text": "First she shoots straight up in the air!",
           "is_body": true,
-          "t0": 35.62,
-          "t1": 49.091
+          "t0": 33.0,
+          "t1": 36.72
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "Then she grows tall until her head pops right through the roof (pp. 43–61)!",
+          "is_body": true,
+          "t0": 36.72,
+          "t1": 44.131
+        }
+      ],
+      "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U05.mp3",
+      "story_words_dur": 76.371,
+      "story_words_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 5 Story Words and Companion Glossary.",
+          "term": "",
+          "t0": 0.0,
+          "t1": 11.34
+        },
+        {
+          "idx": 1,
+          "kind": "gloss",
+          "term": "froth",
+          "text": "froth — Thick foam rising high on top of George's hot pot (p. 33).",
+          "t0": 11.34,
+          "t1": 18.96
+        },
+        {
+          "idx": 2,
+          "kind": "gloss",
+          "term": "brim",
+          "text": "brim — The very top rim of the big pot filled to the edge (p. 34).",
+          "t0": 18.96,
+          "t1": 26.76
+        },
+        {
+          "idx": 3,
+          "kind": "gloss",
+          "term": "glorious",
+          "text": "glorious — Bright, grand, and thrilling like the blue sparks (p. 35).",
+          "t0": 26.76,
+          "t1": 35.2
+        },
+        {
+          "idx": 4,
+          "kind": "gloss",
+          "term": "funnel",
+          "text": "funnel — A cone tool George uses to pour hot brew in a thin jug (p. 40).",
+          "t0": 35.2,
+          "t1": 43.24
+        },
+        {
+          "idx": 5,
+          "kind": "gloss",
+          "term": "whoosh",
+          "text": "whoosh — A loud rush sound as hot smoke puffs from her mouth (p. 46)!",
+          "t0": 43.24,
+          "t1": 51.0
+        },
+        {
+          "idx": 6,
+          "kind": "gloss",
+          "term": "hooray!",
+          "text": "hooray! — Grandma's loud cheer when she feels warm and spry (p. 49)!",
+          "t0": 51.0,
+          "t1": 58.66
+        },
+        {
+          "idx": 7,
+          "kind": "gloss",
+          "term": "crashing tiles",
+          "text": "crashing tiles — Roof tiles smash as Grandma grows right past the loft (p. 52)!",
+          "t0": 58.66,
+          "t1": 67.38
+        },
+        {
+          "idx": 8,
+          "kind": "gloss",
+          "term": "enormous",
+          "text": "enormous — Huge in size, like Grandma on the roof and the tall hen (p. 59)!",
+          "t0": 67.38,
+          "t1": 76.371
+        }
+      ]
+    },
+    "6": {
+      "unit": 6,
+      "chapters": "Book 2 · Ch. 9–12",
+      "title": "Giant Farm Animals, a Crane & Medicine No. 2!",
+      "voice": "Aoede",
+      "model": "gemini-2.5-pro-preview-tts",
+      "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U06.mp3",
+      "story_so_far_dur": 57.091,
+      "story_so_far_cues": [
+        {
+          "idx": 0,
+          "kind": "subhead",
+          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 6, Book 2 · Ch. 9–12: Giant Farm Animals, a Crane & Medicine No. 2!.",
+          "is_body": false,
+          "t0": 0.0,
+          "t1": 15.22
+        },
+        {
+          "idx": 1,
+          "kind": "body",
+          "text": "When Mrs.",
+          "is_body": true,
+          "t0": 15.22,
+          "t1": 15.8
+        },
+        {
+          "idx": 2,
+          "kind": "body",
+          "text": "Kranky returns from town and sees Grandma poking out of the roof, she drops her shopping bags in shock (pp. 62–65)!",
+          "is_body": true,
+          "t0": 15.8,
+          "t1": 26.68
+        },
+        {
+          "idx": 3,
+          "kind": "body",
+          "text": "Instead of scolding George, excited Mr.",
+          "is_body": true,
+          "t0": 26.68,
+          "t1": 29.18
+        },
+        {
+          "idx": 4,
+          "kind": "body",
+          "text": "Kranky cheers!",
+          "is_body": true,
+          "t0": 29.18,
+          "t1": 31.76
+        },
+        {
+          "idx": 5,
+          "kind": "body",
+          "text": "He feeds the rest of the pot to his pigs, sheep, cows, and pony until the whole farm turns gigantic, and calls a crane to lift Grandma out (pp. 66–77).",
+          "is_body": true,
+          "t0": 31.76,
+          "t1": 45.54
+        },
+        {
+          "idx": 6,
+          "kind": "body",
+          "text": "Next morning, Dad begs George to mix a huge barrel of Medicine No. 2, yet George cannot recall every item (pp. 78–87)!",
+          "is_body": true,
+          "t0": 45.54,
+          "t1": 57.091
         }
       ],
       "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U06.mp3",
-      "story_words_dur": 64.691,
+      "story_words_dur": 76.931,
       "story_words_cues": [
         {
           "idx": 0,
@@ -714,142 +738,134 @@
           "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 6 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 8.66
+          "t1": 9.94
         },
         {
           "idx": 1,
           "kind": "gloss",
-          "term": "froth",
-          "text": "froth — Thick foamy bubbles rising high on top of George's boiling pot (p. 33).",
-          "t0": 8.66,
-          "t1": 15.12
+          "term": "bullocks",
+          "text": "bullocks — Young farm cows that grow as huge as two-story houses (p. 66).",
+          "t0": 9.94,
+          "t1": 17.24
         },
         {
           "idx": 2,
           "kind": "gloss",
-          "term": "brim",
-          "text": "brim — The very top edge of the giant pot filled almost to spilling (p. 34).",
-          "t0": 15.12,
-          "t1": 21.38
+          "term": "bellowed",
+          "text": "bellowed — Shouted loudly with wild excitement like Mr. Kranky in the yard (p. 67).",
+          "t0": 17.24,
+          "t1": 25.18
         },
         {
           "idx": 3,
           "kind": "gloss",
-          "term": "glorious",
-          "text": "glorious — Bright, wonderful, and thrilling like the flashing blue sparks (p. 35).",
-          "t0": 21.38,
-          "t1": 28.64
+          "term": "crane",
+          "text": "crane — A tall machine hired to hoist giant Grandma out of the broken roof (p. 72)!",
+          "t0": 25.18,
+          "t1": 33.1
         },
         {
           "idx": 4,
           "kind": "gloss",
-          "term": "funnel",
-          "text": "funnel — A cone tool George uses to pour hot brew neatly into Grandma's bottle (p. 40).",
-          "t0": 28.64,
-          "t1": 35.72
+          "term": "haybarn",
+          "text": "haybarn — The only roof tall enough for giant Grandma to sleep under that night (p. 74).",
+          "t0": 33.1,
+          "t1": 41.44
         },
         {
           "idx": 5,
           "kind": "gloss",
-          "term": "whoosh",
-          "text": "whoosh — A rushing blast sound as smoke and steam pop from Grandma's mouth (p. 46)!",
-          "t0": 35.72,
-          "t1": 42.42
+          "term": "millions of pounds",
+          "text": "millions of pounds — Mr. Kranky dreams of getting rich by selling giant-animal medicine (p. 78)!",
+          "t0": 41.44,
+          "t1": 50.46
         },
         {
           "idx": 6,
           "kind": "gloss",
-          "term": "hooray!",
-          "text": "hooray! — Grandma's joyful shout once she feels warm and lively instead of aches (p. 49)!",
-          "t0": 42.42,
-          "t1": 49.66
+          "term": "racked his brains",
+          "text": "racked his brains — Thought as hard as he possibly could to recall every single bottle (p. 80).",
+          "t0": 50.46,
+          "t1": 59.38
         },
         {
           "idx": 7,
           "kind": "gloss",
-          "term": "crashing tiles",
-          "text": "crashing tiles — Roof tiles smash aside as Grandma grows right up past the attic (p. 52)!",
-          "t0": 49.66,
-          "t1": 57.2
+          "term": "batch",
+          "text": "batch — A fresh new potful of medicine that George tries to cook up again (p. 82).",
+          "t0": 59.38,
+          "t1": 67.22
         },
         {
           "idx": 8,
           "kind": "gloss",
-          "term": "enormous",
-          "text": "enormous — Giant-sized, like Grandma's head above the roof and the tall brown hen (p. 59)!",
-          "t0": 57.2,
-          "t1": 64.691
+          "term": "stilt-like legs",
+          "text": "stilt-like legs — Medicine No. 2 goes wrong and stretches one chicken's legs six feet tall (p. 86)!",
+          "t0": 67.22,
+          "t1": 76.931
         }
       ]
     },
     "7": {
       "unit": 7,
-      "chapters": "Book 2 · Ch. 9–12",
-      "title": "Giant Farm Animals, a Crane & Medicine No. 2!",
+      "chapters": "Book 2 · Ch. 13–15",
+      "title": "New Batches, Big Surprises & A Quiet Sunset",
       "voice": "Aoede",
       "model": "gemini-2.5-pro-preview-tts",
       "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U07.mp3",
-      "story_so_far_dur": 51.611,
+      "story_so_far_dur": 45.571,
       "story_so_far_cues": [
         {
           "idx": 0,
           "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 7, Book 2 · Ch. 9–12: Giant Farm Animals, a Crane & Medicine No. 2!.",
+          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 7, Book 2 · Ch. 13–15: New Batches, Big Surprises & A Quiet Sunset.",
           "is_body": false,
           "t0": 0.0,
-          "t1": 13.66
+          "t1": 14.02
         },
         {
           "idx": 1,
           "kind": "body",
-          "text": "When Mrs.",
+          "text": "Bold Mr.",
           "is_body": true,
-          "t0": 13.66,
-          "t1": 14.52
+          "t0": 14.02,
+          "t1": 16.1
         },
         {
           "idx": 2,
           "kind": "body",
-          "text": "Kranky returns from town and sees Grandma poking out of the roof, she drops her shopping bags in shock (pp. 62–65)!",
+          "text": "Kranky will not quit!",
           "is_body": true,
-          "t0": 14.52,
-          "t1": 22.94
+          "t0": 16.1,
+          "t1": 16.94
         },
         {
           "idx": 3,
           "kind": "body",
-          "text": "Instead of scolding George, excited Mr.",
+          "text": "Batch No. 3 makes a black hen's neck long like a giraffe (pp. 88–92).",
           "is_body": true,
-          "t0": 22.94,
-          "t1": 27.96
+          "t0": 16.94,
+          "t1": 24.14
         },
         {
           "idx": 4,
           "kind": "body",
-          "text": "Kranky cheers!",
+          "text": "Then Batch No. 4 works backwards: it shrinks a young rooster down to tiny bird size (pp. 93–98)!",
           "is_body": true,
-          "t0": 27.96,
-          "t1": 30.3
+          "t0": 24.14,
+          "t1": 33.72
         },
         {
           "idx": 5,
           "kind": "body",
-          "text": "He feeds the rest of the pot to his pigs, sheep, cows, and pony until the whole farm turns gigantic, and calls a crane to lift Grandma out (pp. 66–77).",
+          "text": "While George and Dad stare at the cup, mad Grandma storms out, thinks it is hot tea, and gulps it all down (pp. 99–112)!",
           "is_body": true,
-          "t0": 30.3,
-          "t1": 41.56
-        },
-        {
-          "idx": 6,
-          "kind": "body",
-          "text": "Next morning, Dad begs George to mix a huge barrel of Medicine No. 2, yet George cannot recall every item (pp. 78–87)!",
-          "is_body": true,
-          "t0": 41.56,
-          "t1": 51.611
+          "t0": 33.72,
+          "t1": 45.571
         }
       ],
       "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U07.mp3",
-      "story_words_dur": 81.171,
+      "story_words_dur": 72.171,
       "story_words_cues": [
         {
           "idx": 0,
@@ -857,206 +873,71 @@
           "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 7 Story Words and Companion Glossary.",
           "term": "",
           "t0": 0.0,
-          "t1": 10.7
-        },
-        {
-          "idx": 1,
-          "kind": "gloss",
-          "term": "bullocks",
-          "text": "bullocks — Young farm cows that grow as huge as two-story houses (p. 66).",
-          "t0": 10.7,
-          "t1": 18.12
-        },
-        {
-          "idx": 2,
-          "kind": "gloss",
-          "term": "bellowed",
-          "text": "bellowed — Shouted loudly with wild excitement like Mr. Kranky in the yard (p. 67).",
-          "t0": 18.12,
-          "t1": 26.72
-        },
-        {
-          "idx": 3,
-          "kind": "gloss",
-          "term": "crane",
-          "text": "crane — A tall machine hired to hoist giant Grandma out of the broken roof (p. 72)!",
-          "t0": 26.72,
-          "t1": 35.0
-        },
-        {
-          "idx": 4,
-          "kind": "gloss",
-          "term": "haybarn",
-          "text": "haybarn — The only roof tall enough for giant Grandma to sleep under that night (p. 74).",
-          "t0": 35.0,
-          "t1": 43.84
-        },
-        {
-          "idx": 5,
-          "kind": "gloss",
-          "term": "millions of pounds",
-          "text": "millions of pounds — Mr. Kranky dreams of getting rich by selling giant-animal medicine (p. 78)!",
-          "t0": 43.84,
-          "t1": 53.38
-        },
-        {
-          "idx": 6,
-          "kind": "gloss",
-          "term": "racked his brains",
-          "text": "racked his brains — Thought as hard as he possibly could to recall every single bottle (p. 80).",
-          "t0": 53.38,
-          "t1": 62.84
-        },
-        {
-          "idx": 7,
-          "kind": "gloss",
-          "term": "batch",
-          "text": "batch — A fresh new potful of medicine that George tries to cook up again (p. 82).",
-          "t0": 62.84,
-          "t1": 71.2
-        },
-        {
-          "idx": 8,
-          "kind": "gloss",
-          "term": "stilt-like legs",
-          "text": "stilt-like legs — Medicine No. 2 goes wrong and stretches one chicken's legs six feet tall (p. 86)!",
-          "t0": 71.2,
-          "t1": 81.171
-        }
-      ]
-    },
-    "8": {
-      "unit": 8,
-      "chapters": "Book 2 · Ch. 13–15",
-      "title": "New Batches, Big Surprises & A Quiet Sunset",
-      "voice": "Aoede",
-      "model": "gemini-2.5-pro-preview-tts",
-      "story_so_far_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_So_Far_U08.mp3",
-      "story_so_far_dur": 47.651,
-      "story_so_far_cues": [
-        {
-          "idx": 0,
-          "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, by Roald Dahl. Unit 8, Book 2 · Ch. 13–15: New Batches, Big Surprises & A Quiet Sunset.",
-          "is_body": false,
-          "t0": 0.0,
-          "t1": 13.44
-        },
-        {
-          "idx": 1,
-          "kind": "body",
-          "text": "Determined Mr.",
-          "is_body": true,
-          "t0": 13.44,
-          "t1": 15.02
-        },
-        {
-          "idx": 2,
-          "kind": "body",
-          "text": "Kranky refuses to quit!",
-          "is_body": true,
-          "t0": 15.02,
-          "t1": 17.48
-        },
-        {
-          "idx": 3,
-          "kind": "body",
-          "text": "Medicine No. 3 stretches a black hen's neck as long as a giraffe's (pp. 88–92).",
-          "is_body": true,
-          "t0": 17.48,
-          "t1": 24.68
-        },
-        {
-          "idx": 4,
-          "kind": "body",
-          "text": "Then Medicine No. 4 does the exact opposite: it shrinks a cockerel down to the size of a tiny canary (pp. 93–98)!",
-          "is_body": true,
-          "t0": 24.68,
-          "t1": 32.98
-        },
-        {
-          "idx": 5,
-          "kind": "body",
-          "text": "While George and Dad stare at the tiny cup, thirsty Grandma storms out, thinks the cup holds fresh tea, and gulps the whole thing down in one swallow (pp. 99–112)!",
-          "is_body": true,
-          "t0": 32.98,
-          "t1": 47.651
-        }
-      ],
-      "story_words_mp3": "Roald_Dahl_Magic_Finger_and_Marvellous_Medicine_Story_Words_U08.mp3",
-      "story_words_dur": 77.811,
-      "story_words_cues": [
-        {
-          "idx": 0,
-          "kind": "subhead",
-          "text": "Roald Dahl Collection: Magic Finger & Marvellous Medicine, Unit 8 Story Words and Companion Glossary.",
-          "term": "",
-          "t0": 0.0,
-          "t1": 10.48
+          "t1": 10.78
         },
         {
           "idx": 1,
           "kind": "gloss",
           "term": "cockerel",
-          "text": "cockerel — A young rooster that tests Medicine No. 4 and shrinks tiny (p. 95)!",
-          "t0": 10.48,
-          "t1": 18.46
+          "text": "cockerel — A young farm bird that tries Batch No. 4 and shrinks small (p. 95)!",
+          "t0": 10.78,
+          "t1": 18.4
         },
         {
           "idx": 2,
           "kind": "gloss",
           "term": "shrivelled",
-          "text": "shrivelled — Shrank down rapidly smaller and smaller right before their eyes (p. 96).",
-          "t0": 18.46,
-          "t1": 26.9
+          "text": "shrivelled — Shrank fast smaller and smaller right in front of them (p. 96).",
+          "t0": 18.4,
+          "t1": 26.42
         },
         {
           "idx": 3,
           "kind": "gloss",
           "term": "dwindled",
-          "text": "dwindled — Grew tinier bit by bit until almost nothing remained (p. 105).",
-          "t0": 26.9,
-          "t1": 34.3
+          "text": "dwindled — Grew tiny bit by bit till naught was left (p. 105).",
+          "t0": 26.42,
+          "t1": 33.12
         },
         {
           "idx": 4,
           "kind": "gloss",
           "term": "triumphant",
-          "text": "triumphant — Proud and boastful, like Grandma grabbing what she thinks is tea (p. 101).",
-          "t0": 34.3,
-          "t1": 43.3
+          "text": "triumphant — Proud and smug, like Grandma grabbing what she thinks is tea (p. 101).",
+          "t0": 33.12,
+          "t1": 41.5
         },
         {
           "idx": 5,
           "kind": "gloss",
           "term": "gulped",
-          "text": "gulped — Swallowed the whole cup of Medicine No. 4 in one greedy sip (p. 102)!",
-          "t0": 43.3,
-          "t1": 51.16
+          "text": "gulped — Drank the whole cup of Batch No. 4 in one fast sip (p. 102)!",
+          "t0": 41.5,
+          "t1": 49.06
         },
         {
           "idx": 6,
           "kind": "gloss",
           "term": "vanished",
-          "text": "vanished — Shrank down smaller than a pinhead until Grandma disappeared cleanly (p. 107)!",
-          "t0": 51.16,
-          "t1": 60.1
+          "text": "vanished — Shrank down smaller than a pinhead till Grandma was gone (p. 107)!",
+          "t0": 49.06,
+          "t1": 56.92
         },
         {
           "idx": 7,
           "kind": "gloss",
           "term": "nuisance",
-          "text": "nuisance — Mrs. Kranky sighs that Grandma was a bit of a bother anyway (p. 109).",
-          "t0": 60.1,
-          "t1": 68.12
+          "text": "nuisance — Mom sighs that Grandma was a big pest anyway (p. 109).",
+          "t0": 56.92,
+          "t1": 63.82
         },
         {
           "idx": 8,
           "kind": "gloss",
           "term": "magic world",
-          "text": "magic world — At sunset, George feels he briefly touched the edge of a magic world (p. 112).",
-          "t0": 68.12,
-          "t1": 77.811
+          "text": "magic world — At dusk, George feels he brushed the edge of a magic land (p. 112).",
+          "t0": 63.82,
+          "t1": 72.171
         }
       ]
     }
